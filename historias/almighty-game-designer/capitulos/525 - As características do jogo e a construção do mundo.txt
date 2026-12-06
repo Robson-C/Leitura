@@ -1,0 +1,103 @@
+Capítulo 525 — As características do jogo e a construção do mundo
+
+Aquele “hehehe” fez todos estremecerem.
+
+O que significava aquela risada?
+
+Por que parecia haver alguma coisa por trás?
+
+E por que Chen Mo dava a impressão de estar escondendo o resto da frase?
+
+— Por que sinto que tem uma armação nisso...? — Qian Kun não conseguiu evitar um arrepio.
+
+— Aham, voltando ao assunto. — Chen Mo pigarreou.
+
+Su Jinyu perguntou:
+
+— Gerente, você ainda não terminou a explicação. Que tipo de jogo é Dark Souls?
+
+— Bom... — Ele explicou: — É um RPG que mistura parkour, criação de rostos, combates ao estilo musou, relacionamentos amorosos, simulação de caminhada e vários outros elementos.
+
+Todos ficaram sem palavras.
+
+Mas que diabos!
+
+Parkour, personalização do rosto e musou, tudo bem. Mas de onde tinham saído os relacionamentos amorosos e a simulação de caminhada?
+
+Su Jinyu apontou para a projeção.
+
+— Mas, gerente, no documento está escrito claramente “alta dificuldade”.
+
+Chen Mo tossiu, sem jeito.
+
+— Não se prendam aos detalhes. Depois de jogar, vão entender os elementos escondidos.
+
+— Certo, agora vamos falar sério. O combate é completamente diferente do de todos os nossos jogos anteriores. É um sistema feito sob medida para Pangu. Também é por isso que não podemos usar a história de Diablo: as características dos dois títulos são completamente diferentes.
+
+— A partir daí, vêm o universo, o enredo, as fases, os monstros e tudo mais. Vou explicar com calma.
+
+Enquanto ouviam, todos sentiam uma mistura de curiosidade e confusão.
+
+A curiosidade vinha do combate, que parecia muito interessante.
+
+Acertar partes diferentes do corpo produziria resultados diferentes?
+
+E a variação de dano seria grande. Cada arma teria uma técnica especial. Entre as armas brancas, haveria espadas retas, curvas e grandes, além de vários modelos de escudo e muitas armaduras.
+
+O jogador também teria diversos atributos. A cada nível, poderia distribuir os pontos livremente. As armas exigiriam valores específicos, e a classe inicial não limitaria tanto o estilo de jogo. Com os atributos adequados, um mago poderia usar uma espada grande, e um guerreiro poderia lançar feitiços. Haveria bastante liberdade.
+
+Além disso, a maioria dos atributos teria utilidade. Mesmo numa configuração comum voltada à força, seria necessário pensar na distribuição de *vida, energia, força e resistência*, entre outros fatores.
+
+Nunca tinham visto um sistema de combate assim. Ninguém havia feito um RPG de grande escala daquela maneira. Seria um desafio para toda a equipe.
+
+A confusão vinha da dificuldade enfatizada por Chen Mo: o jogo seria mais difícil que todos os anteriores. Alguns jogadores poderiam desistir já no primeiro chefe, sem aguentar nem meia hora.
+
+Todos estranharam. Ele sempre defendera que os jogos deveriam ser fáceis de aprender e difíceis de dominar. Por que mudara o discurso de repente?
+
+Não era para ser acessível?
+
+Ao perceber as dúvidas, Chen Mo explicou:
+
+— Não precisam se preocupar demais com isso agora. Primeiro vamos construir as mecânicas. A dificuldade pode ser ajustada depois.
+
+Ninguém insistiu. Em parte, confiavam nele. Além disso, realmente era possível ajustar a dificuldade durante o desenvolvimento. Não havia necessidade de se preocupar logo no começo.
+
+Qian Kun, principalmente, entendia bem disso como designer de sistemas. Se um chefe parecesse difícil demais, bastaria enfraquecê-lo aqui e ali para torná-lo fácil.
+
+Por mais forte que fosse, nenhum chefe resistia a dois golpes de nerf do designer...
+
+A construção do mundo também surpreendeu a equipe.
+
+— Vou explicar os detalhes a Zheng Hongxi. Os demais só precisam conhecer a base da ambientação.
+
+— Neste mundo, o fogo é a origem de tudo. Dele surgiram as Almas dos Lordes. Aqueles que as obtiveram encerraram o domínio dos grandes dragões e iniciaram a Era do Fogo. Mas a chama enfraquece com o tempo. Quando se apagar, o mundo voltará à escuridão.
+
+— Por isso, alguns lordes poderosos usam a si mesmos como combustível para prolongar a chama. No jogo, são conhecidos como Lordes das Cinzas. O protagonista é um ser de cinzas remanescentes que carrega a missão de transmitir o fogo.
+
+— O roteiro detalhado virá depois. Por enquanto, basta entender essa base. Quando o jogo estiver pronto, vocês poderão conhecer o mundo por conta própria.
+
+Logo, a apresentação terminou. A maioria havia compreendido as características do projeto.
+
+Na verdade, muitos ainda não entendiam bem o significado de Dark Souls. Achavam que seria uma continuação do estilo de Diablo, com uma ambientação sombria a serviço da diversão do jogador.
+
+Chen Mo apenas sorriu, sem explicar mais.
+
+A etapa seguinte era a mais importante: adaptar Dark Souls para VR. E, nessa adaptação, o ponto central seria o sistema de combate.
+
+Ao desenvolver Overwatch, a equipe já havia encontrado soluções para algumas questões que poderiam ser aproveitadas.
+
+Havia, por exemplo, a mudança de perspectiva provocada por certas habilidades, como o rolamento de McCree ou a habilidade suprema de Reaper.
+
+A solução era simples. Durante essas ações, o jogador continuava controlando a direção do olhar, que não precisava acompanhar exatamente a visão do personagem. Era como ter temporariamente uma perspectiva externa. Ao fim da habilidade, a visão normal era restabelecida.
+
+Outro problema era o campo de visão.
+
+A maioria das grandes produções AAA de PC usava terceira pessoa. A câmera ficava atrás do personagem, permitindo ver suas costas e seus movimentos.
+
+Havia vários motivos, mas o principal era o conforto.
+
+Em primeira pessoa no PC, o campo de visão era de noventa graus, enquanto o humano, na realidade, seria de cento e vinte e quatro. Por isso, a primeira pessoa limitava bastante o que se enxergava.
+
+Alguns jogos de tiro e corrida, portanto, trocavam a primeira pela terceira pessoa para reduzir o desconforto causado pelo campo limitado no PC.
+
+Além disso, muitas grandes produções envolviam combates com armas brancas. Os inimigos podiam atacar de qualquer direção, tornando o campo de visão ainda mais importante.

@@ -1,0 +1,111 @@
+Capítulo 523 — Apareça, Dark Souls!
+
+Chen Mo arrastou dois cavaleiros quaisquer da biblioteca de recursos e ajustou algumas configurações básicas: força, espessura da armadura, peso e assim por diante.
+
+Mãos, pernas e outras partes do corpo receberam atributos de força diferentes. A armadura também tinha espessura e resistência distintas em cada região.
+
+Pangu oferecia alguns modelos de configuração prontos, incluindo um para seres humanos.
+
+Bastava aplicá-lo ao cavaleiro para obter um conjunto de atributos padrão: resistência dos ossos, regras de movimentação, reações aos impactos e outros.
+
+Evidentemente, o sistema já havia estudado tudo aquilo e agora permitia o uso direto.
+
+Em seguida, Chen Mo definiu alguns movimentos básicos: defender, atacar, rolar e assim por diante.
+
+Eram simples. Ele não pretendia criar muitos outros. Só queria observar as reações aos golpes e as mortes geradas pelas leis físicas, sem preparar animações específicas para elas.
+
+Logo, o teste estava pronto. No editor, os dois cavaleiros começaram a lutar num espaço aberto.
+
+O cavaleiro de espada atacou o de escudo. Ao atingir a proteção, a lâmina ricocheteou.
+
+Nos motores anteriores, aquela animação já estaria definida. Sempre que a espada acertasse um material muito duro, como um escudo ou uma parede, ela seria repelida.
+
+Mas o movimento e a amplitude da reação seriam iguais, mesmo contra escudos diferentes.
+
+Sob as leis físicas administradas por Pangu, o recuo da lâmina era calculado dinamicamente. A amplitude exata e os efeitos sobre o movimento dependiam dos cálculos do sistema.
+
+Ao mesmo tempo, o cavaleiro de escudo também não saía ileso. Sofria o impacto correspondente. Se a força do espadachim superasse muito a sua, poderia até ser derrubado pelo golpe.
+
+Quando um dos lados morresse, sua animação de morte também seria gerada automaticamente.
+
+A espada acertou o pescoço do cavaleiro de escudo por uma abertura na armadura. O sangue tingiu a lâmina. Perdendo os últimos pontos de vida, ele caiu de joelhos e morreu soltando um lamento.
+
+Todo o movimento havia sido gerado pelo sistema e parecia extremamente realista.
+
+Chen Mo experimentou outras configurações.
+
+Tornou um dos cavaleiros especialmente forte, por exemplo, ou aumentou bastante o peso de sua armadura.
+
+Quanto mais pesada a armadura, mais lento ele andava. No fim, mal conseguia permanecer de pé.
+
+Chen Mo ficou surpreso. Pangu era ainda mais completo do que imaginara. Com ele, muitos detalhes complexos que antes precisavam ser preparados pelos designers poderiam ser dispensados.
+
+— O que achou? — perguntou Qiao Hua.
+
+Chen Mo saiu do Illusion Game Engine a contragosto.
+
+— Muito bom.
+
+Qiao Hua riu.
+
+— Eu sei que é bom. Estou perguntando se você avançou na ideia do jogo novo.
+
+— Calma, deixe eu pensar — respondeu Chen Mo, sorrindo. — Todos os designers terão acesso a Pangu?
+
+— Claro que não. — Qiao Hua negou com a cabeça. — Por enquanto, a autorização foi concedida a pouco mais de dez designers, todos de classe S ou profissionais conhecidos de classe A daqui do país.
+
+— Provavelmente o acesso também não será generalizado no futuro. Os cálculos consomem recursos demais, e Pangu tem outras tarefas. Não dá para deixar todo mundo usar.
+
+Chen Mo assentiu.
+
+— Entendi.
+
+— Daqui a três dias, vocês receberão as permissões — continuou Qiao Hua. — Poderão acessar o sistema pelo editor Illusion em qualquer computador de alto desempenho. Mas fica o aviso: se a máquina não tiver configuração suficiente, compre outra logo. Caso contrário, talvez nem consiga rodar.
+
+— Pangu não fará seu processamento principal no seu computador, mas só os cálculos derivados e os recursos necessários já serão bastante pesados.
+
+— Certo. Entendi. — Chen Mo sorriu.
+
+Depois de voltar à loja de experiências, começou a pensar no novo projeto.
+
+Já havia decidido qual jogo faria.
+
+Uma versão de Dark Souls para VR.
+
+Poderia recriar diretamente o conteúdo de Dark Souls III, sem as expansões.
+
+O motivo era simples. O sistema de combate e o design de fases da série sempre estiveram entre os melhores da indústria.
+
+Uma de suas características era que passar mais tempo acumulando níveis não ajudava tanto a concluir o jogo. Para avançar, o jogador precisava melhorar a própria habilidade enquanto sofria.
+
+Era necessário aprender continuamente técnicas como aparar golpes com o escudo, quebrar a guarda, usar habilidades de armas, rolar, provocar desequilíbrio e executar ataques críticos.
+
+Muitas dessas técnicas vinham do combate real com armas brancas. Embora alguns aspectos fossem menos realistas, no conjunto o sistema estava entre os mais convincentes.
+
+Por mais forte que fosse um cavaleiro, uma facada pelas costas lhe tiraria muita vida, e ele seria chutado ao chão. Por mais poderoso que fosse um dragão, golpes repetidos na cabeça poderiam desequilibrá-lo e abrir uma oportunidade para um ataque crítico.
+
+Inimigos de tamanhos diferentes exigiam estratégias diferentes. Não era como em alguns jogos, nos quais o combate continuava monótono independentemente do tamanho do adversário.
+
+Naturalmente, na vida anterior de Chen Mo, as limitações técnicas e a necessidade de alcançar o público impediam Dark Souls de atingir todo aquele realismo. Mas, com Pangu, seria possível criar uma nova versão em VR.
+
+O sistema de combate, que já era excelente, ganharia ainda mais possibilidades.
+
+Havia dois motivos principais para escolher Dark Souls III, e não o primeiro.
+
+O primeiro era que o terceiro jogo oferecia uma proposta mais equilibrada e completa em dificuldade e design. Em termos simples, era mais acessível e adequado para fisgar novos jogadores.
+
+Muita gente começara por ele, porque o primeiro era difícil demais.
+
+O segundo motivo era a história. Dark Souls contava o início da transmissão da chama; Dark Souls III, seu fim. O terceiro expressava melhor a essência de toda a série.
+
+Para Chen Mo, adaptar os dois para VR seria um pouco repetitivo. Naquela plataforma, bastava um jogo da série Souls.
+
+Quanto ao primeiro Dark Souls, poderia ser lançado no Switch como uma prequela.
+
+Também existiam outros motivos para escolhê-lo: o investimento e a necessidade de conseguir Ressentimento, por exemplo.
+
+Como grande produção AAA, Dark Souls exigia menos investimento que outras séries. Seu design de mapas era muito cuidadoso, concentrando bastante conteúdo num mesmo cenário. Elevadores e portas que só abriam por um lado ajudavam a controlar o ritmo. Embora também economizasse recursos, esse tipo de design agradava muito aos jogadores.
+
+Criar um grande mundo aberto como GTA V ou Assassin’s Creed Origins ainda seria bastante difícil para Chen Mo naquele momento.
+
+Além disso, ele realmente precisava de um jogo para colher Ressentimento...

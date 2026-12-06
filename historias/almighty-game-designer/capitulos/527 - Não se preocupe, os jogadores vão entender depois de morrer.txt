@@ -1,0 +1,105 @@
+Capítulo 527 — Não se preocupe, os jogadores vão entender depois de morrer
+
+Logo, Chen Mo recebeu acesso ao sistema Pangu.
+
+Dessa vez, ele assumiu pessoalmente o combate. As outras partes não seriam tão complicadas, pois a equipe já tinha experiência.
+
+Ao usar Pangu, descobriu algo ainda mais assustador.
+
+O sistema era uma inteligência artificial semelhante a Origin. Basicamente, tudo o que uma fazia, a outra também conseguia fazer.
+
+Inclusive jogar...
+
+Aplicada dentro do jogo, ela poderia melhorar a inteligência dos monstros...
+
+Com o sistema, inimigos específicos poderiam atingir um nível altíssimo. Seriam capazes de executar perfeitamente qualquer técnica permitida pelo combate e até analisar a melhor maneira de lutar.
+
+Tenho a impressão de que, se usar isso de verdade nos monstros de Dark Souls, os jogadores nunca mais vão transmitir a chama...
+
+Chen Mo só experimentou por curiosidade. Não aplicou aquilo de fato à inteligência dos inimigos.
+
+Se o fizesse, enfrentar tantas inteligências artificiais ao mesmo tempo seria absurdo. Muitos Lordes das Cinzas provavelmente diriam: “Essa chama eu não transmito! Vai quem quiser! Vão transmitir água!”
+
+Naturalmente, havia maneiras de limitar os monstros: reduzir a velocidade de ação e de reação, separar a agressividade de cada um e assim por diante. Mesmo assim, continuaria difícil demais.
+
+A IA simples de antes já bastava para fazer o jogador comum sofrer. Imagine uma versão aprimorada.
+
+Você encara um inimigo de escudo e parte confiante para quebrar sua guarda com a espada longa. Só que ele dá um belo rolamento para a frente, desvia e ainda apunhala suas costas...
+
+Não dá! Essa chama não vai ser transmitida!
+
+Mas o sistema tinha outras utilidades.
+
+Depois de construir o protótipo do combate, Chen Mo poderia usar Pangu para controlar dois cavaleiros numa luta e analisar os atributos das armas, dos escudos e das armaduras.
+
+Se alguma arma, proteção ou forma de jogar se mostrasse forte demais, seria possível enfraquecê-la de maneira específica, mantendo a maioria das opções relativamente equilibrada.
+
+Além disso, usar Pangu como IA dos monstros naquele momento seria um luxo excessivo. O sistema ainda dependia do poder de cálculo de seu supercomputador central, o que tornava esse uso pouco conveniente.
+
+Chen Mo pensou em aproveitá-lo num modo especial de desafio, voltado a quem já tivesse terminado o jogo muitas vezes e perdido o interesse nos inimigos comuns.
+
+Assim, não haveria aquela situação em que todo mundo já sabe que o Lorde das Cinzas não consegue executar cinco golpes seguidos...
+
+Mas isso ficaria para o futuro.
+
+O desenvolvimento de Dark Souls avançava bem. Com Chen Mo cuidando pessoalmente do combate, as outras áreas não apresentavam grandes dificuldades.
+
+Quanto aos cenários, o jogo inteiro podia ser visto como um enorme mapa contínuo, com exceção de alguns locais que exigiam teletransporte. Depois que ele forneceu os planos e os esquemas detalhados das fases, ainda havia muito trabalho, mas nada que atrasasse o desenvolvimento.
+
+Arte e música também avançavam com tranquilidade, graças à experiência de Diablo.
+
+Outra vantagem era a quantidade relativamente pequena de enredo explícito e de texto. Isso facilitava as versões em vários idiomas, e o roteiro podia ser preparado rapidamente.
+
+A equipe de arte havia crescido e chegado a trinta e nove pessoas. Ainda assim, bastante trabalho precisava ser terceirizado.
+
+O grupo não fazia tudo sozinho. Concentrava-se no conceito e na criação dos protótipos. Parte do trabalho de execução era enviada a fornecedores externos.
+
+Em outras palavras, Chen Mo apostava numa equipe de elite. Seis dos principais artistas conseguiam liderar suas próprias áreas.
+
+Quem mais sofria no projeto era Qian Kun.
+
+Ele cuidava dos números e das fases, mas os planos de Chen Mo o deixavam desnorteado.
+
+Era um enorme mapa contínuo, e, mesmo assim, a progressão havia sido dividida em vários pequenos trechos. Até num mesmo lugar, o jogador precisava explorar muitas rotas diferentes.
+
+Era como na *Capela da Purificação*. A pessoa avançava lutando e, quando percebia, estava de volta! Pegava outro caminho, continuava... Ei, voltei outra vez!
+
+Escadas liberadas, elevadores, portas de sentido único, portas trancadas e outros elementos tornavam o cenário mais complexo. Para encontrar tudo, era necessário explorá-lo repetidamente.
+
+Em outras palavras, o jogador só sabia empurrar a porta, não puxá-la...
+
+Ainda assim, esse design era muito popular. Em vez de reclamar, os jogadores achavam as fases extraordinárias!
+
+Na verdade, parte dessa abordagem havia surgido porque Hidetaka Miyazaki não tinha dinheiro suficiente para o desenvolvimento e precisara economizar recursos...
+
+Assim, o design de fases de Dark Souls acabara se tornando uma referência para a indústria.
+
+Mas aquilo era um tormento para Qian Kun. O documento de Chen Mo não era tão claro. Um único cenário ficava coberto de marcações e descrições de rotas, dando dor de cabeça só de olhar.
+
+Somando a distribuição dos monstros, ele estremecia ao imaginar a experiência dos jogadores.
+
+O mais absurdo era que Chen Mo continuava pedindo para aumentar os atributos dos inimigos.
+
+— Esse cavaleiro aqui. Aumenta um pouco a força e a energia. Deixa mais agressivo também. Ah, ajusta a vida: acrescenta mais um terço. A inteligência já está no ponto. Não precisa mexer.
+
+Qian Kun ficou pasmo.
+
+— Gerente, os atributos dele já são maiores que os do jogador. É só um inimigo comum...
+
+Chen Mo respondeu como se fosse óbvio:
+
+— Claro que sei. Ah, é só um pouco mais de vida. Basta dar uma facada pelas costas. Não é difícil, certo?
+
+Qian Kun ficou sem palavras.
+
+— Tudo bem — continuou Chen Mo. — Olha como esse cavaleiro é burro. Com certeza vai dar dois golpes de espada. O jogador levanta o escudo, bloqueia, apara e aproveita a abertura para um ataque crítico. Ou mantém a proteção, rola para trás do inimigo e apunhala as costas. Repetindo umas três vezes, ele praticamente morre. Os atributos não fazem tanta diferença.
+
+Qian Kun coçou a cabeça.
+
+— Mas, gerente... E se o jogador não entender esses ataques críticos e essas facadas pelas costas?
+
+Chen Mo pensou um instante.
+
+— Não tem problema. Depois de morrer mais algumas vezes, ele entende.
+
+Qian Kun ficou sem palavras.

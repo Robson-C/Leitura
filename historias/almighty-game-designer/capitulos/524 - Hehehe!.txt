@@ -1,0 +1,107 @@
+Capítulo 524 — Hehehe!
+
+Chen Mo começou a preparar o documento de conceito de Dark Souls.
+
+Era um jogo de características muito marcantes. Ambientação, combate, fases, cenários, missões secundárias... Tudo era diferente dos títulos disponíveis naquele mercado.
+
+Tinha uma identidade própria. No documento, Chen Mo precisava explicar principalmente dois pontos à equipe.
+
+O primeiro era o principal atrativo: um sistema de combate rico e variado, acompanhado de uma dificuldade um pouco excessiva para o jogador comum.
+
+Na verdade, tudo girava em torno daquele sistema. Desvendar as armadilhas do designer em fases complexas e derrotar chefes poderosos servia para explorar melhor suas regras e encontrar diversão nelas.
+
+Um iniciante podia morrer repetidamente para um cavaleiro. Mais tarde, porém, aprendia a vencê-lo aparando golpes ou quebrando sua guarda. Essa era uma das satisfações proporcionadas pelo combate.
+
+Depois de compreender suas regras, usá-las já era, por si só, divertido.
+
+O segundo ponto era o mundo.
+
+O universo da série Souls era muito diferente dos de outros jogos. Tinha muitos elementos de fantasia ocidental, mas os usava de forma distinta da tradição do gênero.
+
+Aquele mundo possuía um encanto próprio. Chen Mo precisava explicar a ideia à equipe para que ela conseguisse expressá-la no jogo.
+
+O que significava transmitir a chama? O que era um Lorde das Cinzas? Qual era o papel do jogador? Por que ele precisava transmitir a chama?
+
+As bases daquele universo eram claras. Já os elementos ocultos haviam sido descobertos pelos jogadores a partir de várias pistas.
+
+Mesmo assim, ainda existiam muitas lacunas. Hidetaka Miyazaki não dera respostas definitivas, deixando que cada jogador tirasse suas próprias conclusões.
+
+(Segundo Hidetaka Miyazaki, ao criar Dark Souls ele fazia primeiro o conteúdo e depois a história. Por isso, é bem possível que nem ele tivesse um roteiro claro e completo...)
+
+Era como em certos filmes de mistério com finais abertos. Cada pessoa tinha sua interpretação, e o criador não dizia qual era a única correta.
+
+Chen Mo também tinha a própria opinião, mas decidiu preservar o mistério da série. A abertura às interpretações tinha um encanto especial. Não seria bom se a empresa impusesse uma explicação oficial para tudo.
+
+Além disso, deixar lacunas bem colocadas estimulava os jogadores a explorar os detalhes do mundo.
+
+O documento inteiro levou dois dias para ficar pronto.
+
+Por um lado, Chen Mo precisava pensar em como explicar as regras a quem nunca tivera contato com Dark Souls. Por outro, precisava relembrar as etapas do jogo.
+
+Para sua surpresa, não precisou de tantas Poções de Reprodução de Memórias. Lembrava com clareza da maioria dos cenários e dos combates contra chefes.
+
+Pensando bem, devia ser uma consequência de tanto sofrimento, não?
+
+Qualquer jogador que tivesse morrido dezenas de vezes no mesmo lugar acabaria decorando o terreno...
+
+Dark Souls exigia memorização. Para avançar com tranquilidade, era preciso lembrar a posição dos inimigos, o terreno e os movimentos deles em cada área. Sem aprender, a dificuldade aumentava enormemente.
+
+Depois de concluir o documento, Chen Mo chamou todos para uma reunião.
+
+As notícias sobre o novo motor se espalhavam pela internet havia alguns dias. Embora a maioria dos designers chineses não tivesse autorização para usar Pangu, isso não os impedia de discutir o assunto.
+
+Muitos até apresentavam sugestões: se estivessem no comando, fariam isto ou aquilo. Em pouco tempo, surgiram vários campeões da conversa.
+
+Os funcionários da empresa também comentavam.
+
+— O gerente é classe S e tem uma ótima relação com o Comitê. Com certeza vão convidá-lo para experimentar Pangu, não?
+
+— Então nosso próximo jogo pode usar o sistema novo?
+
+— É possível, mas não sei o que ele está pensando.
+
+— Deve ser sobre o projeto novo que vamos conversar hoje, certo?
+
+Quando Chen Mo entrou na sala, todos ficaram em silêncio.
+
+Ele olhou para a equipe.
+
+— Imagino que já tenham ouvido falar do novo motor de física baseado em Pangu. O Comitê está procurando um projeto nacional que demonstre plenamente seu potencial. Sem enrolação, vamos direto ao documento de conceito.
+
+O título apareceu na projeção: “Documento de Conceito de Dark Souls”.
+
+Chen Mo começou:
+
+— Primeiro, um resumo. É um jogo de fantasia ocidental. Seu sistema de combate é completamente diferente de tudo o que existe no mercado. O estilo artístico e a ambientação têm semelhanças com Diablo, que fizemos antes.
+
+— Ah? — Qian Kun se surpreendeu. — Gerente, finalmente vai fazer Diablo em VR? Não, espera. Não parece ser Diablo. O nome é... Dark Souls?
+
+Os outros também ficaram confusos.
+
+Se fosse qualquer outro projeto, tudo bem. Mas Chen Mo tinha uma grande marca nas mãos: Diablo!
+
+O título havia alcançado bons resultados no PC. Na época, a maioria dos funcionários mais antigos acabara de entrar na empresa, por isso a lembrança ainda era muito viva.
+
+Antes do lançamento, não era só o público externo que duvidava do sucesso. Muita gente da própria equipe também não acreditava. Mas, depois, Diablo havia ditado uma tendência.
+
+Chegara até a inspirar Thousand Hells, da Emperor Dynasty Entertainment. Embora não tivesse obtido o mesmo sucesso de Diablo no PC, ainda era um bom jogo de VR.
+
+Várias empresas tentaram reproduzir aquela experiência na realidade virtual, sem conseguir. Depois, Chen Mo parecia ter se esquecido da série. Não lançara continuações *ou obras derivadas*, apesar de uma história tão marcante e cheia de possibilidades.
+
+Por que deixar Diablo de lado para criar algo novo?
+
+Chen Mo olhou para todos.
+
+— Este jogo se chama Dark Souls. Também tem um estilo sombrio, mas sua história não tem relação com Diablo.
+
+A equipe ainda parecia um pouco confusa.
+
+Ele explicou:
+
+— Sei o que vocês estão pensando. A questão é que os dois são completamente diferentes na forma de jogar e na essência. Por isso, não vamos usar a marca Diablo.
+
+— Diablo é um hack and slash. O objetivo principal é dar ao jogador a satisfação de destruir tudo. Basta um movimento para eliminar grupos de monstros e conseguir uma grande quantidade de equipamentos.
+
+— Já Dark Souls...
+
+— Hehehe!

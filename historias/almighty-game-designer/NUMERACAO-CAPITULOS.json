@@ -3067,7 +3067,127 @@
       "chapter": 510,
       "title": "O portátil chega à sala de aula",
       "file": "capitulos/510 - O portátil chega à sala de aula.txt"
+    },
+    {
+      "source": 511,
+      "chapter": 511,
+      "title": "Este jogo vai ameaçar o barco da amizade",
+      "file": "capitulos/511 - Este jogo vai ameaçar o barco da amizade.txt"
+    },
+    {
+      "source": 512,
+      "chapter": 512,
+      "title": "O novo portátil é incrível!",
+      "file": "capitulos/512 - O novo portátil é incrível!.txt"
+    },
+    {
+      "source": 513,
+      "chapter": 513,
+      "title": "Lançamento, corram para comprar!",
+      "file": "capitulos/513 - Lançamento, corram para comprar!.txt"
+    },
+    {
+      "source": 514,
+      "chapter": 514,
+      "title": "Esgotado em cinco minutos!",
+      "file": "capitulos/514 - Esgotado em cinco minutos!.txt"
+    },
+    {
+      "source": 515,
+      "chapter": 515,
+      "title": "Quão amargo é um cartucho?",
+      "file": "capitulos/515 - Quão amargo é um cartucho.txt"
+    },
+    {
+      "source": 516,
+      "chapter": 516,
+      "title": "Avaliação (1)",
+      "file": "capitulos/516 - Avaliação (1).txt"
+    },
+    {
+      "source": 517,
+      "chapter": 517,
+      "title": "Gunfire chega ao mercado",
+      "file": "capitulos/517 - Gunfire chega ao mercado.txt"
+    },
+    {
+      "source": 518,
+      "chapter": 518,
+      "title": "Um modo ranqueado é necessariamente bom?",
+      "file": "capitulos/518 - Um modo ranqueado é necessariamente bom.txt"
+    },
+    {
+      "source": 519,
+      "chapter": 519,
+      "title": "O entusiasmo esfria",
+      "file": "capitulos/519 - O entusiasmo esfria.txt"
+    },
+    {
+      "source": 520,
+      "chapter": 520,
+      "title": "Sorteio",
+      "file": "capitulos/520 - Sorteio.txt"
+    },
+    {
+      "source": 521,
+      "chapter": 521,
+      "title": "Um novo motor de física",
+      "file": "capitulos/521 - Um novo motor de física.txt"
+    },
+    {
+      "source": 522,
+      "chapter": 522,
+      "title": "O sistema Pangu",
+      "file": "capitulos/522 - O sistema Pangu.txt"
+    },
+    {
+      "source": 523,
+      "chapter": 523,
+      "title": "Apareça, Dark Souls!",
+      "file": "capitulos/523 - Apareça, Dark Souls!.txt"
+    },
+    {
+      "source": 524,
+      "chapter": 524,
+      "title": "Hehehe!",
+      "file": "capitulos/524 - Hehehe!.txt"
+    },
+    {
+      "source": 525,
+      "chapter": 525,
+      "title": "As características do jogo e a construção do mundo",
+      "file": "capitulos/525 - As características do jogo e a construção do mundo.txt"
+    },
+    {
+      "source": 526,
+      "chapter": 526,
+      "title": "O sistema de combate",
+      "file": "capitulos/526 - O sistema de combate.txt"
+    },
+    {
+      "source": 527,
+      "chapter": 527,
+      "title": "Não se preocupe, os jogadores vão entender depois de morrer",
+      "file": "capitulos/527 - Não se preocupe, os jogadores vão entender depois de morrer.txt"
+    },
+    {
+      "source": 528,
+      "chapter": 528,
+      "title": "Um título de capítulo muito apropriado",
+      "file": "capitulos/528 - Um título de capítulo muito apropriado.txt"
+    },
+    {
+      "source": 529,
+      "chapter": 529,
+      "title": "Um título de capítulo não muito apropriado",
+      "file": "capitulos/529 - Um título de capítulo não muito apropriado.txt"
+    },
+    {
+      "source": 530,
+      "chapter": 530,
+      "title": "E você ainda diz que este jogo é difícil?",
+      "file": "capitulos/530 - E você ainda diz que este jogo é difícil.txt"
     }
   ],
-  "notes": "Leitor local com 510 capítulos consecutivos, 1–510. Lote 501–510 revisado com as fontes e integrado por publique em 24/11/2026. Nenhum TXT pendente. Próximo envio 511; próxima revisão a partir do 511. Dúvidas de limite de horas no 505 e rentabilidade da ração no 506 preservadas em itálico. Commit e push manuais."
+  "notes": "Leitor local com 530 capítulos consecutivos, 1–530. Lote 511–530 revisado com vinte fontes e integrado por publique em 06/12/2026. Nenhum TXT pendente. Próximo envio e próxima revisão desde 531. Cap521 motor de criação padronizado Illusion Game Engine, confirmado522/523. Demais incertezas mantidas; pendências505/506 preservadas. Commit e push manuais."
 }

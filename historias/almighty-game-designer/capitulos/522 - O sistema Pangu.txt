@@ -1,0 +1,93 @@
+Capítulo 522 — O sistema Pangu
+
+Um jogo capaz de demonstrar plenamente as vantagens do sistema Pangu?
+
+— Tenho algumas ideias — disse Chen Mo, depois de pensar um pouco. — Mas preciso ver primeiro até onde esse sistema consegue chegar.
+
+— Naturalmente — respondeu Qiao Hua. — Faça o seguinte: venha ao Comitê de Jogos amanhã, quando tiver tempo. Vou pedir aos técnicos que mostrem como usar Pangu no Illusion Game Engine.
+
+Depois de desligar, Chen Mo começou a pensar no tipo de jogo que deveria criar.
+
+Para demonstrar um motor de física inteiramente novo, o melhor seria construir um mundo singular e um sistema de combate inovador.
+
+Era como nos romances de artes marciais. Um herói podia ter uma enorme força interna, mas, sem técnicas para demonstrá-la, não conseguiria impressionar.
+
+Era preciso unir poder e movimentos espetaculares para arrancar aplausos.
+
+Tanto o Comitê de Jogos quanto a Sétima Visão precisavam urgentemente de um título que mostrasse a transformação que o novo motor de física traria à indústria.
+
+As pesquisas dos dois lados avançavam quase ao mesmo tempo. Quem apresentasse primeiro o melhor jogo sairia na frente.
+
+Não era de espantar que o Comitê levasse o assunto tão a sério.
+
+Não era só Chen Mo. Outros designers de classe S ou A também haviam recebido a notícia.
+
+O Comitê não podia depositar todas as esperanças numa pessoa. Era uma missão conjunta para os designers do país.
+
+Eles discutiam animadamente o tipo de jogo que deveriam criar.
+
+“Acho que deveríamos fazer uma versão aprimorada de Earth OL. Para mostrar a vantagem do motor de física, o melhor seria um mundo completamente parecido com o real!
+
+“Pensem no impacto sobre os jogadores se as leis físicas do jogo fossem exatamente iguais às da realidade!”
+
+“Não concordo. As regras físicas do cotidiano não têm nada de especial. Andar, dirigir, lutar... Até os motores tradicionais já conseguem reproduzir bem essas coisas.
+
+“O que precisa ser mostrado são experiências fora do comum: saltar pelos telhados, escalar paredes e lutar com armas brancas. Jogos de ação assim demonstram melhor a qualidade do motor.”
+
+“Acho que existem outras formas. Construir aviões, foguetes... Imaginem um jogo de construção de foguetes em que o veículo segue as leis físicas, atravessa a atmosfera e coloca um satélite na órbita da Terra. Isso não mostraria a capacidade do motor?”
+
+“Não, não. Para saber se a física é boa mesmo, é preciso sentir os impactos. Num jogo de tiro tradicional, o personagem só se contorce e solta sangue quando é atingido. Na realidade, o disparo poderia arrancar um braço. Mesmo com colete à prova de balas, ele poderia ser arremessado pelo impacto. Não seria essa a verdadeira força da física?”
+
+“Se fizer isso, o Comitê vai aprovar? Um jogo de tiro em que você arranca o braço do adversário não é violento demais?”
+
+“Isso é um detalhe. Afinal, o jogo tem uma missão política. Para demonstrar o motor, acredito que o Comitê será mais flexível na avaliação.”
+
+“Hehe, *vai sonhando!*”
+
+Cada designer tinha uma opinião sobre a melhor forma de demonstrar Pangu.
+
+Mas, se o objetivo era mostrar a força das leis físicas, seria necessário trabalhar bastante a sensação dos impactos.
+
+Num combate com armas de fogo, por exemplo, a intensidade da cena poderia impedir que os jogadores percebessem a contribuição do motor.
+
+Para Chen Mo, era num combate com armas brancas que a nova física mostraria todo o seu potencial.
+
+Nos sistemas tradicionais, as limitações faziam a luta se resumir à repetição de ataques e à perda de vida.
+
+Um golpe de espada causava dez pontos de dano. Visualmente, o inimigo sangrava ao ser atingido, mas, não importava onde a lâmina acertasse, o dano continuava sendo dez.
+
+É claro que jogos posteriores aprimoraram isso. Golpes em regiões diferentes provocavam efeitos distintos. Em muitos títulos, atacar o escudo quase não causava dano, enquanto acertar pelas costas dava dano adicional.
+
+Alguns jogos de tiro também calculavam valores diferentes para cabeça, tronco, mãos e pernas.
+
+Agora, com o avanço da inteligência artificial e dos motores de física, esse sistema poderia evoluir ainda mais.
+
+Mas só a tecnologia não bastaria.
+
+Para construir um sistema de combate completo, seriam necessárias várias outras definições.
+
+Chen Mo já tinha uma boa ideia. Saber se conseguiria realizá-la, porém, dependeria de ver os resultados de Pangu na prática.
+
+No dia seguinte, foi ao Comitê de Jogos.
+
+O departamento que desenvolvia o sistema não ficava ali, mas o Comitê podia acessá-lo pela internet.
+
+— Ainda é uma versão beta — explicou Qiao Hua. — Há algumas falhas. Devem concluir o trabalho depois de mais algum tempo. Mas certas funções extraordinárias já estão disponíveis. Você pode experimentá-las primeiro.
+
+Num computador de alto desempenho, Chen Mo conseguia acessar Pangu e executar o editor Illusion.
+
+Era como acrescentar uma interface inteiramente nova ao Illusion Game Engine. Por meio dela, Pangu podia construir as regras físicas de todo o jogo.
+
+Isso incluía a gravidade do mundo, a força dos personagens, o peso e a densidade dos materiais, além de leis físicas especiais.
+
+Os primeiros itens eram regras básicas. Depois de definidos, o mundo funcionaria de acordo com eles.
+
+Também existiam regras especiais que podiam se sobrepor às demais. Para enriquecer o jogo, seria necessário construir diferentes regras desse tipo.
+
+Quanto mais regras especiais, mais possibilidades de conteúdo.
+
+Um designer poderia, por exemplo, definir que atacar a sola do pé de qualquer criatura humanoide a lançaria a dez metros de altura.
+
+No jogo, sempre que um jogador acertasse a sola do pé de uma dessas criaturas, ela seria arremessada a dez metros, sem ficar limitada pelas regras físicas básicas.
+
+Naturalmente, nenhum designer em sã consciência faria algo assim. Era só um exemplo para mostrar que, com a física como base e paciência suficiente, seria possível criar um mundo singular e cheio de possibilidades.

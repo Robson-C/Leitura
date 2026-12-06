@@ -1,0 +1,127 @@
+Capítulo 521 — Um novo motor de física
+
+Vou continuar os sorteios com o Ressentimento que sobrou.
+
+Nas quatorze tentativas restantes, Chen Mo conseguiu oito Livros de Habilidade em Conhecimento de Armas Brancas, três Livros Avançados de Estilo Artístico Demoníaco e três Livros Avançados de Arquitetura Antiga.
+
+Embora não tivesse obtido itens especiais, os livros eram bons. Todos pertenciam à terceira fase e poderiam ser usados em grandes jogos de VR.
+
+Na verdade, quando desenvolvera Outlast, ele já havia obtido livros de anatomia humana, arquitetura, movimentos de modelos e estilo demoníaco. Aqueles serviam como complementos.
+
+Depois de consumir os livros, Chen Mo ficou satisfeito.
+
+Nesse momento, o celular tocou.
+
+Ele o pegou e viu que era Qiu Hengyang.
+
+Por que o velho Qiu está me ligando? O que será?
+
+Normalmente, Qiu só telefonava quando havia algo importante. Caso contrário, marcava Chen Mo no grupo.
+
+Assim que a chamada foi atendida, ele foi direto ao assunto:
+
+— Chen Mo, olha as mensagens do grupo. É importante. Acho que você vai se interessar.
+
+— Certo — respondeu Chen Mo, confuso.
+
+Depois de desligar, abriu a conversa. Já havia milhares de mensagens. Não sabia havia quanto tempo discutiam, mas o número continuava aumentando.
+
+Sem disposição para ler tudo, perguntou:
+
+“O que aconteceu?”
+
+As respostas vieram uma atrás da outra.
+
+“O chefão Chen Mo chegou!”
+
+“O velho Qiu conseguiu falar com ele?”
+
+“Chen Mo, viu a notícia nova?”
+
+“É, vai olhar logo. Aconteceu uma coisa grande!”
+
+Ele ficou sem entender. O que poderia ter acontecido?
+
+Logo, alguém enviou um link. Chen Mo clicou e abriu uma notícia.
+
+“Recentemente, a Sétima Visão, empresa responsável pela inteligência artificial Origin, anunciou um grande avanço em suas pesquisas.
+
+“Graças a novos métodos de cálculo, Origin conseguiu executar operações muito complexas de controle e avaliação da física nos jogos. Segundo as informações, essa tecnologia permitirá reproduzir perfeitamente as leis físicas do mundo real. A inteligência artificial administrará todas essas regras, e os desenvolvedores precisarão apenas fazer pequenos ajustes conforme suas necessidades.
+
+“Ainda não existe um plano preciso para a aplicação da tecnologia. Mas é evidente que a IA poderá transformar a indústria de outra maneira. As regras complexas de mundos que os designers tanto se esforçam para construir provavelmente passarão a ser administradas pela inteligência artificial.
+
+“Naturalmente, os pesquisadores de nosso país também não ficaram para trás. Segundo o Comitê de Jogos, o sistema nacional de inteligência artificial chegou a um estágio semelhante. A expectativa é que, em breve, consiga realizar a maior parte do que Origin faz.
+
+“Será o começo de uma nova era para os jogos? Vamos acompanhar!”
+
+Havia tanta informação que Chen Mo precisou ler de novo.
+
+No grupo, a discussão já havia passado por várias rodadas. Todos aguardavam as transformações que aquela tecnologia poderia trazer.
+
+Essa era uma diferença entre a indústria daquele mundo e a de sua vida anterior. A tecnologia avançava depressa. A cada poucos anos, surgia alguma inovação revolucionária que chamava a atenção de todos os designers.
+
+Nessas condições, acumular e consolidar conceitos de design se tornava difícil. Por exemplo, uma IA capaz de administrar as leis físicas de um mundo inteiro dentro de certas regras: quanto isso mudaria as coisas?
+
+Antes, para construir um mundo físico realista, os designers precisavam escrever inúmeras regras e recorrer a vários recursos.
+
+Ao criar um monstro, por exemplo, era necessário preparar movimentos, ataques, reações a golpes, habilidades, morte e assim por diante.
+
+Sem uma animação de morte, ele poderia simplesmente permanecer de pé ou desaparecer ao morrer, transmitindo uma sensação muito artificial.
+
+É claro que alguns motores de física já permitiam arremessar os corpos. Ainda assim, o resultado ficava longe da realidade.
+
+A opção mais segura continuava sendo criar animações de morte. Mas elas apenas atenuavam a artificialidade em certas situações, sem eliminá-la.
+
+Uma solução comum era produzir várias animações. Se o ataque viesse por trás, o monstro cairia para a frente. Se viesse pela frente, cairia para trás.
+
+Quanto maior a variedade, mais convincente seria o resultado.
+
+Mas e se aquele mundo tivesse um motor de física perfeito? Todas essas etapas poderiam ser dispensadas.
+
+Bastaria criar o modelo, vinculá-lo ao esqueleto correspondente e definir sua massa. Muitos dos demais cálculos ficariam por conta da física do próprio mundo.
+
+Quando o monstro morresse, a IA calcularia, de acordo com aquelas leis, em que posição o corpo deveria cair. Também determinaria a reação das diferentes partes do corpo aos impactos.
+
+Em outras palavras, cada golpe ou eliminação produziria um efeito diferente. O realismo poderia superar em vários níveis o dos jogos anteriores.
+
+Com a evolução dos equipamentos e da inteligência artificial, os mundos dos jogos se tornariam cada vez mais semelhantes ao real. Quanto tempo isso levaria? Chen Mo não sabia dizer. Mas tinha certeza de que aconteceria bem mais rápido que em sua vida anterior.
+
+E a IA não pararia ali. Aquela descoberta era apenas um pequeno episódio em seu desenvolvimento, mas já provocava um grande abalo na indústria.
+
+Os sistemas de combate poderiam ser afetados como um todo. Talvez fosse necessário repensar as próprias regras de seu design.
+
+Enquanto refletia, o telefone tocou outra vez. Dessa vez, era Qiao Hua.
+
+— Hoje estou ocupado mesmo... — resmungou Chen Mo.
+
+Atendeu. Ao contrário de Qiu Hengyang, Qiao Hua não parecia apressado. Cumprimentou-o com calma antes de chegar ao assunto.
+
+— Chen Mo, tenho uma missão política para você.
+
+Ele se assustou.
+
+Uma missão política?
+
+Aquilo parecia uma responsabilidade enorme!
+
+— Você viu a notícia sobre os avanços recentes em inteligência artificial, certo?
+
+— Vi.
+
+— Ótimo. Na verdade, o Comitê de Jogos também vem pesquisando IA. Nosso sistema se chama Pangu. Está um pouco atrás de Origin, mas a diferença não é grande.
+
+— A pesquisa chegou a um estágio semelhante. Em breve, Pangu conseguirá administrar toda a física de um jogo.
+
+— Isso é bom — disse Chen Mo, confuso. — Mas o que tem a ver com uma missão política?
+
+Qiao Hua explicou:
+
+— Existe uma competição entre nosso país e o exterior nessa área. Origin sempre esteve à frente, e muitos pesquisadores têm dificuldade para aceitar isso. No confronto entre humanos e máquinas, por exemplo, Pangu também poderia ter feito a mesma coisa. Mas Origin ganhou toda a atenção primeiro. Repetir aquilo já não faria sentido.
+
+— Agora haverá uma disputa entre dois motores de física diferentes. Origin deve ser integrada ao Reality Game Engine em breve, e Pangu, ao Illusion Game Engine. Quanto a saber qual será melhor...
+
+— Evidentemente, precisaremos demonstrar isso com jogos concretos.
+
+— Ah... — Chen Mo pensou um instante. — Quer dizer que devemos criar um jogo para mostrar esse novo motor de física?
+
+— Exatamente. O Comitê de Jogos espera que os designers chineses criem um título capaz de demonstrar plenamente as vantagens de Pangu. O ideal seria aproveitar ao máximo esse novo motor e superar Origin.
