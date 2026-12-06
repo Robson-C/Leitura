@@ -3247,7 +3247,127 @@
       "chapter": 540,
       "title": "Aparar golpes",
       "file": "capitulos/540 - Aparar golpes.txt"
+    },
+    {
+      "source": 541,
+      "chapter": 541,
+      "title": "O jogo novo é divertido mesmo!",
+      "file": "capitulos/541 - O jogo novo é divertido mesmo!.txt"
+    },
+    {
+      "source": 542,
+      "chapter": 542,
+      "title": "Podem continuar enganando os outros!",
+      "file": "capitulos/542 - Podem continuar enganando os outros!.txt"
+    },
+    {
+      "source": 543,
+      "chapter": 543,
+      "title": "Lançamento oficial",
+      "file": "capitulos/543 - Lançamento oficial.txt"
+    },
+    {
+      "source": 544,
+      "chapter": 544,
+      "title": "A onda de sofrimento!",
+      "file": "capitulos/544 - A onda de sofrimento!.txt"
+    },
+    {
+      "source": 545,
+      "chapter": 545,
+      "title": "O estilo tartaruga de Xue",
+      "file": "capitulos/545 - O estilo tartaruga de Xue.txt"
+    },
+    {
+      "source": 546,
+      "chapter": 546,
+      "title": "Os streamers em sofrimento",
+      "file": "capitulos/546 - Os streamers em sofrimento.txt"
+    },
+    {
+      "source": 547,
+      "chapter": 547,
+      "title": "Eu acredito em você",
+      "file": "capitulos/547 - Eu acredito em você.txt"
+    },
+    {
+      "source": 548,
+      "chapter": 548,
+      "title": "Múltiplos finais?",
+      "file": "capitulos/548 - Múltiplos finais.txt"
+    },
+    {
+      "source": 549,
+      "chapter": 549,
+      "title": "Frank acha que tem uma enorme vantagem",
+      "file": "capitulos/549 - Frank acha que tem uma enorme vantagem.txt"
+    },
+    {
+      "source": 550,
+      "chapter": 550,
+      "title": "Knight’s Glory é lançado",
+      "file": "capitulos/550 - Knight’s Glory é lançado.txt"
+    },
+    {
+      "source": 551,
+      "chapter": 551,
+      "title": "O vídeo de abate rápido de Chen Mo",
+      "file": "capitulos/551 - O vídeo de abate rápido de Chen Mo.txt"
+    },
+    {
+      "source": 552,
+      "chapter": 552,
+      "title": "Professor, não consigo aprender isso!",
+      "file": "capitulos/552 - Professor, não consigo aprender isso!.txt"
+    },
+    {
+      "source": 553,
+      "chapter": 553,
+      "title": "Então Chen Mo não estava mentindo",
+      "file": "capitulos/553 - Então Chen Mo não estava mentindo.txt"
+    },
+    {
+      "source": 554,
+      "chapter": 554,
+      "title": "Nota alta para Dark Souls",
+      "file": "capitulos/554 - Nota alta para Dark Souls.txt"
+    },
+    {
+      "source": 555,
+      "chapter": 555,
+      "title": "“Estudos das Almas”",
+      "file": "capitulos/555 - Estudos das Almas.txt"
+    },
+    {
+      "source": 556,
+      "chapter": 556,
+      "title": "Thunderbolt Entertainment: fábrica de obras-primas sombrias!",
+      "file": "capitulos/556 - Thunderbolt Entertainment, fábrica de obras-primas sombrias!.txt"
+    },
+    {
+      "source": 557,
+      "chapter": 557,
+      "title": "Uma falha na história?",
+      "file": "capitulos/557 - Uma falha na história.txt"
+    },
+    {
+      "source": 558,
+      "chapter": 558,
+      "title": "Uma entrevista do outro lado do oceano",
+      "file": "capitulos/558 - Uma entrevista do outro lado do oceano.txt"
+    },
+    {
+      "source": 559,
+      "chapter": 559,
+      "title": "Dá para desligar a exibição de dano?",
+      "file": "capitulos/559 - Dá para desligar a exibição de dano.txt"
+    },
+    {
+      "source": 560,
+      "chapter": 560,
+      "title": "Um Dark Souls ainda mais completo!",
+      "file": "capitulos/560 - Um Dark Souls ainda mais completo!.txt"
     }
   ],
-  "notes": "Leitor local com 540 capítulos consecutivos, 1–540. Lote 531–540 revisado com dez fontes e integrado por publique em 06/12/2026. Nenhum TXT pendente. Próximo envio e próxima revisão desde 541. Dez TXT preservados; incertezas e pendências505/506 mantidas. Commit e push manuais."
+  "notes": "Leitor local 1–560. Lote 551–560 revisado com dez fontes e integrado integralmente; dez TXT preservados. Nenhum pendente. Próximo561; próxima revisão desde561. Ambiguidades de fonte mantidas em itálico. PrelúdioDS1 confirmado560; preço98yuans refere jogoSwitch, não hardware. Pendências505/506 mantidas. Commit/push manuais."
 }
