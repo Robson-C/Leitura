@@ -3187,7 +3187,67 @@
       "chapter": 530,
       "title": "E você ainda diz que este jogo é difícil?",
       "file": "capitulos/530 - E você ainda diz que este jogo é difícil.txt"
+    },
+    {
+      "source": 531,
+      "chapter": 531,
+      "title": "A mais nova produção do estúdio de cinema Thunderbolt",
+      "file": "capitulos/531 - A mais nova produção do estúdio de cinema Thunderbolt.txt"
+    },
+    {
+      "source": 532,
+      "chapter": 532,
+      "title": "Surpresa ou susto?",
+      "file": "capitulos/532 - Surpresa ou susto.txt"
+    },
+    {
+      "source": 533,
+      "chapter": 533,
+      "title": "É um jogo de sair massacrando?",
+      "file": "capitulos/533 - É um jogo de sair massacrando.txt"
+    },
+    {
+      "source": 534,
+      "chapter": 534,
+      "title": "Coletiva de imprensa",
+      "file": "capitulos/534 - Coletiva de imprensa.txt"
+    },
+    {
+      "source": 535,
+      "chapter": 535,
+      "title": "Este jogo parece muito fácil!",
+      "file": "capitulos/535 - Este jogo parece muito fácil!.txt"
+    },
+    {
+      "source": 536,
+      "chapter": 536,
+      "title": "Hora de experimentar!",
+      "file": "capitulos/536 - Hora de experimentar!.txt"
+    },
+    {
+      "source": 537,
+      "chapter": 537,
+      "title": "Volte!",
+      "file": "capitulos/537 - Volte!.txt"
+    },
+    {
+      "source": 538,
+      "chapter": 538,
+      "title": "Parece que este é o primeiro chefe",
+      "file": "capitulos/538 - Parece que este é o primeiro chefe.txt"
+    },
+    {
+      "source": 539,
+      "chapter": 539,
+      "title": "Saboreiem mais uma vez!",
+      "file": "capitulos/539 - Saboreiem mais uma vez!.txt"
+    },
+    {
+      "source": 540,
+      "chapter": 540,
+      "title": "Aparar golpes",
+      "file": "capitulos/540 - Aparar golpes.txt"
     }
   ],
-  "notes": "Leitor local com 530 capítulos consecutivos, 1–530. Lote 511–530 revisado com vinte fontes e integrado por publique em 06/12/2026. Nenhum TXT pendente. Próximo envio e próxima revisão desde 531. Cap521 motor de criação padronizado Illusion Game Engine, confirmado522/523. Demais incertezas mantidas; pendências505/506 preservadas. Commit e push manuais."
+  "notes": "Leitor local com 540 capítulos consecutivos, 1–540. Lote 531–540 revisado com dez fontes e integrado por publique em 06/12/2026. Nenhum TXT pendente. Próximo envio e próxima revisão desde 541. Dez TXT preservados; incertezas e pendências505/506 mantidas. Commit e push manuais."
 }
