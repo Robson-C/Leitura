@@ -1,0 +1,103 @@
+Capítulo 575 — Chen Mo é um homem honesto!
+
+Os movimentos das personagens de Honor of Kings eram muito fluidos, e os controles, confortáveis. Zhang Bei ficou surpreso.
+
+Dava para fazer um MOBA de celular tão agradável de controlar?
+
+Isso ficava evidente no treinamento prático. Ele escolhera um atirador e descobrira que até conseguia atacar enquanto se movimentava!
+
+Em League of Legends, alternar movimentos e ataques era uma operação relativamente complexa e cansativa. Primeiro, era preciso clicar com o botão direito no destino, depois no alvo para atacar, então mover-se de novo, atacar e repetir.
+
+Alguns preferiam usar a tecla A para atacar. De qualquer forma, a movimentação e os ataques dependiam principalmente do mouse e exigiam precisão. Um erro podia causar uma morte instantânea. Clicar no chão em vez de atingir o campeão inimigo, por exemplo, seria um desastre.
+
+Em Honor of Kings, porém, Zhang Bei se movimentava com enorme fluidez. Bastava controlar a personagem com o direcional virtual da mão esquerda e apertar repetidamente o botão de ataque.
+
+Com as duas ações divididas entre as mãos, era muito mais fácil evitar erros. Além disso, substituir cliques pelo direcional praticamente eliminava os problemas de apontar a direção do movimento.
+
+Assim, qualquer um conseguia alternar ataques e deslocamentos. Era uma consequência dos próprios controles.
+
+Zhang Bei ficou intrigado. Por que não sentira a mesma fluidez ao fazer Cataclismo Ancestral para celular?
+
+Depois de estudar com cuidado, percebeu que Chen Mo ajustara os movimentos das personagens. Pequenas mudanças na preparação e na recuperação dos ataques, além dos atributos relacionados, deixavam alguns atiradores mais fluidos. Até certos heróis corpo a corpo conseguiam se mover ao longo de toda a sequência.
+
+Depois da vitória, apareceu uma tela especial de avaliação. As estatísticas da partida eram mostradas num gráfico de cinco pontas, acompanhadas de elogios por escrito. Zhang Bei sentiu um orgulho enorme.
+
+Como designer, sabia que aquilo era apenas uma apresentação preparada para agradá-lo. Mesmo assim, ficou feliz.
+
+O que o surpreendeu ainda mais foi descobrir um treinamento adicional!
+
+Na etapa avançada, controlaria Hou Yi para usar suas habilidades. E a segunda habilidade dele se parecia com a ultimate de Annie: causava dano numa pequena área!
+
+Era um problema que incomodava muitos designers de MOBAs.
+
+Ao ver a solução, Zhang Bei bateu na própria testa. Tão simples! Por que não pensara nisso?
+
+Bastava manter o botão da segunda habilidade pressionado e arrastar o dedo, levando a área de efeito até a posição desejada.
+
+Uma ação tão simples, e nenhum dos designers dos MOBAs móveis anteriores havia pensado nela.
+
+Aquilo se chamava sistema de dois direcionais virtuais. O da mão esquerda controlava os movimentos; a habilidade na direita funcionava como outro direcional.
+
+Arrastar para controlar a área de lançamento não era difícil. O importante era que, no começo, muitos designers não conseguiam mudar sua maneira de pensar.
+
+Na vida anterior de Chen Mo, aquela solução aparentemente natural também só surgira depois de certo estágio de desenvolvimento. Assim que apareceu, foi adotada rapidamente pela maioria dos MOBAs de celular.
+
+E não servia apenas para esse tipo de habilidade. Também funcionava com ataques de alcance enorme, capazes de cruzar o mapa.
+
+A ultimate de Hou Yi era como a de Ashe: um projétil de longo alcance que atordoava. Zhang Bei descobriu, surpreso, que também podia ser reproduzida perfeitamente com aquele método!
+
+Testou as habilidades várias vezes e concluiu que os controles eram muito acessíveis, especialmente no celular. Em alguns aspectos, até mais convenientes que no PC!
+
+Como não era preciso clicar o mouse sem parar, o esforço exigido era pequeno. Jogar quinze minutos não deixava ninguém cansado.
+
+Pelo tutorial, Chen Mo claramente buscava pessoas que nunca haviam jogado um MOBA. As explicações eram muito detalhadas, ainda mais que em League of Legends.
+
+Ensinavam desde níveis, dinheiro, habilidades e torres até conteúdos mais avançados: escolher campeões como alvo, ajustar a direção do controle, mirar habilidades em área e atravessar paredes com movimentos.
+
+E havia ainda uma maneira avançada de usar aqueles controles?
+
+Chen Mo colocara dois botões pequenos, um acima e outro abaixo do ataque: soldados e torres.
+
+Ao apertá-los, o herói atacava automaticamente os soldados próximos com pouca vida ou a torre. Isso evitava querer eliminar soldados e acabar atingindo campeões, ou tentar matar um adversário e bater na torre.
+
+Em outras palavras, atacar campeões, acumular recursos com soldados e derrubar torres tornavam-se três comandos distintos. Bastava se acostumar para acertar o alvo desejado com muito mais segurança.
+
+Outro detalhe eram os cinco espaços acima das habilidades, reservados aos retratos dos campeões adversários.
+
+Quando um inimigo entrava no alcance, sua imagem aparecia no espaço correspondente. Tocá-la permitia direcionar ataques normais àquele campeão. Arrastar uma habilidade até o retrato também permitia escolhê-lo como alvo.
+
+O conjunto deixou Zhang Bei de queixo caído. Todos os problemas que o atormentavam haviam sido resolvidos por Chen Mo!
+
+Como escolher entre soldados e torres?
+
+Em qual campeão lançar a habilidade?
+
+Como ajustar sua área de efeito?
+
+Com aquele sistema, todas as dúvidas tinham resposta.
+
+Zhang Bei chegou a ter uma impressão estranha. Por que controlar Honor of Kings parecia muito mais fácil que League of Legends?
+
+Não era uma simplicidade obtida cortando recursos. Era um design mais adequado.
+
+E não só isso. A interface inteira era confortável.
+
+League of Legends ainda seguia a lógica do PC, com os elementos relativamente espalhados. Funcionava no computador, mas não no telefone.
+
+Honor of Kings, por outro lado, fora pensado como jogo móvel. As divisões da interface eram muito claras.
+
+Além de alguns botões bem definidos, havia grandes elementos visuais para as funções principais, como partidas e ranqueadas. Tudo o que mais importava ficava diante dos olhos do jogador, de maneira chamativa.
+
+Olhando aquilo, Zhang Bei teve vontade de refazer o Cataclismo Ancestral móvel pelo qual era responsável...
+
+Comparar pessoas era de morrer de raiva. Comparar mercadorias dava vontade de jogar as suas fora!
+
+E percebeu que Chen Mo não havia mentido. Os controles tradicionais dos MOBAs de celular realmente precisavam mudar!
+
+Diante de Honor of Kings, o sistema desajeitado e monótono de Cataclismo Ancestral não era nada. Até a sensação de jogar estava a uma distância gigantesca!
+
+Além disso, suas limitações de controle faziam muitas habilidades parecerem repetitivas e sem graça. Não era possível reproduzir as particularidades de um MOBA.
+
+Zhang Bei ficou perdido. Porra, quem tinha dito para não acreditar em Chen Mo?
+
+Ele claramente falara a verdade. Era um homem honesto!

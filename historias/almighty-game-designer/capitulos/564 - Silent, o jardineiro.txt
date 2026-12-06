@@ -1,0 +1,117 @@
+Capítulo 564 — Silent, o jardineiro
+
+Um jogo para celular?
+
+Todos ficaram surpresos. Fazia muito tempo que Chen Mo não lançava um.
+
+No começo, ele só fizera I Am MT e Onmyoji porque ainda não tinha capacidade nem dinheiro suficientes. Criara aqueles jogos para *arrecadar dinheiro*.
+
+Mas, conforme subia de classe como designer, passara a dispor de mais recursos para investir no desenvolvimento. Assim, deixara os celulares de lado e concentrara os esforços em VR.
+
+O último jogo para celular da Thunderbolt havia sido Leading the Land, que Chen Mo concluíra sozinho.
+
+Ainda assim, ninguém pensou muito nisso. Afinal, o prelúdio de Dark Souls não exigiria tanto trabalho. Com a base já pronta, bastava acrescentar cenários e histórias, aproveitando a estrutura geral.
+
+Nessas condições, deslocar algumas pessoas para um jogo de celular não parecia uma má ideia.
+
+Chen Mo tocou no teclado, e o documento conceitual de *Honor of Kings* apareceu na projeção.
+
+— Desta vez, vamos fazer um MOBA para celular.
+
+Ele olhou para Qian Kun.
+
+— Você ficará responsável pelo projeto. Como cuida de League of Legends, já tem experiência. O jogo terá essa base, com pequenas mudanças. Não deve ser tão difícil para você.
+
+— Hã? — Qian Kun ficou surpreso. — Então por que não fazemos logo uma versão de League of Legends para celular?
+
+Su Jinyu também parecia confusa.
+
+— Pois é. Mesmo que não usemos os campeões de League of Legends, temos outras personagens. Podemos aproveitar as mais famosas de Warcraft e Diablo.
+
+Chen Mo estreitou os olhos.
+
+— Vocês dois estão comigo há tanto tempo... Por que ainda não aprenderam?
+
+— Hã?
+
+Os dois trocaram olhares, sem entender.
+
+Chen Mo bateu na tela da projeção.
+
+— Certo, hora da aulinha. Qual é o primeiro elemento ao escrever um documento conceitual de design?
+
+— Hum... A análise do projeto? — respondeu Qian Kun, coçando a nuca.
+
+Chen Mo assentiu.
+
+— Isso. Antes de escrever, a primeira coisa é analisar o público-alvo. Depois, examinamos a intenção do design.
+
+— Vejam para quem estou fazendo este jogo.
+
+— Ah... Crianças do fundamental... — Qian Kun ficou pasmo.
+
+Ninguém havia reparado antes, mas a página sobre o público-alvo dizia claramente: crianças do fundamental, jogadoras e públicos relacionados...
+
+Evidentemente, a proposta era completamente diferente da de League of Legends. Seu público era formado por jovens entre dezesseis e vinte e seis anos, principalmente estudantes do ensino médio e universitários.
+
+Já Honor of Kings se destinava a crianças, jogadoras e pessoas com pouca habilidade nos controles.
+
+Todos ficaram meio atônitos. Era a primeira vez que viam um jogo voltado explicitamente para crianças do fundamental.
+
+— De fato, essas propriedades intelectuais têm peso entre os jovens — disse Chen Mo. — Mas, se nosso público são crianças, quantas já jogaram Warcraft? Quantas gostam de Diablo?
+
+— Ah... Faz sentido — murmurou Qian Kun.
+
+Chen Mo continuou:
+
+— Honor of Kings e League of Legends não têm o mesmo posicionamento. Caso contrário, eu não estaria roubando meus próprios jogadores? Quero que aqueles jovens continuem no PC. A missão do novo jogo é levar os MOBAs a públicos que ainda ficam à margem.
+
+— Crianças, jogadoras e quem tem pouca habilidade... Principalmente quem acha League of Legends cansativo, demorado ou inconveniente. Esse é nosso público principal.
+
+— E a maioria dessas pessoas não era fã fiel da Thunderbolt. Temos muitas propriedades intelectuais boas, mas elas não oferecem tanta vantagem nesse grupo.
+
+— Pensem pelo ponto de vista de uma criança. Quantas conhecem o Rei Lich? Quantas realmente jogaram nossos títulos de VR?
+
+— Talvez League of Legends seja o único que tenha alguma influência entre elas. Mas, como disse, não quero sobrepor os dois públicos. E se uma versão para celular prejudicasse o mercado do PC?
+
+— Essas pessoas precisam de referências culturais mais claras e reconhecíveis. É mais fácil lembrar e identificar personagens da cultura tradicional. Afinal, muita gente já aprende os poemas de Li Bai no fundamental.
+
+Qian Kun coçou a cabeça.
+
+— Hum... Acho que sim. Entendi o que quer dizer, gerente. Mas as crianças vão conseguir sustentar esse jogo? O tempo disponível e o poder de compra delas devem ser relativamente baixos...
+
+Su Jinyu levantou a mão.
+
+— Tenho outra pergunta. O Comitê de Jogos possui regras para menores, exigindo limites diários de tempo. Isso vai afetar o projeto, não?
+
+Chen Mo deu uma risadinha.
+
+— É claro. Mesmo que não houvesse regras, eu limitaria o tempo das crianças. Afinal, elas são as flores da nossa pátria. Temos que cuidar bem delas!
+
+Todos ficaram chocados. Meu Deus, aquelas palavras realmente tinham saído da boca do gerente?
+
+Proteger as flores da pátria?
+
+Por que havia alguma coisa estranha no sorriso de Chen Mo?
+
+Será que ele ganharia mais um título no futuro: Silent, o jardineiro?
+
+— E por que não usar outra propriedade intelectual? — continuou Chen Mo. — Para que os alunos conheçam a cultura tradicional do nosso país.
+
+— Tenho muitas boas, mas a maioria é de fantasia ocidental. Primeiro, as crianças não se interessam tanto. Segundo, elas não ajudam a divulgar nossa cultura tradicional.
+
+Su Jinyu fez uma expressão sofrida.
+
+— Gerente, não me engane só porque não leio muito. Você mudou claramente a história de vários heróis! Olhe o documento: o continente já é uma versão fantástica desde o começo. Esses heróis só têm nomes e características parecidos. Na prática, não são figuras históricas!
+
+Chen Mo riu.
+
+— Naturalmente. Reproduzir as figuras históricas com rigor seria chato demais. Ninguém jogaria. Para combiná-las com as características do jogo, é preciso fazer algumas adaptações fantásticas. Mas não se preocupem: já me preparei para isso.
+
+Ele tocou no teclado.
+
+— Isso mesmo, este é o sistema. Chamo de “Ame o Gato Azul, aprenda com o Gato Azul”... Não, não. É o sistema *“Ame o conhecimento, aprenda o conhecimento: tenho orgulho do que sei”*.
+
+Qian Kun ficou chocado.
+
+— Meu Deus, o nome do sistema é tão comprido assim?

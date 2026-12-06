@@ -1,6 +1,6 @@
 # Almighty Game Designer
 
-Estado em 06/12/2026: leitor offline até 560. Lote 551–560 revisado e integrado; nenhum TXT pendente. Próximo envio 561; próxima revisão a partir do 561. Pendências de fonte: limite de horas no 505 e rentabilidade da ração no 506, preservadas em itálico.
+Estado em 06/12/2026: leitor offline até580. Lote571–580 revisado e integrado; nenhum TXT pendente. Próximo envio581; próxima revisão desde581. Fontes576–580 com títulos editoriais; incertezas e pendências anteriores preservadas.
 
 ## Capítulo 1 — Por favor, me chame de designer de videogames
 
@@ -6528,3 +6528,253 @@ Dez capítulos conferidos com as dez fontes fornecidas e o contexto acumulado. T
 Leitor local1–560; nenhum TXT pendente; próximo561, revisão desde561. Primeiros550objetos preservados, Clube leitor279–800/TXT801–803pendentes, progresso/preferências e sete arquivos de aplicação protegidos. Backup prévio19arquivos: backups/agd-publicar-revisar-551-560-20261206T171649973756Z. Dez fontes registradas porSHA256. Sem alterações funcionais/visuais, commit/push/implantação remota. Validação será registrada ao concluir.
 
 Validação concluída: cinco verificações de sintaxe JavaScript, node tests/reader.test.cjs e git diff --check aprovados. Todos os560 TXT iguais integralmente ao leitor; primeiros550objetos preservados. Catálogo, limites, navegação móvel simulada390px, retomada e isolamento entre obras aprovados. Dez fontes,19backups e sete arquivos protegidos conferidos por SHA256. Dez TXT do lote preservados byte a byte. Sem nova conferência visual, mudança funcional, commit, push ou implantação remota.
+
+## Capítulo 561 — O prelúdio de Dark Souls! — 06/12/2026
+
+Fonte Chapter561; anexo ad10f4c7-cbf6-417c-973c-be91caf4ee0c/Texto colado.txt. Tradução integral; data editorial e PLs read on removidos. Serente→Silent, ChenZhao→ChenMo; SwordSaint→MasterYi pelo contextoLoL, drivebig→usarultimate, scammers→quem prejudica/afunda time (não fraude financeira). Boneash tier→veteranos. Mobile/phones no anúncioSwitch→portátil, inclusive ligaçãoTV, não versão smartphone; último trecho celular/PC é categoria distinta explicitamente generalizada.
+
+Entrevista chinês/legendainglês publicada, reações internacionais/chinesas. Prelúdio reaproveita recursos sem prazoexato. Novo ModoMorte permite1–10 jogadores, HP/agressividade/IA ajustados à equipe, chefesauge com decisãoIA em vez padrõesfixos. Não alteração retroativa da aventura padrão: coopnovo excepcional não contradiz núcleo solo554. Sem afirmar modo já lançado, buffs ouchefesnomes ausentes. Preços1988VR/98Switch agora confirmados paraambosjogos; console não custa98. Lançamento simultâneo é novas versões/prelúdio, não apagar estreiaVRanterior.
+
+Vídeo nível1/espada inicial semreforço/quasemeiahora/semseratingido é outro jogador, distinto vídeoChen20s. Frase before make it out secondstage ambígua→*dar tempo de desenvolver a segunda fase*, sem prometer pular transição invulnerável. Últimas falas fériasdeverão contradizem sequência setembro recente: preservar fonte, não inventar salto deano/fériasextra; registrar para revisão posterior. LoL hámaisdeumano permanece fala narrativa, sem recalcular marco cronológico.
+
+Prodígios14–15 chamados elementaryschool na fonte não classificação escolar literal confiável; *num sentido amplo, crianças em idade escolar* em itálico preserva ponto jovenshabilidosos sem dizer que todos nessaidade cursamprimário. Apelido preconceituoso discutido pelo narrador incluiadultos/universitários/garotas, sem converter em fato universal sobrehabilidade. Xingamentos de jogadores ficcionais preservados. Finalcompleto, sem complemento. Pendências505/506 e sequência de cargas553 continuam.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor560 preservado por SHA256. TXT561 pendente; próximo562; revisão desde561. Backup: backups/agd-capitulo-561-20261206T182227729158Z. Commit/push manuais.
+
+## Capítulo 562 — MOBA para celular — 06/12/2026
+
+Fonte Chapter562; anexo cd4d15b9-1180-412f-821e-f35ec76431be/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. ChenZhao→ChenMo, landofguide→Leading the Land conforme continuidade; ZEN→Zen. Scammers/pigteammates→quemafundatime, givingfree money→entregandoabates, não fraudefinanceira. Diamond rankcompetition→promoçãoDiamante. Farming→acúmulorecursos napartida, não agricultura. LeeSin/chutegiratório preserva movimento genérico sem acrescentar tutorial decombo.
+
+Trecho “such as childrens play” perdido depois campeõesparaexibir interpretado *não de brincadeiras infantis* em itálico; não inventar campeãonominado ausente. “Cant even make money without doing anything” corrompido→*Só me resta olhar, sem conseguir ganhar nada com isso!*, em itálico; não atribuir receitaautomática. Chen pergunta por que perdese companheirosnão carregam; frase sobre criançasadversárias contextualizada do outro lado, sem mudar ponto chanceequipes.
+
+Núcleo16–26anos, crianças/mulheres proporcionalmente mais queoutros jogos ainda insuficienteChen; sátira ganhar dinheiroAnoNovo preservada, não instrução prática de manipularcrianças ou função de verificação criada no site. Dois/três empresas e dois projetos quaseprontos são falas distintas sem somar indevidamente. Discussão termina em controles/alvos/ritmo/LeeSin, sem nomearHonorofKings ou confirmar jogo jáfeito. 562 confirma interesse em jogos para celular distinto consoleSwitch; não alterar560 automaticamente fora revisão, nem afirmar DSsmartphone. MarcoLoLmaisdeumano e reclamaçõesvoltaaulas continuam fonte, não resolvem conflito de fériasverão/setembro561. Pendências505/506 e cargas553 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor560 preservado por SHA256. TXT561–562 pendentes; próximo563; revisão desde561. Backup: backups/agd-capitulo-562-20261206T182350867695Z. Commit/push manuais.
+
+## Capítulo 563 — Um novo jogo para celular — 06/12/2026
+
+Fonte Chapter563; anexo40e9d565-92ce-4974-840e-b4dc64b1a128/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. NomesChenZhao/ChenMo, QiuBin/LinChaoxu/JinJieguang padronizados; títuloMoon God’s Prophecy preservado em inglês sem tradução própria não confirmada. Leading the Land/I Am MT/Onmyoji seguemcontinuidade. Rankingtopo é faturamento, não downloads/usuários; promoção de classeQiu é expectativa, não efetivadaS.
+
+Mouse na plataformacelular contradiz discussãointerface: *toques na tela* em itálico. Not slowing down ao reduzirvida torres→*não resolver problema do ritmo* em itálico, sem inverter comparação concreta. “She could get car accident but notChen”→*Podiam bater de frente com qualquer outro, menos com ele*, metáfora de concorrência/lançamentos, em itálico; não acidente de personagemfeminina. “Chen isn’t one of the best” corrompido juntoausênciasequências→*o homem que não fazia um dois*, trocadilho provisório marcado. Revisar sefonteposterior esclarecer, sem certeza de expressãochinesa.
+
+TemposLoL30min normal/50oumais e objetivo designers20 mantidos, não duração oficial futura do novo jogo. Diminuirtorres/monstros/elevarataque mudaequilíbrio de campeões, não simples troca de número. MoonGod originalmentePC/VR, quedaanualúltimosdoisanos conforme fonte apesar marcoscronológicos imprecisos; não corrigir para um ano sem respaldo. Qiu nãoS, especialistacelular, adaptaarte/capacidade/design e liderafaturamento. Campanhasveteranos trazempúblicodevolta, semnúmerosdevoltas/receita.
+
+ReuniãoChen: prelúdio reaproveita base comdetalhes e novo jogo para celular concomitante. Não confirmar nomeHonorofKings ou mecânicas ainda ausentes. Julgamento LeadingLandmenosimpactante é narrador/opiniãodesigners, não revogar sucesso anterior. Interessesduasfrentes concordam560, semDSsmartphone. Final fala completa, sem corte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor560 preservado por SHA256. TXT561–563 pendentes; próximo564; revisão desde561. Backup: backups/agd-capitulo-563-20261206T182510339470Z. Commit/push manuais.
+
+## Capítulo 564 — Silent, o jardineiro — 06/12/2026
+
+Fonte Chapter564; anexo8cab2aa0-ff47-4f0b-8196-0f22c4c75dc7/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. Salent/Serente→Silent, ChenZhao→ChenMo. Mobile Legends/KingofGlory alternam no mesmo projeto; interpretados *Honor of Kings* na primeira menção conforme título conhecido referido desdecap1 e contextoheróischineses, sem apresentar dois jogos. Identificação permanece marcada, não localizaçãooficial nova. Spendmoney inicial contradiz falta de recursos/uso para levantar capital→*arrecadar dinheiro* em itálico.
+
+QianKun assumeMOBA por experiênciaLoL, não substituído porSu. PúblicoLoL16–26/médio-universidade; novo alcançacrianças/jogadoras/poucahabilidade e quemachaLoLdemorado, são estratégia/opinião de personagens, não fato universal sobre mulheres/crianças. Evita canibalizaçãoPC, não migraçãoforçada de usuários reais. LeadingLandúltimocelular/Chensozinho preservados como narrativa, sem recálculo de duração inexistente.
+
+Limitesdiários de menores são regra do Comitê ficcional, não pesquisa sobre lei atual nem alteração de conta/site. Chenafirma limitar mesmo sem regra; piada flores/jardineiro preservada sem advertência externa ou omissão. LiBai conhecido viaescola e heróishistóricos reinterpretadosfantasia; Suponta nãohistóriarigorosa eChenaceita. Não inferir incentivo de pseudohistória nem funçãoeducativacompleta ainda não descrita.
+
+Nomefinal GatoAzul/correção conhecimento traduzido sem inventar história da referência; “proud of my posture” corrompido→*tenho orgulho do que sei* em itálico dentro do nome. Anúncio sistema semfuncionamento ainda; finalperguntacompleta, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor560 preservado por SHA256. TXT561–564 pendentes; próximo565; revisão desde561. Backup: backups/agd-capitulo-564-20261206T182623689876Z. Commit/push manuais.
+
+## Capítulo 565 — Um Dark Souls mais difícil — 06/12/2026
+
+Fonte Chapter565; anexo369b5880-1650-48b7-bd4e-b47c9286cb20/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. ChenZhao→ChenMo, KingofGlory/MobileLegends→HonorofKings conforme564; firefightlady→GuardiãdoFogo, SantuáriodoElodoFogo padronizado. Jungler→caçadordaselva, funçãojogo na alternativacômica, não profissãohistórica. “Afraid of those kids”→*da reação dessas crianças* em itálico, não ameaça inventada. Cool→Frio, título da música conforme fonte, sem citar letra ou acrescentar identificação autoral.
+
+Compraherói: ouro/diamantes/cupons, alguns por recargaseventos, semquantidades/taxas. Exige ler biografiareal via microfone e acertarquiz; perguntas aleatórias/alternativasembaralhadas/10segundos, errar relê. Não adicionar reconhecimento facial/punições/perdadeouro. Poeta alternativa corretaLiBai, restantesbêbado/assassino/jungler. Comitêrecomendação é piada/hipóteseChen não concessão. Mecânica fictícia, nenhuma coleta de voz ou cobrança real no projeto.
+
+PrelúdioDSnão teleportainício, mas sobe nívelnascasfogueiras e depois itemlibera teleporte. Hipótese percursoFarron→Muralha→Santuário é preocupaçãoQian baseadaDSatual, não mapadoprelúdio. Cobraritem é provocaçãoQian/Chenbrinca e nega explicitamente, não paywallconfirmado. Aumentodificuldade defendido artística/cômico semnúmerosnovos ou garantiamodofácil.
+
+ModoAleatório adicional diferenteModoMorte561; fonte chamaDarkSouls genericamente, não fixar exclusividadeDS1/atualsemdeclaração. Itensaleatórios exceto essenciais à história; itensfixos padrão continuam outro modo, nãoretcon. QianinfereChenprevêevitarsoftlock chaveprisãodentroprisão, não teste técnicoreal realizado. Música/piada azar preservada, seminventarmecanismodeproteção de dropouprobabilidades. Finalcompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor560 preservado por SHA256. TXT561–565 pendentes; próximo566; revisão desde561. Backup: backups/agd-capitulo-565-20261206T182742110379Z. Commit/push manuais.
+
+## Capítulo 566 — A entrevista de Li Jingsi — 06/12/2026
+
+Fonte Chapter566; anexo d628d51c-820f-415e-9b27-d0fd5907eddb/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. MobileLegends/KingofGlory→HonorofKings conforme564; DarkSouls no plano de desenvolvimento→prelúdio pelo antecedente565. 2Dplayers→fãsestéticaanime. Finalbattlepingancapital→*Onmyoji Arena* em itálico por identificação interpretada. Ingameability→*capacidade de arrecadação* em itálico pelo argumentofinanceiro. Lossesandsellwell→*perder dinheiro para conquistar boa reputação*, expressão interpretada marcada. IPaddress é propriedadeintelectual, não endereço de rede. FengQiuhuang preservado nome da skin, sem descrição visual inventada.
+
+Monetização/paywall trata de gastos/recargas/possíveisvantagens, não afirmar assinaturaobrigatória ou preçoacesso. ComparaçõesNetEase/vida anterior são narrativaopiniãoChen, não pesquisa atual/avaliação de produto real. Crianças/jogadoras são público do raciocíniodele, não generalização daassistente. Satiraresponsável/ganhardinheiro preservada sem omissão ou conselho prático. Controlesdoisdirecionais/acúmulorecursos automáticos aparecem fonte; não acrescentar autoúltimogolpe ou implementar microtransações reais.
+
+LiJingwan prima maisvelha deLiJingsi, aparenta27–28 (idadeexata nãoinformada). LiJingshu isolado→LiJingwan pela mesma interlocutora. Sis traduzido prima para parentesco explícito, tio/tia em sua fala são paisLiJingsi. LiJingsi jáformada confirma passagemtempo desde529, não idadebiológicaexata nova. Primaarranjou contato comdesigneralto nívelEmperorDynasty a trabalhoCapitalImperial, não recrutadorChenMo nem nome inventado. Semcurrículo considerado suficiente para conversa pela prima, não política oficial empresa. LiJingsi aceita ir olhar, não aceita emprego/contratada ou virarstreamer; entrevista ainda não acontece neste capítulo. Finalcompleto, sem corte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor560 preservado por SHA256. TXT561–566 pendentes; próximo567; revisão desde561. Backup: backups/agd-capitulo-566-20261206T182904746512Z. Commit/push manuais.
+
+## Capítulo 567 — Sem interesse em design de jogos — 06/12/2026
+
+Fonte Chapter567; anexo e1db1c30-d197-40fc-8ced-5dd790a0866c/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. LiJingsi feminina nos pronomes; Kingsection→Desafiante conforme509; ancientcatastrophe→CataclismoAncestral conforme518; MoonGod’sProphecy mantido. CEOQiu é tratamento diretor/designerQiuBin, não promoção a presidenteempresa que pertenceLinChaoxu. ZhangBei é gordinho e designerchefeprojetomóvelCataclismo, outros entrevistadores não nomeados/identificados à força.
+
+Quatroentrevistadores(trêshomens/umamulher), sala3, prédioalto padrão nordesteCapitalImperial, visitantesregistrados. A candidata nãoquer contratação, comparece pelaprima semcurrículo/roupaformal; não fracassoefetivado ainda. EntrevistaQiuorganizou porcontatos não significa conheceLiantes; estranhamentoZhang explícito. Universidadeprestígio semnomeoficial/númeroranking inventado. TopoWarcraft, DesafianteLoL e quatrojornadasDS são relatoLi; não númeroNG+literal/jornada5 ou partidaúnica.
+
+Falas/pensamentos estereotipados sobregarotas e velocidade/dificuldade contextualizados aos entrevistadores, não eliminados nem generalização assistente. Streamers ganhamcentenasmilhares/milhões porano semmoeda nafonte, preservado sem acrescentaryuans/câmbio. Li não seinteressa emstream nemdesign, não posiçãoassinada ou reprovada. FinalsilêncioZhangcompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, sequência e registros conferidos; leitor560 preservado por SHA256. TXT561–567 pendentes; próximo568; revisão desde561. Backup: backups/agd-capitulo-567-20261206T183028104779Z. Commit/push manuais.
+
+## Capítulo 568 — Um grande revés para os entrevistadores — 06/12/2026
+
+Fonte Chapter568; anexo7600d2ba-2705-4645-b71b-d162126d19f9/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. ChenMo, QiuBin, ZhangBei, LinChaoxu/LiJingsi padronizados; King→Desafiante, Ancientcatastrophe→CataclismoAncestral. “Interviewee and interviewee” corrigido papéisentrevistador/candidata. “Li topdesigner” contradiz carreiraqueaindanãotem, corrigido jogadoraalto nível, pois contexto avalia potencialparadesigner.
+
+Filialtemgente mas faltacompreensãoMOBA, máximoeloequipePlatina; Qiu visita para transmitir designmóvel/consultarZhang. InteresseLi surge porDesafiante, não contrataçãoassegurada ou avaliação técnica deChen. Dois/trêsmapas LoL é falaQiu, semadicionarlistaextra; flexibilidadelinhas sãoargumentosLi, não verdadeuniversal ou mudançaimplantada. Batalhascaóticas retoma modo jáestabelecido, não combate comum impreciso. Qiuimprovisa eLiouviraChenemduo, não telepatia/roteiroconjunto de entrevista.
+
+Li prevêfuturoMOBAcelular porqueChentrabalha, mas nãoanuncia projeto/nomes/segredos à equipe. NuncajogouCataclismo preservado, sem inventar crítica ao jogo. QuestãoAnnie exigeáreaprecisa, Zhangquerredesenhar eLi sugerecontroles, mas não explica soluçãofinal. Sistemaoperacional eminglês→sistema decontroles, não Windows/Android. Finalsemresultadoemprego ou mecanismo novo, completo. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, sequência e registros conferidos; leitor560 preservado por SHA256. TXT561–568 pendentes; próximo569; revisão desde561. Backup: backups/agd-capitulo-568-20261206T183138773947Z. Commit/push manuais.
+
+## Capítulo 569 — Com a cabeça em desordem — 06/12/2026
+
+Fonte Chapter569; anexo515bdbb4-2a16-49ec-9735-d2c6c6349336/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. ChenZhao→ChenMo, pronomesLi femininos, King→Desafiante, fishcatching→Moyu, Ancientcatastrophe→CataclismoAncestral. Título idiomático messyinthewind→cabeçaemdesordem, semvento meteorológico inventado.
+
+Decidem internamente nãocontratarLi porbasefraca/desinteresse; promessaantes de responder atédepoisdeamanhã mantida, sem contato posterior jáocorrido. Moçarostoredondo suspeitaelo inventado, não prova defraude; Qiu cortaassunto. Entrevistadores desconhecemrelaçãoChen/Li. QiuajudaCataclismorecargas/adaptações e prepara voltaaeroporto, carropendente, nãoviajouainda.
+
+Li ficaesperandoporchuvafaltaumbrelha, amigovemmetrô. Chenchegaguarda-chuva, contrapõecontroles e a leva, semescoltarcarrodele ouconfirmaçãoromântica formal. Relaçãoespecial é impressãoQiu, não novo vínculo explicitado. Chenfala mudança não descreve implementação. Qiuconselhotécnico é opiniãodele, queChencontradiz; ZhanghesitaporprecedenteJin semdefinir rumoprojeto. Nãotransformarem entrevistaaceita naThunderboltou sabotagemintencionalChen: ele sófoibuscaramiga. Finalcompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, sequência e registros conferidos; leitor560 preservado por SHA256. TXT561–569 pendentes; próximo570; revisão desde561. Backup: backups/agd-capitulo-569-20261206T183258956599Z. Commit/push manuais.
+
+## Capítulo 570 — Chen Mo está enganando você! — 06/12/2026
+
+Fonte Chapter570; anexo c1aa037d-e639-45ed-bbb2-cc5616f694ed/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. ChenZhao→ChenMo inclusive título; QianHua→QianKun mesmo responsável564; MobileLegends→HonorofKings; landofguide→Leading the Land; ancientcatastrophe→CataclismoAncestral. DarkSoulsprodução→prelúdio contexto560/563. Creator/notpioneer deOnmyoji entendido amadurecimento gênero jácriadoIAmMT, não autoria inicial oposta ao parágrafoanterior.
+
+Mercadoretrospectiva: IAmMTonda cartas, Onmyoji consolidacolheita, LeadingLand complexidadegera adaptaçõesPCmóvel. Jogosalguns4–5h/dia, MOBAs hápoucomais1ano: preservar fonte semcriar datas ou novos números. Controlestradicionais têm direcionalvirtualesquerdo/quatrohabilidadesdireita segundo colegas, diferente alternativaZhangtoquesdiretos. Não concluir soluçãoChen impossível poropiniãogrupo ou inventar esquema anunciado.
+
+Zhangrabisca váriaspropostas, consulta designers internos; Jinafirmaarmadilha lembrando próprioerro. É crençadeJin, não narradorconfirmandoChenenganandoZhang intencionalmente. No fimZhangdecidemesmapropostaanterior, não protótiponovo játestado. Mensagens são eventosficcionais, não comunicação externa executada.
+
+ProjetosChen concomitantes, Qianassumeprodução e consulta dúvidas, não transferência deprotagonista. Entusiasmomonetização inclui sorteiorunasdiamantes/heróiscupom/tesouro/baús, sempreços,probabilidadesou receita nova. Paywall→jogo para gastar, não assinaturaobrigatória. Satirafinanceira preservada sem instrução prática ou implementação de cobrança. Finalcompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, sequência e registros conferidos; leitor560 preservado por SHA256. TXT561–570 pendentes; próximo571; revisão desde561. Backup: backups/agd-capitulo-570-20261206T183412078573Z. Commit/push manuais.
+
+## Publicação offline e revisão contextual 561–570 — 06/12/2026
+
+Dez capítulos comparados com suas dez fontes e o contexto anterior. Sequência completa1–570, traduções integrais e dez TXT preservados byte a byte; sem novos ajustes necessários. Itálicos de interpretação mantidos, sem transformar hipóteses em confirmações.
+
+561–565: prelúdioDS/versõesVR-Switch1988/98 são preços dos jogos, não hardware. ModoMorte1–10 comHP/agressividade/IA porgrupo é adicional, não substitui aventura padrão. Vídeo nível1/espada semreforço/quasemeiahora distintoChen20s. HonorofKings (variantesMobileLegends/KingofGlory interpretadas) tem QianKun responsável e público ampliado; classesLoL16–26 e jornada30/50min versus alvo20 são dados distintos, não duração oficial novoMOBA. Quiz10segundos/leitura biografia porvoz antescomprarherói é sistema ficcional, sem coleta real. Prelúdiosemteleporteinicial permite subirnívelnascasfogueiras eitemposterior, cobrançaexplicitamentenegada; ModoAleatório diferenteModoMorte/excetuaitensessenciais.
+
+566–570: LiJingsi jáformada, primaLiJingwan arranjacontatoEmperorDynasty, nãocontrataChenMo. Aparência prima27–28 não idadeexataLi. Quatroentrevistadores/sala3; QiuBin especialista móvel eZhangBei chefeCataclismoAncestral, equipePlatina. TopoWarcraft/DesafianteLoL/quatrojornadasDS explicam interesse, mas faltafundamentos e desinteresse levamdecisãonãocontratar, aindanãocomunicada. Suspeitaelo falso é conjecturamoça, nãoprova. ChenbuscaLidemetrô porchuva/horáriopico, não romanceformal oucontrataçãoThunderbolt. Sugere mudarcontroles, semdescrever técnica. Jininterpretaarmadilha portraumaprévio, não narradorconfirmandointençãoChen; Zhangmantémpropostatradicional.
+
+DesenvolvimentoDSprelúdio/HonorofKings concomitante, QianKun animado monetização, não novo preço/taxasprobabilidades. QianHua normalizadoQianKun; rankKing→Desafiante; MOBAcelular distintoSwitch esclarece560. Incertezas562(brincadeirasinfantis/ganhodinheiro),563(expressãonãoumdois/colisãolanços),564nomeconhecimento e566OnmyojiArena preservadas em itálico. Fériasverão561 apóssetembro permanece conflito dafonte, sem inventarsaltodeano oureorganizarcapítulos. MarcosLoLmaisdeumano/últimosdoisanosMoonGod também não sustentam dataexata nova. Pendências505horas/506ração/cargas553 mantidas para contexto futuro. Sem cortes novos ou complementos inventados.
+
+Leitor local1–570, nenhumTXTpendente; próximo571, revisão desde571. Primeiros560objetos preservados, Clube279–800/TXT801–803pendentes, progresso/preferências e sete arquivos de aplicação protegidos. Backup19arquivos: backups/agd-publicar-revisar-561-570-20261206T183539171866Z. Dezfontesregistradas porSHA256. Semmudançafuncional/visual, commit/push ouimplantação remota. Validação será registrada ao concluir.
+
+Validação concluída: cinco verificações node --check, node tests/reader.test.cjs e git diff --check aprovados. Todos os570TXT correspondem integralmente ao leitor; primeiros560objetos preservados. Catálogo, navegação móvel simulada390px, limites, retomada e isolamento entre obras aprovados. Dezfontes,19backups,7arquivos protegidos e dezTXT preservados conferidos porSHA256. Sem nova conferência visual, mudança funcional, commit, push ou implantação remota.
+
+## Capítulo 571 — Cataclismo Ancestral está de volta! — 06/12/2026
+
+Fonte Chapter571; anexo9804fb33-e21c-459d-ae47-8c60f923ec5e/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. ChenZhao→ChenMo, KingofGlory/MobileLegends→HonorofKings, primordial/ancientcatastrophe→CataclismoAncestral. Two-roulette→dois direcionaisvirtuais conforme controles566, não duasroletasdeprêmios. Fishpond→base/grupodejogadores e classificação, metáfora, não pesca literal. Killingpeople→abates dejogo. Nomecausadespesa P2W preservado sentido sem publicidade/avaliaçãoexterna atual.
+
+Chenusa funçõesPangu simples para robôs emHonorofKings eplanejaIAforteDS, doisobjetivosdiferentes. EquipesIAsemprecinco contra humanos, não aliadosbot. Bronze–Ouro, nível ligeiramenteabaixoadversários e ajustado, sem garantir vitória100%, taxasouquantidade realimplantada. “Não prejudica” e indetectávelsemprovas sãoargumentosdanarrativa, não avaliação éticauniversal ou técnica verificada. Públiconovatos descritoChen semafirmar que toda mulher/criança é inábil. TimeIA é plano de desenvolvimento, não recurso do siteLeitura ou ação contra usuáriosreais.
+
+CataclismoAncestralmóvel maisadiantado porinícioanterior/horasextras; começa campanha, anúncios “está chegando”, semdata/vendas/lançamentoefetivo confirmado. NúcleofãsPC apesarfracassocomercialcoerenteanteriores. Artigos elogiosos são propagandae opinião; usuários criticam, não crítica publicada independente. Verãoreaparece em slogan, preservado e registrado junto conflito temporal561 apóssetembro; não reinterpretar como ano seguinte sem fonte. Finalcomentáriocompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, sequência e registros conferidos; leitor570 preservado por SHA256. TXT571 pendente; próximo572; revisão desde571. Backup: backups/agd-capitulo-571-20261206T193719292475Z. Commit/push manuais.
+
+## Capítulo 572 — Não dá para largar esse veneno! — 06/12/2026
+
+Fonte Chapter572; anexo0641e20f-e0a8-4825-8454-7fb6ada7a0a4/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. Ancientcatastrophe→CataclismoAncestral, KingofGlory/MobileLegends→HonorofKings, pitcher games→jogos de celular. Título pesticide/drinking contextualizado veneno que não se larga, piada de apelido/jogoenvolvente, não consumo literal de pesticida. Directional skills→*de alvo definido* em itálico por ambiguidadeinglês; contexto de substituir mira complexa celular sugere alvo, não confirmar tipossemoriginal. Não inventar exemplos específicos ou copiar habilidades inéditas.
+
+LançamentoCataclismomóvel agora confirmado, distinto campanha571. Economia/equipamentos/farming adicionados e maismapas, habilidades redesenhadas; não alteração controles queZhangmanteve570. “NenhumMOBA dominante” refere celulares, não contradizLoLdominantePC. Rankings são faturamento, aproximaseMoonGod sem ultrapassagem/posiçãoexata. Eventosmonthly/lifetimecards→passes mensais/vitalícios, não prazooperaçãojogo garantido ou assinaturaobrigatória; sempreçosnovos. Faturamentocentenasmilhões é retrospectivaOnmyoji/maioressucessos, não receitaCataclismo recémpublicado nemunidade monetária adicionada.
+
+Convenientesmobileatraempúbliconovo apesarcríticasLoL, opinião indústria não garantia de ausênciaqualquercompetição. PUBGretrospectiva sóexemplo, não lançamento mundoparalelo. Designers dizemChenabandonou celular mas leitor sabe projetos, ironia mantida. ChenanunciaHonorofKings em breve, nãoestreiaefetiva ou pesquisa/históriafiel além sloganpropaganda. Finalperguntacompleta, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor570 preservado por SHA256. TXT571–572 pendentes; próximo573; revisão desde571. Backup: backups/agd-capitulo-572-20261206T193830953383Z. Commit/push manuais.
+
+## Capítulo 573 — A próspera Chang’an — 06/12/2026
+
+Fonte Chapter573; anexo602678db-7c80-49ae-b565-ca3727a99b0d/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. MobileLegends/KingofGlory→HonorofKings, ancientcatastrophe→CataclismoAncestral, leadingland→Leading the Land. LeeYuanFang→LiYuanfang, Tianmei→TiMi. ZhongYuan isolado→*ZhongKui* em itálico pelo alvoapresentado e saltoacima dele, sem original para garantir. Não acrescentar título de vídeo oficial/nomeestúdioCGausente (CGmanufacturers genérico).
+
+HonorofKings agora baixável/instalado porZhang, não sóanúncio572; sem data/preço/vendas/servidores explicitados. Doisprojetos raros não impossíveis, não contradiz produção simultânea: surpresa pública desconhecia. Rarely revenue shops→quantidadetítulos, não lojas físicas/franquias. Opiniões criadoporassistente são especulação; leitor sabeQianexecução/Chenplanejamento. Morte/túmulos de concorrentes são metáforas de fracasso profissional, não homicídios omitidos.
+
+Abertura noturnaChang’an sino/portões/ZhongKui/LiBai vinho/telhados, depoisDiRenjie/LiYuanfang/MiyamotoMusashi/MarcoPolo. Crossoverfantasia não corrigido para históriareal; públicoestranhapersonagens apesar culturaescolar, aparênciaadaptada pode ser causa mas não inventada aqui. TiMividaanterior/animação cara são narrativa, não pesquisa atual. ThunderboltFilmes é apelidoqualidadeCG, não novaempresa registrada. Vídeocurtado porChen é ediçãoficcional, não corte do capítulo. Preferênciapropaganda depois vsantes explicada pela confiança/plataforma. Finalquem são completo, semcomplemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor570 preservado por SHA256. TXT571–573 pendentes; próximo574; revisão desde571. Backup: backups/agd-capitulo-573-20261206T193944864893Z. Commit/push manuais.
+
+## Capítulo 574 — O ritmo do jogo é rápido — 06/12/2026
+
+Fonte Chapter574; anexo c4bba339-f862-4e2b-b6ee-21e1c5168d29/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. KingofGlory/MobileLegends→HonorofKings, ancientcatastrophe→CataclismoAncestral, garen→Garen. Chenmechanics no comentárioinveja interpretado *jeito de trabalhar deChenMo*, incerto marcado. Arthur “two more useful movement skills”→*dois recursos úteis de mobilidade a mais*, preserva número comitálico por ambiguidade/comparação semlista dehabilidades. Não inventarnomes/dashesou estatística oficial.
+
+Tutorial pulado só sejáconcluído outroservidor, naestreia todosprecisam; continente fictício/heróisinvocados, não históriareal afirmada. Interface joystickesquerdo/ataquesdireito, minimapasuperioresquerdo/sinaisexpandidos, atacar-recuar-reunir àdireita, loja/placar/compartilhar. AindaArthurprincipalmenteclicar, Zhangacha nãovermelhoria; não concluir ausência dos controlesqueChenplanejou. Treinoprático inimigosbot é suspeita dele, leitorconheceplano571 mas não identidadeconfirmada de cadainimigo.
+
+Placar10–0–3→10abates/0mortes/3assistências. Trêshabilidades comultimate nível4; quinze minutos padrão/poucomais10seflui/rendição6/raras30 coerentes, não garantiaimpossível>30. LoL40–50 e normal30 capítulos563 são faixasdistintas, preservadas. FinalrepeteLoL no contraste original: segundo corrigidoHonorofKings pelo argumento duração, sem incerteza interpretativa indevida. “Roll in six minutes”→render aos6 retomafala explícita antecedente, não combate de rolamentoDS. Metáforacigarro preservada, não recomendação de fumar.
+
+Compraequipamento emqualquerlugar, mapamenor/velocidades/monstros/torrereduzida aceleram, não nova moeda ou especificaçãodecódigo. Personagensfísicospodem não retornar, semgarantirvida/mana infinita. Torre2–3 semdefesa, não quedainevitável emtodapartida. Finalcompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor570 preservado por SHA256. TXT571–574 pendentes; próximo575; revisão desde571. Backup: backups/agd-capitulo-574-20261206T194100123740Z. Commit/push manuais.
+
+## Capítulo 575 — Chen Mo é um homem honesto! — 06/12/2026
+
+Fonte Chapter575; anexo3fd5b293-9997-4263-9de7-c4c6b4feb11f/Texto colado.txt. Tradução integral; dataeditorial e PLs read on removidos. ChenZhao→ChenMo, MobileLegends/KingofGlory→HonorofKings, ancientcatastrophe→CataclismoAncestral, Houyi→HouYi, AI Xi→Ashe. Walk/take/geta→alternarataques/deslocamentos, não obter notaA ou andar letra. Doisroulette/doublewheel padronizado doisdirecionaisvirtuais, confirme571, sem alterar capítulosanteriores automaticamente.
+
+Treinamentoanterioratirador semnome574; avançadoHouYi nomeado agora, não confirmar mesmoherói. Segundoataqueáreapequena comparaAnnieweilUltimate, ultimateHouYi comparaAsheprojétilatordoa. Arrastarmiradireitacomdedo resolveproblemacontroles discutido568; Arthurclicarsimplificado574 não contradiz mecanismo para outrosheróis. Ataquepreparação/recuperação ajustado/fluidomovimento, semcancelamentoabsoluto animação ou garantiaimpossívelerrar.
+
+Doisbotõessoldados/torres e cincoespaçosretratosinimigos são controles de jogo, não novosbotões noLeitura. Separaatacarcampeão/soldado/torre; priorizarsoldadobaixavida, sem autoúltimogolpe garantido ou dano adicional. ToqueRetrato ataque/arrastarhabilidade escolhaalvo conformefonte, sem exigirfuncionalidaderealconhecida. Quinzeminutossemcansaço é impressãonarrativa, não garantia clínica. Gráfico5pontas elogiaestats, não cincojogadores contraIA confirmados nesteparágrafo.
+
+Zhangtemvontaderefazerprojeto e reconheceChenhonesto nesta dica, não reinícioprodução oficialmenteordenado nem mudançatécnica járealizada. Honestidade é conclusãocômica dele, não absolvição de todaencenaçãoanteriorempresa. Finalcompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, sequência e registros conferidos; leitor570 preservado por SHA256. TXT571–575 pendentes; próximo576; revisão desde571. Backup: backups/agd-capitulo-575-20261206T194219191246Z. Commit/push manuais.
+
+## Capítulo 576 — Expectativas altas demais — 06/12/2026
+
+Fonte Chapter576 sem título apósdoispontos; anexo8c4b9323-7935-4017-bcef-ae2f9f605a9d/Texto colado.txt. Título descritivo editorial provisório “Expectativas altas demais”, não título original recuperado. Tradução integral; dataeditorial removida. ChenZhao→ChenMo, variantesMobileLegends/KingofGlory→HonorofKings, landofleadingsand→Leading the Land. Repetiçãomobilemobile ruído corrigido. Supergod→lendário no comentário de sequênciaabates, não nova transformação/poder. Fraud/amiga→afundatime, não golpistafinanceira; pronomefeminino mantido.
+
+ContrasteZhangprofissional vêrevoluçãointerface versus jogadoresachamajusteLoL, semunificaropiniões ou afirmar que todos detestam. Dezminutos é falausuário compatível partidasrápidas574, padrão15 continua; não nova médiaestatística. Poucotransformaçãoartística é avaliação do narrador/público, não falha integridade tradução. Previsãodesempenhoassustador não receita/vendas jámedidas.
+
+TVrepetepromocionalcomo rotina, nãocampanhaextrasite. Zoucriticaimagem/monetização enquantoChenlê e ri; semrespostatécnica ou alteraçãojogo ainda. Finalcompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, sequência e registros conferidos; leitor570 preservado por SHA256. TXT571–576 pendentes; próximo577; revisão desde571. Backup: backups/agd-capitulo-576-20261206T194330755468Z. Commit/push manuais.
+
+## Capítulo 577 — A aposta das dez skins — 06/12/2026
+
+Fonte Chapter577 sem título; anexo c5885cd1-b05a-42a8-9bd1-371df28a903c/Texto colado.txt. Título editorialdescritivoprovisório, nãooriginal recuperado. Tradução integral; dataeditorial removida. ChenZhao→ChenMo, MobileLegends/KingofGlory→HonorofKings, ChallengerLeague→eloDesafiante não torneio. Anipop mantidotítulo. “Sometimes feels like a game” cortado semanticamente→*mal percebo eapartidajáacabou* porritmorápido, incerto marcado.
+
+Aposta explícita:1mêssemreinstalarHOK→Chenoferece10skinsLoL, Zou especifica limitadas eChenaceita. SeZoureinstalar, precisa terminarprelúdioDSaolançar. FonteprimeirochamaDarkSouls depois explicitaprelúdio: normalizado semobrigarzerarjápublicadodenovo. ZoujáconcluiuDS agora confirmado, semcontagemjornadasinventada. Amizadepermiteprovocação/gordinho e crítica, semruptura ouagressãoreal.
+
+8–10abates comentário nãoresultadofixo; milhõespormês expectativaZou, Chennegaqueapenasmilhões, nãoreceitaauditada. “$2000”fonte→*dois mil dólares* em itálico, unidade podeestarcorrompida na tradução; não converter emyuans ou aplicar câmbio sem respaldo. Valor é estimativa decolecionador/repor skins, não valor de revendareal/mercadoimplementado, Zouafirmaquenãovende. Não alterarmatemáticabaixo/alto sem lista depreços. ItensdigitaissemcustoparaChen fala dele, não oferta de ferramenta externa.
+
+HOKparecidocomLoL/menosdesafioparaexperientes versus ascensãoprataouro→diamante é percepção de públicos, não garantia de elo. Nichoinicial não excluiplanoreceitaampla futura, finalabreoutrogrupo sem revelá-lo. Fontecompleta, semcorte/complementoadicional. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor570 preservado por SHA256. TXT571–577 pendentes; próximo578; revisão desde571. Backup: backups/agd-capitulo-577-20261206T194444960736Z. Commit/push manuais.
+
+## Capítulo 578 — Uma partida a dois — 06/12/2026
+
+Fonte Chapter578 semtítulo; anexo a33383f5-71c0-4fdb-b63c-3cc6a8f07f6c/Texto colado.txt. Título editorial descritivo provisório. Tradução integral; dataeditorial removida. ChenZhao→ChenMo, KingofGlory/MobileLegends→HonorofKings, ZhaoShuYi→ZhaoShuyi, Pandarian→pandaren, roundframemirror→óculosredondos. “ComputerHistory”→*para qual área havia ido*, interpretação em itálico pelo destinoáreacelular; não histórico privado detalhado de navegação inventado.
+
+Chenfrasegirl/disguisedasman corrompida→*visualtãomasculinoquaseengana*, marcado, sem inventar identidade trans/disfarce deliberado. Visualandrógino/peitopequeno/piadajustiça são descrição/preferências e humor nãoexplícitos, mantidos semomissão. Deadfatotaku recuperado otakugordo/semvidasocial para réplica“tiraqualificador”, não morte literal. Nenhum dado de idade ou menoridade informado sobreZhao, não inventado. FalasgeneralizantesdeZou sobre mulheres são opinião dele.
+
+Trêsdias=1/10domês30diasaproximado, coerenteaposta577; finalpensamento “nãonemtrêsdias” é exagero personagem/fonte, mantido semcontradizer abertura3dias ou forçarcorreção datada. Exigênciaapostareinstalar, aquiZousódeclaraquejoga/aceitaacompanharZhao; ainda nãoinstalounemvenceuperdeuformalmente. Telefone àprimeira cadeirapode serpessoal e posteriorloja, não afirmar burlaraposta com aparelhoalheio. Chen smiles/successwish não confirmaatrizarranjada: suspeitaZou pensamento, nãofato. IdentidadeZhao/recepção são ficção, nenhuma pesquisa pessoa/contatoexecutado.
+
+ZoujogaOnmyoji paraaproximar edescobreZhaoHonorofKingsderrota. Elaaceita conviteconversa, nãonamoro ou vínculo formal. ZouterminouprimeirajornadaDS, não passoujogodeprimeiratentativa. Finalfrasecompleta, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor570 preservado por SHA256. TXT571–578 pendentes; próximo579; revisão desde571. Backup: backups/agd-capitulo-578-20261206T194611439906Z. Commit/push manuais.
+
+## Capítulo 579 — A primeira recarga de Zou Zhuo — 06/12/2026
+
+Fonte Chapter579 semtítulo; anexo82574616-8b95-4275-8681-1286be91d46b/Texto colado.txt. Título editorial descritivo provisório; primeira é neste retorno/cena, não alegação de nunca ter recarregado outrosjogos. Tradução integral; dataeditorial removida. ChenZhao→ChenMo, ZhaoShuYi→ZhaoShuyi, MobileLegends/KingofGlory→HonorofKings, black soul futuro→prelúdioDarkSouls conformeaposta577. BrightmoonLoL→Diana; Houyi→HouYi; HanTiaotiao→HanSaltitante como apelido, semnomeheróinovo.
+
+Duas horasdepoisZhaosai, Zoudesce5min depois; obtémcontato/divertiram-se mas nãonamoroformal. Agora reinstalaçãoconfirmada eChenconsideraaposta perdida, Zouadmite, diferente sóaceite578. Uma semana parazerarprelúdio é expectativaZou, não prazoaposta/lançamentoou duraçãofixa. Chen sorriso não prova atriz/sabotagem. Fala participantesmulherespartediversão é argumentocômicoChen, não garantia ou conselhoassistente.
+
+Conta nova para treinar semdistanciar elo dela, sem limitepreciso de pareamento adicionado. LiBai/HanXin/Luna recomendados e testados treinamento, compraLiBai/recargaefetuada, sempreço/taxaou valor debitado informado. Compraheróispagos não contradiz váriasmoedas565; não dizer todos exigem dinheirorealexclusivo. Narrativa não mostra quiz da compra aqui, não inventar resolução ou removê-lo do projeto. “Smurf” no relato contaantes interpretado conta baixanível, sem transformarZoujogadornovato real.
+
+HanXin trêsdeslocamentos explicitamente, depois fonte diz primeirasegunda cadaumaduasetapas (aparente4). Mantido *e cada uma tinha duas etapas* em itálico, pendêncianumérica sem fixar comwikireal. Não somarpara4ou alterar3semfonte. Luna ultimate repetível comtécnica/atributos, não infinitoautomaticosemcondição. Dragãomenor/maior é referênciadepercurso, não teleport ousegundomodo. Seminstruçãorealpagamento/biometriacoletada; cena ficcional preservada. Finalcompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor570 preservado por SHA256. TXT571–579 pendentes; próximo580; revisão desde571. Backup: backups/agd-capitulo-579-20261206T194737120144Z. Commit/push manuais.
+
+## Capítulo 580 — Uma skin irresistível — 06/12/2026
+
+Fonte Chapter580 semtítulo; anexo b1c4799a-ca79-4936-8dd1-c5191ffb2e3c/Texto colado.txt. Título editorial descritivo provisório. Tradução integral; dataeditorial removida. ChenZhao/ChenYu→ChenMo, MobileLegends→HonorofKings, FanHaixin→VanHelsing, thousandyearfox→RaposaMilenar, FengQiuhuang preservado. Phoenixinflight→FênixemVoo deWangZhaojun nome descritivo, não traduçãooficial confirmada. Torturingdogs→provocarsolteiros pela skinromântica, não maus-tratosanimais. “Felt it nothing special” sujeitoambiguo apósnovaskin corrigidoaparênciapadrãoperdebrilho, pois depoiselogiaFeng.
+
+Dezpontosataque skin explícitos, impacto inicial ebola de neve hipótesesChen, nãovitóriagarantida. Twentypercentoff→20%desconto (paga80%), não preço20%/80%desconto. Primeirasemana eediçãolimitadaano preservados; não datasano novas nemgarantiadeprestígio real. Preço1788cupons/178yuan nafonte não equivalênciaexata clara; *cercade178yuans* marcado porarredondamento aparente, sem inventarcotação, converter1788em178,80comcerteza, aplicarduasvezesdesconto oucalcularpreçofinalnãoinformado. Não somar skinparceira ou extras.
+
+Versosficcionais enviados traduzidos, “seek your support”→*tua companheira* em itálico pelo contexto poema/romance, sem reconstruir poema chinês externo. Trêspés medida da espada preservada, nãotrêsmetros. JiangTaigongpesca é alusãoaaceitarisca, nãotutorialreal. Chenargumentaimóveis/namoroecondiçãonecessária como sátiradevendedor, não orientação financeira/social daassistente. Zounãoconseguecontraargumentar, fonte nãomostra compra skinconcluída nem namoro obtido; presenteZhao é pensamento, nãopagamentoefetivo. Finalcompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561/HanXin579 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor570 preservado por SHA256. TXT571–580 pendentes; próximo581; revisão desde571. Backup: backups/agd-capitulo-580-20261206T194903439766Z. Commit/push manuais.
+
+## Publicação offline e revisão contextual 571–580 — 06/12/2026
+
+Dez capítulos comparados às dez fontes e continuidade acumulada. Sequência1–580 completa; dezTXT preservados byte a byte, sem correções adicionais necessárias nesta revisão. Fontes576–580 sem títulos: mantidos rótulos editoriais descritivos provisórios registrados, sem alegar títulos originais. Itálicos de interpretações incertas preservados, sem reconstruir original ausente.
+
+571–573: equipesIAcinco sóadversários dos humanos noselosBronze–Ouro, ligeiramenteabaixo habilidadedeles; não vitória garantida ou botsaliados. PanguIAforteDS eIAsimplesHonorofKings têm propósitosdistintos. Cataclismo campanha571/estreia572, HOKanúncio572/disponível573, sem data/vendasnuméricas novas. RankingCataclismo aproximaMoonGod, não ultrapassa confirmado; centenamilhões572 é retrospectivaOnmyoji, não receitaCataclismo. VídeoChang’an comLiBai/ZhongKui eoutros personagensfantasia, não históriafiel; ZhongYuan→ZhongKui incerto marcado. Summer slogan571 mantém conflito anterior setembro561, não inventar salto deano.
+
+574–576: tutorialArthurprimeiro, treinoatiradorsemnome, avançadoHouYi confirma controlesdoisjoysticks/miraarrastada. Placar10/0/3; ultimate4/trêshabilidades, padrão15min/rende6/poucomais10quandoflui/raras30: faixascompatíveis, não impossibilidade absoluta>30. Botõessoldado/torre/retratos5 permitemalvo, não autoúltimogolpegarantido ou função do siteLeitura. Comprasemvoltar/mapamenor/velocidadetorrereduzida combinamritmo, sem alterarquadrodoLoL. ZhangconcluiChenhonesto nesta dica, semrefazerCataclismo efetivamente ordenado. PúblicoachaajusteLoL/profissionalvêrevolução é diferençadeopinião, não erro deconteúdo.
+
+577–579: aposta1mêssemreinstalarHOK→10skinsLoLlimitadas; sevoltar, ZouzeraDSprelúdioquando sair. Trêsdias1/10domês é aproximação coerente; finalpensamento nãonem3dias578 é hipérbolefonte, não corrigido paraquarto dia. ZhaoShuyi adulta/idade não especificada, visualandrógino/preferênciaZou mantidossemomissão; suspeitaatrizChen não comprovada. Zouobtémcontato após2h/desce5mindepois, não namoroformal. Reinstalaçãoconfirmada579 eadmitiu derrota, ao contrário sóaceite578. Conta nova treinapraseguirrankZhao; compraLiBai/recarga confirmada, sempreçoherói. $2000skins577 mantido moeda incerta em itálico, sem converter câmbio. HanXin3deslocamentos e frasecadahabilidade2etapas579 continuam aparente discrepânciafonte marcada, sem alterarpara4ou recortar.
+
+580: LiBaicomprado, skinFengQiuhuangapresentada +10ataque,20%desconto primeirassemana, limitedoano, parWangZhaojun. Não empilharbônus/descontoou transformar20%em80%. 1788cupons/cerca178yuans mantém aproximaçãoda fonte marcada, semcotaçãoexata confirmada oupreçofinalpósdesconto inventado. Compra skin e presenteZhao ainda nãoconcluídos, sóvontade. ArgumentosChenimóvel/necessidade/romance são sátira, não garantias. Aparênciapadrãoperdebrilho ao verFeng, não desagrado comskinqueelogia. Não inventarquizcompras omitido nestacena, sistema565 continua válido. Pendências505horas/506ração/cargas553/cronologia561 mantidas.
+
+Leitor local1–580, nenhumTXTpendente; próximo581, revisão desde581. Primeiros570objetos preservados; Clube279–800/TXT801–803pendentes, progresso/preferências e sete arquivos de aplicação protegidos. Backup19arquivos: backups/agd-publicar-revisar-571-580-20261206T195119920581Z. Dezfontesregistradas porSHA256. Semmudançafuncional/visual, commit/push/implantação remota. Validação será registrada ao concluir.
+
+Validação concluída: cinco verificações node --check, node tests/reader.test.cjs e git diff --check aprovados. Todos os580TXT correspondem integralmente ao leitor; primeiros570objetos preservados. Catálogo, navegação móvel simulada390px, limites, retomada e isolamento entre obras aprovados. Dezfontes,19backups,7arquivos protegidos e dezTXT preservados conferidos porSHA256. Sem nova conferência visual, mudança funcional, commit, push ou implantação remota.

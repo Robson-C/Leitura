@@ -3367,7 +3367,127 @@
       "chapter": 560,
       "title": "Um Dark Souls ainda mais completo!",
       "file": "capitulos/560 - Um Dark Souls ainda mais completo!.txt"
+    },
+    {
+      "source": 561,
+      "chapter": 561,
+      "title": "O prelúdio de Dark Souls!",
+      "file": "capitulos/561 - O prelúdio de Dark Souls!.txt"
+    },
+    {
+      "source": 562,
+      "chapter": 562,
+      "title": "MOBA para celular",
+      "file": "capitulos/562 - MOBA para celular.txt"
+    },
+    {
+      "source": 563,
+      "chapter": 563,
+      "title": "Um novo jogo para celular",
+      "file": "capitulos/563 - Um novo jogo para celular.txt"
+    },
+    {
+      "source": 564,
+      "chapter": 564,
+      "title": "Silent, o jardineiro",
+      "file": "capitulos/564 - Silent, o jardineiro.txt"
+    },
+    {
+      "source": 565,
+      "chapter": 565,
+      "title": "Um Dark Souls mais difícil",
+      "file": "capitulos/565 - Um Dark Souls mais difícil.txt"
+    },
+    {
+      "source": 566,
+      "chapter": 566,
+      "title": "A entrevista de Li Jingsi",
+      "file": "capitulos/566 - A entrevista de Li Jingsi.txt"
+    },
+    {
+      "source": 567,
+      "chapter": 567,
+      "title": "Sem interesse em design de jogos",
+      "file": "capitulos/567 - Sem interesse em design de jogos.txt"
+    },
+    {
+      "source": 568,
+      "chapter": 568,
+      "title": "Um grande revés para os entrevistadores",
+      "file": "capitulos/568 - Um grande revés para os entrevistadores.txt"
+    },
+    {
+      "source": 569,
+      "chapter": 569,
+      "title": "Com a cabeça em desordem",
+      "file": "capitulos/569 - Com a cabeça em desordem.txt"
+    },
+    {
+      "source": 570,
+      "chapter": 570,
+      "title": "Chen Mo está enganando você!",
+      "file": "capitulos/570 - Chen Mo está enganando você!.txt"
+    },
+    {
+      "source": 571,
+      "chapter": 571,
+      "title": "Cataclismo Ancestral está de volta!",
+      "file": "capitulos/571 - Cataclismo Ancestral está de volta!.txt"
+    },
+    {
+      "source": 572,
+      "chapter": 572,
+      "title": "Não dá para largar esse veneno!",
+      "file": "capitulos/572 - Não dá para largar esse veneno!.txt"
+    },
+    {
+      "source": 573,
+      "chapter": 573,
+      "title": "A próspera Chang’an",
+      "file": "capitulos/573 - A próspera Chang’an.txt"
+    },
+    {
+      "source": 574,
+      "chapter": 574,
+      "title": "O ritmo do jogo é rápido",
+      "file": "capitulos/574 - O ritmo do jogo é rápido.txt"
+    },
+    {
+      "source": 575,
+      "chapter": 575,
+      "title": "Chen Mo é um homem honesto!",
+      "file": "capitulos/575 - Chen Mo é um homem honesto!.txt"
+    },
+    {
+      "source": 576,
+      "chapter": 576,
+      "title": "Expectativas altas demais",
+      "file": "capitulos/576 - Expectativas altas demais.txt"
+    },
+    {
+      "source": 577,
+      "chapter": 577,
+      "title": "A aposta das dez skins",
+      "file": "capitulos/577 - A aposta das dez skins.txt"
+    },
+    {
+      "source": 578,
+      "chapter": 578,
+      "title": "Uma partida a dois",
+      "file": "capitulos/578 - Uma partida a dois.txt"
+    },
+    {
+      "source": 579,
+      "chapter": 579,
+      "title": "A primeira recarga de Zou Zhuo",
+      "file": "capitulos/579 - A primeira recarga de Zou Zhuo.txt"
+    },
+    {
+      "source": 580,
+      "chapter": 580,
+      "title": "Uma skin irresistível",
+      "file": "capitulos/580 - Uma skin irresistível.txt"
     }
   ],
-  "notes": "Leitor local 1–560. Lote 551–560 revisado com dez fontes e integrado integralmente; dez TXT preservados. Nenhum pendente. Próximo561; próxima revisão desde561. Ambiguidades de fonte mantidas em itálico. PrelúdioDS1 confirmado560; preço98yuans refere jogoSwitch, não hardware. Pendências505/506 mantidas. Commit/push manuais."
+  "notes": "Leitor local1–580. Lote571–580 revisado com dezfontes e integrado integralmente; dezTXTpreservados. NenhumTXTpendente. Próximo581; revisão desde581. Fontes576–580 semtítulo usam títulos editoriais descritivos. IncertezasHanXin579/moeda577/580 e anteriores preservadas. Commit/push manuais."
 }

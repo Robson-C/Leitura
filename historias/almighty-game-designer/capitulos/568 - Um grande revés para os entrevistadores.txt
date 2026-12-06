@@ -1,0 +1,125 @@
+Capítulo 568 — Um grande revés para os entrevistadores
+
+Se não tinha interesse, por que estavam conversando? O que ela fora fazer ali naquele dia?
+
+Qiu Bin não se importou tanto. Já ouvira falar da personalidade de Li Jingsi. O que mais lhe interessava era sua classificação Desafiante em League of Legends.
+
+Embora a experiência de jogo não fosse tão importante para um designer, isso também dependia de que experiência se tratava.
+
+League of Legends estava no auge da popularidade. Muitas empresas pesquisavam jogos semelhantes para celular. Ter um especialista em LoL na equipe ajudaria o projeto inteiro.
+
+Afinal, a compreensão de um Desafiante estava muito além da de um jogador comum.
+
+No começo, Qiu Bin considerara aquela entrevista uma formalidade. Depois de ouvir sua classificação, porém, interessou-se de verdade.
+
+Ele tinha uma missão especial naquela visita à Capital Imperial.
+
+Muitas empresas tentavam criar MOBAs para celular, mas nenhuma produzira um título dominante. Lin Chaoxu achava que o momento era bom para adaptar Cataclismo Ancestral. Talvez acertassem em cheio.
+
+Se o resultado fosse bom, seria um projeto muito promissor.
+
+A tarefa, então, ficara com Zhang Bei, da filial da Capital Imperial.
+
+Qiu Bin viera compartilhar conceitos avançados de design móvel e ajudar Zhang Bei a estudar as mudanças necessárias na adaptação.
+
+A rigor, a equipe de Cataclismo Ancestral já tinha gente suficiente. O que faltava era alguém que entendesse profundamente de MOBAs.
+
+O maior elo entre seus designers era Platina. Esperar que eles criassem um jogo equilibrado era pouco realista...
+
+Li Jingsi aparecera justamente naquele momento.
+
+— Certo — disse Qiu Bin. — Então que tal falar dos defeitos de League of Legends?
+
+— Defeitos? — Ela pensou um pouco. — O jogo não tem defeitos.
+
+Qiu Bin ficou sem palavras. Como continuar daquela maneira?
+
+Não existia jogo perfeito. Havia algum problema em pedir que apontasse defeitos?
+
+Ele pigarreou.
+
+— Como não tem? Pense bem. A falta de variedade não é um defeito? Existem só dois ou três mapas. Os jogadores ficam em Summoner’s Rift e, de vez em quando, vão para as batalhas caóticas. Não há uma variedade de modos!
+
+— Isso acontece porque a principal diversão está na cooperação entre campeões diferentes — respondeu Li Jingsi. — Acrescentar um mapa não despertaria necessariamente o interesse dos jogadores. Seria esforço desperdiçado.
+
+Qiu Bin ficou um pouco sem reação, mas insistiu:
+
+— Então a formação rígida é um defeito, não? Todo mundo precisa escolher entre topo, selva, meio e rota inferior. Não há flexibilidade.
+
+— É preciso considerar a dificuldade de adaptação. Essa divisão permite escolher uma composição adequada com mais facilidade e aprender mais rápido. Também evita escolhas aleatórias que estraguem a experiência dos novatos.
+
+Qiu Bin ficou sem palavras.
+
+Por que parecia que os papéis de entrevistador e candidata tinham se invertido?
+
+Na verdade, ele não estudara muito jogos como League of Legends. Só fizera jogos móveis, e aquelas perguntas eram improvisadas. No fim, Li Jingsi virara a mesa e lhe dera uma aula...
+
+Era constrangedor demais...
+
+Apesar do clima, Zhang Bei passou a vê-la com outros olhos.
+
+No começo, achara a candidata pouco confiável. Depois daquelas duas respostas, porém, sua imagem subira bastante.
+
+As questões de Qiu Bin eram críticas frequentes a League of Legends, envolvendo decisões que muitos jogadores não entendiam. Li Jingsi conseguira explicar a intenção do designer em poucas palavras. Aquele discernimento não era comum.
+
+Zhang Bei suspirou por dentro. Era mesmo Desafiante. Enxergava os problemas com clareza. A garota tinha capacidade.
+
+O que não sabiam era que ela jogava em dupla com Chen Mo com frequência e já ouvira dele muitas daquelas explicações.
+
+Quanto ao resto, não havia como garantir. Mas fazer perguntas sobre League of Legends era se colocar diretamente na linha de tiro...
+
+— Então o que acha dos MOBAs para celular? — perguntou Zhang Bei.
+
+— Hum... Acho que têm boas perspectivas de desenvolvimento, não?
+
+Ele se surpreendeu.
+
+— Ah? Pode explicar melhor?
+
+— Não sei bem. É só uma impressão.
+
+Zhang Bei ficou sem palavras.
+
+A garota era direta demais. Nem se dava ao trabalho de arranjar uma justificativa!
+
+Li Jingsi dizia que o gênero era promissor porque sabia que Chen Mo estava trabalhando nele...
+
+Naturalmente, os jogos dele tinham futuro...
+
+Zhang Bei pigarreou. Era a primeira vez que enfrentava uma entrevista tão difícil.
+
+Ela parecia ter ideias, mas não gostava de explicá-las. Os entrevistadores precisavam quebrar a cabeça para conseguir arrancar respostas...
+
+Ela só respondia exatamente ao que perguntavam. Onde mais se encontrava uma entrevista tão irritante?
+
+Se fosse outra pessoa, talvez Zhang Bei já tivesse encerrado a conversa, impaciente. Mas Li Jingsi era uma jogadora de altíssimo nível. Ele sentia que havia ideias ali e potencial para se tornar designer. Precisava confirmar.
+
+— Se eu pedisse para adaptar Cataclismo Ancestral para celular, o que faria?
+
+— Nunca joguei Cataclismo Ancestral.
+
+Zhang Bei ficou sem palavras.
+
+Pensou um pouco e tentou novamente:
+
+— Então vamos a algo mais específico. O que precisaria mudar entre um MOBA para celular e League of Legends no PC? Vou dar uma pista: os tipos de habilidade.
+
+— Tipos de habilidade? — Li Jingsi pareceu confusa.
+
+Ele assentiu.
+
+— Algumas habilidades são limitadas pelos controles e não podem ser levadas diretamente ao celular. A ultimate da Annie, por exemplo, exige escolher com precisão a área de efeito. Isso é difícil no telefone. Nesse caso, precisamos redesenhá-la. Que tipo de habilidade seria melhor?
+
+— A nova ultimate precisa combinar com a campeã, substituir a original e se adequar à maneira de jogar no celular.
+
+— Nessa situação, a primeira coisa não deveria ser melhorar o sistema de controles? — perguntou Li Jingsi.
+
+Zhang Bei ficou atônito.
+
+— Como mudaríamos isso?
+
+— Foi só uma ideia.
+
+Zhang Bei ficou sem palavras.
+
+Por que aquela entrevista era tão difícil?

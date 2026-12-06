@@ -1,0 +1,93 @@
+Capítulo 563 — Um novo jogo para celular
+
+A solução mais direta era fazer o jogador tocar na tela. Embora parecesse perfeita, a sensação ao jogar era péssima. Os principais problemas eram o cansaço e a falta de precisão.
+
+Num tablet, tocar diretamente na tela seria mais confortável. Mas a maioria jogava no celular. Quem ficaria andando por aí com um tablet sem necessidade?
+
+Além disso, era cansativo tocar o tempo todo. Durante a partida, o jogador precisava acumular recursos, atacar e se movimentar com frequência.
+
+No PC, tudo isso era fácil com o mouse. No celular, porém, depender apenas de *toques na tela* deixava os controles confusos.
+
+Outro problema era o ritmo. Em League of Legends, uma partida normal durava cerca de trinta minutos, mas algumas se arrastavam por cinquenta ou ainda mais.
+
+Evidentemente, era um tempo inaceitável para o público de celular.
+
+Muitos designers achavam que a duração precisava diminuir, talvez para cerca de vinte minutos. Mas ninguém tinha uma boa solução para conseguir isso.
+
+Alguns queriam acelerar o ritmo reduzindo a vida das torres e dos monstros, aumentando o ataque e a velocidade de evolução dos jogadores, e assim por diante.
+
+Só que surgiriam novos problemas. O sistema de League of Legends era muito bem articulado. Qualquer alteração podia desestruturar o ritmo.
+
+Por exemplo, se a vida elevada das torres atrasava a partida, diminuí-la não tornaria fortes demais certos campeões especializados em derrubá-las rapidamente?
+
+Esse enfraquecimento poderia *não resolver o problema do ritmo*, apenas tornar alguns campeões poderosos demais...
+
+Portanto, ajustar o ritmo exigia um trabalho sistemático, envolvendo todos os aspectos do jogo, das mecânicas às habilidades dos campeões. Não era fácil obter o resultado desejado alterando apenas alguns atributos.
+
+Na sede da Emperor Dynasty Entertainment, no escritório de Lin Chaoxu.
+
+Qiu Bin estava todo sorrisos.
+
+Lin Chaoxu também parecia satisfeito.
+
+— Hum, nada mal. Moon God’s Prophecy está se saindo muito bem no celular. Já chegou ao topo da lista de maior faturamento. Você deve conseguir subir de classe como designer.
+
+Qiu Bin sorriu.
+
+— Sim, tudo graças ao senhor, presidente Lin. Na verdade, fizemos algumas mudanças de design na adaptação. Mas a base do jogo já era muito boa!
+
+Um dos principais produtos da Emperor Dynasty, Moon God’s Prophecy havia sido lançado originalmente para PC e VR. Nos últimos dois anos, porém, sofrera o impacto de League of Legends no PC e de outros títulos em VR. Seus indicadores vinham caindo ano após ano.
+
+Muitos percebiam claramente que os RPGs já não viviam os tempos de glória de antes.
+
+A Emperor Dynasty não queria ficar para trás na tendência de adaptar jogos de PC para celulares. Desta vez, Lin Chaoxu havia encarregado pessoalmente Qiu Bin de fazer a conversão.
+
+Embora não fosse um designer de classe S, ele era o melhor da empresa no desenvolvimento de jogos para celular. Lin Chaoxu depositara grandes esperanças nele ao lhe entregar o projeto.
+
+Por outro lado, a adaptação não era tão complicada. Os recursos de arte do PC já estavam prontos. Bastava ajustá-los, diminuir o tamanho dos arquivos e alterar alguns elementos do design para o celular.
+
+Depois do lançamento, Moon God’s Prophecy teve um desempenho excelente e chegou ao topo da lista de maior faturamento da plataforma. Até muitos antigos jogadores de PC e VR que haviam abandonado o título voltaram pela versão móvel, atraídos pelas campanhas de retorno de veteranos.
+
+Foi uma surpresa agradável para Lin Chaoxu. Queria apenas fazer uma tentativa e não esperava tamanho sucesso.
+
+Ele elogiou Qiu Bin efusivamente. O próprio designer estava muito orgulhoso e saiu do escritório ainda radiante.
+
+“Sinto que, desde que Chen Mo deixou os celulares, minha vida só melhora!”, pensou.
+
+Ao lembrar do sofrimento de Jin Jieguang no PC, sentiu um alívio. Chen Mo era mesmo uma praga. Quem cruzasse seu caminho não tinha sossego!
+
+Ainda assim, ele estava se saindo muito bem em VR. Seus jogos haviam chegado ao mercado internacional e recebido ótimas avaliações.
+
+Qiu Bin não pôde deixar de pensar em como aquele sujeito, que começara como um desconhecido, chegara tão longe.
+
+“Mas, felizmente, foi para VR. Se tivesse continuado no celular, meus dias seriam difíceis...”
+
+Qiu Bin suspirou.
+
+Depois que Chen Mo virou o mercado de jogos de cartas de cabeça para baixo com I Am MT e Onmyoji, não surgiram outros títulos de cartas para celular verdadeiramente revolucionários.
+
+Embora tivessem aparecido jogos como Leading the Land, eles não haviam causado uma ruptura tão grande quanto aqueles dois, nem alcançado a mesma influência. Muitos designers achavam que Chen Mo já não queria mais brincar com eles no mercado móvel.
+
+Para a maioria, era uma boa notícia. Ninguém queria que o lançamento de seu jogo coincidisse com um de Chen Mo...
+
+*Podiam bater de frente com qualquer outro, menos com ele.*
+
+Na loja de experiência, Chen Mo chamou todos para uma reunião.
+
+A notícia sobre outra obra de Dark Souls já havia sido divulgada, e todos estavam ansiosos.
+
+Embora poucos dos presentes realmente conseguissem terminar o jogo, isso não diminuía seu entusiasmo. Zerar assistindo a um vídeo também não contava?
+
+Mas, além da expectativa, havia certa confusão. Dark Souls já parecia bastante completo e, pelo jeito de Chen Mo, ele não costumava anunciar outra obra tão cedo depois de um sucesso.
+
+Alguns até brincavam que ele era *o homem que não fazia um “dois”*. Desde que começara a desenvolver jogos, quase não havia lançado continuações...
+
+Nem para um título duradouro como Warcraft parecia ter planos de uma sequência...
+
+Será que conseguiriam trazer novidades suficientes para esse novo Dark Souls? Se fosse apenas algo no nível de um DLC, seria difícil satisfazer o público.
+
+Chen Mo olhou para todos.
+
+— Vou explicar os planos da próxima etapa. Primeiro, o prelúdio de Dark Souls. Como vocês já sabem, vamos aproveitar principalmente os recursos e o design atuais, com algumas mudanças nos detalhes.
+
+— E há mais uma coisa... Enquanto trabalhamos no prelúdio, também vamos desenvolver um jogo para celular.
