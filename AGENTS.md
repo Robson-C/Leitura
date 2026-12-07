@@ -1,5 +1,9 @@
 # Regras do projeto Leitura
 
+## Rotinas desta conversa — esclarecimento explícito de 06/12/2026
+
+Nesta conversa, o envio de capítulo autoriza imediatamente sua tradução integral, TXT UTF-8 e registros, sem confirmação. “Publicar”, “publique” e variações acionam imediatamente a revisão de coerência desde a última publicação, backups, integração ao leitor local, atualização dos registros e validações, também sem confirmação. Esta exceção específica continua vigente mesmo diante de novas regras globais ou de outros projetos. Pedir decisão somente quando houver divergência material ou algo fora das rotinas: mudanças grandes, reorganização não confirmada, ou corte que não possa ser complementado coerentemente. Cortes solucionáveis recebem a intervenção mínima e marcação já previstas. Commit, push e implantação remota continuam manuais.
+
 ## Revisão contextual antes de “publique” — autorização permanente de 15/11/2026
 
 Por instrução explícita do usuário, “publique”, “publicar” e equivalentes incluem revisar linguisticamente e conferir a continuidade de todos os capítulos da obra ativa traduzidos desde a publicação anterior ANTES de integrá-los ao leitor. Usar o contexto acumulado para corrigir interpretações, termos, referências e fluência, sem pedir nova aprovação a cada ajuste desse tipo. Comparar com a fonte disponível; preservar acontecimentos, nomes confirmados, integralidade, numeração e ordem. Criar backup antes de revisar e manter TXT e chapters.js sincronizados. Registrar termos corrigidos, dúvidas e último lote revisado na continuidade da obra.
@@ -8,7 +12,7 @@ Não inventar explicações, números, nomes ausentes ou acontecimentos para enc
 
 Quando o usuário enviar um trecho cortado, presumir que a continuação não está disponível. Na revisão acionada por “publique”, completar a frase interrompida com a menor intervenção que preserve a coerência com o capítulo e a sequência. Marcar somente o trecho acrescentado em itálico no TXT e no leitor e registrar o corte e o complemento na tabela. Considerar o capítulo completo para publicação. Consultar o usuário apenas quando o contexto não permitir um fechamento coerente.
 
-Último lote revisado e integrado em Almighty Game Designer: 571–580. Leitor local até 580. Próximo envio e próxima revisão a partir do 581.
+Último lote revisado e integrado em Almighty Game Designer: 591–600. Leitor local até 600. Próximo envio e próxima revisão a partir do 601.
 
 
 ## Esclarecimento vigente do usuário — 21/10/2026

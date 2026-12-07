@@ -3487,7 +3487,127 @@
       "chapter": 580,
       "title": "Uma skin irresistível",
       "file": "capitulos/580 - Uma skin irresistível.txt"
+    },
+    {
+      "source": 581,
+      "chapter": 581,
+      "title": "O jogo começa a se espalhar",
+      "file": "capitulos/581 - O jogo começa a se espalhar.txt"
+    },
+    {
+      "source": 582,
+      "chapter": 582,
+      "title": "Um público além de League of Legends",
+      "file": "capitulos/582 - Um público além de League of Legends.txt"
+    },
+    {
+      "source": 583,
+      "chapter": 583,
+      "title": "Uma prova para comprar Li Bai",
+      "file": "capitulos/583 - Uma prova para comprar Li Bai.txt"
+    },
+    {
+      "source": 584,
+      "chapter": 584,
+      "title": "Igualdade para todos os jogadores",
+      "file": "capitulos/584 - Igualdade para todos os jogadores.txt"
+    },
+    {
+      "source": 585,
+      "chapter": 585,
+      "title": "O preço de continuar jogando",
+      "file": "capitulos/585 - O preço de continuar jogando.txt"
+    },
+    {
+      "source": 586,
+      "chapter": 586,
+      "title": "O primeiro lugar de Honor of Kings",
+      "file": "capitulos/586 - O primeiro lugar de Honor of Kings.txt"
+    },
+    {
+      "source": 587,
+      "chapter": 587,
+      "title": "O prelúdio de Dark Souls, edição Prepare-se para Morrer!",
+      "file": "capitulos/587 - O prelúdio de Dark Souls, edição Prepare-se para Morrer!.txt"
+    },
+    {
+      "source": 588,
+      "chapter": 588,
+      "title": "O primeiro a experimentar o prelúdio",
+      "file": "capitulos/588 - O primeiro a experimentar o prelúdio.txt"
+    },
+    {
+      "source": 589,
+      "chapter": 589,
+      "title": "Uma espada quebrada contra o demônio",
+      "file": "capitulos/589 - Uma espada quebrada contra o demônio.txt"
+    },
+    {
+      "source": 590,
+      "chapter": 590,
+      "title": "A saída estava bem ao lado",
+      "file": "capitulos/590 - A saída estava bem ao lado.txt"
+    },
+    {
+      "source": 591,
+      "chapter": 591,
+      "title": "Um santuário cheio de caminhos perigosos",
+      "file": "capitulos/591 - Um santuário cheio de caminhos perigosos.txt"
+    },
+    {
+      "source": 592,
+      "chapter": 592,
+      "title": "O caminho certo também não perdoa",
+      "file": "capitulos/592 - O caminho certo também não perdoa.txt"
+    },
+    {
+      "source": 593,
+      "chapter": 593,
+      "title": "A lógica irrefutável do gerente",
+      "file": "capitulos/593 - A lógica irrefutável do gerente.txt"
+    },
+    {
+      "source": 594,
+      "chapter": 594,
+      "title": "O que torna o prelúdio diferente",
+      "file": "capitulos/594 - O que torna o prelúdio diferente.txt"
+    },
+    {
+      "source": 595,
+      "chapter": 595,
+      "title": "Uma coleção de mortes inesquecíveis",
+      "file": "capitulos/595 - Uma coleção de mortes inesquecíveis.txt"
+    },
+    {
+      "source": 596,
+      "chapter": 596,
+      "title": "Uma música inesperada para Dark Souls",
+      "file": "capitulos/596 - Uma música inesperada para Dark Souls.txt"
+    },
+    {
+      "source": 597,
+      "chapter": 597,
+      "title": "Trezentos e sessenta e cinco li",
+      "file": "capitulos/597 - Trezentos e sessenta e cinco li.txt"
+    },
+    {
+      "source": 598,
+      "chapter": 598,
+      "title": "A verdadeira razão da música",
+      "file": "capitulos/598 - A verdadeira razão da música.txt"
+    },
+    {
+      "source": 599,
+      "chapter": 599,
+      "title": "Dark Souls também conquista o portátil",
+      "file": "capitulos/599 - Dark Souls também conquista o portátil.txt"
+    },
+    {
+      "source": 600,
+      "chapter": 600,
+      "title": "As respostas por trás da chama",
+      "file": "capitulos/600 - As respostas por trás da chama.txt"
     }
   ],
-  "notes": "Leitor local1–580. Lote571–580 revisado com dezfontes e integrado integralmente; dezTXTpreservados. NenhumTXTpendente. Próximo581; revisão desde581. Fontes576–580 semtítulo usam títulos editoriais descritivos. IncertezasHanXin579/moeda577/580 e anteriores preservadas. Commit/push manuais."
+  "notes": "Leitor local 1–600. Lote 591–600 traduzido integralmente, revisado com as dez fontes e integrado. Nenhum TXT pendente. Próximo envio 601; próxima revisão desde 601. Títulos 591–600 editoriais descritivos, pois as fontes não fornecem títulos. Incertezas e pendências anteriores preservadas. Rotinas de tradução/publicação sem reconfirmação reafirmadas em 06/12/2026. Commit/push manuais."
 }

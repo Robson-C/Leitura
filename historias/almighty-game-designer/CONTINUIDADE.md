@@ -1,6 +1,6 @@
 # Almighty Game Designer
 
-Estado em 06/12/2026: leitor offline até580. Lote571–580 revisado e integrado; nenhum TXT pendente. Próximo envio581; próxima revisão desde581. Fontes576–580 com títulos editoriais; incertezas e pendências anteriores preservadas.
+Estado em 06/12/2026: Leitor local 1–600, sem TXT pendente. Próximo capítulo 601; próxima revisão desde 601. Lote 591–600 traduzido e revisado com as dez fontes. Primeiros 590 capítulos e outra obra preservados. Commit/push manuais.
 
 ## Capítulo 1 — Por favor, me chame de designer de videogames
 
@@ -6778,3 +6778,168 @@ Dez capítulos comparados às dez fontes e continuidade acumulada. Sequência1�
 Leitor local1–580, nenhumTXTpendente; próximo581, revisão desde581. Primeiros570objetos preservados; Clube279–800/TXT801–803pendentes, progresso/preferências e sete arquivos de aplicação protegidos. Backup19arquivos: backups/agd-publicar-revisar-571-580-20261206T195119920581Z. Dezfontesregistradas porSHA256. Semmudançafuncional/visual, commit/push/implantação remota. Validação será registrada ao concluir.
 
 Validação concluída: cinco verificações node --check, node tests/reader.test.cjs e git diff --check aprovados. Todos os580TXT correspondem integralmente ao leitor; primeiros570objetos preservados. Catálogo, navegação móvel simulada390px, limites, retomada e isolamento entre obras aprovados. Dezfontes,19backups,7arquivos protegidos e dezTXT preservados conferidos porSHA256. Sem nova conferência visual, mudança funcional, commit, push ou implantação remota.
+
+## Capítulo 581 — O jogo começa a se espalhar — 06/12/2026
+
+Fonte Chapter581 semtítulo; anexo645b8b16-c1df-4e30-b84a-d3f5459970d3/Texto colado.txt. Título editorial descritivo provisório. Tradução integral; dataeditorial e “1” isolado entreduasfalas removidos como ruídoformatação. ChenZhao→ChenMo, variantesMobileLegends/KingofGlory→HonorofKings, ancientcatastrophe→CataclismoAncestral. “Arthur the sixth”→*Meu Arthur é bom demais!* em itálico por expressãoelogiohabilidade corrompida, não nível6 garantido. Buttface apelido→Cara deBunda, não nova identidadepessoal pesquisada. “MobilegamesonPC”→adaptaçõesPCpara celular porcontextoMoonGod, não PCrodandoapp.
+
+CompraFengQiuhuangagora confirmada, mesmoLiBaicompradonaalternativa, semtransfersgratuitas. Chenalertaouusamesmacontaoucompraoutravez, Zouacusaintenção masChen nãoconfirma diretamente. >200yuans total emduashoras incluiherói+skin, semvalorexatoherói oualíquota. Casa>2milhões/40–50anos e200refeição são retóricavendedor ficcional, não validar legislação/prazoempréstimo real; mantidossemcorreçãoespeculativa. Skinpermanente/propriedade éfalaChen não garantiacontratual real. TutorialLiBai prepararultimate comselva/soldados, não inventar stacks/combos númericos.
+
+Trêsdiaslançamento compatível578aposta3dias, duas horas de jogo repetem duração cena anterior, não contagemcumulativa obrigatória. Onmyojimaisrápido/influência não númerosdeusuáriosnovos. Cataclismo agora2ºfaturamento eultrapassagensbrevesMoonGod confirmadas, não1ºsustentado. HOKrankingsobe semposiçãoexata/vendas/receita, não afirmar topo jáalcançado. Discussãoqualidade/adesão públicos mantémopiniões contraditórias, sem acrescentar sucesso quantitativo.
+
+Cenasempresa/escola/reunião/chat mostrampropagaçãosocial; compra nãofinalizaaconquistadeZhao nemromanceformal. Procurausuáriospróximos/mestreaprendiz sãofunçõesdojogoficcional, não ferramenta de localizaçãoexecutada nem coleta decontatos. Falas sobre jogar escondidonaescola preservadas semexpandir técnicas deocultação. Encerra pedidoparajogar, frasecompleta semcomplemento. Pendências505/506/cargas553/cronologia561/HanXin579/moedas577–580 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor580 preservado por SHA256. TXT581 pendente; próximo582; revisão desde581. Backup: backups/agd-capitulo-581-20261206T221523491544Z. Commit/push manuais.
+
+## Capítulo 582 — Um público além de League of Legends — 06/12/2026
+
+Fonte Chapter582 semtítulo; anexo d28b2843-5ef2-47bb-940e-28449df87bf2/Texto colado.txt. Título editorial descritivo provisório. Tradução integral; dataeditorial removida. ChenZhao→ChenMo, variantesMobileLegends/KingofGlory→HonorofKings, ancientcatastrophe→CataclismoAncestral, magicalbeast→Warcraft. SwordnetIII→*JX Online III* identificação interpretada marcada. GuanYumecânicalikeplayersLoL→*as de certos campeões deLeagueofLegends*, seminventarHecarim/outro nomeausente. ZhongYuan→ZhongKui conforme573, mesmo personagemdaabertura.
+
+Públicoalvoocasionais/estudantes/mulheres, não migração maciça confirmada dosfãsLoL. Generalizaçõesdepreferênciavisual/estatísticasmulheresWarcraft/JX pertencem raciocíniofonte, não dados externos verificados; nenhuma porcentagem adicionada. Atraçãosocial/públicomasculino seguecenaZou, semgarantianamoro ouconselho real. Texto “A narrativa apontava” contextualiza afirmação ampla semremoverconteúdo. Poderdecompra/skinstambém estratégiaChen, nãonova moeda/monetizaçãoimplantadanosite.
+
+HOKentraentre10maioresfaturamentos, não1º nemposiçãoexata; downloads crescemmais rápido, semnúmero absoluto/receita extrapolada. Topo é expectativaChen, ebaixarestudosnãoseaprofundaram não significa nenhumjogou partidas. Campeões chinesesfantasiados mencionadosusuários, nãoreconstituiçãohistóricagarantida (ZhongKui lendário não corrigidosemfonte). Finalcompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561/HanXin579/moedas577–580 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor580 preservado por SHA256. TXT581–582 pendentes; próximo583; revisão desde581. Backup: backups/agd-capitulo-582-20261206T221640214296Z. Commit/push manuais.
+
+## Capítulo 583 — Uma prova para comprar Li Bai — 06/12/2026
+
+Fonte Chapter583 semtítulo; anexo21035404-fbee-424c-b1a8-30de14db4073/Texto colado.txt. Título editorial descritivo provisório. Tradução integral; dataeditorial removida. MobileLegends→HonorofKings, Buttface/dogtwo→Cara deBunda conforme apelido581, semafirmar mesmo usuárioanônimo do grupo anterior. Juniorhigh→anosfinaisfundamental. Too white→*Taibai* e scholarGreenLotus→*EruditodoLótusVerde* interpretadosmarcados; não consultaexterna oureconstrução de biografia completa. AlternativasTongguanLi/YueyangLouJi/ShuDaoNan/Chunxiao transliteradas, outrosdoispoemas títulosdescritivos. Li-Du/PequenosLi-Du/nomesalternativas preservados.
+
+Aparelhos~1000yuans, economiamesada2–3meses, nãopreçoheróireal. Duaspartidasnoiteantecedente geramouro suficiente conformegaroto, não inventar quantidadeouro/recarga. Heróisgratuitostemporários nãoexigemcompra, porisso quiznãovistoporalguns, coerente565; aqui textoexplicita menoresdescobrem, não inferirtodosadultosisentos se regra nãoespecificada. Fecharjanela cancelacompra; ler+acertar necessário. Textoalgumascentenaspalavras/7–8obras, quiz10s, perguntasbancoaleatório/erronãomostraresposta/retornaleitura.
+
+Questão1obradeLiBai: estudanteescolheB erra, depoisvêShuDaoNan texto/seriaC, mas questão muda. Questão2PequenosLiDu: escolheLiHeA erra; não acrescentar gabarito explícito ausente ou resolverquizporpesquisa. GarotoachaChunxiaofamiliar masnãosabeautor, não narradoratribuiLiBaierradamente. Cenaalmoço/banheiro porvergonhadele ementiranoestudo, não instruçõesnovas de evasão acrescentadas. Semconteúdosexual, semomissões. Finalcompraheróiaindanãoconcluída/reclamação completa. Pendências505/506/cargas553/cronologia561/HanXin579/moedas577–580 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor580 preservado por SHA256. TXT581–583 pendentes; próximo584; revisão desde581. Backup: backups/agd-capitulo-583-20261206T221801348013Z. Commit/push manuais.
+
+## Capítulo 584 — Igualdade para todos os jogadores — 06/12/2026
+
+Fonte Chapter584 semtítulo; anexo264dc1b4-21f5-4fb2-b8b0-12d4171629a1/Texto colado.txt. Título editorialdescritivo provisório. Tradução integral; dataeditorial e “1”/“2” isolados de formatação removidos. ChenZhao→ChenMo, ZhouZhuo→ZouZhuo, MobileLegends→HonorofKings; LeiFeng alusão mantida sem inventarexplicaçãohistórica. Chuunibyou→espíritoadolescenteexageradamentedramático no contextoímpeto, não diagnóstico.
+
+Terceiraquestão profissãoLiBai, Cpoeta correta/compraefetivada, apósduaserros583. LiShangyin é mencionadonarrador agora (antesgabaritonãoapresentado). Ler4–5vezes relatooutros, não quatrotentativasexatasgaroto. Quiz10segundos, falamenos10 traduzida limitenãooferecemaisque10 coerentecontador, nãonovoprazo9. CadastroThunderbolt vinculadoID no jogo, nenhuma açãoverificaçãoreal/biometria realizada.
+
+Faixasfonte: <12uma hora/dia,12–16duas,16–18três com30minpausa após2h; adultos18+semrestrição. Convençãotextual limitescontíguossem inventardias/horários, regrasficcionais nãocomparadas a legislaçãoatual. Quiz inicialmente sómenores explícito explicaZousemperguntas579/580; apósprotestosChenestendetodos, não corrigir retrospectivamentecompraZou. Adultosantesriram/agoraprotestam, ironiaessencial preservada. Limitesdetempo nãoconfundidoscom quizou cobrança.
+
+Chenresposta inclui “nãovoudeixarvocêsescaparem” como fonte, sem retocar para comunicado sério. Membrohonorário ecertificado sãofalaadultos, nãocomprovação deimunidadejurídica ou Comitêjádecidiu. Denúncias/reembolsosameaçados, nãorestituiçãoefetivada, leiinfringida confirmada ourespostaregulador. Finalpedidojustiçacompleto, semcorte/complemento. Pendências505/506/cargas553/cronologia561/HanXin579/moedas577–580 mantidas.
+
+TXT UTF-8, sequência e registros conferidos; leitor580 preservado por SHA256. TXT581–584 pendentes; próximo585; revisão desde581. Backup: backups/agd-capitulo-584-20261206T221920733690Z. Commit/push manuais.
+
+## Capítulo 585 — O preço de continuar jogando — 06/12/2026
+
+Fonte Chapter585 semtítulo; anexo2ea9a7bc-a6ed-4add-9c69-31838405c9e1/Texto colado.txt. Título editorialdescritivo provisório. Tradução integral; dataeditorial removida. ChenMo/Thunderbolt, variantesMobileLegends/KingofGlory→HonorofKings, ancientcatastrophe→CataclismoAncestral. “If answer correctly cantbuy” erro inequívoco→semacertarnãocompra, apoiado583/584. Pesticidereis é apelido/piadavenenoenvolvente, não ingestãoreal. Huaxiawuxia→artesmarciaischinesas, sem precisar mudar novel de gênero.
+
+Comitêelogiaequipes e incentivaoutros, não obrigação legal, explicitamenteháempresasquenãoadotam. Jogadoresinterpretamprivilégiomembrohonorário, não corrupção comprovada/regulamentoreal. Fórumexibeacessosrecentes/voltam1–2dias/jurou3diasantes eentrou10minatrás, não coletadados deusuáriosreal. Reembolso pedido nãoefetivado. Instruçãosistemaficcional não criaquiznaLeitura.
+
+HOKultrapassaCataclismo eaproximaMoonGod, sem1ºconfirmado/receitaabsoluta. Runasnível4viaeventos/pareamentosemruna são relato, não garantiaexataprazos/taxas. Skinsgeralmente<200yuans/baratas<30, heróisalgunscentenasouro, roletaWuZetian/HanXin semprobabilidades/preçosnovos. Moedacentenasmilharesdólares nascartas mantida como fonte, nãoequivalênciaexata de outrojogo. HanXin obtidoroletaaquinãocontradizfaseanteriorcompracomcupons no geral, nãoexclusividade nova inventada.
+
+Últimafrase“accountbecame5,6,8timesmoreexpensive” mantida *contaficavacinco,seiseatéoitovezesmaiscara* em itálico; possívelnívelVIP/gastos ambiguamente traduzidos, não converterparaVIP5/6/8como certeza nem aumentarvaloresmonetários. Aguardarpróximafonte. Analogiacustomonetário/identificaçãohistórica mantém narrativa sem conferirhistóriaexterna ou resumirlista. Finalcompletointerrogativo, semcorte/complemento. Pendências505/506/cargas553/cronologia561/HanXin579/moedas577–580 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor580 preservado por SHA256. TXT581–585 pendentes; próximo586; revisão desde581. Backup: backups/agd-capitulo-585-20261206T222039161599Z. Commit/push manuais.
+
+## Capítulo 586 — O primeiro lugar de Honor of Kings — 06/12/2026
+
+Fonte Chapter586 semtítulo; anexo ecd84a86-89c8-423d-8b71-0338fc7c067c/Texto colado.txt. Título editorialdescritivo provisório. Tradução integral; dataeditorial removida. ChenMo/Serente→Silent, variantesMobileLegends/KingofGlory/mobileglory→HonorofKings, ancientcatastrophe→CataclismoAncestral. Inscription→runa conforme585. Makecalls àmesa→jogarpartidas pelo contexto, não telefonemas. Lovehouseandcrow→afeiçãoestendidaaoque envolveobjeto amado, seminventarevento comcorvo literal.
+
+Todosheróis/skins20%descontoprimeirasemana, não20%preço; confirmaoferta580, semvalorexatocupomnovo. HOK1ºapós1semana eMoonGod2ºagoraconfirmados, diferenteexpectativa585. Passagem“desdeentão nuncaabalado” preservarelatonarrativo, não monitoramentoexterno. Gastoscentenasporpresentes explicamacúmulo mas não resolvemcomcerteza5/6/8times585; pendênciaVIPoumultiplicadormantida para revisão futura.
+
+Dados50milhõesativos/dia/pico80milhões/médiamensal>2bilhões e maio2017liderglobalexcluiGooglePlay pertencemvida anterior, nãoreceitaatualChen/HOKmundoparalelo nempesquisa factual atual. Fonte não especificamoedados2bilhões: não inseriryuans/dólares. 3%queda receita é hipóteseavaliaralterações, não quedaobservada; terceiroLiBaicapital título regional, nãorankingfaturamento. Recursosvizinhos/mestreaprendiz epressãosocial ficcionais, nenhuma ação decontato oulocalizaçãoreal.
+
+Afirmações sobre gostos/jogadoras/qualidadeMOBA são argumento narrativo, não opiniõesverificadasindependentemente. Poemas recitados traduzidos como fornecidos, sem atribuirautoriaexterna confirmada de cadafrase; possívelerrofonteúltimoverso preservado, sem corrigirporwiki. Últimacena“recognize Chinesecharacter . ... game therewas” tem caractere/objetoausentes; *pouco conhecido*/*o aprendera emHonorofKings* são adaptação mínima marcada para manterapenas sentidoaprendizado, sem inventarnomeherói/caractereespecífico. Registro explícito de fontecorrompida, não omissão de frasehistórica conhecida. FinalSilentjardineirocompleto, semcorte final. Pendências505/506/cargas553/cronologia561/HanXin579/moedas577–580/585 mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor580 preservado por SHA256. TXT581–586 pendentes; próximo587; revisão desde581. Backup: backups/agd-capitulo-586-20261206T222159802364Z. Commit/push manuais.
+
+## Capítulo 587 — O prelúdio de Dark Souls, edição Prepare-se para Morrer! — 06/12/2026
+
+Fonte Chapter587 semtítulo na linha inicial, mas primeira linha corpo “PrequeltoDarkSouls,thedeath-facingversion!” usada como título, sem duplicá-la no texto. Anexo0295921c-e90f-4c0f-88e0-66c4e386f56b/Texto colado.txt. Tradução integral; dataeditorial removida. ChenZhao→ChenMo, MobileLegends/gloryofkings→HonorofKings, GEWen/HeliosKing→Gwyn/ReidoSol, NEET→Nito. Firstvictim→*PrimeirodosMortos*, yzaris→*Izalith*, Heath→*Seath*, dwarf unseen→*pigmeuqueninguémrecordava* marcados como interpretações de nomes/epítetos corrompidos, não restauração de texto oficial consultado. Kingssouls→AlmasdosLordes conformecontexto531/abertura, não almas dosreis humanos genéricos.
+
+Zou perdeestrelaDiamante→Platina, Arthuralimentaadversário/4contra5, não fourteammates permanentes ou estatísticaretirada. Dois/trêshorasdiáriasLoL apesarHOKdiário, não3diasdevidajogo. Crianças transferemmesmopúblico é piadaChen, não dadosauditoria. ZouacompanhaZhaoànoite e treinasolo, relaçãoformal nãoconfirmada. ApostaDSprelúdiocontinua a cumprir, Chenlembra eZouperguntaprazo.
+
+Testelojaem2dias, “thenliveinaweek”→*dentrodeumasemana* marcado porambiguidade se semana contadadeagora ouapósteste; não fixardatacorrida/9dias. Texto diz últimosmesesDS enquantoHOK1semana586, compatible projetoscomduracoesdistintas sem dataexata; cronologiaverão561/571 continua pendência. Prelúdioquasepronto/trailer divulgado, não lançadojá. 0,5x→metadevelocidade, não quadro/segundo inventado.
+
+Abertura criaoposições/frioquente/vida-morte/luzescuro; criaturasbuscamAlmasLordes ecombatemdragões comGwyn/Bruxa/Nito eSeathtraição, semdaridentidadeobjetonamãopigmeu. Cidadenãonomeada, cemitério/Guardiã/cavaleiromorto preservam descriçãofonte semcorreçãoporreferênciaexterna. Halo/RingofDarkness aqui sinalmaldição→*SinalNegro* marcado; distinto8MarcasNegrasextração549/555, não uniformizar ambos como mesmoitemsemprova. Prepare-separaMorrer é rótulodeedição, não ModoMorteIA561 confirmadoaquidentro. Finalnomejogocompleto, semcorte/complemento. Pendênciasanterioresmantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor580 preservado por SHA256. TXT581–587 pendentes; próximo588; revisão desde581. Backup: backups/agd-capitulo-587-20261206T222330546921Z. Commit/push manuais.
+
+## Capítulo 588 — O primeiro a experimentar o prelúdio — 06/12/2026
+
+Fonte Chapter588 semtítulo; anexo f9520d1e-3d08-4c2f-a3d9-d62ad177c45f/Texto colado.txt. Título editorial descritivo provisório. Tradução integral; dataeditorial removida. NEET→Nito, yzaris→Izalith, Heath→Seath, GEWen→Gwyn conforme587, ZhouZhuo→ZouZhuo. KingSoul→AlmadosLordes distintoLordeCinzas; dwarf→pigmeu, discussãoanões mantém distinção de criatura pequena/ancestral semcriar raça nova. SpellpowerBruxa→*piromancia*, marcado por inferência de fogo/papéis, não afirmar nomenclatura original recuperada.
+
+Vídeo<4min, trêscombatentesprincipais maispigmeu=4Almas, nãoquarta pessoa enfrentadragõesemcena. Teoriasorigemalmas/ordem/ancestralhumanos são jogadores, Chenrecusaexplicaçãototal, nãoverdadecanônica externa. Prelúdio épico/adversáriosnãoCinzas é expectativa, não confirmação batalhaespecífica. Feitiçaria/fé/piromancia conectadaspelopúblico, não mecânicasdoLeitura.
+
+Zouprimeirojogadorteste público conforme fonte, nãoprimeirohumanoentredevs/todosmundos. Uma cápsulainstalada, outras amanhã; pode tratar-seumdiaantesdoprazogeral587, semfixar quantosdiaspassaram oualterarprevisãolançamento. Zourelutamasaceita, semguia disponível eapostaemvigor. Personagemadultaaparênciafemininaimportada cadastropróprio, nãomulherrealousugestãoidentidadeZou. “Withoutowner”→*Despojado* conforme542/546, incerto marcado. Criaçãotermina, ainda semprimeirabatalha/morte. Finalpensamentocompleto, semcorte/complemento. Pendênciasanterioresmantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor580 preservado por SHA256. TXT581–588 pendentes; próximo589; revisão desde581. Backup: backups/agd-capitulo-588-20261206T222443900369Z. Commit/push manuais.
+
+## Capítulo 589 — Uma espada quebrada contra o demônio — 06/12/2026
+
+Fonte Chapter589 semtítulo; anexo5cdf66ca-2a5c-4133-a68b-f18742857ecc/Texto colado.txt. Título editorialdescritivo provisório. Tradução integral; dataeditorial removida. Gundam/guda→Gundyr, Felan→Farron, nothingness/withoutowner→Despojado conforme588, elementalbottle→frascodecura, darkcave→MarcasNegras no peregrinoLondor conforme549/555. Halodarknessmaldição→SinalNegro conforme587, nãomesmoitemdasMarcasNegras. Chickenleg→porreteapelidadocoxadefrango, nãoarmaalimentar.
+
+Personagemadultaaparênciafeminina importada agora morta-viva/ressecada; desejoZouvercorpobonito sobtrapos nãoexplícito preservado, semnovoobjetivo sexual ouomissão. Cenaescura/hospício comparaOutlast, nãotransformaemcrossoverreal. Cavaleirosemnome joga cadávercomchave, personagempega e explora; sem nomeOscar ouitemcuraausenteadicionado.
+
+Primeirodemônioatrásgrades distinto demônioquesaltanasala. Bundão apelido comparativoSenhorAbismoWarcraft, nãonomeoficialdechefeDS; nãounificarosdoisou inventaridentidades. Primeirafogueira apósescada; Zoupressupõeguardião, nãoregragarantidatodasfogueiras. Sóespadaquebrada/inimigocomumváriosgolpes/chefedanoínfimo, semvaloresdano exatos. NãocorrigirequipamentorealDSnem anteciparescapeporporta quefonteaindanãorevelou.
+
+Duasmortes: primeiraesmagadomarteloao ficaratônitocomdano (não chefeatordoado), pausa1minnarrafogueira, retentativa10segundos. Dezminutospossíveis para matar é estimativaZou, não tempoalcançado. Semfrascodecura ainda, não dificuldadeobrigatóriaparatodojogo confirmada. “Three brightredwords”nãocopiadocontagemincompatívelportuguês, mensagemVOCÊMORREU preservada. Finalpergunta completa, semcorte/complemento. Pendênciasanterioresmantidas.
+
+TXT UTF-8, sequência e registros conferidos; leitor580 preservado por SHA256. TXT581–589 pendentes; próximo590; revisão desde581. Backup: backups/agd-capitulo-589-20261206T222606380922Z. Commit/push manuais.
+
+## Capítulo 590 — A saída estava bem ao lado — 06/12/2026
+
+Fonte Chapter590 semtítulo; anexo4bc09889-cfa0-4917-956c-50330f6a9e99/Texto colado.txt. Título editorialdescritivo provisório. Tradução integral; dataeditorial removida. Withoutowner→Despojado, elementalbottle→frascodecura, Astars→*Astora* em itálico, ancientkings→antigoslordes; undeadyard descritivo refúgiodosmortos-vivos, sem alegarlocalizaçãooficial. “Squatgiantchurch”→*gigantedaigreja* marcado, retrospectivaambígua semnomeYhorm/catedralespecífica inventado.
+
+Quatro mortes acumuladas antesdescobrirdica (589mostrouduas, duasimplícitasnãoindicamcapítulofaltante). Dano baixo/10min é julgamentoZou sobregatekeeper, nãoregradoschefes: não contradizvídeonível1quasemeiahora561. Fogeportalateraltocha/portafecha, encontraescudomadeira/porrete conformeclasse, nãochefejáderrotado. Névoaáreas eescuro3–5m, boladeferroquebraparede, CatacumbasCarthuscomparaçãoanterior; semtrocarferroporpedra porwikiexterna.
+
+Oscar identificadoagora (semnome589), declaraqueda/desejodescanso/missãocompartilhada/frascochave eesperançaescaparjuntos. Preservarversãofonte em vez desubstituir pelo diálogoDSreal de morte iminente. “Nãolivingcorpse” contextualizado semperderconsciência, poisambosundead. Zou cogitaassassinatoNPCporlootmasnãoexecuta, nãoinventarhomicídio/itensobtidos. “Startednewaccount”→*retomoujornada* marcado, pois mesmoNPC/objetos e sódepoiscogitaapagarpersonagem; não apagarprogresso narrativamente. Arrependimentonotstarting→Despojado peloargumentoarmadura.
+
+Doisinimigos/espadalonga/seiscortesseguidos/morte preservados. Cincosonsonomatopeicos nãoobriga reduzir6danos explícitos, sãoefeitossonoros nãoauditoria de golpes. ZouaindanãorecomeçoucomoCavaleiro, nãovenceuchefe econtagemtotalmortes após4maisnova5é inferência, não número incluído. Finalcompleto, semcorte/complemento. Pendênciasanterioresmantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor580 preservado por SHA256. TXT581–590 pendentes; próximo591; revisão desde581. Backup: backups/agd-capitulo-590-20261206T222727226425Z. Commit/push manuais.
+
+## Publicação offline e revisão contextual 581–590 — 06/12/2026
+
+Dez capítulos conferidos com as dez fontes e contexto anterior. Sequência completa1–590. Ajuste único de fluência582: “A narrativa apontava poucas mulheres”→“Havia poucas jogadoras”, preservando a afirmação do narrador da fonte sem introduzir comentário editorial dentro da história. Nove demaisTXT preservados byte a byte. Títulos581–586/588–590 editoriais descritivos provisórios;587 deriva da primeira linha do corpo. Marcações incertas mantidas.
+
+581–586: ZoucompraFengQiuhuang na conta alternativa e >200yuans total incluiherói/skin, sempreçodeherói inferido. HOK3diascrescimento/top10 no582/ultrapassaCataclismo585/1ºapóssemana586: progressão coerente, semreceitaexata inventada. MoonGod2ºapósqueda eeventosconfirmados. CadastroID/limitesetários no584 pertencem ficção; quiz sómenores inicialmente explicaZousemquiz, Chenampliaadultosdepois. Garotoerra2/acertaterceira profissãoLiBai, compraefetiva. Comitêelogia/incentivaoutrosmasnãoobriga, denúncia não produz restituição. 5/6/8times585 continua ambíguo semVIPconfirmado, preservado em itálico. Gastos586explicamacúmulo mas nãoresolvem termo.
+
+586 dadosvida anterior:50milhõesativosdiários/pico80milhões/médiamensal>2bilhões (moedanãoespecificada)/maio2017lidersemGooglePlay. NãoatribuiràreceitaatualChen. Desconto20%semana/heróis/skins não20%preço; nãoaplicardescontoduasvezes a1788cupons580. Cena caracterechinês faltante586 adaptadaminimamente em itálico, seminventar glifoouherói; nenhuma omissão adicional. Poemasfornecidos e contextualização cultural mantidos, semcorrigirautoria porwiki. Desenvolvimento socialHOK eopiniõesdegênero pertencem narrativa, não dados externos validados.
+
+587–588: DSprelúdioquasepronto/testeloja2dias/lançamentosemanaambíguo, vídeo<4min. Nito/Izalith/Seath/pigmeuepítetos interpretados587, retomados588;4Almas inclui3combatentes+pigmeu, hipóteseshumanidade/origens permanecem jogadores, não loreextra. SinalNegromaldição distintoMarcasNegrasextração. Prepare-separaMorrer é rótuloedição, não igualarModoMorteIA. Zouexperimentacápsulaantecedendooutrasamanhã, nãoestreiaremotaefetiva. Importarrostoadulto/personagemfeminina/Despojado preservado sembatismonovonome, semcontagemdatasdeduzidas.
+
+589–590: começa celamorto-vivo/chavecavaleirosemnome, armaespadaquebrada/semcura. Demônioatrásgrades distintoquesaltanasala, Bundãoapelido ecomparaçãoWarcraft, não nomesoficiais inventados. Duasmortesmostradas589 eacumuladoquatro590 não indicamcapítulofaltante. Dano10minestimativaZou, não regrabosses que contradiga vídeoquasemeiahora561. Fugelateral, pegaescudo/porrete, bolaquebraparede eOscaridentifica-se/dáfrasco/chave/missãoSino. FonteOscarvive/descansa/esperaescapar: não trocar pelo diálogoDSreal. Retomajornadamesmapersonagem, nãonovacontaapesardocorrompidostartednewaccount. Cogitareiniciar/nãomataOscar, doisinimigosseiscortesmatamno fim; nãovencechefe oudescobresoluçãofutura. Todosfinaiscompletos, semcomplementos finais. Pendências505/506/cargas553/cronologia561/HanXin579/moedas577–580 preservadas.
+
+Leitor local1–590, nenhumTXTpendente; próximo591, revisão desde591. Primeiros580objetos preservados; Clube279–800/TXT801–803pendentes, progresso/preferências e sete arquivos de aplicação protegidos. Backup19arquivos: backups/agd-publicar-revisar-581-590-20261206T222903935882Z. Dezfontesregistradas porSHA256. Semmudançafuncional/visual, commit/push/implantação remota. Validação será registrada ao concluir.
+
+Validação concluída: cinco verificações node --check, node tests/reader.test.cjs e git diff --check aprovados. Todos os590TXT correspondem integralmente ao leitor; primeiros580objetos preservados. Catálogo, navegação móvel simulada390px, limites, retomada e isolamento entre obras aprovados. Dezfontes,19backups e7arquivos protegidos conferidos porSHA256. Ajuste únicoTXT582, nove demais preservados. Sem nova conferência visual, mudança funcional, commit, push ou implantação remota.
+
+## Tradução e publicação offline 591–600 — 06/12/2026
+
+Rotina reafirmada explicitamente pelo usuário: enviar capítulo autoriza tradução integral, TXT e registros; “publicar” autoriza revisão contextual, backups, integração e validações, sem reconfirmação. A exceção desta conversa prevalece sobre novas regras globais ou de outros projetos. Só divergências materiais fora da rotina exigem decisão. Nenhum commit, push ou deploy autorizado pela rotina.
+
+Dez fontes Chapter 591–600 recebidas e conferidas em sequência. Todos os cabeçalhos estavam sem título; os dez títulos são editoriais descritivos, sem pretensão de reconstruir títulos originais. Datas editoriais removidas; diálogo, palavrões, humor, violência ficcional, letra musical fornecida e acontecimentos preservados. Sem cortes finais que exigissem complemento. Sem renumeração, reordenação ou capítulo inventado.
+
+| Capítulo | Título editorial | Continuidade conferida |
+| --- | --- | --- |
+| 591 | Um santuário cheio de caminhos perigosos | Após morrer para os dois mortos-vivos, Zou vence o demônio usando ataque em queda; corvo leva a Lordran; santuário, Guardiã presa e acesso a Nova Londo. |
+| 592 | O caminho certo também não perdoa | Espíritos intangíveis, retorno ao santuário, Burgo dos Mortos-Vivos, Cavaleiro Negro sofre apenas 7 de dano; chefe com cabeça de touro salta à torre e mata Zou. |
+| 593 | A lógica irrefutável do gerente | Zou comenta a tentativa; Chen defende caminhos livres e o 1% de jogadores; demais só podem testar amanhã; elogio malicioso provoca retorno forçado no 594. |
+| 594 | O que torna o prelúdio diferente | Explica adaptação de DS1 e armas próximas a DSIII, fogueiras e orçamento; Oscar teve trama ampliada por Chen. Três dias de testes e véspera do lançamento. |
+| 595 | Uma coleção de mortes inesquecíveis | Montagem de mortes, dragão fingindo estar morto, Havel, vigas, cogumelo, armadilhas e deslocamento sem teletransporte; especialistas avançam mais que demais. |
+| 596 | Uma música inesperada para Dark Souls | Reações dos veteranos, convenção comunitária contra spoilers e ajuda prematura; música anunciada na véspera, não ação externa real. |
+| 597 | Trezentos e sessenta e cinco li | Canção fornecida traduzida, interpretações equivocadas, lançamento mundial e versão Switch por 98 yuans. |
+| 598 | A verdadeira razão da música | Humor da música se explica pelas corridas; terceiro lugar musical, comunidade defende rotas e desbloqueio de teletransporte. |
+| 599 | Dark Souls também conquista o portátil | Vendas iniciais, quatro estudantes compartilham Switch, adaptação a controles e simplificação dos ataques pelas costas. |
+| 600 | As respostas por trás da chama | Interpretações da Alma Negra, ciclos do fogo, finais e destinos dos personagens; reconstrução do universo conforme narrativa da novel. |
+
+Termos normalizados com contexto: Chen Zhao/serentes/salents → Chen Mo/Silent; Rodeland → Lordran; ronde Jr. → Ruínas de Nova Londo; Farland/Felan → Farron; undead town → Burgo dos Mortos-Vivos; firelink → Santuário do Elo do Fogo; sick village → Cidade das Moléstias; King souls → Almas dos Lordes, distintas dos Lordes das Cinzas; elemental bottle → frasco de cura; cannonfire no 594 → fogueiras, pelo sistema de teletransporte descrito. Universidade Número Um do Mundo mantida conforme 510/513/518/528. Havel já aparece em 548–549. Two-handed/dual-wielding do porrete → empunhadura com duas mãos, sem inventar segunda arma. Morto-vivo genérico e perda da consciência distintos. Não nomeado oficialmente o demônio do chefe só com base em conhecimento externo.
+
+Interpretações marcadas em itálico: 593 “mal tive contato com o segundo” acomoda expressão da fonte “nem vi a sombra”, pois ele acabou de enfrentar e morrer para esse chefe no 592; 594 categorias de armas e Receptáculo dos Lordes no primeiro uso, diante de termos corrompidos; 595 guardiã do quadro/Fortaleza de Sen, ataque escatológico estranho dos gordos e grupo “48” da fonte; 596 “na primeira jornada” interpreta “in a week” pelo contexto explícito de terminar uma jornada e publicar conquista, sem impor uma semana de bloqueio. Zhao Zhang tem pronomes conflitantes entre 596–598: usadas construções sem gênero, sinalizadas no primeiro uso e na passagem do 598; nenhum gênero biográfico inventado. Artorias/Solaire/Gwyndolin/Quelana/Vale Boreal/Anor Londo no 600 recuperados do contexto, mantendo marcação nas interpretações corrompidas. Não expandir nomes de NPCs anônimos, como cavaleiro dourado e Aranha Branca, sem fonte.
+
+Pendência da própria fonte 595: atribui o Verme Solar à visita à Cidade das Moléstias; mantida afirmação em itálico, sem transferir cena para outro mapa por conhecimento externo. “48” do grupo de mortos-vivos é ambíguo e foi mantido. Fonte 593 minimiza encontro com o segundo chefe apesar da luta recém-mostrada: não inventada nova luta. Oscar vivo no 590 é explicado pela adaptação declarada no 594; não foi corrigido para morrer como no DS original. História dos jogos no 600 é a interpretação narrada pela novel, sem impor cânone externo. Cronologia anterior 561/587 e demais pendências históricas continuam registradas, sem criar salto de ano ou prazo fictício.
+
+Números: 7 de dano do porrete, dois arqueiros, dois sinos, metade da vida retirada no ataque em queda, 1% do público, três dias de testes e 98 yuans por jogo preservados. 365 li mantidos como unidade da canção, sem tratar como milhas ou converter arbitrariamente. TV por pouco mais de 1.000 yuans distinta da cápsula e do console. Comparação repetida e corrompida “prequels higher than prequels” no 599 resolvida em itálico como vendas do prelúdio versus jogo anterior no mesmo período. Sem valores alterados por suposição. Mais vendas iniciais que o anterior no 599 não contradiz observação qualitativa do 600 de que dificuldade limita vendas em VR. Nenhuma receita nova inferida.
+
+Todos os dez capítulos incluídos integralmente a partir dos TXT. Os primeiros 590 objetos do leitor preservados. Outro livro, preferências, progresso e sete arquivos de aplicação protegidos por SHA256. Backups dos nove arquivos anteriores e dos dez TXT antes dos ajustes finais; manifesto com fonte, hash e hash final de cada tradução. Ajustes finais: referência à universidade no 599, explicitação do registro escatológico incerto do 595 e qualificação musical do 596. Asteriscos balanceados, sem data editorial ou caractere inválido.
+
+Leitor local 1–600, sem TXT pendente. Próximo capítulo 601; próxima revisão desde 601. Lote 591–600 traduzido e revisado com as dez fontes. Primeiros 590 capítulos e outra obra preservados. Commit/push manuais.
+
+Backup local: backups/agd-publicar-revisar-591-600-20261207T003500Z. Validações automatizadas serão registradas ao concluir.
+
+Validação concluída: cinco verificações node --check, node tests/reader.test.cjs e git diff --check aprovados. Os 600 TXT correspondem integralmente ao leitor; primeiros 590 objetos preservados. Catálogo, navegação móvel simulada a 390px, limites, retomada e isolamento entre obras aprovados. Dez fontes, 19 backups e sete arquivos protegidos conferidos por SHA256. Separadores de cena *** distinguidos de marcações de itálico. Sem alteração funcional/visual, commit, push ou implantação remota.
