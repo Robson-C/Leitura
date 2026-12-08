@@ -4,7 +4,7 @@ Abra `index.html` com dois cliques e escolha uma história no catálogo: **Clube
 
 Cada obra usa o mesmo leitor, com índice à esquerda, título ao centro e engrenagem à direita. O link **← Catálogo** fica no índice. Progresso e preferências são independentes por obra; o Clube conserva o salvamento anterior no mesmo `index.html`. Links antigos com `#capitulo-N` continuam funcionando. Mantenha o mesmo navegador, perfil e endereço para conservar o armazenamento local.
 
-Almighty Game Designer tem 600 capítulos consecutivos disponíveis no leitor offline, do 1 ao 600. Seus TXT, tabela de numeração, continuidade e conteúdo publicado ficam em `historias/almighty-game-designer/`. Os dados históricos do Clube permanecem na raiz para compatibilidade. `books.js` registra as obras e `catalog.js` controla catálogo e seleção. Novas obras podem usar o mesmo leitor, com ID, chave de salvamento e conteúdo próprios.
+Almighty Game Designer tem 630 capítulos consecutivos disponíveis no leitor offline, do 1 ao 630. Seus TXT, tabela de numeração, continuidade e conteúdo publicado ficam em `historias/almighty-game-designer/`. Os dados históricos do Clube permanecem na raiz para compatibilidade. `books.js` registra as obras e `catalog.js` controla catálogo e seleção. Novas obras podem usar o mesmo leitor, com ID, chave de salvamento e conteúdo próprios.
 
 O GitHub Pages foi preparado para incluir os arquivos novos; commit e push continuam manuais. Capítulos 801–803 do Clube continuam pendentes: esta mudança não publica traduções novas.
 
@@ -622,3 +622,7 @@ Leitor local até 130, sem TXT pendente nesta obra. Próximo envio 131. Backup: 
 ## Almighty Game Designer — publicação local 591–600 — 06/12/2026
 
 Leitor local 1–600, sem TXT pendente. Próximo capítulo 601; próxima revisão desde 601. Lote 591–600 traduzido e revisado com as dez fontes. Primeiros 590 capítulos e outra obra preservados. Commit/push manuais. Títulos editoriais por ausência nas fontes; incertezas preservadas em itálico. A rotina desta conversa foi reafirmada sem reconfirmação; decisões apenas para exceções materiais.
+
+## Almighty Game Designer — publicação local 601–630 — 07/12/2026
+
+Leitor local 1–630. Lote 601–630 revisado e integrado com as trinta fontes; nenhum TXT pendente. Próximo envio 631; próxima revisão desde 631. Seis TXT ajustados e 24 preservados. Primeiros 600 objetos e outra obra preservados. Commit/push manuais. Revisão detalhada em historias/almighty-game-designer/REVISAO-CONTEXTUAL.md. Ambiguidades da fonte preservadas em itálico.

@@ -1,0 +1,99 @@
+Capítulo 616 — Honor of Kings chega ao Switch
+
+O conteúdo do segundo vídeo era muito mais rico e empolgante que o do primeiro.
+
+Se o primeiro era uma apresentação de estilo e parkour, o segundo era um espetáculo de matança. O sangue que espirrava e os membros decepados justificavam bem o símbolo de “18+” exibido no início.
+
+Assim que foi divulgado, os jogadores se empolgaram. O vídeo inteiro podia ser resumido numa palavra: sensacional!
+
+Além disso, revelava mais aspectos das capacidades do protagonista, Alex.
+
+Seu corpo resistia a tiros. Até um lança-foguetes individual, uma arma capaz de destruir tanques, era inútil contra ele.
+
+Os braços podiam se transformar em armas, como garras e lâminas afiadas, capazes de rasgar facilmente músculos e ossos e cortar ferro como se fosse barro.
+
+Ele também podia assumir completamente a aparência de outras pessoas e imitar suas vozes. Até roupas, movimentos e expressões eram reproduzidos com perfeição!
+
+Pela frequência com que aparecia aquela substância vermelho-ferrugem, seus poderes deveriam ter relação com vírus.
+
+Muitos exclamaram que Alex era o modelo perfeito de protagonista de romances urbanos de superpoderes!
+
+Obviamente, a vantagem concedida ao personagem era grande o bastante. Sozinho, não só podia eliminar seres humanos num instante, como também enfrentar muitas armas modernas. Ainda mudava livremente de forma e tinha capacidade de infiltração!
+
+Era fácil imaginar o banho de sangue que um monstro daqueles causaria numa cidade à beira de perder o controle por causa de uma epidemia viral!
+
+E o mais importante: o protagonista tinha presença!
+
+Um rosto bonito, roupas estilosas, habilidades poderosas... Até a maneira de fazer parkour pelas paredes era impressionante!
+
+Depois de assistir ao segundo vídeo, muitos disseram que suas carteiras estavam famintas!
+
+“Caralho, estou começando a acreditar que é um hack and slash! Se eu puder massacrar todo mundo como no vídeo, compro com certeza!”
+
+“Só não pode ser aquela diferença entre a propaganda do vendedor e o produto na mão do comprador! Mas, se reproduzir metade do vídeo, já fico satisfeito!”
+
+“Como esperado de Chen Mo, que empolgante! Não é algo único dentro da temática de guerra moderna? Ter coragem de dar uma vantagem tão absurda ao protagonista é bom demais!”
+
+“Chen Mo realmente encontrou a consciência? Ainda não consigo acreditar!”
+
+“É verdade. Acho que combate Souls não combina com isso. Espero que ele mude... Para falar a verdade, já basta experimentar esse tipo de combate em Dark Souls. Meu coração não aguenta se for sempre assim!”
+
+Como uma faísca num barril de pólvora, os dois vídeos acenderam a empolgação dos jogadores. Mal podiam esperar para experimentar aquele jogo de guerra moderna tão diferente!
+
+Pelas palavras de Chen Mo, porém, aquilo não era um jogo de guerra moderna, mas um hack and slash. Afinal, o protagonista era um verdadeiro trapaceiro!
+
+Muitos queriam logo sentir em VR como era ser alguém com superpoderes, capaz de tudo!
+
+De volta à loja de experiências, o desenvolvimento de Prototype continuava a todo vapor.
+
+Tudo corria bem, com exceção de um pequeno problema no motor de física.
+
+O comportamento de Alex não seguia as leis da física. Se, em Assassin’s Creed, era preciso segurar a tampa do caixão de Newton, em Prototype seria necessário pregá-la de uma vez.
+
+O corpo do protagonista era pesado e resistente. Conseguia abrir pequenas rachaduras no asfalto da cidade. Mas também planava pelo ar e corria verticalmente pelas paredes, num ângulo de noventa graus...
+
+Obviamente, alguns detalhes não obedeciam às leis físicas e eram difíceis de explicar. Uma massa tão grande de tecido viral planar apenas abrindo os braços era algo muito pouco razoável.
+
+Como o jogo também usava Pangu, aqueles parâmetros entravam em contradição dentro de sua simulação física.
+
+Mas era apenas um pequeno problema. A solução de Chen Mo foi estabelecer regras específicas para aquelas características especiais.
+
+Em outras palavras, o mundo inteiro de Prototype obedecia às leis físicas do Pangu. Já Alex era... Um sujeito usando um programa para modificar as regras.
+
+Chen Mo lhe dera a capacidade de alterar as leis da física. Assim, tudo podia ser reproduzido perfeitamente.
+
+Na verdade, um dos pontos centrais do desenvolvimento era todo o sistema de combate e de parkour. Em outras palavras, tudo que envolvia diretamente o protagonista precisava ser excelente, em todos os aspectos.
+
+Um jogo gratificante tinha algo em comum com um romance gratificante: toda a atenção e todo o esforço se concentravam no protagonista. O ambiente e os inimigos ao redor eram secundários.
+
+Depois de concluir os movimentos do personagem, Chen Mo entrou na cápsula para experimentar. O resultado foi excelente!
+
+Correr entre arranha-céus, usar as garras para retalhar os inimigos à frente ou pilotar tanques e helicópteros... Tudo funcionava bem em VR. Não só reproduzia a sensação do original, como oferecia uma vantagem evidente na imersão.
+
+O jogo também tinha muitas cenas de lembranças, que ocupavam uma parcela grande de seu tamanho. Todas precisavam ser convertidas para VR, dando aos jogadores a impressão de que eram memórias reais.
+
+Chen Mo terceirizou esse trabalho. Os fragmentos eram relativamente nebulosos e não exigiam tantos detalhes. Bastava permitir que se reconstruísse a história geral.
+
+Durante o desenvolvimento de Prototype, outra coisa aconteceu.
+
+Honor of Kings chegou oficialmente ao Switch.
+
+Isso não significava apenas que os donos do console poderiam jogar nele. Também permitia que muitos jogadores de celular comprassem os controles do Switch para experimentar o jogo.
+
+Para Chen Mo, cedo ou tarde seria necessário integrar as plataformas de VR, PC, celulares e portáteis, adaptando todos os jogos possíveis.
+
+Dark Souls, por exemplo, era vendido tanto em VR quanto na plataforma *portátil*.
+
+Jogos como Diablo e Overwatch também poderiam ser adaptados ao Switch, usando controles físicos. Além disso, essas soluções já eram muito maduras na vida anterior de Chen Mo. Não haveria grandes riscos nem dificuldades.
+
+Ele não pretendia cuidar pessoalmente de tudo aquilo. Bastaria deixar o trabalho com alguém da empresa. A principal função dessas adaptações seria enriquecer o catálogo, dando mais motivos para os jogadores comprarem o Switch.
+
+As características de Honor of Kings faziam dele, essencialmente, um jogo de celular. É claro que agora também fora adaptado para o *portátil*.
+
+Além disso, para melhorar a experiência, os jogadores podiam comprar os controles próprios do Switch e conectá-los ao telefone. Isso melhoraria significativamente a resposta em comparação com os analógicos e botões virtuais.
+
+A adaptação também era prática. Honor of Kings tinha uma opção específica para mudar o dispositivo de entrada para os controles do Switch. Depois disso, a disposição da interface mudava, permitindo jogar com eles.
+
+Mas o controle e o celular não eram um conjunto originalmente integrado. Às vezes, surgiam pequenos atrasos nos comandos. Por isso, a combinação de controle e telefone ficava um pouco acima do celular sozinho e um pouco abaixo do próprio Switch.
+
+Obviamente, aquela era mais uma maneira de Chen Mo atrair todos para a compra do console...

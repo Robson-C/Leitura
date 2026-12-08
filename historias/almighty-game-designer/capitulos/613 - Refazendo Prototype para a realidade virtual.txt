@@ -1,0 +1,85 @@
+Capítulo 613 — Refazendo Prototype para a realidade virtual
+
+Depois de voltar à loja de experiências, Chen Mo começou a aperfeiçoar o conceito de Prototype e a definir alguns detalhes para explicar ao restante da equipe.
+
+A versão de VR seria uma reconstrução completa, baseada na história de Prototype 1. Não havia planos de produzir Prototype 2.
+
+Isso porque, tanto nas vendas quanto na reputação, o segundo jogo não fora bem-sucedido. Nem sequer podia ser considerado uma sequência à altura.
+
+Suas vendas tinham ficado abaixo da metade das do primeiro. A recepção fora ainda pior, tanto entre os jogadores quanto nos principais veículos especializados.
+
+Havia várias razões.
+
+Quanto aos protagonistas, não só tinham trocado o personagem principal como transformado o popular Alex num vilão destinado a morrer. Isso provocara a insatisfação de muitos fãs antigos.
+
+Dava para dizer que era um erro básico que nem um autor de webnovels de terceira categoria cometeria. Mesmo assim, a equipe de Prototype 2 cometera...
+
+Não havia necessidade de discutir se a trama fazia sentido. Um fato simples era que Heller tinha muito menos carisma que Alex. A construção do personagem fracassara.
+
+Por isso, quando a maioria dos jogadores mencionava a série Prototype, pensava primeiro em Alex, não em Heller.
+
+Quanto ao visual, Alex era estiloso. A camisa, o moletom, a jaqueta de couro e o jeans combinavam muito bem. O capuz, em especial, lembrava Assassin’s Creed.
+
+Já Heller... Bom, esse assunto poderia render demais, principalmente nos Estados Unidos. Alguém talvez voltasse a falar de cor de pele, mas o fato era que Heller não tinha apelo visual nem carisma suficientes. Em várias partes da história, agia por impulso, era imprudente e vivia soltando palavrões. O contraste com Alex, implacável e de poucas palavras, era evidente.
+
+Na verdade, ser feio não era problema. O importante era ter carisma. Não era por isso que tanta gente gostava de *Trevor*, de GTA 5?
+
+Os leitores de romances online sabiam que, se o protagonista não fosse bem construído, uma história já estaria mais da metade condenada ao fracasso. Imagine então um jogo, que precisava de uma identificação ainda maior com o personagem.
+
+É claro que a culpa era da equipe. Pelo perfil de Heller, se tivesse recebido um tratamento adequado, poderia ter sido bastante querido. Mas os desenvolvedores não souberam trabalhar com ele.
+
+Quanto à jogabilidade, Prototype 2 trouxera algumas novidades, mas elas não agradaram. A série existia para destacar a destruição. Os jogadores queriam sentir o prazer de arrasar tudo. Quem queria ficar fazendo infiltração?
+
+Era claramente um jogo do tipo fast-food. Bastava preparar bem aquela refeição e proporcionar satisfação. Querer obrigar os jogadores a quebrar a cabeça era perder a noção.
+
+No combate central, responsável pela sensação de poder, Prototype 2 não inovara muito.
+
+Muitos o consideravam apenas um DLC de grande porte. Algumas habilidades tinham sido até removidas, diminuindo bastante a satisfação oferecida.
+
+Havia quem especulasse que Prototype 3 poderia ressuscitar Alex. Mas... A equipe fora longe demais, e não houve continuação. O fim repentino da série só podia ser atribuído aos próprios erros.
+
+Por isso, o plano de Chen Mo era simples. Não pretendia transformá-lo num clássico. Isso não seria realista, já que o próprio jogo era uma experiência de consumo rápido.
+
+Bastava fazer dele um fast-food muito prazeroso.
+
+O fim do ano estava próximo. Depois de tanto sofrimento, era hora de os jogadores provarem algo doce...
+
+Produzir Prototype não seria difícil para Chen Mo.
+
+Na vida anterior dele, o jogo saíra em 2009 e, retirando as cenas de memórias, ocupava apenas 3 GB. Era bastante econômico.
+
+O mapa inteiro era uma versão extremamente reduzida de Nova York, com uma escala muito inferior à de GTA 5. Além disso, os prédios eram apenas cascas externas, sem espaços interiores.
+
+É claro que o jogo não precisava reproduzir o interior dos edifícios. A história principal acontecia em áreas abertas. Os jogadores queriam correr pelos telhados e pelas paredes, enfrentar aeronaves, tanques e monstros de todo tipo ao ar livre. Poder ou não entrar nos prédios não fazia diferença.
+
+Para Chen Mo, reproduzir os movimentos e as habilidades do protagonista seria fácil. Depois de criar Dark Souls, já conhecia muito bem os sistemas de combate. Com a ajuda dos livros de habilidade, também conseguiria recriar o parkour entre os edifícios.
+
+Além disso, o jogo tinha armas modernas, como armas de fogo, tanques e helicópteros. Os livros obtidos também permitiriam produzi-las. E, como as diferenças de desempenho daqueles armamentos não eram tão complexas dentro do jogo, os livros mais básicos já seriam suficientes.
+
+Chen Mo também pretendia melhorar alguns dos pontos criticados.
+
+O primeiro era a inteligência artificial dos inimigos. Em geral, ela era relativamente simples em Prototype. Funcionava mais ou menos assim:
+
+O protagonista invadia uma base militar, agarrava o comandante e o absorvia.
+
+Soldado, pelo rádio: “Ele está aqui! Nosso comandante foi morto! Abram fogo!”
+
+O protagonista saía, despistava os inimigos e depois voltava com a aparência do comandante.
+
+Soldado: “Bom dia, senhor!”
+
+Além disso, o protagonista exibia seus superpoderes pelo céu sem despertar o alerta dos militares. Aquilo era tão estranho que dava para perguntar se todos os soldados da Blackwatch eram idiotas...
+
+É claro que parte daquela decisão existia por motivos de jogabilidade. Se os militares reconhecessem e perseguissem o protagonista toda vez que fizesse parkour pelos prédios, a experiência de alguns jogadores seria bastante prejudicada.
+
+Mas, de qualquer maneira, aquilo realmente afetava o realismo e a imersão até certo ponto.
+
+Chen Mo pensava em manter o comportamento original na dificuldade fácil, para todos se divertirem. Já na difícil, a inteligência dos inimigos seria aprimorada, exigindo mais cuidado.
+
+Além disso, o conteúdo geral de Prototype era relativamente monótono. Afinal, era um jogo de 2009, sem tanta variedade. Havia poucos tipos de infectados, soldados e armas modernas.
+
+Quanto aos cenários, o jogo inteiro tinha basicamente três estilos: áreas urbanas normais, áreas infectadas e áreas de transição. Os prédios também se repetiam bastante. Depois de um tempo, aquilo cansava os olhos.
+
+Chen Mo queria acrescentar mais conteúdo, com maior variedade de edifícios, pedestres, carros e outros elementos que deixassem a cidade mais real. Também adicionaria armas, equipamentos e inimigos especiais, para não ser necessário enfrentar os mesmos alvos o tempo todo.
+
+Ele também considerava incluir um sistema climático. O tempo mudaria automaticamente na cidade inteira, permitindo aos jogadores experimentar combates sob qualquer condição de clima.

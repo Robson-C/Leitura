@@ -966,3 +966,58 @@ Leitor local 1–600, sem TXT pendente. Próximo capítulo 601; próxima revisã
 Backup local: backups/agd-publicar-revisar-591-600-20261207T003500Z. Validações automatizadas serão registradas ao concluir.
 
 Validação concluída: cinco verificações node --check, node tests/reader.test.cjs e git diff --check aprovados. Os 600 TXT correspondem integralmente ao leitor; primeiros 590 objetos preservados. Catálogo, navegação móvel simulada a 390px, limites, retomada e isolamento entre obras aprovados. Dez fontes, 19 backups e sete arquivos protegidos conferidos por SHA256. Separadores de cena *** distinguidos de marcações de itálico. Sem alteração funcional/visual, commit, push ou implantação remota.
+
+## Revisão contextual e publicação offline 601–630 — 07/12/2026
+
+Escopo da rotina permanente: comparar os trinta capítulos pendentes com as fontes e o contexto anterior, corrigir nomenclatura e fluência quando sustentadas pelo contexto, preservar incertezas e integrar integralmente os TXT ao leitor. Sem renumeração, reordenação, complementos narrativos ou alteração funcional/visual da aplicação. Nenhum pedido de reconfirmação, conforme instrução específica vigente desta conversa.
+
+### Resultado da revisão
+
+Sequência contínua 1–630, sem lacuna no lote. Títulos 612 e 621 vêm da primeira linha, e 622 da primeira pergunta (segunda pergunta permanece no corpo); demais títulos são descritivos editoriais. Menus Novellunar dos anexos 602/603, datas editoriais e marcadores isolados sem conteúdo removidos. Nenhuma frase final exige complemento. Violência ficcional, falas, humor, personagens, ações e desfechos preservados.
+
+| Faixa | Continuidade conferida |
+| --- | --- |
+| 601–604 | Nove veteranos iniciam Modo Morte, morrem para a IA aprimorada, tentam por quatro horas sem vencer; Wang Laji e Gu Shaan abrem arquivos separados no Modo Aleatório. |
+| 605–608 | Grupo de nove antes chegou a 13% de vida restante. NZX entra como décimo; equipe chega a 10%, os outros nove morrem; NZX vence o restante com Artorias/vida crítica. Primeira vitória mundial de Farron é do grupo. Abertura do 608 liga participação secreta a Chen Mo, sem antecipar revelação nos diálogos. |
+| 609–613 | Chave guardada no 520 usada para compras; livros novos levam ao próximo projeto. Entrevista Han Lu precede a aprovação de Prototype por Zhang Zhongxiang. Documento pronto não significa jogo desenvolvido: o 611 esclarece isso. Remake será do primeiro Prototype, sem plano de produzir o segundo. |
+| 614–618 | Reunião de projeto e prazo pouco superior a dois meses; duas partes da abertura divulgadas. Regras físicas especiais para Alex, testes internos e memórias terceirizadas. HOK chega ao Switch, recebe anúncio cômico. No 618, desenvolvimento de Prototype é declarado concluído e lançamento marcado para 2 de fevereiro, sem ano gregoriano inferido. |
+| 619–623 | Zou transmite teste no Fácil, Shuyi assiste embaixo; prólogo mostra poderes avançados. Retorno explícito a 18 dias antes explica habilidades bloqueadas e origem no necrotério. Fuga, parkour e absorção do comandante revelam endereço de Dana, agora identificada como irmã. |
+| 624–628 | Audiência da transmissão cresce; proposta de contrato Moyu ainda não assinatura. Licenças de lan houses vendidas e divulgação local. Lançamento oficial ocorre no 626. Análises do enredo revelam Alex humano e vírus consciente, sacrifício nuclear e retorno pelo corvo. Essas sínteses não significam que Zou terminou a campanha em cena. |
+| 629–630 | Folga e prêmios da empresa; Li Jingsi empregada e visita da prima Jingwan ainda esperada. Artistas têm dois ou três anos de experiência e mudarão após bônus do emprego anterior. Eventos de Ano-Novo publicados por Qian Kun, com pacotes, descontos e elementos festivos. |
+
+### Ajustes aplicados antes da integração
+
+- 609: catálogo da pulseira alinhado aos itens já apresentados: Ajustador de Eficiência (222/284/347), Poção de Aumento de Velocidade das Mãos (101/102), Maldição do Mau Agouro (222/284), Dispositivo de Bloqueio do Medo (347/348). A lista diz explicitamente que são itens já sorteados, e os nomes anteriores resolvem as variantes inglesas. Retirada a interpretação literal e incerta “Amuleto do Leite Venenoso”. Nenhum item comprado ou quantidade alterados.
+- 613: “animações de lembranças” torna-se “cenas de memórias”, com a interpretação confirmada no 616 pelas memórias nebulosas convertidas para VR e terceirizadas.
+- 614: sobrenome Alex Mercer deixa de ser incerto, pois a fonte 622 o explicita novamente junto a Dana Mercer; retirada somente a marcação de dúvida.
+- 617: “Miyamoto Crush” substituído por “Miyamoto Anipop”, mantendo o nome do texto inglês e a marcação de incerteza, sem inventar outro título de jogo para a piada.
+- 620: melhorada a fluência da frase que descreve a visão da câmera em terceira pessoa, preservando o mesmo significado.
+- 630: Cavaleiro Cebola alinhado ao apelido Cebolão já usado em 555/557/600. Ênfase “TODOS EM PROMOÇÃO” ganha quebras legíveis, sem dividir artificialmente a palavra promoção.
+
+Apenas esses seis TXT foram modificados. Os outros 24 permaneceram byte a byte iguais aos que estavam pendentes. Manifesto AJUSTES-REVISAO.json registra cada substituição, e CONFERENCIA-FONTES.json registra fonte e hashes antes/depois.
+
+### Conferência numérica
+
+- Modo Morte: nove inicialmente, NZX como décimo; depois de Qin morrer restam nove. Mais duas baixas acumulam três fúrias, e os outros nove mortos no 607 deixam NZX sozinho. 13% é recorde anterior, 10% restante na tentativa vitoriosa. Primeiro ataque pelas costas tira 2%; não foi inventado dano fixo para os três cortes seguintes. Janela inferior a 0,5 segundo preservada.
+- Pulseira 609: 118 pontos de Felicidade; duas cápsulas a 20 de cada moeda somam 40, trinta poções a um somam 30, três auras a dez somam 30. Total 100 de cada; sobram 18 de Felicidade para 18 sorteios. Livros 5+4+3+6=18. Sem saldo monetário ou rendimento extra inventado.
+- Alturas diferentes não são erro: muro de quase dez metros na CG; saltos de quatro ou cinco na jogabilidade; queda de mais de dez andares sem dano mostrada depois. Três ou quatro tanques e três golpes para destruir um mantidos. Tempo inferior a uma hora e retorno 18 dias são marcos internos da história, não cronograma de desenvolvimento.
+- Preços 625–626: Prototype 998 yuans; licença comercial 1.998 por cápsula; trinta licenças 59.940. “Metade” frente a DS 1.988 e “dobro” de 998 são aproximações já explicitadas, sem trocar os valores. Quarenta horas a cinquenta yuans geram 2.000 de faturamento, cobrindo a licença, sem tratar isso como lucro líquido depois de despesas. Kule cobra sessenta na base (quatro horas=240) e cem para Prototype integral.
+- Audiência de milhares de espectadores e mais de vinte mil seguidores após dias são métricas distintas. Notas próximas de oito e vendas inferiores a Dark Souls sem números exatos preservados. Crescimento inicial e desempenho total não foram confundidos.
+- 629: 18.888 yuans é prêmio para todo participante; cápsula de VR é o prêmio principal, e bônus anuais acima de vinte salários do núcleo são separados. A fala inicial contraditória “grand prize” já está coerente com o detalhamento explícito do mesmo capítulo. Não equiparar todos os recém-contratados ao núcleo nem dar a cápsula a todos.
+- 630: pacote de quatro jogos por 3.288 yuans com 50% de desconto; VR recentes com 20% de desconto, outros títulos próprios com 50%, terceiros variam até 90%. Não são aumentos de preço nem pagamento de apenas 20% do valor. +1% de chance de cartas raras mantém a ambiguidade entre aumento relativo e ponto percentual. Pacote Switch $2.222 continua em itálico por moeda inconsistente na fonte; nenhum câmbio ou valor alternativo foi inventado.
+
+### Ambiguidades preservadas e limites
+
+Continuam assinalados os termos que o lote não resolve: botões ZZ duplicados do 608; grupo/contagem de auxiliares do 603; frase sobre segunda leva no 606; local Street Park/51º andar do 622; comparação de brasas +5/+10 do 605; velho lobo Heve/apelidos de Artorias do 607; algumas falas e trocadilhos do anúncio 617; equipamentos-porta do DLC e moeda Switch no 630. Essas incertezas não impedem compreender a sequência e não foram substituídas por cânone externo.
+
+GENTEC preserva a grafia repetida da fonte, com Gentek como variante registrada; Blackwatch (organização) é distinta de Blacklight (vírus). Irmão A é Alex, Mestre A é Artorias. Li Jingwan é prima mais velha de Li Jingsi, não irmã surgida por variante de pronome. EU no 628 é nome de equipe chinesa campeã da S2, não região europeia, pois troféu continua na China. Datas editoriais não foram confundidas com datas dos eventos narrativos.
+
+Classificação e aprovação de jogos, saúde, física, mercado e esportes eletrônicos pertencem às falas e ao mundo da novel; não foram tratados como instruções para operar sistemas externos nem fatos atuais que exigissem substituir a história. Sem cadastro, mensagem externa, compras ou publicações em contas reais.
+
+Primeiros 600 objetos do leitor preservados. Outros 24 TXT pendentes preservados, sete arquivos da aplicação protegidos por SHA256. Outra obra não integrada/alterada; seus TXT pendentes permanecem como estavam. Nenhuma mudança nos controles, preferências ou progresso. Backup local proporcional com 39 arquivos: nove registros/código anteriores e trinta TXT.
+
+Leitor local 1–630. Lote 601–630 revisado e integrado com as trinta fontes; nenhum TXT pendente. Próximo envio 631; próxima revisão desde 631. Seis TXT ajustados e 24 preservados. Primeiros 600 objetos e outra obra preservados. Commit/push manuais.
+
+Backup: backups/agd-publicar-revisar-601-630-20261208T001632Z. Validação automatizada em andamento.
+
+Validação concluída: cinco verificações node --check, node tests/reader.test.cjs e git diff --check aprovados. Integridade dos 630 TXT com o leitor confirmada; primeiros 600 objetos preservados. Trinta fontes, 39 backups e sete arquivos protegidos conferidos por SHA256. Seis TXT revisados, 24 preservados. Catálogo, limites, navegação móvel simulada, retomada e isolamento entre obras aprovados. Sem nova mudança funcional/visual ou inspeção visual de navegador, conforme dispensa registrada para publicação somente textual. Nenhum commit, push ou deploy executado.

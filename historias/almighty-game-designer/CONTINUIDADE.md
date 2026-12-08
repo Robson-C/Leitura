@@ -1,6 +1,6 @@
 # Almighty Game Designer
 
-Estado em 06/12/2026: Leitor local 1–600, sem TXT pendente. Próximo capítulo 601; próxima revisão desde 601. Lote 591–600 traduzido e revisado com as dez fontes. Primeiros 590 capítulos e outra obra preservados. Commit/push manuais.
+Estado em 07/12/2026: Leitor local 1–630. Lote 601–630 revisado e integrado com as trinta fontes; nenhum TXT pendente. Próximo envio 631; próxima revisão desde 631. Seis TXT ajustados e 24 preservados. Primeiros 600 objetos e outra obra preservados. Commit/push manuais.
 
 ## Capítulo 1 — Por favor, me chame de designer de videogames
 
@@ -6943,3 +6943,412 @@ Leitor local 1–600, sem TXT pendente. Próximo capítulo 601; próxima revisã
 Backup local: backups/agd-publicar-revisar-591-600-20261207T003500Z. Validações automatizadas serão registradas ao concluir.
 
 Validação concluída: cinco verificações node --check, node tests/reader.test.cjs e git diff --check aprovados. Os 600 TXT correspondem integralmente ao leitor; primeiros 590 objetos preservados. Catálogo, navegação móvel simulada a 390px, limites, retomada e isolamento entre obras aprovados. Dez fontes, 19 backups e sete arquivos protegidos conferidos por SHA256. Separadores de cena *** distinguidos de marcações de itálico. Sem alteração funcional/visual, commit, push ou implantação remota.
+
+## Capítulo 601 — Preparativos para enfrentar o Modo Morte — 07/12/2026
+
+Fonte Chapter 601, anexo 8f5d34bc-3e9c-4b62-9f4d-a4357ca5a7f4/Texto colado.txt. Título ausente na fonte: título editorial descritivo. Tradução integral, data editorial removida, sem corte final ou complemento. Continuação coerente: após lançamento/explicações do universo, veteranos buscam modos extras. Modo Morte e Modo Aleatório de Itens distintos; a equipe atual desafia o jogo anterior, não o prelúdio. Oito jornadas de Dark Souls e uma do prelúdio como requisitos. “First week” interpretado primeira jornada pelo contexto de completar o jogo, sem prazo de uma semana inventado. Oitava jornada como dificuldade máxima é afirmação da fonte, não regra externa auditada.
+
+Velho Qin organiza mais oito participantes: nove no total; dez é capacidade/recomendação, não décimo membro adicionado. Wang Laji, Cavaleiro do Sol/espadas grandes, e Gu Shaan, guia ambulante, preservados. Meta Legião de Mortos-Vivos de Farron; movimentos de dança, Gundyr e Cão de Gelo comparados, sem inventar vitória: nenhum chefe do modo derrotado ainda. Cão de Gelo continua apelido, sem inserir nome próprio ausente. Gundyr é versão inicial com segunda fase Pus do Homem, não substituir por Gundyr Campeão.
+
+Boss HP solo 2–3 vezes a de um Lorde das Cinzas, leitura ambígua da comparação marcada em itálico; não usar número de jornada ausente para justificar. Preparação dos ataques, bloqueio, aparada e ataque crítico distintos. “Hit recovery” aparece com sentidos diferentes: quebra de defesa e redução de interrupções do chefe marcadas como interpretações. Fúria após morte é temporária e acumulável; duas mortes próximas podem causar eliminação; não declarar morte permanente do personagem/save. Sem ressuscitar durante a luta e sem limite de tempo. Quanto mais especialistas coordenados, maior a chance; não garantia de vitória nem contradição com vida escalável.
+
+TXT UTF-8, asteriscos equilibrados e sequência conferidos. Leitor 1–600 preservado por SHA256. TXT 601 pendente; próximo 602; revisão desde 601. Backup: backups/agd-capitulo-601-20261207T225213Z. Commit/push manuais.
+
+## Capítulo 602 — A inteligência do chefe surpreende os veteranos — 07/12/2026
+
+Fonte Chapter 602, anexo 58046e54-800b-406f-8c00-415eb1648d53/Texto colado.txt. Identificado cabeçalho repetido 602; removidos menus, logotipo Novellunar, busca, login, caminho de navegação, repetição do cabeçalho e data editorial. Todo corpo narrativo traduzido. Fonte sem título: título editorial descritivo. Final com perseguição é completo como enviado, não frase cortada; sem complemento.
+
+Equipe do601 entra: Velho Qin + oito, total nove. Sinal exclusivo ao ativar Modo Morte, solicitação e aprovação do líder, mundo do líder (origin world contextualizado, sem outro universo inventado). Qin escudo médio/Espada Sombria, Wang Laji sem armadura/rosto de deus ancestral/espada de duas mãos, Gu San/Gu Shaan→Gu Shaan com Havel (Javier normalizado conforme548/601). Arma com duas mãos não par de espadas. Primeiro recorde e classificação por número/tempo expostos no Santuário; itens raros aleatórios não recompensas exclusivas. Não acrescentada recompensa ou modificada classificação.
+
+Anel Lágrimas Vermelhas/vida baixa explicado como estratégia de abate rápido, não aplicado obrigatoriamente pela equipe. Fonte descreve participantes sem armadura e em seguida cautela geral contra nudez: ambos preservados sem equipar artificialmente Wang Laji. Encantamentos/poções/louvar o sol. Expressão corrompida make yourself gay→*bem enfeitados*, interpretação de preparação visual com efeitos de melhorias marcada, sem ato sexual inventado. Sem tempo limite significa sem pressão de dano por prazo, não chefe invulnerável ou duração infinita literal.
+
+IA espera/contorna Gu Shaan/esquiva do ataque pelas costas do Qin/salta sobre dois outros jogadores. Interrupção/pausa após golpe distinta de aparada. Sem sistema rígido de ameaça mas priorização de proximidade preservados. Dois auxiliares comuns levantam; não se atacam; nenhum de olhos vermelhos aparece ainda. Não antecipada morte de jogador, fúria ou vitória. Dança de rua/separação são piadas sobre a Legião, não outro chefe. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e registros conferidos; leitor600 preservado por SHA256. TXT601–602 pendentes; próximo603; revisão desde601. Backup: backups/agd-capitulo-602-20261207T225347Z. Commit/push manuais.
+
+## Capítulo 603 — As chamas também causam dano — 07/12/2026
+
+Fonte Chapter603, anexo f9cb6d1d-af0d-4ce4-a398-5d1ecdab9b1a/Texto colado.txt. Cabeçalho603 repetido; menus/logotipo Novellunar/login/busca/navegação/data editorial removidos. Corpo integral traduzido; título ausente→editorial descritivo. Final completo explicando dano do fogo, sem complemento.
+
+Sequência602 confirmada: olhos vermelhos surgem agora, atacam também jogadores, depois se enfrentam com integrantes comuns. Qin rola três vezes. Fonte mistura “Tanisha” com escudo grande: interpretado *Gu Shaan* em itálico pelo equipamento/função explícitos602; não criado novo participante. Velho Qin/outrosdois+Gu com equipamentos mais pesados assumem frente; não reescrito escudo médio do Qin como grande. Falas corrompidas bridge bean sack→*Espera um pouco*, comentário após encostar e hes gay→*para ele já era* marcados por incerteza. Não inventado ato sexual; piada cavalos/prepare-to-fuck mantida em itálico pela formulação opaca.
+
+Primeiro olhosvermelhos + segundo posteriormente. Fonte volta a dizer quatro integrantes em cena apesar do segundo e da contagemanterior: mantida em itálico sem inventar morte/desaparecimento de auxiliar. Um jogador de espada morre por encontro azarado com combo; primeira baixa confirmada, chefe aumenta tamanho/luzvermelha/fúria temporária; outras baixas não ocorrem antes de fúria passar. Não habilidade errada ou culpa inventada: fonte afirma execução correta/azar. Geração de auxiliares passa aleatória; normalplayers/red-eyedplayers contextualizados como integrantesNPC da Legião, não jogadores ressuscitados.
+
+Magias limitadas/menos eficientes que corpoacorpo, bolas acertam aliadosdeolhosvermelhos; armaslongas/maldições àdistância e espadasgrandes/RUA preservados. Vermelhos causam maiorparte dano. Dez minutos até esvaziar quasebarra e transição, não duração da luta toda. Sangue do lobo reúne-se num integrante. Segunda fase: chamaascendente maior/maisrápida, combo imediato; três recebem *doisgolpes* (fonte “two damage points” ambígua), sem afirmar morte dos três. Qin e outros desviam da lâmina mas perdem1/4vida por fogo físicoPangu. Sem derrota/vitória confirmada. Fonte “previous game” contextualizada jogos de antes com efeitosdecorativos, não afirmar que DSbase jáfeito comPangu ignorava fogo. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado porSHA256. Pendentes601–603; próximo604; revisão desde601. Backup: backups/agd-capitulo-603-20261207T225525Z. Commit/push manuais.
+
+## Capítulo 604 — Uma noite de sofrimento e azar — 07/12/2026
+
+Fonte Chapter604, anexo93eb124d-7e5e-41e8-921f-4201ccdf10bd/Texto colado.txt. Fonte sem título→editorial descritivo; data editorial removida. Corpo integral, final completo de diálogo, sem complemento. Sequência603: Qin perdeu1/4vida só no fogo apesar de resistência; chefe mata outro jogador ao beberem frascos, evita ataquepelascostas/maldições, muda combo e mata dois e depois mais três na investida (cinco atingidos como frase seguinte confirma). Não confundidos esses cinco com três atingidos no603; mortes no603 não inferidas retroativamente.
+
+Qin tem defesa quebrada/energia esgotada e morre com mais dois golpes. Fúria acumulada por baixas, sem auxiliares vermelhos para aliviar, elimina equipe um minuto depois. Quatro horas de novas tentativas, mais de doze ilusões de próxima vitória; última mostrada termina com Gu Shaan morto e chefe com mais de metadevida. Fonte Gu sanguang/GuSan/scatteredlight normalizada Gu Shaan conforme601–603. Não vitória, recorde, recompensa ou quantidade exata de tentativas inventados. Fala sobre VR/cérebro pertence personagem, não orientação médica.
+
+Wang Laji/Gu Shaan voltam e escolhem Modo Aleatório, novos arquivos separados do jogo anterior, não prelúdio ou mesma partida cooperativa. Não apagar save anterior. Frasco de cinzas (elementalgraybottle) distinto frascodecura, interpretação marcada em primeira menção; itens essenciais mantidos para evitar bloqueio de progresso. Primeiro item recolhível comum é merda, depois Alma Desvanecente; Gu recebe Anel da Serpente Dourada Cobiçosa e alma do *Pontífice Sulyvahn* (Shalivan interpretado e marcado). Sem comparar valormonetário inventado ou atribuir prêmio do Modo Morte. Lâmina do Exilado/espada grande são desejos, não equipamentos recebidos.
+
+“Pickedvegetables” no modo relaxamento e técnica de rosto corrompida preservadas como interpretações em itálico. África/Europa são metáforas da sorte/azar da brincadeira de gacha, mantidas com contexto explícito de sorte, sem inventar nacionalidades dos personagens. Merda é item narrativo e palavrão deliberado, preservado. “Killachildwithoneslash” traduzido sentido figurado derrubaumcomcadacorte, jogadores adultos não convertidos em crianças. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–604; próximo605; revisão desde601. Backup: backups/agd-capitulo-604-20261207T225710Z. Commit/push manuais.
+
+## Capítulo 605 — Um décimo integrante misterioso — 07/12/2026
+
+Fonte Chapter605, anexo99d9c060-1006-46c5-b251-b04b69d1acf0/Texto colado.txt. Título ausente→editorial descritivo; data editorial removida. Corpo integral, final completo, sem complemento. Continuação após modos e fracasso604: progresso posterior relatado até13%vida restante, não vitória ou87%davida restante; novas tentativas implícitas, sem inventar data/contagem. NZX acrescentado ao grupo original de nove, agora dez. Variante única lzx normalizada NZX conforme várias ocorrências, identidade não presumida (não revelar Chen ou outro sem fonte). Farland→Farron.
+
+Requisitos mantidos: oito jornadas DSbase, uma prelúdio e duelo comQin. NZX aceita doisgolpes até ferimento grave e mataQincomum; não atribuído númeroHP/arma/cheat ou duas mortes. “Doesntcheat” contextualizado *não comprometer desempenho* pelo assunto de peso morto/recrutamento e marcado por incerteza; sem acusações externas ou remoção de jogador. Posts/duelos são acontecimentos narrativos, não ações externas reais.
+
+Aleatório preserva chaves/itensdetrama, cada tentativa depende de equipamento inicial. BrasasGrande/MuitoGrande e reforços+5/+10 são comparação ambígua/canonicamente suspeita da fonte: frase em itálico, números preservados, sem inventar+15 ou alterar para outro sistema porwiki. DLCs baratos/gratuitos são planos futuros, não já produzidos. Preço conjuntoSwitch+TV4.000yuans não preço sóSwitch; comparação preçoSwitch=umjogoVR qualitativa, não ajuste novo. Duas plataformas crescem, sem número de vendas inventado. Atualizações basicamentesimultâneas mas servidores estrangeiros atéumasemanaatraso: qualificadores preservados, sem prometer datas idênticas.
+
+Modo Morte para elite/recordeSantuário, Aleatório para diversão. Dez participantes menor dificuldade relativa depende de coordenação e não é vitória garantida. MetáforaÁfrica/Europa é sorte/azar do gacha, não nacionalidade real. Nenhuma primeira vitória global confirmada. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–605; próximo606; revisão desde601. Backup: backups/agd-capitulo-605-20261207T225838Z. Commit/push manuais.
+
+## Capítulo 606 — A um passo da vitória — 07/12/2026
+
+Fonte Chapter606, anexo c8c703eb-6de9-4306-ba2e-82c16a5ef766/Texto colado.txt. Fonte sem título→editorial descritivo; data editorial removida. Corpo integral, final completo, sem complemento. NZX/lzx/cdx normalizados NZX pela continuidade605, sem revelar identidade. Carbamide/essence/elemental bottles→frascodecura, sem introduzir item químico inexistente. Open the gay/Im gay interpretados iniciar/jáera no contexto, sem sexualidade ou ato inventado.
+
+Dez versus nove:HPpoucomaior/resto semelhante são avaliaçãoQin, não dificuldadeabsoluta garantida. Primeira vitória registro permanente versus velocidadeapenas3melhores;1–2min diferença não protege recorde. Requisitos/permanência de nomes preservados. Fonte já relata dezenasdeeliminações, mantida contagemvaga. Wang troca espada grande por escudo/piada traiçãoescola mantida; não afirmar conjuntoHavelobrigatório logo início.
+
+Fonte diz integrantevermelho apareceu na segunda fase mas frase ainda descreve primeira fase e só depois transição: *na segunda leva* é interpretação marcada, a conferir com contexto futuro, sem inventar doischefes ou aparição nova na fase final. IA limitada porprojeto para haverchance, não instrução real de alterarIA. NZX lança maldições/nãoperdevida/danobaixo, interpretaçãoQin de corpo mole preservada; sem atribuir intenção secreta. Gu Shaan alterna Havel+AnelCaveira, trocas quatro vezes não quatro jogadores necessariamente. Prioridade alvo nãofixa, demais continuam atentos. HP50/30/15/próximo10; todos dezvivos atéQinmorrer. Quebradefesa/energia então morte; maisdoiscaem→3camadasfúria. Qin morto podeobservar/comandar, não ressuscita. Outros caem ao final sem númeroexato, não declarar totaleliminação ou mortoNZX.
+
+HP10%restantes explícito anteriormente; frase final corrompida “only dropped by10%” mantida coerente como *10% da vida restante*, em itálico. Menos5% é hipóteseQin seNZXcausassemaisdano, nãoHPobservado. Últimotítulo não significa vitória. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–606; próximo607; revisão desde601. Backup: backups/agd-capitulo-606-20261207T230017Z. Commit/push manuais.
+
+## Capítulo 607 — O ídolo dá uma lição nos fãs — 07/12/2026
+
+Fonte Chapter607, anexo9814b845-34c6-418c-afe9-4b21fd126b8b/Texto colado.txt. Fonte sem título→editorial; data editorial removida. Tradução integral, finalcompleto, sem complemento. Varianteslzx/EZX/cdx→NZX; arterus/artoris/alterus/artius→Artorias identificado600; Gundarhero→GundyrCampeão distintoIudex. Interpretações SantuáriosemChama/MestreA para apelidoAUniversity e velholoboHeve marcadas. Não substituirHeve porSif/Farron ou inventar relação, pendênciafonte. EspadaGrandeCavaleiroLobo/resinaraio/contextoarmadura preservados. Piada Grasspowder→*Pegar os fãs* em itálico, duplosentido sem ato explícito acrescentado.
+
+Todos outrosnove morrem; NZXúltimovivo inicialmenteparado, aceita golpe e sóentão ficaHPcrítico. Troca instantâneaconjuntoArtorias enquanto lançadoaoar e aplica resina aoaterrissar/saudação. AnelLágrimasVermelhas identificado pelos demais como causa dano, não inventarHPexato. Primeiraataquepelascostas2%barra chefe, janelamenos0,5s; trêsrolamentos→trêscortescarregados semerro; últimoataquepelascostas zera. Não somar2%a cadaum nem inventarpercentualportipo dearma. NZXcausa10%restantes, fonte606final10%restante confirmada, não apenas10%causado anterior. Semnovo golpe recebido depois preparação; fogo ainda perigoso comHPcrítico.
+
+Mensagemconfirma primeira vitória mundialFarronModoMorte para grupo, nomesregistrados, não primeiroabatedequalquerchefe foraescopo. Outrosnove assistem mortos e recebem reconhecimento; não ressuscitados no meio. Váriasfúrias acumuladas preservadas semsuporquantidadefinal. Comentáriomataboss/grindaequipamento/sabreMatadorDragões é piada, não recompensa exibida. NZXsaúda/sai antesconviteconcretizado, identidade continuaoculta (não afirmarChenMo). Integrantepropõeretornomodonove, não desafiojáexecutado. Narradoravalia grupo capazdeconcluir comoutroespecialista, contrafactualnão vitóriaalternativa. Brincadeiraamigável/espaçoparaosdemais preservados.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–607; próximo608; revisão desde601. Backup: backups/agd-capitulo-607-20261207T230158Z. Commit/push manuais.
+
+## Capítulo 608 — Controles de verdade para jogos de celular — 07/12/2026
+
+Fonte Chapter608, anexo def27ad3-079d-4f3f-bd67-a001d9534d91/Texto colado.txt. Fonte sem título→editorial; data editorial removida. Tradução integral, final completo, sem complemento. AberturaChenMo saindocápsula/nomesecretoprimeiravitória liga sua participaçãoaNZX do607; agora inferência sustentada por narrativa, não revelação acrescentada a diálogosanteriores. Quer easteregg/semroubaroutrosprimeirosabates, não manipulação de recorde ou novo abate inventados.
+
+Shuyi é ZhaoShuyi dos578–580; Zou eela jogamHonorofKings. MobileLegends/KingofGlory normalizados HonorofKings conformeobra; ChenZhao→ChenMo. Pergunta doença versuspartida e respostaLiBai mantidas; “ImLiBai” interpretado *Eu jogo deLiBai* marcado, sem inventar casamento/doença real. Piada carregar preservada. Analógicovirtual/suor/película versushardware discutidos, não consultatécnica externa.
+
+400–500yuans é gastoextra anunciado sem item exato explicitado na fala; não trocado por preço inteiroSwitch1999 nem taxa de atualização. Celular1000yuans é classehardware, não comprafeita. DLCs baratos/quasegratuitos futuros; HonorofKingsSwitch plano ainda, nãolançamento realizado. PUBG/Zelda/Switch e empresas na vidaanterior são exemplos de raciocínio, não lançamentos novos confirmados no mundo atual. “Ainda sem plano”início e “horadesenvolverpróximo”fim significam começarplanejamento, sem título anunciado.
+
+Controles: analógicosesquerdo/direito para movimento/câmera; direcionaisplacar/loja/retorno/recuperação; Xaprender/Ycomprar/Aselecionar/Bfechar; direçãohabilidadecomanalógicodireito. Fonte L,R,ZZ e invocadorZZ duplicados/corrompidos, ZZ em itálico nas duas ocorrências; NÃO adivinharZR/ZL. Projeto ainda descritivo, não instruções para controlarPC. Conexão técnica/periféricos/mercado são opiniões do narrador. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–608; próximo609; revisão desde601. Backup: backups/agd-capitulo-608-20261207T230335Z. Commit/push manuais.
+
+## Capítulo 609 — Compras na Loja de Itens Especiais — 07/12/2026
+
+Fonte Chapter609, anexo01a4cc01-78ef-419f-bf3a-f3678a552025/Texto colado.txt. Fonte sem título→editorial; data editorial removida. Tradução integral, finalcompleto, sem complemento. ChenZhao→ChenMo; SuperMali→SuperMarioOdyssey. ChaveLojaItensEspeciais conferida520: itens já obtidos em versões3ªfase, compras semtetoglobal mas estoqueindividual, fechaaoencerrar. Não abrir conta/loja externa, tudo ficção do sistema.
+
+Valores conferidos: Ressentimento>270 versus≈20 antesDS; Felicidade118 principalmenteMario. Duascápsulas20+20cada→40decadatipo;30poções1+1→30;3auras10+10→30; total100Fel+100Ress. Aurashavia5mascompra3, restam2nãoadquiridas. 118−100=18Fel;18sorteiossemconsumircápsulasnovas. Recompensas5armasmodernasbásico+4estruturaavançado+3arquitetura+6parkour=18livros, todosusados. Sem moeda monetária, conversão para yuan ou compra extra inventada; saldo exato finalRessnãofornecido, não incluído na narrativa. Nenhuma correção numérica necessária.
+
+Lista itens/recusas/motivos integralmente preservada; enmity/resentment→Ressentimento, não terceira moeda. PoçãoReproduçãoMemórias/Chave/Concentrador mantêm rótulos anteriores. Poisonmilkcharm→*Amuleto do Leite Venenoso* marcado diante de metáfora ambígua, sem inventar função ou novo item adquirido. Nomes traduzidos dos demais descritivos; todos jásorteados no passado, nenhumnovo nalojadeclarado. Livrosarmasmodernas são conhecimento para jogos, introdução semcomponentesinternos; sem acrescentar instruções armamentistas. Armasbrancasvolumecomparativo é avaliação narrador. Assassin’sCreed dependehistóriaeuropeiaaindaausente; não novo título escolhido/produçãoiniciada. Comentário cápsula garantirá livro é expectativaChen, não garantia objetiva do sistema. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–609; próximo610; revisão desde601. Backup: backups/agd-capitulo-609-20261207T230543Z. Commit/push manuais.
+
+## Capítulo 610 — Um jogo para fazer os jogadores felizes — 07/12/2026
+
+Fonte Chapter610, anexo2f853373-0e88-43ae-9313-b29e34a1704d/Texto colado.txt. Título ausente→editorial; data editorial removida. Tradução integral, final completo em pergunta, sem complemento. ChenZhao/salent→ChenMo/Silent; humancrushingdefeat→Human:FallFlat, normalbigadventures→NormalAdventure conforme479–486/501; SuperMali→SuperMarioOdyssey; KingofGlory→HonorofKings. Switchmobilephone→consoleportátil pelo contexto reiterado, não telefone novo. Novo sistema de recursos é pulseiraFelicidade/Ressentimento, não monetização/pagamentoparajogar de todososjogos nem paywallreaberto.
+
+Plano acabarantesAnoNovo/lançarantesFestivalPrimavera mantido sem data gregoriana ou ano inferido. Retrospectiva classeS/prêmioOverwatch noanoanterior, DS/Mario/Switch/HOK noatual são declaraçõesfonte, sem mover cronologia antiga pararesolver pendências. Maisnotaspróximasmáxima/MarioinfluênciamenorporsernãoVR como avaliação narrador, semfatoexterno verificado. HOK colhermercado é continuidade, não receitaexata ou primeira monetização negando586.
+
+Novo jogo decidido mas semtítulo no capítulo; porte moderado/fazerjogadores felizes/aproveitarlivros. FaltamFelicidade609 como motivo, não conversãoparaRessentimento. “Gamealmostdone” no diálogo contextualizado projetoquasepronto/sófaltaavaliação, pois documento é o queeleleva; não declarar produçãointeiraconcluída ou lançamentohoje. AuraReduçãoInteligência ainda intençãodeuso; não usadaexplicitamentenocapítulo nem avaliaçãojáaprovada. Outlastprecedentepreservado.
+
+HanLu feminina conformehistórico, canalgamesfontecorrompida “s gamingchannel”: designaçãogenérica, semnovo veículo inventado ou trocaTianji/TGN. QiaoHua e presidenteZhangZhongxiang são procurados, nãoconversajárealizada; ZhangnãoZhangKaiwenouChenZhongxiang. Entrevista gravador/textofuturo, nãolive ou textoexternopublicado. Pedidocincominutos mantido. Hackandslash/cortargrama permitepiada jogadoressãograma e ceticismoDarkSouls, não simulaçãodejardinagem real. Guerra moderna/crimesconglomerados/civis/proteçãoelite é descriçãoChen daficção, não denúncia factualcontraempresareal. Não anteciparPrototype/novo título possível. Pendências anteriores mantidas.
+
+TXT UTF-8, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–610; próximo611; revisão desde601. Backup: backups/agd-capitulo-610-20261207T231420Z. Commit/push manuais.
+
+## Capítulo 611 — Prototype passa pela avaliação — 07/12/2026
+
+Fonte Chapter611, anexo7e7e29f5-e375-4714-a366-bbb39677f10d/Texto colado.txt. Título ausente→editorial; data editorial removida. Corpo integral, final completo, sem complemento. Killoriginalform/slaughterprototype/sadistickillingoriginalform/Slayersoriginalform→Prototype, título reconhecível agora por descriçãoexplícitaprotagonista/vírus/GENTEC/cidade/bombanuclear; não antecipado610. GENTEC grafia da fonte preservada, sem substituirGentek porcanonexterno. Blackwatch como organização do soldado de negro, interpretação em itálico na primeira menção.
+
+HanLu feminina/Tianji.net canal confirmadoagora; vai redigirpalavrasChen/manchete mas não artigojápublicado. Aberturaafirma jogo ainda não desenvolvido, confirma “quasepronto”610 como proposta/documento, não jogoexecutável. ChenclasseS/últimoano e fimdeano continuados. QiaoHua→diretor conformepapelestabelecido, não promoçãoaMinistro porvariante isolada; ZhangZhongxiangpresidente (pronomeinglêsher isolado normalizado conformecontexto), nãoZhangKaiwen. Presidente jálera proposta, Qiao levaChenmeiahoraapósprimeiraconversa.
+
+Qiao critica maisviolência, Chen defende similaridadeOutlast; ambas opiniões mantidas, sem harmonizar artificialmente50–50emestatísticaexata. Pulseira tocada, não explicitar ativaçãoAura sem menção direta. Argumentoscorporação/vírus/direitoshumanos/nuclearsalvacidade/cenaBlackwatchfuzileirosNovaYork e bodeexpiatório preservados como roteiro/personagens. Não acusação realcontraempresas ou política externa. Falas/narrador sobrejogosviolência/adultos/saúdemental são ficção do mundo paralelo, não aconselhamento clínico nem regra legal real pesquisada.
+
+Zhangaprovaavaliação da proposta ao fim comcondiçãocuidarsaúdemental; nãoproduçãointeiraconcluída, lançamentocomercial, venda ou novo examefisiológico real. Projeto reduzsensação derealidade para distinguirjogo, sem alterações no siteleitor. AntecedenteOutlast/aprovaçãopessoalpresidente mantidos. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–611; próximo612; revisão desde601. Backup: backups/agd-capitulo-611-20261207T231553Z. Commit/push manuais.
+
+## Capítulo 612 — Outro jogo de cortar grama? — 07/12/2026
+
+Fonte Chapter612, anexo c481b833-fbe3-4035-a35a-f1a8dfe91477/Texto colado.txt. Título traduzido da primeira linha do corpo “Another mowing game?”, não título editorialinventado; sem repetição no corpo. Dataeditorial removida. Tradução integral; finalcompleto, sem complemento. Slayers/Originalform/Killingprototype→Prototype, protagonistaAlex, Prototype2/3históricovidaanterior; números2009/2/3 preservados. Não inserir sobrenomeMercer, desenvolvedoranãoespecificada ou afirmar fatosreais atuais da indústria, apenas narrativa.
+
+Depoisaprovação611, explicação porquê porte/moderação/Felicidade/livros609/aura. PrototypecomoúltimoVRantesFestival e últimojogodoano: qualificadoresfonte mantidos, sem lançaragora nem fixardata. AlegaçõesfracassoProto2/fimempresa/Proto3cancelado são relato vidaanterior do narrador, sem investigação/correção externa. Superpoderes/escalada/planar/quedassemdano/martelocontratanque preservados; comparaçãoGTA/críticadefilme-pipoca, sem reduzirjogoamultiplayerouFPS.
+
+Switchphone→consoleportátil pelo contexto explícito e608; Tgnn→TGN, SuperMali→SuperMarioOdyssey, Denise mantida. Deniselevaaparelho/experimentaMario/conseguecartuchoDS; artigo+vídeoTGN e lançamentomultilíngueinternacional agoraefetivos. Crescimento melhor noexterior é ritmo, não volumeabsolutojámaior. Comparaçãohábitosdeconsumo/jogadores é avaliação narrativa, não fatoexternoauditado. Jogosdedupla/movimento/caubóis/festas mantidos sem título específico inventado.
+
+HanLumatériaTianji.net publicadaagora, títuloexclusivo/hackandslash/prazersignificadonaturezahumana fiel àsfalas610. “Draftempty”→matériapoucosubstancial, não arquivoliteralmentevazioquecontradigacitações. Piadaextremamente prazerosa enfatizaextrema, públicotratandoaoposto, nãonegandoquePrototype serágratificante. ModoMorteprimeirasvitóriasoutroschefes emdisputa, primeiraFarron607nãodesfeita; DLCs e modoaleatório ainda interesses. Bridgebeansack→Esperapouco interjeição pelo contexto, sem novoobjeto. Pendências anteriores mantidas.
+
+TXT UTF-8, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–612; próximo613; revisão desde601. Backup: backups/agd-capitulo-612-20261207T231725Z. Commit/push manuais.
+
+## Capítulo 613 — Refazendo Prototype para a realidade virtual — 07/12/2026
+
+Fonte Chapter613, anexo7487833f-24fe-481a-a7fd-d0e75bd25db0/Texto colado.txt. Título ausente→editorial; data editorial/marcadorisoladodenota[1]semconteúdo removidos. Corpo integral, finalclima completo, sem complemento. VariantesSlaughter/KillingPrototype/OriginalForm/Slayers→Prototype. PlanoVRreconstruído com históriaProto1, nãoremake2 nem continuaçãoAlexinventada. RelatosProto2menosmetadevendas/reputação/trocaprotagonista/morteAlexvilão/Proto3especulado pertencem avaliação vidaanterior, sem validar externamente ou converter especulação em projetoconfirmado.
+
+Heller crítica decarisma/visual/impulsividade/palavrões versusAlexruthless preservada, menção corpele/EUA mantida sem acrescentar explicação racial. LaoChui→*Trevor* deGTA5, interpretação marcada porapelidofonte. Camadascamisa/moletom/jaquetacouro/jeans/capuzAssassin’sCreed preservadas, sem novo trajeinventado. Comparaçãofastfood/semambição de clássico e fansqueremdestruição versusinfiltração são opiniõesnarrador, sem alterargênero.
+
+Números2009/3G→3GB e trêsestilosurbanos normal/infectado/transição preservados; memoryanimation→*animações de lembranças* por ambiguidade, sem inventar duração ou tamanhototalcomvídeos. VendasProto2<metadeProto1 não contagemexata. Prédiossem interiores e NovaYorkreduzida são do original, não exigir interiorestotalmente novos nareconstrução. Livrosparkour/armasmodernasbásicos609 suficientes para funcionalidades dejogo, sem novascapacidadesdearmamentoreal/instruções técnicas.
+
+Exemplobasecomandanteabsorvido/disfarce/rádioreconhececomandantemorto depoisaceita é falhadeIAdooriginal, não cena realjáexecutada emVR. Blackwatch mantida organização conforme611. ChenplanejafácilcomIAoriginal/difícilcomIAaumentada, não punirqualquersalto emtodosmodos. Maisconteúdoedifícios/pedestres/carros/armasequipamentosinimigos planejados. Clima apenasconsiderado, não sistema jáproduzido ou jogo concluído. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–613; próximo614; revisão desde601. Backup: backups/agd-capitulo-613-20261207T231856Z. Commit/push manuais.
+
+## Capítulo 614 — Bem-vindos ao topo da cadeia alimentar — 07/12/2026
+
+Fonte Chapter614, anexo7b22826b-39e5-4e64-b654-0f6e6ee2a610/Texto colado.txt. Título ausente→editorial baseado na fraseWeibo do corpo; data editorial removida. Corpo integral, finalCG completo, sem complemento. Slayersprototype/Originalform→Prototype, ArbG→RPGdeação. Alexmelaler/(AlexMoses)→*AlexMercer* em itálico portranscrição corrompida, não sobrenome acrescentado silenciosamente. Não inventarBearGrylls para apresentador semnome. Hit rate→*detecção dos acertos* em itálico porcontextosistemadegolpes, não estatísticadeprecisão de arma inventada.
+
+Reuniãopósconceito/avaliação com equipe, sem dúvida sobreproposta mas espanto com aprovação; comentários degarras/cortarsoldados são jogoficcional, mantidos. Prazo pouco mais2meses planejamento suficiente, não salto narrativo de2meses ou jogo jáconcluído. Cenasreutilizadas/campanhamoderada/semambição recordesnotas paraagradar afetadosDS, não nova monetizaçãogratuita confirmada. ImpactoSoulcombate/frágilprotagonistainimigo/energia/rolamentos/variedadearmas são comparação do narrador e reclamações público; sem mudar regrasPangu ou apptest.
+
+PublicaçãoWeibo daabertura é agora efetiva na história; não postagem externa real. Slogan topo cadeia alimentar confundido com sobrevivência, não gênero realdojogoalterado. CG mostra táxiN.Y.C/ruínas/vergalhões/substância desconhecidavermelha sobrecarro/soldadosradioperigoeliminado; semnomear substânciacomo tentáculoviral alémfonte. Alexjaquetapreta/capuzcinza/saltoquedacratera/duascarcaças/corvos/cadáveres/muroquase10m/saltocâmeralateral/rolamento/escaladavertical e narração integralpreservados.
+
+Vírus liberado3semanasantes é cronologia interna do roteiro, não calendário da novel ou prazo deprodução. “Assassinomonstroterrorista/soutudoisso” variante inglesa entreparênteses não repetida em segundoidioma; sentido preservadoportuguês. Agora caçando/matando/destruindo/transformando-os mantido sem inventarabsorçãodepessoasespecíficas. Finalbuscatruth/pagarpreço/cidadedevastada, não lançamentojogável ou gameplaypúblico efetivo. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–614; próximo615; revisão desde601. Backup: backups/agd-capitulo-614-20261207T232037Z. Commit/push manuais.
+
+## Capítulo 615 — Os poderes de Alex são revelados — 07/12/2026
+
+Fonte Chapter615, anexo960014e3-6e31-46f4-b360-c2c363f5e272/Texto colado.txt. Título ausente→editorial; data editorial removida. Corpo integral, finalcompleto de cena, sem complemento. Serentes/Salent→Silent, ChenZhao→ChenMo. Primeiraabertura614 terminaparcialmente porque restante ainda nãofeito; partesindependentes, sem corteinvoluntário da fonte. Depois sai segundovídeo no próprio615, não lançamentojogo nem transmissãojogável.
+
+Reações guerraModerna/estrangeiro/apocalipse/zumbis/exército/classificaçãocomitê/visualroupa/Newton/parkour preservadas. ShotnoexemploChinainterpretado barradopelaavaliação, não execução do desenvolvedor. Pedidopúblicomêsquevem não prazoconfirmado nem alteração2meses614. Mortejoelhosdegraus e quedas piadaDarkSouls; moderncityimmortal→*morto-vivo numa cidade moderna*, interpretação marcada. TanqueSanPao/littlekid corrompido→*morrer com três tiros*, sem criança real ou cena nova. Alguns acreditamagradável/outroscéticos, nãoconsenso.
+
+Segundovídeo: Fantasma39/terrasemalvo/noite/bloqueio/mulherpedesocorro/infectadosmúsculospelecinza/disparosúltimotirocabeça. Mulherexecutada apóscomandantediz infectada, sem confirmar diagnósticoobjetivoouidadeausente. Alexaparece/vozesmedo/garrasfumacaferrovermelho/perfuraabdômen/retalhasoldados/bissecção/lançafoguetes/lâminabloqueia/saltocorta/outrofogueteprojeta preservados integralmente, sem omissão de violênciaficcional. Não uniformizarlâminacomoescudodistinto: mesmaarmatransformada.
+
+Buscaencontrasoldadocaídodedosmovem/ajudalevantar/pergunta comandante. Resposta“IminTimesSquare”→*Está na Times Square* marcada pelo sujeitoesperadocomandante, não teletransporte do interlocutor jápresente. SoldadocaídoédisfarceAlexconfirmado transformaçãofim; não novo personagem salvosobreviventeoucontagemmortesinventada. Atacaquemoajudou, nãocorteentrevistasnovo. EstadoCGalémruínas não gameplayteste confirmado. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–615; próximo616; revisão desde601. Backup: backups/agd-capitulo-615-20261207T232214Z. Commit/push manuais.
+
+## Capítulo 616 — Honor of Kings chega ao Switch — 07/12/2026
+
+Fonte Chapter616, anexo93a6fb2f-f087-4e94-b7a0-56696e21ef9c/Texto colado.txt. Título ausente→editorial; data editorial removida. Tradução integral, finalcompleto, sem complemento. Slayers/SadisticKillingPrototype/OriginalForm→Prototype; MobileLegends/KingofGlory→HonorofKings; Swtich→Switch; ChenZhao→ChenMo; BlackSouls→DarkSouls.
+
+Segundovídeo615tem18+noinício, agora explicitado pela fonte; não censuraouomissãonarrativa. Alexresistearmas/foguete/desmembra/transformaarmas/aparência/voz/roupaexpressão, relação vírus é inferênciapúblico. Zero novo combateinventado. Reaçõescompra/propagandaversusprodutometadevídeo/empolgação são público, não prévendamostradanem promessadeexatamente50%jogo. Temáticaguerramoderna contraposta hackandslashédescriçãoChen, nãomudançaenredoespecífica.
+
+FísicaPanguentraemcontradiçãocomAlexpesado/escalada90graus/planar: regrasparticularesdoprotagonistaresolvem, não falhapersistente domotorreal ou forçaofísica externa pesquisada. “Everythingaroundprotagonist” contextualizaações/sistemasdopersonagem, pois fonte emseguidatratacenárioinimigossecundários. Movimento/combatetestadosporChenjánacápsula, não sóCG614, mas jogo completoaindanãolançado. MemóriasnebulosasVRterceirizadas confirmam sentido de memoryanimation613, reavaliarna revisão depublique; nenhuma mudança retroativaagora. Sem inventar fornecedor/prazo/custo.
+
+HOKlançouefetivamenteSwitchagora, difere plano608. ControlesSwitchcompatíveisceltambém/opçãoentrada/interface/atrasosleves, qualidadecelular<celularcontrole<Switch. Não atribuir preço400–500608novamentesemfonte nem2000paracontroles. DarkSoulsmobileplatform→*portátil* e HOKmigratedmobile→*portátil* marcados, porquecontextoSwitch explícito/obras597–599; nãopublicarDSsmartphoneinesperado. Diablo/Overwatchports são possibilidades/delegaçãoplanejada, não lançamentoconfirmado ou crossplay/redecrosssave garantidos. Objetivointegração/plataformas/nibliotecasemmodificaraplicaçãoleitor. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–616; próximo617; revisão desde601. Backup: backups/agd-capitulo-616-20261207T232345Z. Commit/push manuais.
+
+## Capítulo 617 — Um anúncio cheio de autodeboche — 07/12/2026
+
+Fonte Chapter617, anexo e99dac64-2d41-4040-8820-b27b6d170224/Texto colado.txt. Título ausente→editorial; data editorial removida. Corpo integral, finalcompleto comcomentário, sem complemento. Killoriginalform→Prototype; MobileLegends/Kings/KingofGlory→HonorofKings. NovoWeiboépropagandaHOKSwitch, não terceironovovídeoPrototype. AnúnciotipotelevendasnarraçãoChen/semaparecerimagem+gameplay, autodebocheintencional. Não mensagenspostadascontareal nem compraexterna.
+
+Topo faturamentohásemanas não cópiasvendidas; profissõesdeliveryduplicado contextualizado encomendas/comida, público cidadesmenores/barbearia/culturaeconômicaseparada são avaliação narrador. Chenoferecejogosparapúblicossemimporgosto. Estatísticas54%garotas/>300milhõesquiz/idademínima4/menores12/60–70idosos preservadas como discursoanúncio, não dados externos atuais validados. “Teenagersunder12”→jogadoresmenores12, sem adolescente4anos literal. 1v9/2horasdia/460sãopiadasreclamaçõesad, não alterações concretas àsregrasfaixasetárias584. Interagirdealunosfundamental não ato sexual e nãoregra de namoro entreidades; cadafrasedodiscurso preservada em seu contexto.
+
+Corrompidos/trocadilhos marcados: Miyamotoanipop→*MiyamotoCrush*, *460paratodos* semexplicar unidade nãofornecida; programasencontrostitulosincertos→*programadeencontros*; eyescheater→*quemjogaparaenrolar* semheróinãoidentificado; tenebrousinflammation→*fábricadetendinite* como piada decontroleesquerdo; ZhongYuan→*ZhongKui* contextualganchoGoldMiner; *JardineiroZhouGongjin* skinapelido. LiBai/HanXin/Macaco/GuanYu/HuangZhong e papéis preservados. FengQiuhuang/FênixemVoo conforme580; ZhiZunBao/FadaZixia nomesfonte semnovahistória.
+
+“Prejudicouminhavontadederecarregar” futura razão dedenenúncia é piada/anúncio, não sistema jáativado ou penalidadereal inventada. GratuitoHOK/companhiamultiplayer como presentefalso é núcleo dohumor; não acrescentar assinatura, descontoefetivo ou tornarSwitchgrátis. “Buyitgooddeal” descritovantagemgarantida evita cobrardejogográtis, comprafinal é console. “Unlessdiscountallskins” desejocomentarista, não promoçãoconfirmada. “Supportwallcrack”→apoioforte, não ação quebrarparede. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–617; próximo618; revisão desde601. Backup: backups/agd-capitulo-617-20261207T235254Z. Commit/push manuais.
+
+## Capítulo 618 — Prototype tem data de lançamento — 07/12/2026
+
+Fonte Chapter618, anexo3386de75-18c1-4624-b938-ad3d4eab4723/Texto colado.txt. Título ausente→editorial; data editorial removida, data narrativa2fevereiro preservada sem ano. Corpo integral, finalcompleto, sem complemento. Slayers/Sadomasochism/OriginalForm→Prototype pelocontexto, não outrojogoerótico. GloryofKings→HonorofKings, Serente/Salent→Silent, ChenZhao→ChenMo, ArbG→RPGdeação.
+
+Vídeo617resultavendasSwitch/downloadsHOK. Empresasatividadesinternas/fimano/evitamChenapós2anos/lançamapósferiado são cenário narrador, semdatasgregorianas ououtrojogoconcorrenteinventados. DarkSoulsfavoritopremiação, certame aindaporvir: não declaradoganhoefetivo. PapelPangu/comparaçõesvidaanterior/prestígioestrangeiro são interpretações narrativa, não fatosatuais consultados. LançamentoPrototype2fevereiroanunciadoagora; data esquisita como piada sem inventartrocadilho. PúblicoestimaescalaModerada, nenhumnúmerodehorasouGBnovo.
+
+Fonteagoraafirma desenvolvimentoconcluído e liberatestenaLoja; até616aindaemprodução, não falta obrigatóriacapítulo: avanço implícito, sem somarcalendáriopoucomais2meses614ouinventarumano. Equipesemiférias/podeterminartrabalhoemcasa/projetooperaLoLOverwatchHOK, atendimento/servidoresterceirizados versusupdates/eventos/desenvolvimentoequipe. Recargaeconsumoemjogosonline não reabertura recargapulseira (sistema609sóemoções). Skinslimitadas/pacotes/eventossorteiospromoçãoparaAnoNovo planos, semnovapromoçãoefetivaconfirmada. Envelopespresente/bônus humor sobremonetização, semliteralcrimeextorsão.
+
+Gerentenãoconhecetodos/conversacomqualquerum, rapazsemnomeperguntacombateSouls; guiadesejadoesperarummês não datalancamentoouadiamento. Chenafirma nãoprecisaguia; rapazsube3ºandar, não jájogoucenaouconcluiu. Oterceiroandar é VR conformeconfiguraçãoantiga. PrudênciacobaiasDSbase/prelúdio narrada, semretirarhumor/atualizarsite. Pendências anteriores mantidas.
+
+TXT UTF-8, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–618; próximo619; revisão desde601. Backup: backups/agd-capitulo-618-20261207T235424Z. Commit/push manuais.
+
+## Capítulo 619 — Zou Zhuo começa a transmitir Prototype — 07/12/2026
+
+Fonte Chapter619, anexo48e89a65-9587-43d7-b776-a921d75083f5/Texto colado.txt. Título ausente→editorial; data editorial removida. Tradução integral, finalcompleto deabertura, sem complemento. MobileLegends→HonorofKings; Kill/Slaughter/SadisticOriginalForm→Prototype; ChenZhao→ChenMo; Fishcatching→Moyu conformehistórico. Zou/Shuyi nãosãocasalaindaoficial, “casal” comparativo narradorseguidoesclarecimento mantido. Hotéiseconômicos exemplosencontrosoutroscasais, nenhumatoouencontrodelesinventado.
+
+Zourecémformado/adulto/famíliaCapitalImperial/sempressãoemprego/famíliasemexigênciaexcessiva, porissoShuyicrioucanal naocasiãoanterior. Não cadastrocanais reais nem novacontratação; canal aindasemcontratoMoyu. Idiomas 3diaspesca2secaredoisdiaspombos traduzidos rotina irregular e faltar2decada3 como piada, não agendacontratual. Shuyipermanece1ºandarassistindocelular, Zou3ºandarVR, manhãcomvagas. TestesPrototypepermitetransmitir ao contrárioDSduranteteste conformefonte; comunidadeantisspoiler596permanecehistórica, não remoção de regrareal.
+
+Audiência algumasdezenas/conhecidosWarcraft/LoL, semexato espectadoresnovos e sempopularidadejáexplodida. ZouDiamante/semperfilproplayer/semcaracterísticaprópria; fonte comparaZoucomelemesmoaparênciaeloquência, resolvidocomo *tambémnão sedestacava* marcado, semreferênciaoutrostreamer inventado. Aparência/treinocomunicaçãotempo são avaliação narrador. PiadaColapso/raio/para-raios e autopromoçãodiantegarota mantidas.
+
+Menuambiente independente cidadearranha-céus/marcasvermelho-ferrugem/entulho/carros/bloqueios/zumbis/monstroscarne. OpçõesNovoJogo/Salvar/Opções/Sair e dificuldadeFácilselecionada explicitamente confirmamplano613. Duasdicas e carregamentorápido, avaliaçõesexigênciaespaçoconfiguração preservadas semGB/segundosespecíficosinventados. DuasCG614–615agoravistasemVRcomobservador/mudançacâmera, não repetidas integralmente nem tutorialjogáveljárealizado. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–619; próximo620; revisão desde601. Backup: backups/agd-capitulo-619-20261207T235600Z. Commit/push manuais.
+
+## Capítulo 620 — Finalmente, a sensação de cortar grama — 07/12/2026
+
+Fonte Chapter620, anexo7949435a-e1d3-4640-af2c-e78b92850626/Texto colado.txt. Título ausente→editorial; data editorial e algarismo1isoladosemconteúdo removidos. Corpo integral, finalcompleto, sem complemento. PrototypeOriginalForm→Prototype; Alex personagemcontrolado porZou, pronomesit→masculinos pelo personagem; Pangus→Pangu. Fácil escolhido619 continua vigente, não modificado paraMorteouDifícil.
+
+FimCGduaspartes, AlexdescedocéuruapróximaTimesSquare, câmerapossessão1ªpessoa, objetivoeliminartodosmilitares. Indicadoresaçõescorrer/saltar/atacar e vibraçãolevecoceiraporbalas semdorclínica inventada. Nervosismosubconscientearmas é sensaçãojogador/narrador, nãoriscofisiológicoexternodiagnosticado. Salto4–5m mostradoagora distinto10mCG614; nãocorreçãoaltura. HPperdamenos1/10apósmuitostiros, semimortalidadeinferida. Trêscoresconceituais vermelhoHP/laranjadano/azulHPextra futurohabilidades ainda nãodesbloqueadas; nãovidaextrajárecebida.
+
+Soconopeito/arremessosoldado/fuzilcai/combofratura/socoschutesvoadoras integralmente preservados, semarmafogopegadaoumissãojázerada explicitamentenãoinformada. Alternância1ª/3ªlivre, comparaPC/DSnoSwitch, principalimmersão1ª masroupasmovimentovisíveis3ª. Vantagens descritaspelo narrador, nãovisuaisreais do site.
+
+Corridavelocidadecarro/ventoborrão/desvioautomáticoobstáculos semcolisãonarrada; saltosnãoreduzemvelocidade/aterrissagemrachas. Pontodecontroleposterior/cenagarras; saltadoprédio semescaladaextra inserida. Garrasretalham/sanguemembrosdecepados preservados; sangue desaparecerápido/membrosnãopermanecem é projetoChen, não censura dacompratradução. Primeirajogabilidade619sóabertura,620agoraefetiva: progressãocoerente. Pendências anteriores mantidas.
+
+TXT UTF-8, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–620; próximo621; revisão desde601. Backup: backups/agd-capitulo-620-20261207T235733Z. Commit/push manuais.
+
+## Capítulo 621 — Dezenas de milhares de tentáculos, o fim de tudo! — 07/12/2026
+
+Fonte Chapter621, anexo c71c18f0-be36-4cb7-b536-5a89fc317814/Texto colado.txt. Título traduzido da primeira linha, sem repetir no início do corpo; repetição narrativa maisadiante preservada. Data editorial removida, corpo integral e finalcompleto logotipo, sem complemento. Slayers/KillingOriginalFormType→Prototype; elementalbottles→frascodecura. SenhorCriptas comparaçãoWarcraft, não monstro novoPrototype.
+
+Continua620garras: espinhos/chão/perfurasoldados/explodeveículos. Checkpointtanques3ou4, martelos, recebeprojétil/perdapoucaHP não número; trêsgolpesdestroemtanque, feedbacknas mãosé recuo doprópriogolpe. Arrancar torre/usarcontra chassi são finalizaçõescondicionais, não sequênciaobrigatória todotanque; cotoveladaqueda podeexplodir, velocidade permiteesquivar. Não blindageminfinitafactual do protagonista, Zouexagera.
+
+Caçadores humanoides≥3m e cláusulaquadrúpedeambígua traduzida *Mesmoapoiadosnosquatromembros ficavamalturaAlex*, marcada; não ajustarparaalturaexataAlex. Têmvelocidadesaltogolpes, perdemZouvida considerável diferentedossoldadostanques. Mãodireitalâmina/cortedescendenteenfraquece/avisoabsorver; tentáculosviraisabsorção recuperavida. Zouconclui seres vivosmapabolsasangue, podecomercomHPbaixopararecuperar, não ressuscitarjádead/save nem desbloquearimortalidade. Mortesdesmembramentosficcionais preservados, semidadeinfantilinventada.
+
+ComandanteBlackwatchalvoabsorção, comparadoao CG como avaliaçãoZou (“deveria”), semnome oficialinventado. Helicópterostanquesreforços/redetiros, absorvecomandante e ataqueamplotentáculos varretudo; câmera cinematográficadetalhaobjetosperfurados/explosõesdestroçoscarnes. Não pilotou helicóptero nesta cena. NovacenaAlexvozdesconhecida, <1hora/pessoa responsávelmorrehoje/pronto/existoparaistomomento/logotipo; semidentificarpessoanãofilmada ou declarar fimcampanha/tutorialautomáticoconcluído alémconteúdo. Tempo<1hora é roteiro, não transmissão/desenvolvimento/mudança2fevereirolançamento. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–621; próximo622; revisão desde601. Backup: backups/agd-capitulo-621-20261207T235912Z. Commit/push manuais.
+
+## Capítulo 622 — Então aquilo era só o prólogo? — 07/12/2026
+
+Fonte Chapter622, anexo855d6a1e-bcd6-4af0-8e8f-d075d61fe95a/Texto colado.txt. Título traduz primeira pergunta da abertura; segunda pergunta conservada no corpo, semomissão. Dataeditorial removida, corpo integral e finalcompleto, sem complemento. OriginalForm/Sadomasochism→Prototype. Alexmercerer/Danamercerer→AlexMercer/DanaMercer: agora sobrenomeexplicitadoretoma614, não acrescentar queDanaéirmã pois fontesóparente. GENTECmantida conforme611/615, varianteGentek nointertítulo logada semcriar segundaempresa. Jantec nomechinês transliterado preservado; referênciaUmbrellaResidentEvilcomparação, não crossover efetivo.
+
+Prólogo620–621eraexperiênciapoderesauge/tutorial/técnicanarrativa; tela18diasantesduasocorrências preservadas. Não falha de sequência, resetindevido de salvo ou diminuiçãodepodersemcausa: retornocronológicodeclarado. CG614vírus3semanas e18dias aqui não harmonizados pordataexata, marcosdiferentes. ExemplogachaTrêsReinos5personagensLiuBei/GuanYu/ZhangFei/ZhaoYun/ZhugeLiang contraLuBu/DongZhuo, não5jogadorescooperativos. Começarnível1/efeitosdinheiro é exemplocartas, não monetizaçãoparaAlexpagaprogresso.
+
+StreetParklocalização incerta e indivíduo51ºandar em itálico preservados semadivinharPennStation/sujeito51 comcânoneexterno. Médicos2/trajesisolamento/arquivoBlacklight/exintegrante/bisturi8/autópsiatronco/Alexacorda/sentafoge mantidos; BlacklightdistintadaBlackwatchsoldados, não uma mesmaorganização automática. Quatro militaresatiram, médicos2mortos, Alexajoelhalevanta/salto4–5mcomlixeira/aramefarpado; não absorção/curaextrafonte. Reaçãogordinhocrueldadegosta e palavrão mantidos; violênciaficcional semcorte.
+
+PrimeirapessoainiciamissãofujaGENTEC, minimapainferioresquerdo, HPbaixopóstirossomovimentossemimpedimento e atingealvorápido. Não afirmar todasmissõesdeescapeconcluídas, nomear pessoavoz621 ou revelarenredofuturo. Públicoquerpublicarclip mas não uploadjáconcluído. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–622; próximo623; revisão desde601. Backup: backups/agd-capitulo-622-20261208T000058Z. Commit/push manuais.
+
+## Capítulo 623 — Correndo pelas paredes — 07/12/2026
+
+Fonte Chapter623, anexo272dbc7c-f88d-4b11-a79c-ddf3bfc7ec70/Texto colado.txt. Título ausente→editorial; data editorial removida. Corpo integral, finalcompleto, sem complemento. Alexpersonagem/Zoujogador alternadossemcriar2protagonistas. Continuação622fuga: corridaautomáticaobstáculos/trânsito/buzinas/pedestres, perseguiçãohelicóptero/míssil/explosãotaxilançado/agarrado/arremessado por mira guiada derrubahelicóptero, não habilidade pilotar ou vôo livre adicionada.
+
+Nova missãoescalaratopoprédio, Genji/Hanzo comparaçãoOverwatch. Primeirapessoamedoaltura/vento/fraqueza e avisoalternaperspectiva; trocapara3ªrevelapernasvirais/péscravamparede/mãodireitaapoio/corridaverticalelateral/saltosaceleram. Protagonistachegaemprédioopostoalvo, ruadistância, saltanãoalcançapoisinvestidaaérea/planarbloqueados na campanha recémcomeçada. Poderesaugeprólogo621 nãohabilidadespresentesagora, retorno18dias622explica, semfalhadereset inventada.
+
+Queda>10andares, Zoeimaginaeventualdanomasnão morrerá; resultadoefetivo0HPperdida/craterarachas/carropedestrevoam/veículopróximoexplode preservados. DemonHunter comparaçãooutrojogo→*caçadordemonstros* em itálico semnomeGeraltoujogoinventado, sensocomparativoqueda2ºandar. Bungeejump/saltodeprédio são sensaçõesjogodopersonagem, não sugestão real. Trêshelicópterosadicionaisderrubados notelhado, sem arma oucarrosnãoexplicitados acrescentados.
+
+NovacenaAlexexaustocai, soldadosinaliza, Alexlevantatentáculosabsorve e virasoldado, comandantenãodistingue, absorvetambém. “Nãorestasoldado” significa originalabsorvidonãonovafiguraAlexdisfarçadocontraditória. Cenasenfraquecimento e absorção são corte narrativo, nãodanoouesgotamentototalefetivonúmeros inventados. Fragmentosmemóriavozes/endereçoDana agoraexplicitamenteirmãconfirmaespecificação622eraapenascitada parente. Não nomear soldado/comandante, nietconfundirambos comcomandanteprólogo621ouCG615. Ainda não chegouàcasaDana. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–623; próximo624; revisão desde601. Backup: backups/agd-capitulo-623-20261208T000240Z. Commit/push manuais.
+
+## Capítulo 624 — A transmissão conquista o público — 07/12/2026
+
+Fonte Chapter624, anexo217b06b9-f2d8-494e-a1db-adfd212d06e6/Texto colado.txt. Título ausente→editorial; data editorial removida. Corpo integral, finalcompleto, sem complemento. Slayers/Sadomasochism/OriginalForm→Prototype; Fishcatching→Moyu; SwordSpirit→Blade&Soul pelojogo/descriçãovisual, semnovafranquiainventada. Fontecontraste “didntbecomefamous” interpretadonãograndeclássico poislogoemseguidareafirmafamacultural/lanhouses; não apagarpopularidadeouafirmarrecordesmundiais.
+
+ZouseguedificuldadeFácil, tramaéresumoexplicativogeral, não afirmarZoujávisitouElizabeth/desbloqueoutudomatouúltimochefe. Alexabsorvememóriaspuzzle/identidadepoderes e upgradesgarras/escudo/armadura/martelo/tentáculos/lâmina, combateassassinatomovimentopilotagem. Elizabethligadavírussemnomecompletooutrodetalhe nãofornecido. Memóriasfinais/clímax são funçãoestruturaldescrita, semrevelarfatosenredonovos. Começou623endereçoDana, não visitaDanaexplicitada624.
+
+Audiênciaascendealgumasdezenas619→milhares624 e >20milseguidores depoisalgunsdias: métricasdistintas, semequipararseguidorescomo20milsimultâneos. Presentesgratuitosnãoatribuirrendayuans. Clipes/vídeos/fórumativostransmissõeslojalotadafilas, reservasnãoassinaturasdeVRoucomprasjogoefetivadas. Moyuapenasintenção/promesstadedestaqueapóscontrato, assinatura ainda nãorealizada. Chenpublicidadeparceriasnegociações, nãocontratoparceirofechado. “BuyasmanyasIcan”→*quando lançar voucomprarcomcerteza* marcado evita múltiplascópiassemcontexto.
+
+Fonte “Afterreleasepopularity” contradizexplicitação “onlyexperiencestore” e público aguardalançamento: *Depoisdadivulgaçãodojogo* em itálico, semdeclarar2fevereiropassou/lançamentocomercial. ComparaçãoBlade&Soulhistóricavidaanterior não própriojogo jálançado. Descriçãocorpofeminino semidadeespecífica preservadaneutralmente; trechocorrompido“ouppees” interpretado *seiosquebalançam*, sem sexograficooupersonagemmenorinventado. “Singleyard”→*códigodeacesso*, interpretaçãoporumtestobeta/restriçãofonte, não metroquadradoreal. Filasassinantesmaioresquecomuns ironiafonte preservada. Avaliaçõesqualidade/bolhapublicitária atribuídasnarradorficcional, não factcheckexterno. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–624; próximo625; revisão desde601. Backup: backups/agd-capitulo-624-20261208T000429Z. Commit/push manuais.
+
+## Capítulo 625 — Prototype nas lan houses de VR — 07/12/2026
+
+Fonte Chapter625, anexo2bd56235-5e90-40c4-9a2d-393481ebadf5/Texto colado.txt. Título ausente→editorial; data editorial removida. Corpo integral, finalcompleto, sem complemento. Slayers/KillOriginalForm/Sadomasso→Prototype. Ciclo marketingqualidadecomparaçãoBlade&Soul624continua, semmudançatemática ou novo jogo.
+
+Valoresfonte preservados: comum998/comercial1998porcápsulapermanente/30×1998=59940yuans. Comparação998metadeDS1988 e1998dobro998 nãoexatas: “cercademetade” e “aproximadamenteodobro”, sem trocarpreçocompraDSounovosvalores porinferência. 400–500éhipótese descartada, não desconto anunciado. Tarifa50–200dependehardware/base50/adicionalPrototypepode80ou100, definidoestabelecimento nãoChen. Campanha7–8h e desinteresse1–2h exemplosgerais, não duréeobrigatóriaPrototype. 40h×50=2000cobrevalor1998 em faturamento; não lucro líquido garantido nemcontaa50adicional inventada (adicionalse80totalseria30). Formulação distinguefaturamentoda recuperaçãoafirmadapersonagem, sem inserir despesas fictícias. Não orientaçãofinanceirarealnemcompraexecutada.
+
+“Chenpreviouslifetriedfree” sujeitoambíguo→*jásetentaraoferecergratuitamenteporperíodo* marcado, poisfonteemseguida fala fimperíodográtis/compra e vantagemdesconto, não jogogratuitopermanentemente. Não atribuídoprotagonistacriouPrototypeanteriormente. Jogo semreceitafutura/adicionaisdifíceis é avaliação planejamentopreço, semmicrotransaçõesnovasouDLCsPrototypeconcretos. “Letgamedieforfree” contextualizado exploraçãosemremuneração, não lançamentogratuitopunitivo.
+
+Licençacomercialporcápsulapermiteclientescompartilharem uso; nãocompartilhamentorealcredenciaisoucrack. Histórico cópiaspirataslanhouses preservadoseminstruções. Jogarsemfocarmissõesouupgraderelaxamento é forma livredescrita, nãoapagamissõesfugaouhabilidades622–623. Muitosparceiroscompram/promovemfaixas/posters/brindesAlex/listabuscávelplataforma agoraefetivos; nãodeclarar somentepropostasintencionais624. Sitespublicidadeficcionais, não ferramentasreais acessadas oupagamentosrealizados. Nenhumanoou2fevereirodataatualinferido. Pendências anteriores mantidas.
+
+TXT UTF-8, sequência/valores e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–625; próximo626; revisão desde601. Backup: backups/agd-capitulo-625-20261208T000618Z. Commit/push manuais.
+
+## Capítulo 626 — O lançamento de Prototype nas lan houses — 07/12/2026
+
+Fonte Chapter626, anexo a329fb09-5b5f-4e2e-b2c4-b399df5a6f17/Texto colado.txt. Título ausente→editorial; data editorial removida e2fevereiro narrativo preservado semano. Corpo integral, finalcompleto, sem complemento. SadisticKilling/Slayers/Sadomasochism/OriginalForm→Prototype; Yuanclan→Genji pelo personagemOverwatch, nãofamíliaYuan nova; Kule nomefonteunificado; MoonGodsProphecy títuloinglês conformeobra. “Oneweekplotvideos”→*primeirajornada* em itálico pelo contextogameciclos, semimporumaseamana deprodução/streaming.
+
+Primeiralinha agora confirma lançamentooficial2fevereiro, distinta testesloja618–624/parcerias625. Hypevídeos/streamersWeibo#bemvindostopocadeia, públicoquerjogarpessoalmenteapesarclips, semnúmerodevendasoureceita inventado. Kulerede cidades1º2ºescalão/CapitalImperial; cápsulabase60yuansh e4h>200(240)coerente. Gastos200–300exemplodevisita, Prototype100hconformeparceria, preço998mençãoindividual mantido. Não confundir60basecompreçoalojamento ou100licençacomercial1998. Semcorreçãonuméricanecessária.
+
+Faixanãocompraobrigatória significa jogointegralpelatarifa, nãousogratuito/freetrialsemhora. Recepcionistaconfirmajogotodo/cobratempo. Registrardocumentoidentidade é açãodos personagens, nãocoletaoucadastroexternousuário. AmigosdesistemOverwatchGenji e jogamPrototypeparalelochamadavoz, não multiplayercooperativoinventado. Demonstraçõesantigaslimitadasgratuitasfornecidasàslojas versuslicençacomercialcompletacomprada625 distinguidas; transferência de riscocustosaoestabelecimento comoestratégiadescrita, não garantiacontábilexterna.
+
+Expressõesinvencibilidade/punhos/medoaltura são jogadores, semnovofeitoouabilidaddesescritosalémcontexto. Nenhumresultadofinancelançamentoconfirmado. Fonteviabilidadepreço/reputação são avaliaçõesnarrador/ficção, semapresentarpesquisaouguiadeinvestimento real. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–626; próximo627; revisão desde601. Backup: backups/agd-capitulo-626-20261208T000748Z. Commit/push manuais.
+
+## Capítulo 627 — A verdade sobre Alex — 07/12/2026
+
+Fonte Chapter627, anexo467cbc84-8e8f-4651-97e4-c31008fff7a2/Texto colado.txt. Título ausente→editorial; data editorial removida. Corpo integral, finalcompleto, sem complemento. Slayers/SadisticKillingPrototype/OriginalForm→Prototype; ChenZhao→ChenMo. Repercussãopóslançamentooficial626, semvendasexatasinventadas. ContrastefórunsDarkSoulsguiasversusPrototypeprazer, nãosignifica inexistênciaguiasnawebrealfactual. Quedasbungeetúmuloéhumor narrador, seminstruçãoreal.
+
+Mobilidadeinvestidaaérea/planar/rolamentorápido desbloqueada comprogressão, não acrescentartudoZoujápossui623bloqueios. BrotherA→IrmãoAapelidoAlex distintoMestreAArtorias607. Trêscamadascamisabranca/moletomcapuz/jaquetapreta/jeans/sapatospretos; duasfaixasbrancascadabraço/asasvermelhascostas/aberturazíperabaixopeito/doisbotõescamisa/foracalça preservados semomissão. Roupasvendidasemsites pertenceficção/narrador, não comprasreais ou indicaçãocomercial. Superpoderesviralunificadosecoerência/protagonistafortefanfic são análise narrativa.
+
+Resumoidentidadeenredoaquiseexplicita: humanoAlexinfânciadifícil/pesquisadorGENTEC/isolado, Blackwatcheliminafuncionários/experimentosforaControle, AlexfogeamostraBlacklightchantagem/cercadoestação/quebrarecipienteinfectatodos. Vírusnocorpodevolvidosacomortuário/transformacélulas, protagonistacontroladoévírusconsciente comaparência+memóriaparcialAlex, não simplesmentehumanoressuscitadoeidentidadeinalterada. Não acrescentarcomo produzirvírus/receitaslaboratório/nomeestaçãoausente. “DepoisdeElizabeth” ambíguo mantidoitálico, seminventarparentescooucronologiabiológica. Blackwatchinstituição distintaBlacklightvírus. Não mudartexto611análiseChenestratégiaouCGfalas, personagenssódescobremagora.
+
+Protagonistaquerimpedirvírus/sevêhumano, culpahumanoAlex revelada; trata-se resumonarrador/análisejogadores, nãoafirmarZouconcluiucampanhaefetivamentenacenaatual. Nenhumdesfechoadicionalantagônicosinventado. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–627; próximo628; revisão desde601. Backup: backups/agd-capitulo-627-20261208T000926Z. Commit/push manuais.
+
+## Capítulo 628 — O sacrifício de Alex e os planos de Ano-Novo — 07/12/2026
+
+Fonte Chapter628, anexo bf0521ed-bf4d-4e1d-88a9-c4e57ede47af/Texto colado.txt. Título ausente→editorial; data editorial removida. Corpo integral, finalcompleto, sem complemento. SlaughterOriginalForm/Sadomasochism/Slayers→Prototype; ChenZhao→ChenMo; SuperMali→SuperMarioOdyssey; LeadingLand→LeadingtheLand; ThunderboltTabletop/Onmyoji/HOK conformeobra.
+
+Continua627análisefinal: Manhattaninfectada/bombanuclear/AlexhelicópterolevaforaNovaYorkafunda/édespedaçado/corvopousadestroçoabsorvido/reconstitui. VírusAlex18diascontrastaAlexhumanoresponsávelliberação, não infantehumanosexualização ouidade adultaatribuída biologicamente. “Brainnotoutoforder” contextovontadedearriscarnuclear→nãocometerloucura, não regrafisiológica cérebroindestrutível inventada. AntagonismoProto2consideradoindevido,nãoplanejado porChen. Frasesameaçapersonagem ficcionais preservadas; nenhumprocedimento nuclearreal. Não afirmarZoujogouatéfimalémresumonarrador627.
+
+Notas≈8semdecimalouescalaextra, vendascomeçopertodeDSmasresultadoinferior, semvendasnuméricasexatasinventadas. Receita lanhousesparteimportante sempercentual. Mesmojogonãooutraclássicoqualidade, públicocarinhoso/lotaçãoatéFestivalprevisão. Chen/QianKunplanejameventosPC/VR/celular, nãolançamentosnovos. Onmyojideclíniocomfiéis,nãoencerrado. DLCs/updatesMarioDSeediçãoSwitchchinesa/combo/desconto ainda possibilidades, não confirmardisponibilidadeoupreço.
+
+MundialS2doanojárealizadoXangai, campeãEUéNOMEDEEQUIPECHINESA, nãoEuropa, poisfonteafirmatroféucontinuaChina/ligadoméstica/timeveterano. IF/NRGnãoforamcampeãsS2, nãodesfazS1. NãoanoGregorianoinferido. Crescimentoprofissionalgestãocooperaçãotáticaversãopooldeheróis descrito. Comparaçõesvida anteriorLPLtorneiointernacionalAllStar/coreanos são relato ficcional/narrador, não dadosatuaisesportivosouresultadoexternoverificado. Mêssemtrabalharhipótese,nãonovaagendadeautomação. Pendências anteriores mantidas.
+
+TXT UTF-8, sequência e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–628; próximo629; revisão desde601. Backup: backups/agd-capitulo-628-20261208T001110Z. Commit/push manuais.
+
+## Capítulo 629 — Um emprego bom demais para parecer verdade — 07/12/2026
+
+Fonte Chapter629, anexo4002381c-a206-4e5d-ac9a-03074d0171d1/Texto colado.txt. Título ausente→editorial; data editorial removida. Corpo integral, finalcompleto recrutamento, sem complemento. ChenZhao→ChenMo; goldfish→PeixinhoDourado(SuJinyu); LiJingshu/sister/cousin normalizados primaLiJingwan conforme566–569, não nova irmãbiológica; LiJingsi distintaZhaoShuyi. ChangXiuya/JiaPeng/WenLingwei nomesconhecidos mantidos.
+
+EventosQianKun/Chenrevistos/aprovadosparadivulgar, envelopesdinheirojogadores piada sobrecompras; folgaanteriorFestival/podeterminartrabalhoemcasa/retorno8ºdia não data gregoriana ou automaçãoreal. Semanaextraafirmafuncionário, não alterarcalendárioparaconciliarprêmio. LinXiaoprimeirafrasechama18.888grandprize mas textodepoisexplicitatodosganham18.888 e cápsulacarroluxoprincipal; primeira fala coerentizada participaçãotodos, semnúmeroalterado/semdoisprêmiosprincipaisinventados. Sunsgloryaward→prêmiodeparticipação, não franquiaHonorofKingsoueventoSolar.
+
+18.888yuansparacadaum ao comparecer + outroprêmiodependesorte; festa5estrelas/equipeprofissional; itenscelularnotebookskinscréditosmoedajogopacoteVR preservados. Bônusanuaisjádistribuídos separados de prêmiosfesta; >20saláriosmensaisparamaiorianúcleo, não20mesesdeempregoouvalorparaabsolutamentetodos. Novatosganhamconsiderávelsemnúmero. Cápsulapreçocarroluxo qualitativo, semvalorinventado.
+
+LiJingsijogaWarcraft, >90%áreaPCLoL/vence99%homens são afirmaçõesnarrador, semdadosexternos. LigaçãoChen conhecida, semafirmarrelacionamentoamorosooficialoucasamento. Funcionáriaefetivaagora/cargoresponsável-chefeexperiênciajogosinventadoporChen, não revelarvagaQAformal semfonte. PrimaJingwan3–4anosempregada/saláriomenor/primeiroempregoJingsimelhor/motivosdesconfiançapirâmide e visitaaindafutura mantidos. PedidoparaChennãoaparecer/PeixinhoouQianreceber, nãomentira jáexecutada. NovosJiaPengChangXiuyaWenLingweirecrutados/chegampósAnoNovo, não já trabalhando. Pendências anteriores mantidas.
+
+TXT UTF-8, sequência/valores e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–629; próximo630; revisão desde601. Backup: backups/agd-capitulo-629-20261208T001252Z. Commit/push manuais.
+
+## Capítulo 630 — Descontos por toda parte — 07/12/2026
+
+Fonte Chapter630, anexo9041fadd-4266-4622-bf5c-399459574e20/Texto colado.txt. Título ausente→editorial; data editorial removida. Corpo integral, finalcompleto, sem complemento. ChenZhao→ChenMo; KingofGlory/MobileLegends→HonorofKings; SuperMali→SuperMarioOdyssey; LeadingLand→LeadingtheLand. Senior→veteranaWenLingwei porcontextogrupo, não chefia nova. “Hackwithfive” é jogargrupo5, não invadirsoftware. LiJingsicargoconsistente629, primavistaaindafutura; recrutados2–3anosexperiência não recémsaídosfaculdadeagora. Aguardambônusempregosanteriorantesmudar, nãoduplicarbônusThunderboltjádistribuído629paraeles.
+
+PublicaçãoeventosQianagoraefetiva. Tabletopfreegamingpods preservadocápsulasVRcomo prêmios, coerenteprêmiosTabletop90; não analógicos/cabinesentreguesacadausuáriooumoedaidentificadasemfonte. Prêmiosfísicosdescontoresgatecomfeijões; envelopesdinheirofontemenciona recursosdosjogadores, semprocedimentoexterno. Pacote4jogos(ONM/HOK/LoL/OW) todasnovasskins50%offpor3288yuans, nãográtisnem50%maiscaro. Preçosdefinidosversussorteios piada/descontos não recargapulseira; recursosgachajogoscontinuam.
+
+Números+1%chancerarasLeadingtheLand preservados, não afirmar1pontopercentualsemcontexto. Switchespecial$2222 nafonte: *$2.222* em itálico, mantermoedaincerta semconverterdólarparaYuanporhipótese (lançamentoportátil1999yuansbasehistórico). VRrecentes20%DESCONTO/pagam80%, demais50%; terceiros10%descontoexemplo e finalaté90%desconto, não aumento50/20/90 da traduçãoinglês corrompida. Fontedescontoatribuído“otherdesignersdesigns” trata própriaescolha, nãolimitarapenas10. Semsomar50%pacotecomdescontoindividualouinferirnovo total.
+
+“Chinese fenlacus skin” corrompido→*uma skin de estilo chinês*, semnome/heroienfeitoinventado. Atmosferaneve/lanternasenfeites/fogos/DeusesPorta. Minecraftmultiplayerforte, não classificarcomosóofflineapesarsourceagrupamentogenéricoVRsingleplayerincluiMarioportátil: usadogrupogeraloutrosjogos. DLCMarioscenaChinesa/baratosemvalor/blocoscaixaspresentes/moedascompramroupas. DarkSouls2eastereggsCavaleiroCebolavermelhoelmoLanterna e *portasusadascomoequipamentonoDLC* interpretaçãomarcada, seminventar nomeGigantePortaformal. Efeitofestivoéopcionalmeequipamento, não mudauniversoparafestivalpermanente. SwitchcomboMarioDSdigitaisembalagemcontrolesvermelhos, não ediçãojárecebidausuário. Pendências anteriores mantidas.
+
+TXT UTF-8, asteriscos equilibrados, sequência/valores e quatro registros conferidos; leitor600 preservado SHA256. Pendentes601–630; próximo631; revisão desde601. Backup: backups/agd-capitulo-630-20261208T001547Z. Commit/push manuais.
+
+## Revisão contextual e publicação offline 601–630 — 07/12/2026
+
+Escopo da rotina permanente: comparar os trinta capítulos pendentes com as fontes e o contexto anterior, corrigir nomenclatura e fluência quando sustentadas pelo contexto, preservar incertezas e integrar integralmente os TXT ao leitor. Sem renumeração, reordenação, complementos narrativos ou alteração funcional/visual da aplicação. Nenhum pedido de reconfirmação, conforme instrução específica vigente desta conversa.
+
+### Resultado da revisão
+
+Sequência contínua 1–630, sem lacuna no lote. Títulos 612 e 621 vêm da primeira linha, e 622 da primeira pergunta (segunda pergunta permanece no corpo); demais títulos são descritivos editoriais. Menus Novellunar dos anexos 602/603, datas editoriais e marcadores isolados sem conteúdo removidos. Nenhuma frase final exige complemento. Violência ficcional, falas, humor, personagens, ações e desfechos preservados.
+
+| Faixa | Continuidade conferida |
+| --- | --- |
+| 601–604 | Nove veteranos iniciam Modo Morte, morrem para a IA aprimorada, tentam por quatro horas sem vencer; Wang Laji e Gu Shaan abrem arquivos separados no Modo Aleatório. |
+| 605–608 | Grupo de nove antes chegou a 13% de vida restante. NZX entra como décimo; equipe chega a 10%, os outros nove morrem; NZX vence o restante com Artorias/vida crítica. Primeira vitória mundial de Farron é do grupo. Abertura do 608 liga participação secreta a Chen Mo, sem antecipar revelação nos diálogos. |
+| 609–613 | Chave guardada no 520 usada para compras; livros novos levam ao próximo projeto. Entrevista Han Lu precede a aprovação de Prototype por Zhang Zhongxiang. Documento pronto não significa jogo desenvolvido: o 611 esclarece isso. Remake será do primeiro Prototype, sem plano de produzir o segundo. |
+| 614–618 | Reunião de projeto e prazo pouco superior a dois meses; duas partes da abertura divulgadas. Regras físicas especiais para Alex, testes internos e memórias terceirizadas. HOK chega ao Switch, recebe anúncio cômico. No 618, desenvolvimento de Prototype é declarado concluído e lançamento marcado para 2 de fevereiro, sem ano gregoriano inferido. |
+| 619–623 | Zou transmite teste no Fácil, Shuyi assiste embaixo; prólogo mostra poderes avançados. Retorno explícito a 18 dias antes explica habilidades bloqueadas e origem no necrotério. Fuga, parkour e absorção do comandante revelam endereço de Dana, agora identificada como irmã. |
+| 624–628 | Audiência da transmissão cresce; proposta de contrato Moyu ainda não assinatura. Licenças de lan houses vendidas e divulgação local. Lançamento oficial ocorre no 626. Análises do enredo revelam Alex humano e vírus consciente, sacrifício nuclear e retorno pelo corvo. Essas sínteses não significam que Zou terminou a campanha em cena. |
+| 629–630 | Folga e prêmios da empresa; Li Jingsi empregada e visita da prima Jingwan ainda esperada. Artistas têm dois ou três anos de experiência e mudarão após bônus do emprego anterior. Eventos de Ano-Novo publicados por Qian Kun, com pacotes, descontos e elementos festivos. |
+
+### Ajustes aplicados antes da integração
+
+- 609: catálogo da pulseira alinhado aos itens já apresentados: Ajustador de Eficiência (222/284/347), Poção de Aumento de Velocidade das Mãos (101/102), Maldição do Mau Agouro (222/284), Dispositivo de Bloqueio do Medo (347/348). A lista diz explicitamente que são itens já sorteados, e os nomes anteriores resolvem as variantes inglesas. Retirada a interpretação literal e incerta “Amuleto do Leite Venenoso”. Nenhum item comprado ou quantidade alterados.
+- 613: “animações de lembranças” torna-se “cenas de memórias”, com a interpretação confirmada no 616 pelas memórias nebulosas convertidas para VR e terceirizadas.
+- 614: sobrenome Alex Mercer deixa de ser incerto, pois a fonte 622 o explicita novamente junto a Dana Mercer; retirada somente a marcação de dúvida.
+- 617: “Miyamoto Crush” substituído por “Miyamoto Anipop”, mantendo o nome do texto inglês e a marcação de incerteza, sem inventar outro título de jogo para a piada.
+- 620: melhorada a fluência da frase que descreve a visão da câmera em terceira pessoa, preservando o mesmo significado.
+- 630: Cavaleiro Cebola alinhado ao apelido Cebolão já usado em 555/557/600. Ênfase “TODOS EM PROMOÇÃO” ganha quebras legíveis, sem dividir artificialmente a palavra promoção.
+
+Apenas esses seis TXT foram modificados. Os outros 24 permaneceram byte a byte iguais aos que estavam pendentes. Manifesto AJUSTES-REVISAO.json registra cada substituição, e CONFERENCIA-FONTES.json registra fonte e hashes antes/depois.
+
+### Conferência numérica
+
+- Modo Morte: nove inicialmente, NZX como décimo; depois de Qin morrer restam nove. Mais duas baixas acumulam três fúrias, e os outros nove mortos no 607 deixam NZX sozinho. 13% é recorde anterior, 10% restante na tentativa vitoriosa. Primeiro ataque pelas costas tira 2%; não foi inventado dano fixo para os três cortes seguintes. Janela inferior a 0,5 segundo preservada.
+- Pulseira 609: 118 pontos de Felicidade; duas cápsulas a 20 de cada moeda somam 40, trinta poções a um somam 30, três auras a dez somam 30. Total 100 de cada; sobram 18 de Felicidade para 18 sorteios. Livros 5+4+3+6=18. Sem saldo monetário ou rendimento extra inventado.
+- Alturas diferentes não são erro: muro de quase dez metros na CG; saltos de quatro ou cinco na jogabilidade; queda de mais de dez andares sem dano mostrada depois. Três ou quatro tanques e três golpes para destruir um mantidos. Tempo inferior a uma hora e retorno 18 dias são marcos internos da história, não cronograma de desenvolvimento.
+- Preços 625–626: Prototype 998 yuans; licença comercial 1.998 por cápsula; trinta licenças 59.940. “Metade” frente a DS 1.988 e “dobro” de 998 são aproximações já explicitadas, sem trocar os valores. Quarenta horas a cinquenta yuans geram 2.000 de faturamento, cobrindo a licença, sem tratar isso como lucro líquido depois de despesas. Kule cobra sessenta na base (quatro horas=240) e cem para Prototype integral.
+- Audiência de milhares de espectadores e mais de vinte mil seguidores após dias são métricas distintas. Notas próximas de oito e vendas inferiores a Dark Souls sem números exatos preservados. Crescimento inicial e desempenho total não foram confundidos.
+- 629: 18.888 yuans é prêmio para todo participante; cápsula de VR é o prêmio principal, e bônus anuais acima de vinte salários do núcleo são separados. A fala inicial contraditória “grand prize” já está coerente com o detalhamento explícito do mesmo capítulo. Não equiparar todos os recém-contratados ao núcleo nem dar a cápsula a todos.
+- 630: pacote de quatro jogos por 3.288 yuans com 50% de desconto; VR recentes com 20% de desconto, outros títulos próprios com 50%, terceiros variam até 90%. Não são aumentos de preço nem pagamento de apenas 20% do valor. +1% de chance de cartas raras mantém a ambiguidade entre aumento relativo e ponto percentual. Pacote Switch $2.222 continua em itálico por moeda inconsistente na fonte; nenhum câmbio ou valor alternativo foi inventado.
+
+### Ambiguidades preservadas e limites
+
+Continuam assinalados os termos que o lote não resolve: botões ZZ duplicados do 608; grupo/contagem de auxiliares do 603; frase sobre segunda leva no 606; local Street Park/51º andar do 622; comparação de brasas +5/+10 do 605; velho lobo Heve/apelidos de Artorias do 607; algumas falas e trocadilhos do anúncio 617; equipamentos-porta do DLC e moeda Switch no 630. Essas incertezas não impedem compreender a sequência e não foram substituídas por cânone externo.
+
+GENTEC preserva a grafia repetida da fonte, com Gentek como variante registrada; Blackwatch (organização) é distinta de Blacklight (vírus). Irmão A é Alex, Mestre A é Artorias. Li Jingwan é prima mais velha de Li Jingsi, não irmã surgida por variante de pronome. EU no 628 é nome de equipe chinesa campeã da S2, não região europeia, pois troféu continua na China. Datas editoriais não foram confundidas com datas dos eventos narrativos.
+
+Classificação e aprovação de jogos, saúde, física, mercado e esportes eletrônicos pertencem às falas e ao mundo da novel; não foram tratados como instruções para operar sistemas externos nem fatos atuais que exigissem substituir a história. Sem cadastro, mensagem externa, compras ou publicações em contas reais.
+
+Primeiros 600 objetos do leitor preservados. Outros 24 TXT pendentes preservados, sete arquivos da aplicação protegidos por SHA256. Outra obra não integrada/alterada; seus TXT pendentes permanecem como estavam. Nenhuma mudança nos controles, preferências ou progresso. Backup local proporcional com 39 arquivos: nove registros/código anteriores e trinta TXT.
+
+Leitor local 1–630. Lote 601–630 revisado e integrado com as trinta fontes; nenhum TXT pendente. Próximo envio 631; próxima revisão desde 631. Seis TXT ajustados e 24 preservados. Primeiros 600 objetos e outra obra preservados. Commit/push manuais.
+
+Backup: backups/agd-publicar-revisar-601-630-20261208T001632Z. Validação automatizada em andamento.
+
+Validação concluída: cinco verificações node --check, node tests/reader.test.cjs e git diff --check aprovados. Integridade dos 630 TXT com o leitor confirmada; primeiros 600 objetos preservados. Trinta fontes, 39 backups e sete arquivos protegidos conferidos por SHA256. Seis TXT revisados, 24 preservados. Catálogo, limites, navegação móvel simulada, retomada e isolamento entre obras aprovados. Sem nova mudança funcional/visual ou inspeção visual de navegador, conforme dispensa registrada para publicação somente textual. Nenhum commit, push ou deploy executado.
