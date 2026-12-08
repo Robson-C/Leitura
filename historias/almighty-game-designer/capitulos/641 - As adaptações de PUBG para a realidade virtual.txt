@@ -1,0 +1,87 @@
+Capítulo 641 — As adaptações de PUBG para a realidade virtual
+
+Quanto à ideia de que o modo battle royale não era digno de atenção e de que as grandes produtoras de FPS não fariam algo assim... Aquilo era, obviamente, um absurdo.
+
+Não eram apenas as empresas chinesas que disputavam para imitar o modelo. As estrangeiras também estavam aprendendo com o battle royale.
+
+O presidente da EA, Andrew, elogiara PlayerUnknown’s Battlegrounds por trazer sangue novo à indústria e dissera estar muito impressionado com a equipe de desenvolvimento. Também afirmara que, no futuro, Battlefield poderia receber um modo semelhante.
+
+Ao responder a perguntas numa conferência de resultados financeiros da empresa, o presidente da Ubisoft, Yves Guillemot, também dissera que battle royale era um modo muito interessante e que talvez o incluíssem em futuros conteúdos para download de seus jogos.
+
+Se até aquelas empresas tradicionais de FPS davam tanta importância a PlayerUnknown’s Battlegrounds, era evidente que o modelo alcançara um sucesso sem precedentes.
+
+Para Chen Mo, PlayerUnknown’s Battlegrounds era a escolha com a melhor relação entre custo e resultado. Principalmente porque, mesmo em VR, o volume de recursos necessário continuava sob controle.
+
+Quanto às mecânicas, cem jogadores saltavam de paraquedas em diferentes pontos de uma ilha isolada. Sem equipamento inicial, precisavam encontrar armas, veículos e suprimentos e sobreviver até o fim.
+
+Havia quase trinta tipos de armas de fogo em PlayerUnknown’s Battlegrounds, mas aquela quantidade ainda estava dentro do que Chen Mo conseguia fazer.
+
+Os diversos itens e veículos já tinham sido criados em muitos FPS. Bastava acrescentar algumas variações.
+
+A parte mais difícil seria reproduzir o mapa inteiro.
+
+Ao contrário do mapa de League of Legends, o de PlayerUnknown’s Battlegrounds não era algo que se pudesse simplesmente guardar de cabeça. Eram 64 quilômetros quadrados, com terrenos e construções de vários tipos. Podia-se dizer que a maior parte do trabalho estaria naquele mapa.
+
+Por sorte, Chen Mo pesquisara um pouco sobre o jogo em sua vida anterior. Sites como *SNF VR* tinham imagens completas do mapa. Com as Poções de Reprodução de Memórias, provavelmente conseguiria reconstruí-lo.
+
+Algumas diferenças não seriam um problema: podia compensá-las com sua habilidade de design de fases.
+
+Na verdade, mesmo que não se lembrasse de nada, ainda daria para fazer. O design de fases podia ser lapidado com o tempo. Como a ideia e as regras básicas já estavam claras, restaria decidir a distribuição do terreno, a disposição das casas e os pontos onde os recursos apareceriam.
+
+O segundo ponto eram as configurações básicas do jogo.
+
+Em termos de ações, PlayerUnknown’s Battlegrounds tinha um componente de sobrevivência. Por isso, seus movimentos precisavam ser mais variados que os de um FPS tradicional. Incluíam até inclinar-se para a esquerda e para a direita, transpor muros e outras ações.
+
+Como faria uma versão em VR, Chen Mo pensava em acrescentar mais movimentos para tornar a experiência realista.
+
+Uma das adições seria a ação de se abrigar. O personagem encostaria as costas na cobertura e poderia sair dela para atirar a qualquer momento. Depois do disparo, voltaria automaticamente a se proteger junto ao obstáculo.
+
+(Há um sistema semelhante em GTA V e Uncharted.)
+
+Outra adição seria o tiro às cegas. Quando o jogador estivesse atrás de uma cobertura e não quisesse expor a cabeça para mirar, poderia estender apenas a arma para fora e disparar. Naturalmente, a precisão cairia bastante nessas condições.
+
+Também seria possível acrescentar um ataque com a coronha. Quando estivesse muito perto do adversário, o jogador poderia golpeá-lo com ela, causando um pequeno dano e *uma breve interrupção nos movimentos do alvo*.
+
+Quanto à locomoção, o sistema de escalada seria reforçado, permitindo subir encostas íngremes e paredes de casas. Durante a escalada, porém, o jogador ficaria *com a arma guardada*. Se caísse, sofreria dano de acordo com a altura. A escalada também teria um limite de resistência: esgotada a energia, o personagem cairia.
+
+Nem todo lugar poderia ser escalado. Só algumas encostas com solo relativamente macio e paredes que oferecessem pontos de apoio.
+
+É claro que a ideia era dar ao jogador mais opções de rota. Seria uma ação de alto risco e alta recompensa.
+
+Além disso, os jogadores ganhariam mais movimentos táticos, como rolamentos e mergulhos. Eles também consumiriam resistência e teriam um intervalo de recarga, de modo que só poderiam ser usados nos momentos decisivos.
+
+Esses movimentos poderiam interagir com os efeitos da simulação física. Por exemplo, quando o personagem fosse arremessado pela explosão de uma granada de fragmentação ou caísse de um lugar alto, poderia rolar para evitar o dano da queda e, ao mesmo tempo, ajustar sua posição.
+
+Saltar de um veículo e rolar também poderia evitar parte do dano. Mas, se a velocidade fosse alta demais, o personagem ainda morreria.
+
+O jogo também usaria algumas configurações clássicas: o recuo da arma variaria conforme a postura do personagem — em pé, agachado ou deitado —, e os projéteis perderiam altura ao longo da trajetória, por exemplo.
+
+No fim, aquelas mudanças tinham dois objetivos principais.
+
+O primeiro era tornar os confrontos mais complexos, dando mais estratégias de vitória aos jogadores que gostassem de pensar. Além disso, aproximariam o jogo de um combate real. Pelo menos, quando o inimigo o encontrasse primeiro, o jogador poderia rolar para uma cobertura e esperar uma oportunidade de contra-atacar.
+
+Quanto à aprovação do jogo, não deveria haver grandes problemas.
+
+As políticas daquele mundo eram diferentes das de sua vida anterior, e a avaliação também era mais flexível. Chen Mo ainda era membro honorário do Comitê. Se até Prototype passara, quanto mais PlayerUnknown’s Battlegrounds.
+
+Por outro lado, mesmo se *a aprovação encontrasse obstáculos*, bastaria mudar a apresentação. O contexto da história passaria a ser um treinamento militar simulado, com uma explicação logo no início de que tudo era virtual e ninguém morreria de verdade.
+
+Se ainda assim não resolvesse, podiam pendurar faixas dentro do jogo com slogans como “Treine com dedicação, proteja o país”, “Busque a excelência” e “Aperfeiçoe-se sempre”. Fariam o que fosse necessário. O importante seria destacar os valores positivos...
+
+É claro que Chen Mo não precisava criar problemas para si mesmo. PlayerUnknown’s Battlegrounds continuaria ambientado numa ilha isolada, com personagens de diferentes origens étnicas e regiões, procurando deixar o contexto do jogo o mais neutro possível.
+
+Em pouco tempo, o documento de concepção ficou pronto, e a reunião começou.
+
+Todos estavam claramente ansiosos. Afinal, aquele seria o primeiro jogo de Chen Mo no novo ano, e ninguém conseguia adivinhar o que ele faria.
+
+A maioria imaginava que continuaria na linha de Dark Souls e Super Mario Odyssey, buscando clássicos ainda maiores. Ele acabara de ganhar Jogo do Ano da TGN. Sua ambição era alcançar as estrelas; ganhar dinheiro seria secundário.
+
+Chen Mo sorriu para todos. O projetor ainda não mostrava o documento quando ele anunciou:
+
+— Nosso próximo grande projeto será PlayerUnknown’s Battlegrounds.
+
+Todos ficaram perplexos.
+
+Qian Kun perguntou, sem muita firmeza:
+
+— Hã, gerente... Já não fizemos Cavando para a Ascensão? Vai lançar uma continuação?

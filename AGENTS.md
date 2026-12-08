@@ -12,7 +12,7 @@ Não inventar explicações, números, nomes ausentes ou acontecimentos para enc
 
 Quando o usuário enviar um trecho cortado, presumir que a continuação não está disponível. Na revisão acionada por “publique”, completar a frase interrompida com a menor intervenção que preserve a coerência com o capítulo e a sequência. Marcar somente o trecho acrescentado em itálico no TXT e no leitor e registrar o corte e o complemento na tabela. Considerar o capítulo completo para publicação. Consultar o usuário apenas quando o contexto não permitir um fechamento coerente.
 
-Último lote revisado e integrado em Almighty Game Designer: 631–640. Leitor local até 640. Próximo envio e próxima revisão a partir do 641.
+Último lote revisado e integrado em Almighty Game Designer: 651–660. Leitor local até 660. Próximo envio e próxima revisão a partir do 661.
 
 
 ## Esclarecimento vigente do usuário — 21/10/2026

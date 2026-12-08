@@ -3847,7 +3847,127 @@
       "chapter": 640,
       "title": "A escolha de PlayerUnknown’s Battlegrounds",
       "file": "capitulos/640 - A escolha de PlayerUnknown’s Battlegrounds.txt"
+    },
+    {
+      "source": 641,
+      "chapter": 641,
+      "title": "As adaptações de PUBG para a realidade virtual",
+      "file": "capitulos/641 - As adaptações de PUBG para a realidade virtual.txt"
+    },
+    {
+      "source": 642,
+      "chapter": 642,
+      "title": "As cinco vantagens de PUBG",
+      "file": "capitulos/642 - As cinco vantagens de PUBG.txt"
+    },
+    {
+      "source": 643,
+      "chapter": 643,
+      "title": "A diversão de PUBG e o problema das trapaças",
+      "file": "capitulos/643 - A diversão de PUBG e o problema das trapaças.txt"
+    },
+    {
+      "source": 644,
+      "chapter": 644,
+      "title": "Um servidor reservado aos trapaceiros",
+      "file": "capitulos/644 - Um servidor reservado aos trapaceiros.txt"
+    },
+    {
+      "source": 645,
+      "chapter": 645,
+      "title": "Olho de Deus e os novos concorrentes",
+      "file": "capitulos/645 - Olho de Deus e os novos concorrentes.txt"
+    },
+    {
+      "source": 646,
+      "chapter": 646,
+      "title": "Uma resposta de dois segundos",
+      "file": "capitulos/646 - Uma resposta de dois segundos.txt"
+    },
+    {
+      "source": 647,
+      "chapter": 647,
+      "title": "O primeiro trailer de PUBG",
+      "file": "capitulos/647 - O primeiro trailer de PUBG.txt"
+    },
+    {
+      "source": 648,
+      "chapter": 648,
+      "title": "A reação ao trailer e o retorno do Velho P",
+      "file": "capitulos/648 - A reação ao trailer e o retorno do Velho P.txt"
+    },
+    {
+      "source": 649,
+      "chapter": 649,
+      "title": "Os primeiros passos do Velho P em PUBG",
+      "file": "capitulos/649 - Os primeiros passos do Velho P em PUBG.txt"
+    },
+    {
+      "source": 650,
+      "chapter": 650,
+      "title": "A primeira partida do Velho P",
+      "file": "capitulos/650 - A primeira partida do Velho P.txt"
+    },
+    {
+      "source": 651,
+      "chapter": 651,
+      "title": "O salto em Pochinki",
+      "file": "capitulos/651 - O salto em Pochinki.txt"
+    },
+    {
+      "source": 652,
+      "chapter": 652,
+      "title": "Uma entrega especial para o Velho P",
+      "file": "capitulos/652 - Uma entrega especial para o Velho P.txt"
+    },
+    {
+      "source": 653,
+      "chapter": 653,
+      "title": "A tentação dos suprimentos aéreos",
+      "file": "capitulos/653 - A tentação dos suprimentos aéreos.txt"
+    },
+    {
+      "source": 654,
+      "chapter": 654,
+      "title": "O duelo no círculo final",
+      "file": "capitulos/654 - O duelo no círculo final.txt"
+    },
+    {
+      "source": 655,
+      "chapter": 655,
+      "title": "Zou Zhuo enfrenta os bots",
+      "file": "capitulos/655 - Zou Zhuo enfrenta os bots.txt"
+    },
+    {
+      "source": 656,
+      "chapter": 656,
+      "title": "Para você, é inteligência artificial",
+      "file": "capitulos/656 - Para você, é inteligência artificial.txt"
+    },
+    {
+      "source": 657,
+      "chapter": 657,
+      "title": "O lançamento e a promessa de não ter compras internas",
+      "file": "capitulos/657 - O lançamento e a promessa de não ter compras internas.txt"
+    },
+    {
+      "source": 658,
+      "chapter": 658,
+      "title": "A guerra entre os três FPS",
+      "file": "capitulos/658 - A guerra entre os três FPS.txt"
+    },
+    {
+      "source": 659,
+      "chapter": 659,
+      "title": "Se PUBG fosse como certos jogos",
+      "file": "capitulos/659 - Se PUBG fosse como certos jogos.txt"
+    },
+    {
+      "source": 660,
+      "chapter": 660,
+      "title": "A virada na guerra de palavras",
+      "file": "capitulos/660 - A virada na guerra de palavras.txt"
     }
   ],
-  "notes": "Leitor local 1–640. Lote 631–640 revisado com as dez fontes e integrado integralmente; nenhum TXT pendente. Próximo envio 641; próxima revisão desde 641. Três TXT ajustados e sete preservados. Dúvidas da fonte mantidas em itálico e registradas. Commit/push manuais."
+  "notes": "Leitor local 1–660. Lote 651–660 revisado com as dez fontes e integrado integralmente; nenhum TXT pendente. Próximo envio 661; próxima revisão desde 661. TXT 659 ajustado, nove preservados. Dúvidas da fonte mantidas em itálico e registradas. Commit/push manuais."
 }

@@ -1,0 +1,83 @@
+Capítulo 644 — Um servidor reservado aos trapaceiros
+
+O problema das trapaças nos FPS sempre fora uma das maiores dores de cabeça dos designers, mesmo na VR.
+
+Isso se devia principalmente às características do gênero. Para garantir a fluidez, os FPS usavam muitas soluções que dependiam de processamento local. Na prática, isso abria espaço para programas externos modificarem os dados.
+
+Mesmo com a reformulação da plataforma VR, continuava muito difícil eliminar completamente a influência dos cheats, sobretudo nos jogos de tiro.
+
+A maioria das empresas ainda combatia as trapaças pelo lado técnico. Por exemplo, aprimorava os padrões de desenvolvimento para reduzir as brechas do próprio jogo, dificultar as adulterações e identificar com mais facilidade cheats disfarçados de programas normais. Assim, podia detectá-los e interrompê-los.
+
+Mas, para cada avanço na defesa, surgia um avanço no ataque. Quem criava os cheats tinha a vantagem de ser o atacante. Como acontecia em muitos jogos, encontrar um bug era muito mais fácil que corrigi-lo.
+
+Além disso, o lucro de desenvolver *cheats para jogos de tiro* era enorme. A perspectiva de ganhar dinheiro atraía uma multidão de criadores de trapaças.
+
+Em outros jogos, mesmo quem usasse cheats ainda seria limitado pelos atributos do personagem. Nos FPS, a situação era completamente diferente. Vida e morte podiam ser decididas em poucos milissegundos, e as trapaças proporcionavam a maior vantagem possível.
+
+Quanto ao famoso sistema VAC da vida anterior de Chen Mo, ele *não resolvia o problema sozinho* e só podia servir como apoio.
+
+Quando detectava uma anomalia na memória ou em outros componentes do equipamento de um usuário, o sistema esperava algum tempo antes de bani-lo. Assim, ficava mais difícil para o criador do cheat descobrir qual trecho de código acionara a detecção.
+
+Embora sua precisão fosse relativamente alta, o maior problema era a demora para agir. Para muitos trapaceiros habituais, esse tipo de banimento não significava grande coisa.
+
+Afinal, a maioria mantinha várias contas. Bastava trocar de conta quando uma fosse banida.
+
+Identificar cheats pela detecção de programas também era difícil na vida anterior de Chen Mo.
+
+Muitos sistemas antitrapaça já analisavam os dados dos jogadores. Mas, como a inteligência artificial não era tão avançada e os dados disponíveis eram insuficientes, não conseguiam determinar com precisão se alguém trapaceava ou simplesmente jogava muito bem.
+
+Afinal, havia uma diferença enorme entre os números de um especialista e os de um novato.
+
+Por isso, algumas pessoas chamavam, de brincadeira, o sistema FairFight de Battlefield 1 de “sistema oficial contra jogadores bons”. Ele era pouco amigável com os mais habilidosos e cometia erros com frequência.
+
+Até aquele momento, o método mais eficaz era *usar um sistema de detecção com permissões elevadas*, como Chen Mo fizera em Overwatch.
+
+Esse tipo de sistema tinha um nível de acesso muito alto e era ativado antes de entrar no jogo. Recolhia vários tipos de dados, monitorava os processos do equipamento e ocultava a memória do jogo. Assim que detectava um programa tentando interferir nos dados, tomava as medidas correspondentes. Se encontrasse uma situação que não conseguisse resolver, podia até encerrar o jogo diretamente.
+
+É claro que, em princípio, um programa com tantas permissões não era muito diferente dos chamados programas invasivos. O preço era permitir que o sistema observasse cada ação do usuário.
+
+De um lado, isso podia invadir sua privacidade. De outro, prejudicava, até certo ponto, a fluidez do jogo.
+
+Mas, de qualquer forma, era o método mais eficaz naquele momento.
+
+Chen Mo sabia muito bem disso. Por isso, quando Overwatch foi inundado por cheats, adotou sem hesitar aquele programa de detecção e baniu as trapaças mais simples.
+
+Em tempos de caos, eram necessárias medidas duras. Às vezes, cautela em excesso também acabava prejudicando os jogadores.
+
+Além disso, as cápsulas de VR eram diferentes dos PCs: sua função principal era rodar jogos.
+
+Mesmo assim, o sistema não era onipotente. Na vida anterior de Chen Mo, por exemplo, existiam macros de mouse nos jogos de PC.
+
+Nos jogos de VR do mundo paralelo, também havia dispositivos auxiliares de entrada capazes de enganar os programas de detecção e modificar os sinais de consciência dos jogadores. Com isso, até alguém que atirava mal conseguia melhorar muito sua precisão.
+
+O raciocínio de Chen Mo voltou ao ponto inicial. Seria possível usar inteligência artificial para determinar se alguém era habilidoso ou trapaceava?
+
+Os jogos anteriores não conseguiam fazer isso porque a IA ainda era limitada. Avaliar o nível real do jogador a partir dos vários dados frequentemente resultava em grandes erros.
+
+Mas a inteligência artificial do sistema Pangu já era avançada o bastante. Analisando e verificando dados reais de muitos jogadores, poderia identificar melhor quais ações se pareciam com as de um ser humano e distinguir trapaceiros de especialistas.
+
+Em certo sentido, o sistema Pangu e Origin eram os “cheats” mais avançados do mundo. Conseguiam até simular completamente as ações humanas, a ponto de parecerem reais.
+
+Por isso, sua capacidade de julgar se determinada ação fora executada por um ser humano certamente seria mais precisa que a da maioria das pessoas.
+
+O plano de Chen Mo era, primeiro, fornecer ao sistema Pangu critérios adequados de análise por meio de muitos dados. Assim, a IA aprenderia os hábitos e o desempenho dos humanos dentro do jogo, bem como as probabilidades correspondentes.
+
+Depois, em determinados momentos da partida, a verificação seria acionada. Por exemplo, ao eliminar mais de oito pessoas ou conquistar a vitória. O sistema examinaria os dados enviados pelo jogador ao longo de toda a partida. Se encontrasse algo anormal, ele passaria a ser considerado suspeito.
+
+É claro que jogadores denunciados com frequência também seriam investigados.
+
+Além disso, certas situações nos dados da partida acionariam um alerta da IA. Por exemplo, se a mira de alguém permanecesse travada no pescoço ou na cintura dos inimigos com uma frequência significativamente superior à normal, isso também dispararia a verificação.
+
+Para quem tivesse o uso de cheats confirmado, a punição variaria conforme o tipo de trapaça.
+
+Cheats especiais, como vida travada, visão através de paredes, *explosão de aviões* e *atração de jogadores*, resultariam em banimento permanente. Essas trapaças não faziam esforço algum para disfarçar e não deixavam margem para confusão. Eram básicas demais, e não havia motivo para mantê-las.
+
+Já para os usuários de *ajustes discretos de mira* ou de assistência de mira, Chen Mo preparara uma brincadeira maliciosa.
+
+Primeiro, eles seriam punidos na própria partida. O jogo faria surgir, num local escondido, um agente controlado por inteligência artificial, que eliminaria o trapaceiro ali mesmo.
+
+Depois, o sistema marcaria o jogador com uma etiqueta oculta de trapaceiro. Ao procurar outra partida, ele só encontraria outros trapaceiros, num servidor especial reservado a eles.
+
+Esse servidor teria exatamente a mesma aparência de um servidor normal, mas estaria cheio de usuários de cheats e misturado a muitos jogadores controlados por IA.
+
+Como todos aqueles trapaceiros eram bons em disfarçar, não perceberiam tão depressa que tinham entrado num servidor só para gente como eles.
