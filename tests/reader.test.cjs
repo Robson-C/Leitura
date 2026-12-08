@@ -108,6 +108,21 @@ for(let i=0;i<30;i++){app.get('font-increase').click();app.flush();}assert.equal
 for(let i=0;i<30;i++){app.get('font-decrease').click();app.flush();}assert.equal(app.saved().settings.fontSize,16);assert.equal(app.get('font-decrease').disabled,true);
 app.get('line-height').value='2.2';app.get('line-height').handlers.change();app.flush();assert.equal(app.saved().settings.lineHeight,2.2);
 app.get('text-width').value='880';app.get('text-width').handlers.change();app.flush();assert.equal(app.saved().settings.width,880);
+// Extra ampla conserva progresso, tamanho da fonte e preferencia ao reabrir.
+const extraWide=boot();extraWide.browser.scrollTo(0,3500);extraWide.listeners.scroll();extraWide.context.timer();
+const extraWideRatio=extraWide.saved().positions[279];
+const extraWideFont=extraWide.saved().settings.fontSize;
+extraWide.get('text-width').value='1360';extraWide.get('text-width').handlers.change();extraWide.flush();
+assert.equal(extraWide.saved().settings.width,1360);
+assert.equal(extraWide.context.document.documentElement.style['--text-width'],'1360px');
+assert.equal(extraWide.saved().positions[279],extraWideRatio);
+assert.equal(extraWide.saved().settings.fontSize,extraWideFont);
+const extraWideResume=boot(JSON.stringify(extraWide.saved()));
+assert.equal(extraWideResume.saved().settings.width,1360);
+assert.equal(extraWideResume.get('text-width').value,1360);
+assert.equal(extraWideResume.saved().positions[279],extraWideRatio);
+assert(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('<option value="1360">Extra ampla</option>'));
+extraWideResume.get('reset-settings').click();extraWideResume.flush();assert.equal(extraWideResume.saved().settings.width,720);
 assert.equal(app.get('reading-progress').attributes['aria-valuenow'],String(Math.round(app.saved().positions[279]*100)));
 assert.match(app.get('header-title').textContent,/279/);
 assert.equal(app.get('index-toggle').attributes['aria-expanded'],'true');

@@ -71,7 +71,7 @@
     theme: ['light','sepia','dark'].includes(stored.settings?.theme) ? stored.settings.theme : defaults.theme,
     fontSize: bounded(stored.settings?.fontSize,16,30,20),
     lineHeight: bounded(stored.settings?.lineHeight,1.4,2.4,1.9),
-    width: [600,720,880].includes(stored.settings?.width) ? stored.settings.width : 720
+    width: [600,720,880,1360].includes(stored.settings?.width) ? stored.settings.width : 720
   };
   let sidebarVisible = typeof stored.sidebarVisible === 'boolean' ? stored.sidebarVisible : true;
   let mobileLibraryOpen = false;

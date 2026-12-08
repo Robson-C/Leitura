@@ -15,6 +15,7 @@ Inclui 522 capítulos consecutivos, de 279 a 800. As fontes 497 e 498 foram reun
 - Escolha o capítulo no índice. O botão **Índice**, no cabeçalho, mostra ou esconde a barra de capítulos também no computador. Sua escolha no computador fica salva; ao esconder a barra, o texto ocupa o espaço disponível respeitando a largura escolhida. No celular, o índice abre sobre a página e fecha ao selecionar um capítulo.
 - Use **Anterior** e **Próximo capítulo** ao final do texto.
 - No cabeçalho fixo, use **A− / A+** para ajustar a fonte. Os seletores **Tema**, **Espaço** e **Largura** ficam ao lado. **↺** restaura a aparência padrão.
+- Em **Largura**, escolha Estreita (600 px), Confortável (720 px), Ampla (880 px) ou **Extra ampla (1.360 px)**. O texto continua limitado ao espaço disponível, sem aumentar a fonte; a escolha fica salva por obra.
 - O cabeçalho mostra o capítulo atual e a porcentagem lida; a barra fina logo abaixo acompanha o progresso. Em telas estreitas, os controles se distribuem em linhas.
 - O capítulo, a posição e as preferências são guardados automaticamente no armazenamento local do navegador. Use o mesmo navegador e o mesmo caminho do arquivo ao retornar.
 - A mensagem no rodapé informa se o salvamento está disponível. Limpar os dados do navegador, mudar de navegador/perfil, mover a pasta ou certas restrições a arquivos locais pode impedir a retomada. A leitura funciona mesmo quando o salvamento é bloqueado.

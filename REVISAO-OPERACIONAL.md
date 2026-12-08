@@ -11970,3 +11970,12 @@ Leitor local 1–630. Lote 601–630 revisado e integrado com as trinta fontes; 
 Backup: backups/agd-publicar-revisar-601-630-20261208T001632Z. Validação automatizada em andamento.
 
 Validação concluída: cinco verificações node --check, node tests/reader.test.cjs e git diff --check aprovados. Integridade dos 630 TXT com o leitor confirmada; primeiros 600 objetos preservados. Trinta fontes, 39 backups e sete arquivos protegidos conferidos por SHA256. Seis TXT revisados, 24 preservados. Catálogo, limites, navegação móvel simulada, retomada e isolamento entre obras aprovados. Sem nova mudança funcional/visual ou inspeção visual de navegador, conforme dispensa registrada para publicação somente textual. Nenhum commit, push ou deploy executado.
+
+
+## 08/12/2026 — Opção de largura Extra ampla
+
+Usuário aprovou a proposta de adicionar Extra ampla com limite de 1.360 px. index.html ganhou a quarta opção e app.js passou a aceitar 1360 no carregamento das preferências. O CSS existente limita o leitor e os metadados à largura escolhida ou ao espaço disponível, mantendo margens responsivas; nenhuma alteração de fonte, capítulos, controles restantes ou chaves de salvamento. LEIA-ME atualizado.
+
+Validação executada: node --check app.js, node tests/reader.test.cjs e git diff --check aprovados. Teste adicional confirma seleção 1360, aplicação da variável CSS, preservação da fonte e da proporção lida, persistência/reabertura e restauração do padrão 720. DOM simulado não comprova geometria visual real; sem navegador nesta alteração pequena de regra de largura, conforme dispensa vigente.
+
+Backup: backups/extra-ampla-20261208T110408Z/, cinco arquivos anteriores e manifest.json com SHA256 conferidos. Reversão: restaurar index.html, app.js, tests/reader.test.cjs, LEIA-ME.md e REVISAO-OPERACIONAL.md desse backup. Sem commit, push ou implantação; arquivos locais completos para revisão e envio manual. Próxima tradução continua 631, leitor AGD até 630.
