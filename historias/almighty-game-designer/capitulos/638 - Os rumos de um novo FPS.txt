@@ -1,0 +1,95 @@
+Capítulo 638 — Os rumos de um novo FPS
+
+Quanto à situação atual dos FPS...
+
+Os jogos chineses do gênero ainda ficavam atrás dos produzidos no exterior.
+
+Assim como na vida anterior de Chen Mo, os FPS nacionais eram, em sua maioria, jogos online. Já uma grande parte dos títulos estrangeiros era voltada à experiência para um jogador.
+
+Criar um FPS de grande porte continuava sendo muito difícil. Além de conhecimentos especializados sobre diversos tipos de armas de fogo, era preciso construir um amplo cenário de guerra moderna, dominar assuntos militares e históricos e conhecer a fundo os vários armamentos modernos.
+
+Se pudesse, Chen Mo gostaria de criar um grande campo de batalha moderno, como em Call of Duty e *Battlefield*. Mas aquilo era difícil demais...
+
+Se fosse apenas um FPS básico, tudo bem. Não passaria de alguns mapas, armas e movimentos de personagens. O problema era que os jogadores já estavam cansados desse tipo de jogo. Wolf Soul, Fire Assault e vários FPS estrangeiros já tinham superado aquela fase havia muito tempo.
+
+Como designer de classe S, Chen Mo podia acessar vários bancos de dados e até alguns conhecimentos militares sigilosos por meio de seus contatos no Comitê de Jogos. Mas não tinha tempo para estudar tudo aquilo.
+
+Além disso, ele não gostava de desenvolver jogos em áreas que não dominava ou para as quais não estivesse preparado.
+
+É verdade que já sorteara livros de habilidades sobre armamentos modernos. Mas eram todos de nível iniciante, com conteúdo relativamente simples. Bastavam para criar aviões e tanques como os de Prototype, porém aquilo era pouco mais que uma casca. Fazer algo mais complexo já seria difícil.
+
+Para Chen Mo, era melhor escolher um jogo de escopo menor, mais simples de produzir e com maior apelo para os jogadores.
+
+*Sétimo dia do Ano-Novo*, primeiro dia de trabalho.
+
+Para Chen Mo, o Festival da Primavera era praticamente igual todos os anos: entediante.
+
+Talvez muitos jovens de hoje sentissem o mesmo. O Ano-Novo já não parecia uma festa alegre, mas uma espécie de ritual que os deixava desconfortáveis.
+
+Não dava para escapar. Se não voltassem para casa, certamente se sentiriam solitários. Mas, se voltassem, teriam de enfrentar algumas coisas de que não gostavam.
+
+Era um dilema. Alguns jovens chegavam a desejar que o Festival da Primavera nem existisse.
+
+Chen Mo não tinha vontade de passar tanto tempo na casa dos pais. Afinal, era desenvolvendo jogos que se sentia mais feliz.
+
+Além disso, agora tinha liberdade para organizar seu tempo. Se quisesse apenas visitar os pais, podia voltar a qualquer momento. Não precisava esperar o Festival da Primavera.
+
+A maioria dos funcionários da loja de experimentação já estava de volta. Só alguns, que moravam mais longe, tinham pedido licença e ainda não haviam retornado.
+
+Também não havia muitos jogadores. Afinal, era o primeiro dia de trabalho depois do feriado, e pouca gente estava sem nada para fazer.
+
+Mas três rostos conhecidos apareceram naquele dia: Jia Peng, Wen Lingwei e Chang Xiuya.
+
+Su Jinyu e Qian Kun já tinham feito os preparativos. Fazia muito tempo que não se reuniam, e todos estavam felizes. Para comemorar e dar as boas-vindas aos três, Chen Mo até convidou o grupo para almoçar.
+
+Como era o primeiro dia de trabalho do ano, a maioria ainda estava no ritmo do feriado. Chen Mo não distribuiu nenhuma tarefa especial. Apenas pediu que concluíssem as pendências e se preparassem.
+
+Por coincidência, ele também queria aproveitar aquele tempo para terminar o documento de concepção do jogo novo.
+
+Sede da Emperor Dynasty Entertainment, sala de reuniões.
+
+Lin Chaoxu estava sentado ao centro, examinando o material à sua frente enquanto ouvia os outros designers discutirem.
+
+Não havia muitos designers presentes, mas todos eram figuras importantes na Emperor Dynasty Entertainment, e a maioria tinha experiência com FPS.
+
+Estava ali Qin Xiao, designer de Wolf Soul, um dos três principais FPS do país.
+
+Jin Jieguang, gerente de operações que participara de Gunfire.
+
+E Sun Bing, designer principal de Gunfire.
+
+Também estavam presentes o diretor de operações de Wolf Soul, o designer das funções centrais, consultores especializados e integrantes da equipe criativa principal de Gunfire, entre outros.
+
+Embora a indústria nacional de FPS não se comparasse às empresas ocidentais, a Emperor Dynasty Entertainment reunia boa parte dos talentos do país naquele gênero.
+
+No mercado nacional, os FPS eram um de seus pontos fortes.
+
+Pelo menos naquele momento, o setor continuava dominado pela Emperor Dynasty Entertainment, pela Zen Entertainment e pela Thunderbolt Entertainment.
+
+E o objetivo daquela reunião era discutir um novo projeto de FPS.
+
+Era evidente que a Emperor Dynasty Entertainment também recebera o comunicado do Comitê de Jogos e considerava desenvolver um novo título do gênero.
+
+Lin Chaoxu, porém, ainda não decidira se faria o projeto nem qual seria o caminho. Por isso, convocara os designers mais experientes em FPS da empresa para discutir o assunto.
+
+Jin Jieguang pigarreou.
+
+— Vou começar resumindo o ponto principal. Desta vez, a intenção do Comitê de Jogos está clara: querem que usemos o motor Pangu mais recente para desenvolver um FPS que também possa servir ao treinamento militar em VR. Nossa discussão de hoje é sobre a viabilidade do projeto e, se decidirmos fazê-lo, qual direção seguir.
+
+Lin Chaoxu olhou para Sun Bing.
+
+— Comece você.
+
+Sun Bing assentiu, organizou os documentos à sua frente e disse:
+
+— Com o senhor Lin e o senhor Qin aqui, minhas opiniões só podem servir como uma contribuição inicial para estimular ideias melhores. Ainda não posso dizer se devemos fazer o projeto ou não. Vou apenas compartilhar algumas observações sobre a situação atual dos FPS no país.
+
+Sun Bing era o designer principal de Gunfire. Embora o jogo, assim como Cataclismo Ancestral, fosse basicamente um projeto fracassado, seu desempenho geral ainda era um pouco melhor, e ele continuava em operação.
+
+A rigor, o que derrubara Gunfire fora a disputa dos modos ranqueados. Considerando apenas a qualidade do jogo, ele estava acima da média nacional. Como designer principal do projeto, Sun Bing tinha bastante experiência com FPS. Por isso, sua opinião era importante para Lin Chaoxu.
+
+Sun Bing claramente se preparara antes de vir. Sua exposição era organizada e lógica.
+
+— Atualmente, Wolf Soul, Fire Assault e Overwatch são os três principais FPS do país. Em termos de jogabilidade, Wolf Soul e Fire Assault são um pouco mais tradicionais, enquanto Overwatch é relativamente inovador.
+
+— Antes, todos achavam que Overwatch indicaria o rumo dos FPS. Afinal, ele se tornou muito popular e até ganhou o prêmio de Jogo do Ano. Mas, pelo que vemos agora, seu desenvolvimento se estabilizou. Talvez já não haja tanto espaço para crescer.

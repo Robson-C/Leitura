@@ -1,0 +1,83 @@
+Capítulo 640 — A escolha de PlayerUnknown’s Battlegrounds
+
+Na loja de experimentação, Chen Mo continuava trabalhando no documento de concepção.
+
+Para ele, havia muitas opções de FPS. Vários dos grandes jogos do gênero em sua vida anterior tinham vantagens próprias.
+
+Mas, considerando suas capacidades atuais e os requisitos do projeto, as opções não eram tantas.
+
+Primeiro, podia descartar os grandes cenários de guerra moderna. Por um lado, ainda não tinha experiência acumulada nem capacidade suficiente. Por outro, os jogadores do país não se interessavam tanto por aquilo.
+
+Se desenvolvesse um jogo assim, provavelmente seu mercado principal estaria na Europa e nos Estados Unidos. Na China, não teria tanta vantagem sobre Wolf Soul e Fire Assault.
+
+Segundo, embora o jogo fosse usado no treinamento militar, precisava, acima de tudo, atender ao gosto dos jogadores nacionais. Seria um jogo, não um simulador de guerra moderna feito exclusivamente para as forças armadas.
+
+Se o objetivo fosse apenas simular a guerra, a melhor escolha seria Armed Assault. Mas, como jogo, ele exigia muito do computador e tinha controles complexos demais. Aproximava-se ao máximo das condições reais da guerra moderna. Talvez não desse prejuízo, mas dificilmente se tornaria popular.
+
+Além disso, com suas capacidades atuais, Chen Mo teria muita dificuldade para fazer algo assim.
+
+E oferecer o jogo às forças armadas não significava destiná-lo apenas às forças especiais. Havia tantos soldados comuns e policiais no país. Quantos eram das forças especiais? Se o projeto atendesse apenas a esse pequeno grupo, seria um investimento ainda mais desproporcional.
+
+Se as forças especiais quisessem treinar, podiam usar cenários reais, pessoas fazendo o papel de reféns e assim por diante. Afinal, eram unidades de elite. Por mais realista que fosse um jogo de VR, ele não se compararia a um ambiente real de treinamento.
+
+Por isso, o jogo precisava ter aplicação mais ampla. Os modos de Wolf Soul e Fire Assault voltados ao uso militar, por exemplo, eram basicamente tiroteios em mapas específicos.
+
+Naquele estágio, os FPS em VR tinham duas funções principais.
+
+A primeira era desenvolver reação, percepção da situação, cooperação e habilidades individuais de combate para lidar com confrontos complexos e variados. O jogo não serviria apenas aos soldados, mas também à polícia armada, à polícia comum e a outras forças.
+
+Fazer policiais aprenderem operações avançadas de que apenas as forças especiais precisavam não seria útil para a maioria.
+
+A segunda era trazer um pouco de diversão à rotina monótona de treinamento. Por mais realistas que fossem os jogos de VR, não substituíam o treinamento diário das forças armadas. Serviam como uma forma de variar a rotina e relaxar.
+
+Além disso, um jogo de VR continuava sendo um jogo. O objetivo principal de Chen Mo era criar um bom FPS e conquistar o mercado. Transformá-lo num programa de treinamento militar era apenas um objetivo secundário.
+
+Era a mesma coisa que acontecera na reunião da Emperor Dynasty Entertainment: a primeira preocupação fora encontrar novidades que agradassem aos jogadores, não atender melhor às exigências do Comitê de Jogos.
+
+Quando acumulasse bastante experiência com FPS e as condições fossem favoráveis, o objetivo final poderia ser criar, em VR, um simulador de guerra moderna como Armed Assault.
+
+Mesmo que conseguisse, porém, não haveria tanta gente disposta a jogar. Afinal, quanto mais próximo da realidade, mais complexo; quanto mais complexo, menor o público. A essa altura, já não desenvolveria o jogo para lucrar, mas para conquistar um lugar na história.
+
+É claro que seria um processo gradual. Não era só Chen Mo: nem os designers do mundo inteiro conseguiam fazer aquilo ainda. A tecnologia de VR também não estava nesse nível. Era assunto para o futuro.
+
+O mesmo raciocínio se aplicava a outros jogos semelhantes para um jogador. Embora tivessem qualidades próprias aos olhos dos fãs mais dedicados de FPS, o que mais importava para Chen Mo era a relação entre custo e resultado.
+
+Usar o mínimo de recursos para alcançar o melhor resultado. *Não havia por que complicar as coisas*.
+
+Para ele, havia um atalho.
+
+PlayerUnknown’s Battlegrounds.
+
+Era uma escolha engenhosa porque, embora fosse completamente diferente dos FPS tradicionais, não era difícil de desenvolver.
+
+Como jogo, PlayerUnknown’s Battlegrounds podia ser considerado um enorme sucesso. Fora extremamente popular tanto na China quanto no exterior, chegando até a pessoas que normalmente não jogavam FPS.
+
+Já fazia dois anos desde o lançamento de League of Legends, mas Chen Mo ainda não lançara um fenômeno capaz de dominar a plataforma VR. Aquele momento decisivo era perfeito para trazer PlayerUnknown’s Battlegrounds.
+
+É claro que isso não significava que o jogo conquistaria toda a VR nem que acabaria com todos os outros FPS. Era uma maneira muito nova de jogar, mas o gênero ainda tinha bastante espaço para se desenvolver.
+
+Para Chen Mo, depois de PlayerUnknown’s Battlegrounds ainda viriam FPS com conteúdos mais ricos. Apenas teriam objetivos diferentes.
+
+No caso de PlayerUnknown’s Battlegrounds, o grande triunfo estava na concepção de design.
+
+Na verdade, seu nível tecnológico não era especialmente alto. Muitos FPS bem mais antigos já poderiam ter feito aquilo. Mas, como faltava a ideia de design, nenhum jogo conseguira aperfeiçoar um modo battle royale semelhante.
+
+De DayZ a H1Z1 e, depois, a PlayerUnknown’s Battlegrounds, os modos desse tipo evoluíram continuamente.
+
+Na vida anterior de Chen Mo, DayZ era inicialmente apenas um mod de Armed Assault 2, jogo lançado em 2009.
+
+Armed Assault 2 já permitia que vários jogadores sobrevivessem e lutassem num mapa enorme. Mas PlayerUnknown’s Battlegrounds, que realmente aperfeiçoou aquele modo, só se tornou popular em 2017. Havia um intervalo de oito anos entre os dois.
+
+É claro que existira progresso tecnológico, mas ele estava longe de ser o fator decisivo para o sucesso ou o fracasso de um jogo.
+
+Desde o surgimento do mod DayZ, em 2012, passando por H1Z1, em 2015, até PlayerUnknown’s Battlegrounds, em 2017, aquele modelo se desenvolvera e aperfeiçoara sem parar. E isso também era inseparável dos esforços contínuos de Brandon, o pai de PlayerUnknown’s Battlegrounds.
+
+Em certo sentido, Brandon também merecia estar entre os grandes designers. Afinal, fora ele quem criara e aperfeiçoara todo aquele modo de jogo de sobrevivência até o último participante.
+
+É claro que a ideia do battle royale vinha do filme japonês Battle Royale. Mas havia uma enorme distância entre um filme e um jogo de verdade. Entre bilhões de pessoas no mundo, só Brandon conseguira transformar aquela ideia em realidade.
+
+Na vida anterior de Chen Mo, PlayerUnknown’s Battlegrounds não era o melhor FPS em qualidade. Muitos fãs veteranos do gênero podiam apontar defeitos sob vários aspectos.
+
+Mas era inegável que Brandon, como designer, merecia nota máxima pelas ideias. Quanto aos problemas de execução do jogo, a responsabilidade era da equipe técnica, não do designer.
+
+Não era como se o designer pudesse simplesmente escrever um documento e fazer desaparecer todos os bugs e programas de trapaça do jogo.

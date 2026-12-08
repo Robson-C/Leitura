@@ -3787,7 +3787,67 @@
       "chapter": 630,
       "title": "Descontos por toda parte",
       "file": "capitulos/630 - Descontos por toda parte.txt"
+    },
+    {
+      "source": 631,
+      "chapter": 631,
+      "title": "Uma visita para conferir o emprego",
+      "file": "capitulos/631 - Uma visita para conferir o emprego.txt"
+    },
+    {
+      "source": 632,
+      "chapter": 632,
+      "title": "A revanche dos jogadores e o convite da TGN",
+      "file": "capitulos/632 - A revanche dos jogadores e o convite da TGN.txt"
+    },
+    {
+      "source": 633,
+      "chapter": 633,
+      "title": "Os indicados a Jogo do Ano",
+      "file": "capitulos/633 - Os indicados a Jogo do Ano.txt"
+    },
+    {
+      "source": 634,
+      "chapter": 634,
+      "title": "Dark Souls conquista o prêmio de Jogo do Ano",
+      "file": "capitulos/634 - Dark Souls conquista o prêmio de Jogo do Ano.txt"
+    },
+    {
+      "source": 635,
+      "chapter": 635,
+      "title": "O verdadeiro custo de todos os heróis e skins",
+      "file": "capitulos/635 - O verdadeiro custo de todos os heróis e skins.txt"
+    },
+    {
+      "source": 636,
+      "chapter": 636,
+      "title": "Os versos de Ano-Novo da Thunderbolt Gaming",
+      "file": "capitulos/636 - Os versos de Ano-Novo da Thunderbolt Gaming.txt"
+    },
+    {
+      "source": 637,
+      "chapter": 637,
+      "title": "Uma missão especial para depois do Ano-Novo",
+      "file": "capitulos/637 - Uma missão especial para depois do Ano-Novo.txt"
+    },
+    {
+      "source": 638,
+      "chapter": 638,
+      "title": "Os rumos de um novo FPS",
+      "file": "capitulos/638 - Os rumos de um novo FPS.txt"
+    },
+    {
+      "source": 639,
+      "chapter": 639,
+      "title": "A aposta da Emperor Dynasty para o novo FPS",
+      "file": "capitulos/639 - A aposta da Emperor Dynasty para o novo FPS.txt"
+    },
+    {
+      "source": 640,
+      "chapter": 640,
+      "title": "A escolha de PlayerUnknown’s Battlegrounds",
+      "file": "capitulos/640 - A escolha de PlayerUnknown’s Battlegrounds.txt"
     }
   ],
-  "notes": "Leitor local 1–630. Lote 601–630 revisado com as trinta fontes e integrado integralmente. Nenhum TXT pendente. Próximo envio 631; próxima revisão desde 631. Seis TXT com ajustes de nomenclatura, interpretação esclarecida e fluência; outros 24 preservados. Incertezas da fonte continuam marcadas. Commit/push manuais."
+  "notes": "Leitor local 1–640. Lote 631–640 revisado com as dez fontes e integrado integralmente; nenhum TXT pendente. Próximo envio 641; próxima revisão desde 641. Três TXT ajustados e sete preservados. Dúvidas da fonte mantidas em itálico e registradas. Commit/push manuais."
 }

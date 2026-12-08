@@ -1,6 +1,6 @@
 # Almighty Game Designer
 
-Estado em 07/12/2026: Leitor local 1–630. Lote 601–630 revisado e integrado com as trinta fontes; nenhum TXT pendente. Próximo envio 631; próxima revisão desde 631. Seis TXT ajustados e 24 preservados. Primeiros 600 objetos e outra obra preservados. Commit/push manuais.
+Estado em 08/12/2026: Leitor local 1–640. Lote 631–640 revisado com as dez fontes e integrado integralmente; nenhum TXT pendente. Próximo envio 641; próxima revisão desde 641. Três TXT ajustados e sete preservados. Dúvidas da fonte mantidas em itálico e registradas. Commit/push manuais.
 
 ## Capítulo 1 — Por favor, me chame de designer de videogames
 
@@ -7352,3 +7352,137 @@ Leitor local 1–630. Lote 601–630 revisado e integrado com as trinta fontes; 
 Backup: backups/agd-publicar-revisar-601-630-20261208T001632Z. Validação automatizada em andamento.
 
 Validação concluída: cinco verificações node --check, node tests/reader.test.cjs e git diff --check aprovados. Integridade dos 630 TXT com o leitor confirmada; primeiros 600 objetos preservados. Trinta fontes, 39 backups e sete arquivos protegidos conferidos por SHA256. Seis TXT revisados, 24 preservados. Catálogo, limites, navegação móvel simulada, retomada e isolamento entre obras aprovados. Sem nova mudança funcional/visual ou inspeção visual de navegador, conforme dispensa registrada para publicação somente textual. Nenhum commit, push ou deploy executado.
+
+
+## Capítulo 631 — Uma visita para conferir o emprego — 08/12/2026
+
+Fonte Chapter 631, anexo a9db7bba-6b14-4a96-9384-6b9a2ec028cb/Texto colado.txt. Fonte sem título: título editorial descritivo. Tradução integral; data editorial Oct 21, 2026 removida; final completo, sem complemento. Chen Zhao→Chen Mo; King of Glory→Honor of Kings; Li Jingshu→Li Jingwan, prima mais velha já confirmada, pronomes femininos de Jingsi/Jingwan/Su corrigidos pelo contexto. Metáfora de pai/filho na lan house preservada como comparação, não parentesco literal. Goldfish→Peixinho Dourado; Jin na fala é confusão da visitante com apelido, sobrenome verdadeiro Su explicitado, sem inventar cargo novo. Su é vice-presidente e coordena projetos, não presidente da empresa.
+
+Continuação direta das promoções630: pacote skins3.288, 50%desconto; jogos50%/20%desconto; Switch2.222 sem moeda nesta fonte, sem impor yuan/dólar nem resolver ambiguidade630. Portas festivas e roupa vermelhaDS; feijõesTabletop moeda jogo. LiJingsi salário>20milyuans/mês maisbônus semvalor especificado, não supor bônus do núcleo629. VisitaJingwan confirma contrato formal; mesasofá/testesporárea, contrato trazido pelaSu até4ºandar/salareunião. Chefe não chamado. Finalprima pede dedicação/avisa pais tranquilos eJingsisorri.
+
+Interpretações marcadas em itálico: “too objective”→um pouco injustos (contexto defesa dos descontos); “fallen into a trap and picked up a good job”→dado uma sorte daquelas e conseguido um ótimo emprego (ironia de incredulidade com contrato legítimo). Sem acontecimentos ou valores acrescentados. Fonte completa comparada ao TXT; nomes e valores conferidos com630 e registros629. TXTUTF8, sem U+FFFD, asteriscos equilibrados, JSON válido. Reader não modificado; integração só por publique.
+
+Backup prévio: backups/agd-capitulo-631-20261208T161647Z/, quatro registros e manifest SHA256 conferidos. Reversão: restaurar esses quatro registros e retirar somente o novo TXT631. Alteração Extra ampla anteriormente aprovada preservada. Sem commit/push/deploy.
+
+
+## Capítulo 632 — A revanche dos jogadores e o convite da TGN — 08/12/2026
+
+Fonte Chapter632, anexo71b2a60a-1194-4e94-a58b-c919eb6c45d3/Texto colado.txt. Semtítulo→editorial descritivo. Tradução integral incluindo letra paródica fornecida em blocos de citação; data editorial removida; final completo, sem complemento. LiJingshu→LiJingwan/prima, ChenZhao→ChenMo, KingofGlory→HonorofKings, superMaliOdyssey→SuperMarioOdyssey, prototypeslaughter→Prototype, serente→Silent, tgnn→TGN conforme557/558. Lightning→Thunderbolt na paródia pelo nomeempresa. Guishu/ghost/beast/demonicbeastDistrict interpretados como seção de remixes cômicos de falas, não raçaWarcraft ou novo universo. Título HappyPoverty→FeliznaPobreza e identificação do formato marcados em itálico; não buscar letra externa nem impor rimas alterando fatos.
+
+Jingwan permanece desconfiada; Jingsi admite empregoarranjadoChen, prima interpreta interesseamoroso mas zomba, não confirmaçãoamorosa pelo narrador. Chen aindaindeciso próximojogoprincipal, foco domínioonlineVR, DSingleplayerdistinto. Playerscontraatacampromoçõesviaremix, vídeosentrevistasIA/premiaçõesfonte. Cinquentamilvisualizações adicionais em3min, não total; dezenasbilhões dentroLETRA cômica, não balançoempresa. PromoçõespósAnoNovo sófalaChen. TGNindicaçõesDarkSoulsJogoAno/MarioMelhorPlataforma, nãoprêmiosjáganhos. Nacional vitóriaDSéexpectativa; Chenplanejaausência/conflitoagenda e enviarQianouSu medianteQiaoHua, não cerimôniaconcluída.
+
+Incertezas marcadas: battleperiod, skinbroken→preçodespencou, hundreds millions tuningmasters→mestresediçãovoz (hipérbole corrompida sem transformar em contagem verificável), finalvergonhareceberoutroprêmio. “Your game is trash” preservado na letra, posterior explicação “sou péssimo em jogos” também preservada: variante já presente na fonte, não unificação forçada. Umafraseporverso preservada inclusive1v10/semcasa/carro/nãopagarfaxineira. Semcomplementonarrativo. TXTUTF8/itálicos equilibrados, JSON válido, continuidade631 conferida. Leitor inalterado.
+
+Backup prévio: backups/agd-capitulo-632-20261208T161737Z/, quatro registros com manifest SHA256 conferidos. Reversão: restaurar registros e retirar somente TXT632. Sem commit/push/deploy. Próximo633; revisão e integração631–632 por publique.
+
+
+## Capítulo 633 — Os indicados a Jogo do Ano — 08/12/2026
+
+Fonte Chapter633, anexo b619e769-d045-41ad-8390-2abbd9ef855a/Texto colado.txt. Semtítulo→editorial descritivo. Tradução integral; data editorial removida; final completo na observação da qualidade gráficaMario, sem complemento. tgnn→TGN, superMaliOdyssey→SuperMarioOdyssey, killprototype→Prototype, sistergoldfish→PeixinhoDourado/SuJinyu. GamesCommittee→ComitêdeJogos conformeobra. Nomes comerciais novos BloodCoast/DawnofGods4/CriticalSpeed3/Knight’sGlory mantidos em inglês sem associar a títulos reais. GA/Origin preservados.
+
+Conclui plano632: Chen foiTGN, Sucomparecenacional simultânea, funcionários/jogadoresassistemsaguão. Prêmiosanterioresnarração espectadores: DS confirmadamenteMelhorRPG, LeagueofLegendsMelhorOperação explicitado naexplicaçãoseguinte. Lista inicial fonte misturaMelhorOperação/Família/EquipeEsports sematribuiçãoindividual inequívoca; traduzida com trecho itálico e sem inventar a quem coube Família nem qual equipe venceu. ReferênciaEquipeEsportsparaLoL mantida, categoriaMelhorJogoEsportsanonopassado aparece separadamente, não equiparar categorias ou transformar prêmioemidentidadeequipes. Nacional vitóriapresumida, não resultado anunciado. Nenhumdesignerchinês havia ganhado GOTYglobal afirmaçãodanovel.
+
+Novidade agora confirmada: SuperMarioOdyssey tambémconcorreJogoAnoTGN, alémPlataformacitada632; não corrigir632porantecipação. DarkSouls/prelúdioavaliadosjuntos segundoespectadores, não fusãoarquivos/novaregraaglobal. Música~1mincadatítulo, Marioapresentaçãocantada. Semvencedorfinal: capítulo termina exibiçãoMario. Fonte “sneered solemnly” incoerente→assumiu expressão solene, e “invite TGN to perform”→orquestraTGN conformeparágrafosseguintes, ambosmarcadositálico. Nenhumcomplementonarrativo nem consultaexterna.
+
+TXTUTF8, sem U+FFFD, asteriscos equilibrados e JSON válido conferidos; corpo comparado integralmente à fonte e sequência632. Leitor permanece630, tradução633pendente. Backup prévio: backups/agd-capitulo-633-20261208T161914Z/, quatro registros e manifestSHA256conferidos. Reversão: restaurar registros e retirar somenteTXT633. Semcommit/push/deploy. Próximo634; revisão631–633porpublique.
+
+
+## Capítulo 634 — Dark Souls conquista o prêmio de Jogo do Ano — 08/12/2026
+
+Fonte Chapter634, anexo e3777be7-c128-4129-94ab-ce0e6648f1a0/Texto colado.txt. Semtítulo→editorial descritivo. Tradução integral; data editorial removida; final completo na comparação DarkSouls3/1/Odyssey, sem complemento. ChenZhao→ChenMo, tgnn→TGN, superMali→SuperMarioOdyssey, Thunderboltgames→ThunderboltGaming. Denise feminina/intérprete conforme558; não acrescentar relação contratual. Dushi country→ReinoUrbano em itálico por identificação interpretada do cenárioMario, não país real. Winningchickendinner→battle royale pela descrição de recursos/eliminações/sobrevivência, sem acrescentar nomePUBG ausente.
+
+Resultado finalmente confirmado: DarkSouls venceJogoAnoTGN, escolhido47veículos+fãs, primeiravitóriaThunderbolt; MelhorRPGtambémlevado. Não afirmar que todos47votaramDS nem queprimariavitória mundialemqualquercategoria. Chenabraçadesigneranônimovizinho/recebetroféu, discursa chinês traduzidoDenise, funcionárioscelebramchampanhe. Sucontinuanacional conforme633, semresultado nacional novo. Marioforteapoioexterior e questionamentoderrota. ÚltimacomparaçãoDS3vsDS1 é memóriaVIDAANTERIOR, não renomearDarkSoulsdojogoparalelooualterarnumeração.
+
+Discussãopreferênciaschineses/ocidentais é análise do narrador com ressalva explícita de exceções, preservada sem apresentá-la como pesquisa universal; proibiçãoconsoles pertence comparação mundoanterior. Não pesquisaexterna necessária para traduzir conteúdo fornecido. Trecho “Chinese players didnt think much of this award” interpretado como ausência de questionamento do resultado em contraste estranhamento exterior, marcado itálico; literal desinteresse no prêmio conflitaria comemoração imediata e633. Detalhesnuméricos47/DS3/DS1 preservados, seminventar pontuaçãoanálise ou prêmioPlataformaMario.
+
+TXTUTF8 semU+FFFD, itálicos equilibrados, JSON válido, continuidade633 e integralidadefonte conferidos. Backup prévio: backups/agd-capitulo-634-20261208T162119Z/, quatro registros e manifestSHA256conferidos. Reversão: restaurar esses registros e retirar somenteTXT634. Leitor permanece630, pendentes631–634; próximo635. Semcommit/push/deploy.
+
+
+## Capítulo 635 — O verdadeiro custo de todos os heróis e skins — 08/12/2026
+
+Fonte Chapter635, anexo c484568a-e978-446d-a166-f5a8119721a1/Texto colado.txt. Semtítulo→editorialdescritivo. Tradução integral; data editorial removida, ano2017pertence memóriaVIDAANTERIOR preservado. Finalcompletonaexclamaçãojovem, semcomplemento. ChenZhao→ChenMo, MobileLegends/KingofGlory→HonorofKings, superMali→SuperMarioOdyssey, tgnn→TGN. Majorservers→grandesconsoles pelo contextoplataformas, handphone/phone→portátil quandoaparelhoSwitch, computer→inicioupartida em itálico poisaçãoapósfecharDS/abrirHOKnãoPC. Richatage→enriquecidoporcontaprópria em itálico pelocontrastefamilia, não biografianova.
+
+Memória2017ZeldaBreathWild/Odyssey/Horizon/PUBG é comparativodanovel, nãopesquisaexterna. TGN escolheuDSporinovaçãosoulslike/VR/IAe2lançamentosmesmoano versusSwitch, não 2jogosnovosagora. Chenretornaviagemaérea, ônibusdeplacaatéterminal apósdesembarque; tremparapais ainda futuro. Passageiroanônimovintepoucosnãooreconhece, HOKrodandoSwitchversãoUIsemvirtuaiseanalógico; seminventarplataformacrossplay/igualdadecontas. HistóricoChenpoucouso/contacompleta incluisorteios. Ganharnaexibiçãoconta não modificadoparadanoP2Wliteral.
+
+Divergênciasnuméricas da FONTE preservadas e marcadas: Switchfestivaldito2.000agora, antes2.222no630/631 (podeabreviaçãoconversacional, não substituir preçoexatosemconfirmação). Heróis3.800+Wu6.000+Han1.000=10.800, compatívelabaixo11.000; skins15.000, portanto total25.800, não cerca20.000comoChenconclui. Conclusão20.000em itálico, sem inventar desconto ou alterar uma dasparcelas parafecharconta. Runastodas50.000separadas/dispensáveis, nãosomadasao20.000. Sorte/acumulorecursos podebaratearmasnãoexplica estimativa“porcima”. Pendência real para revisão/continuação; usuário avisado brevemente. Valorescelulares2mil/4–5mil/mais10mil eroupascalçadosbolsas mantidos.
+
+TXTUTF8 semU+FFFD, itálicos equilibrados, JSON válido e conta conferidos; continuidade634comparada. Backup prévio: backups/agd-capitulo-635-20261208T162249Z/, quatro registros e manifestSHA256conferidos. Reversão: restaurar registros e retirar somenteTXT635. Leitoraté630, pendentes631–635; próximo636. Semcommit/push/deploy.
+
+
+## Capítulo 636 — Os versos de Ano-Novo da Thunderbolt Gaming — 08/12/2026
+
+Fonte Chapter636, anexo eb002344-e6e2-43b0-9c3b-d5c7db3d984d/Texto colado.txt. Semtítulo→editorialdescritivo. Tradução integral; data editorial removida; finalcompletoFelizAnoNovoentreChen/Li, semcomplemento. ChenZhao→ChenMo, QianYong→QianKun peloencarregadojáconfirmado, tgnn→TGN. LeiFengalusão mantidasemnotahistóricaacrescentada. SofáWeibo→primeiroscomentários, snipe→caçarnopartidajogo, ameaçashumorísticascontextuaisnãoconflitofísiconarrado. “Door wasnt size”→nãoeragrande em itálico pelocontrastefaixasimponentes, semmetragens.
+
+Jovem635decidecompletarcontaecomprarSwitch, não hácompraefetuadaemcena; não esclarece10.800+15.000vs20mil, pendênciapreservada. Chenvoltalojaapósaeroporto, troféuarmáriocomoutros. Plantonistaslocaisremuneraçãoextra; loja reabredia3, equipedesenvolvimentoretorna7 (nãoinventarnovocalendárioouajustar8ºdia629automaticamente). Chenpassagemmeiadiaseguinte, jantaLiJingsi ecaminhamantesAnoNovo, nãodiafestivojáconfirmado. Lanternas/faixaseversosreaisnaloja, fotoWeibonaFICÇÃO, nenhumenvioexternofeito.
+
+Trêsfaixaspoemaoriginalfortementecorrompidas: traduçõesaproximadas marcadasintegralmenteitálico, semfabricaroriginalchinês oureconstruirjogodecaracteresausente. Preservadoequivalentevisívelrico/dinheiro/valor, pobre/inebriado/semfeitosfama/orgulho eglóriapeloesforço. Explicaçãoposteriorfornecidaprópriafonte mantidaliteral: recarregargera glória/riqueza; semrecarregarnãoadiantaterdinheiro. Não substituirfaixasporrecriação nãoautorizada. Jogador/leitorautor enviaIDcontaThunderbolt; Qianorientadoenviarsuperpacoteskins, respostaWeiboconfirmaautorrecebeu. Superpacotenãoconfundidocomvalor3.288nemprêmioconcurso.
+
+FinalfogosvistosdeTerceiroAnelvindosalémQuinto, somdepoisclarão, proibidosdentropermitidosfora conformecenárionovel, nãoconfirmaçãodelegislaçãoreal. LiJingsi eChenfelicitamse, semdeclararromanceconfirmado. TXTUTF8 semU+FFFD, itálicos equilibrados, JSON válido e integralidadefonteconferidos. Backup prévio: backups/agd-capitulo-636-20261208T162430Z/, quatroregistros e manifestSHA256conferidos. Reversão: restaurar registros e retirar somenteTXT636. Leitoraté630/pendentes631–636/próximo637. Semcommit/push/deploy.
+
+
+## Capítulo 637 — Uma missão especial para depois do Ano-Novo — 08/12/2026
+
+Fonte Chapter637, anexo b5a10ae0-471a-490b-bba6-045bf787c24a/Texto colado.txt. Semtítulo→editorialdescritivo. Tradução integral; data editorial removida, primeirodialunar narrativo preservado; finalcompletoaceitaçãooutrosdesignersindefinida, semcomplemento. ChenZhao→ChenMo, Panguyinqing/attraction→motorPangu conformeprojetofísica, tgnn→TGN. FireAssault/WolfSoul/Overwatch, QinXiao/RanHe, QiaoHua/ZhangZhongxiang, EmperorDynasty/Zen preservados. AccessS→permissõesclasseS semrebaixarclasse.
+
+ChenemcasaAnoNovo, envelopes3grupodesigners/5funcionários/10jogadores (quantidadedeenvelopes, nãovalor/númeropessoas). Weibooficialsorteios ficcionais; sunshine→prêmiosparatodos em itálico por expressão traduzidaliteralmente corrompida. Dirigentesrecusamenvelopes666yuans; Qiaodevolvepresente6,66, não666/6.666, “dollars”posteriornormalizadoyuanspelovaloremoedaanterior explícitos. Contrasteenvelope3algarismosvírguladepoisprimeiro mantido. Ironiaprejuízonovamente/brincadeiraLãvemovelhasnãointerpretaçãocontábil.
+
+QiaoantecipaMISSÃOFPSapósAnoNovo, Cheninteressadopederequisitosaindanãodefinidos, nãoaceitaçãoirrestrita/projetojáescolhido. DarkSoulsexperimentomotorPanguforaencomendaespecial; prêmioagoraconfirmacapacidade. Overwatchtop3FPS, jogoparajogadoreseutilidadetreinamentoexército; conteúdoperspectivamundoNOVEL, nãosistemasouorientaçãomilitarreal. ConsultaSpermitidapersonagem, nenhumaoperaçãorealexterna. Conteúdogeralreação/consciênciasituacional/equipe, custos>100milhões moedaNÃOESPECIFICADA não acrescentaryuans/dólares. Comitênãofinanciarprojeto, empresasprecisamretorno. QinXiaoWolfSoul/RanHeFireAssault tambémsolicitados, suasaceitaçõesdependemempregadoras.
+
+Frasefonte “Yuans gilded flash” irrecuperávelnonomedegolpe→aquelasmanobrasmirabolantesdeOverwatch em itálico; preservadocontrastefantasiaversustreino, seminventarhabilidades/nomesGenjiTracer. Demaistermosresolvidospelocontexto. Valores635nãoesclarecidos, poemaversos636pendênciaregistrada. TXTUTF8 semU+FFFD, itálicos equilibrados, JSON válido e integralidadefonte conferidos. Backup prévio: backups/agd-capitulo-637-20261208T162528Z/, quatroregistros e manifestSHA256conferidos. Reversão: restaurar registros e retirar somenteTXT637. Leitoraté630/pendentes631–637/próximo638. Semcommit/push/deploy.
+
+
+## Capítulo 638 — Os rumos de um novo FPS — 08/12/2026
+
+Fonte Chapter638, anexo46b107e2-6da1-410f-90e9-549944f13459/Texto colado.txt. Semtítulo→editorialdescritivo. Tradução integral; data editorial removida; finalcompletofalaSunBing sobreestabilizaçãoOverwatch, semcomplemento. ChenZhao→ChenMo, sadistickillingprototype→Prototype, raginginfernoassault→FireAssault, historyofgunfire→Gunfire, ancientcatastrophe→CataclismoAncestral; Pangu/Overwatch/WolfSoul/EmperorDynasty/Zen preservados. COD→CallofDuty; BFR→Battlefield em itálico, siglacorrompidacomparativacampobatalhamodernoincerta, não assertiva de títuloexatorecuperado. QinXiao identificado nafraseórfã“hewasdesignerWolfSoul” pelocargo637 e senhorQinpresente reunião, não novopersonagem. SunBing usa formasmasculinasrepetidasfonte, sheisolado normalizado, sembiografiaexterna.
+
+ChenacessoclasseSbancosconhecimentomilitar pertenceFICÇÃO, nãoacessorealexecutado. Livrosarmamentoiniciantesantesobtidos bastaramaparênciaaviõestanquesPrototype, nãodomínioengenhariamilitar. Próximojogodesejadoescopomenor/projetonãonominado. Diatrabalho7ºlunarconfirmado637; “firstdaynewyear”parágrafoposterior→primeirodiatrabalhoano conformeabertura, não voltar1ºlunar. Paisvisitados/Chenretorna; JiaPengWenLingweiChangXiuyaaparecem, almoçocomgrupo, funcionáriosfinalizampendências, novosistemaaindanãoatribuído.
+
+ReuniãoEmperorLinChaoxu/QinXiao/JinJieguang/SunBing/equipesWolfSoulGunfire/consultores. ComitêavisaPanguFPSútilaexercíciosmilitares, empresaAINDADELIBERAviabilidadeedireção, não projetoaprovado. FracassoGunfiredependedadisputaranqueada, qualidadeacimamédianacional eoperaçãoaindaviva, distintoCataclismoAncestral. Overwatch inovador/antigoprêmioJogoAno (não troféuTGNatualDarkSouls), crescimentoestabilizadosegundoOPINIÃOSun, não verdadenarradorprovada. Sófala/análise, semdecisãonovojogo.
+
+TXTUTF8 semU+FFFD, itálicos equilibrados, JSON válido, continuidade637/integralidadefonte conferidos. Backup prévio: backups/agd-capitulo-638-20261208T162711Z/, quatroregistros e manifestSHA256conferidos. Reversão: restaurar registros e retirar somenteTXT638. Leitoraté630/pendentes631–638/próximo639. Ambiguidadesanteriores635/636preservadas. Semcommit/push/deploy.
+
+
+## Capítulo 639 — A aposta da Emperor Dynasty para o novo FPS — 08/12/2026
+
+Fonte Chapter639, anexo cf3e7f12-6a9b-438d-b1b5-32aa91226899/Texto colado.txt. Semtítulo→editorialdescritivo. Tradução integral; data editorial removida; final completo perguntaSunBing, sem complemento. Gunfight→Gunfire conforme638, raginginfernoassault→FireAssault, ChenZhao→ChenMo, physicalappeal→simulaçãofísica/motorPangu pelocontexto. WolfSoul/Overwatch/QinXiao/SunBing/LinChaoxu/JinJieguang/Zen/Thunderbolt mantidos.
+
+Suncapacidadelimitada→capacidadedecrescimentojogo em itálico; contexto mercado/vidaútil, não armazenamentoMB/GB nemrecursoshardware. Safeandunboxing→plantaredesarmarbombas e mindlesslyattacking→combatedireto marcadositálico pornomesmodoscorrompidos, semidentificarmodooficialoujogoausente. Escoltacarga/capturapontos interpretadospelomecanismodescritodeOverwatch. RanqueadasGunfire e faltaderanqueadasOverwatch opiniõesSunmantidas, inclusiveafirmaçãoFPScomranqueadasnãofunciona; não transformar emregrauniversalouretificarpensamentopersonagem. DiagnósticoOverwatchpoucosucessoéOPINIÃOdosconcorrentes, não apagapopularidade/prêmiocitado638.
+
+Linquestionaexpansãobaseocidental/viabilidademercado. Qinpreferenãonovoprojetosemavançorevolucionário, motorPanguvisívelemarmasbrancasDSmaisquetiro; propõemeiotermoWolfSoulmapasmaiores/armas/veículos/focoPvPonlineparagostonacional, semaprovaçãohistóriacampanhaestrangeira. AGORA Linaprova provisoriamenteplano eQinassumeresponsabilidade, mudança638deliberação→639planoautorizadodentroFICÇÃO. Efeitoscratera/onda/estilhaçosdescritoscomoSIMULAÇÃOJOGO, nenhumainstruçãofabricaçãoarmareal. ObjetivobaterFireAssault, não dominarexteriormundial. JinmandadoobservarZen/Chen; comentáriosfinaisminimizaminovaçãodoChen, nenhumresultadoefetivoprojetonovoainda.
+
+TXTUTF8 semU+FFFD, itálicos equilibrados, JSON válido e integralidadefonteconferidos. Backup prévio: backups/agd-capitulo-639-20261208T162918Z/, quatroregistros e manifestSHA256conferidos. Reversão: restaurar registros e retirar somenteTXT639. Leitoraté630/pendentes631–639/próximo640. Dúvidas635/636preservadas. Semcommit/push/deploy.
+
+
+## Capítulo 640 — A escolha de PlayerUnknown’s Battlegrounds — 08/12/2026
+
+Fonte Chapter640, anexo ccfe891f-3c67-474c-ad06-b55053086d90/Texto colado.txt. Semtítulo→editorialdescritivo. Tradução integral; data editorial removida; datas2009/2012/2015/2017narrativaspreservadas. Finalcompletoobservaçãobugsecheats, semcomplemento. ChenZhao→ChenMo, raginginfernoassault→FireAssault, PlayerUnknownsBattleground/escape→PlayerUnknown’sBattlegrounds, DAYZ→DayZ, ArmedAssault/ArmedAssault2mantidosgrafiainglesafonte, nãoimporArmaemsubstituiçãoglobal. Brandonmantidonomefornecido, não corrigirparaoutronomerealdepesquisaexterna. Jogos/filmehistóriadesign discutidos noTEXTOnovel, não auditoriahistórica externa.
+
+ChenESCOLHEPUBG como próximojogoprojetado, aindanãolançado/produzido. Estratégiaescopomenor/custobenefíciopopularidade/públiconãotradicional, esperaconquistarmasnãoasseguradomíniotodoVR nemfimoutrosFPS. LoLlançadohá2anos no tempoFICÇÃO, não aplicarcronologiaatualreal. Motor/dispositivosprecisamevoluirantesgrandesimuladormilitarestiloArmedAssault; jogadoresprimeiro/utilidadetreinosecundária. Nãoapenasforçasespeciais, também tropas/polícia; funcionalidadesgenéricasjogosVR eênfasecomercial, nenhumtreinamentorealexecutadoouinstruçõesoperacionaisadicionadas.
+
+“Too many machines”→exigemuitocomputador conformecontextocustodesenvolvimento/controlescomplexos, não quantidade literal máquinasexigidas. “No need to simplify” contradiz recursomínimo/melhorresultado→nãohaviaporquecomplicar em itálico, interpretação registrada. OutraopçãoseriamgrandesFPSnarrativosfuturo, não hoje. ModDayZ2012, baseArmedAssault2lançada2009/H1Z12015/PUBGpopular2017, 2017−2009=8anos; não confundir nascimentoDayZ2012combase2009. Argumentodesignerideiasversusimplementação eatribuiçãoBrandon sãoopiniões/fatosdanarrativafornecida, seminventarnotasdehistóriaexterna. Bugsecheatsnãoresolvidosporsimplesdocumento conclusão.
+
+TXTUTF8 semU+FFFD, itálicos equilibrados, JSON válido, datas/conta8anos e integralidadefonteconferidos. Backup prévio: backups/agd-capitulo-640-20261208T163049Z/, quatroregistros e manifestSHA256conferidos. Reversão: restaurar registros e retirar somenteTXT640. Leitoraté630/pendentes631–640/próximo641. Dúvidas635/636continuamregistradas, não resolvidasporestecapítulo. Semcommit/push/deploy.
+
+
+## 08/12/2026 — Revisão contextual e publicação offline 631–640
+
+Comando “publique” aplicado à obra ativa Almighty Game Designer. Dez fontes completas comparadas às traduções e à sequência 629–630. Leitor ampliado de 630 para 640 capítulos consecutivos; nenhum TXT pendente nesta obra. Próximo envio 641; próxima revisão começa em 641. Não houve cortes nem complementos editoriais neste lote.
+
+### Ajustes e conferência da continuidade
+
+- 631–632: Li Jingwan continua sendo a prima mais velha de Li Jingsi; variantes Li Jingshu e pronomes corrompidos não criam outra pessoa. Salário acima de vinte mil mensais e bônus não quantificado preservados. Su Jinyu é vice-presidente e coordenadora dos projetos. A brincadeira da prima sobre interesse de Chen não confirma romance. Paródia, versos e comentários foram mantidos integralmente, com interpretações incertas assinaladas.
+- 633–634: TGN e premiação nacional são eventos distintos e simultâneos. Su representa Chen na nacional. Dark Souls é confirmado vencedor de Melhor RPG e Jogo do Ano da TGN somente no 634; Mario também concorre a Jogo do Ano, além da categoria Plataforma anunciada no 632. A lista inicial de prêmios do 633 tem atribuições pouco claras e continua em itálico; não foi inventado um vencedor para Melhor Jogo para a Família nem uma equipe específica. Os 47 veículos e fãs pertencem à escolha do prêmio. Denise traduz o discurso em chinês.
+- 635: 3.800 + 6.000 + 1.000 = 10.800 em heróis, abaixo de 11.000 como dito. Somados os 15.000 de skins, resultam em 25.800, mas a fonte conclui vinte mil e chama isso de estimativa por cima. Mantidos os valores, com conclusão incerta em itálico; nenhum desconto imaginado. As runas de 50.000 são separadas e dispensáveis. O Switch é chamado de dois mil na conversa, contra 2.222 antes; possível arredondamento preservado e registrado, sem mudar o preço anterior.
+- 636 e 638: o 629 anunciou retorno no oitavo dia, mas estes dois capítulos dizem sétimo. Marcados “sétimo dia” e a abertura do 638 em itálico, sem alterar o calendário original. A loja reabre no terceiro dia, distinto da equipe. Os três versos decorativos do 636 estão corrompidos na tradução-fonte; mantidas aproximações em itálico e a explicação posterior, explícita na própria fonte, sobre recargas. Não foi fabricado um poema chinês nem uma nova rima.
+- 637–640: a consulta de Qiao é inicialmente uma possibilidade, com requisitos aguardados. Emperor delibera no 638 e aprova provisoriamente o plano de Qin Xiao no 639. A avaliação negativa sobre Overwatch é opinião dos concorrentes, sem apagar seu público e prêmio anterior. No 639, “capacidade de crescimento” foi refinado para “potencial de crescimento”, deixando claro que se trata de expansão do jogo e não armazenamento. Chen escolhe PlayerUnknown’s Battlegrounds no 640; isso é planejamento, sem lançamento ou domínio garantido. Armas, física e treinamentos são contexto ficcional de jogos.
+- 640: 2009 é o lançamento da base Armed Assault 2, 2012 o mod DayZ, 2015 H1Z1 e 2017 a popularização de PUBG; o intervalo de oito anos refere-se a 2009–2017. Memórias da vida anterior não são a cronologia atual da obra. Brandon e Armed Assault foram preservados como fornecidos. A frase “não havia por que complicar” segue marcada como interpretação da inversão da fonte.
+
+Três TXT receberam ajustes (636, 638 e 639); sete permaneceram idênticos. Mantidos títulos, numeração, acontecimentos e integralidade dos dez capítulos, com TXT e chapters.js sincronizados. As dúvidas da fonte estão documentadas e não foram encobertas por números, explicações ou acontecimentos inventados.
+
+### Validação, proteção e reversão
+
+Aprovados cinco comandos node --check (app.js, catalog.js, books.js, chapters.js da obra e tests/reader.test.cjs), node tests/reader.test.cjs e git diff --check. Confirmada igualdade integral dos 640 TXT com o leitor, sequência 1–640 e preservação exata dos primeiros 630 objetos. Testes cobrem catálogo, limites, navegação móvel simulada, retomada, migrações e isolamento entre obras. Não foi feita inspeção visual de navegador nesta publicação textual, conforme dispensa vigente.
+
+Backup local: backups/agd-publicar-revisar-631-640-20261208T163218Z/, 19 arquivos anteriores, manifest SHA256, registro de dez fontes e sete arquivos protegidos. Todos os hashes conferidos. Aplicação (incluindo Extra ampla), índice, controles, preferências e conteúdo da outra obra preservados. Nenhum commit, push ou deploy executado; envio remoto permanece manual.
+
+Reversão: restaurar os 19 arquivos do manifest em seus caminhos originais; os TXT 631–640 retornam às versões anteriores à revisão e continuam disponíveis, com integração revertida para 630 e flags de pendência restauradas. Registrar eventual reversão. Arquivos locais completos e validados para revisão e push manual.
