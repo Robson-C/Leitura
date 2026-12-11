@@ -4207,7 +4207,127 @@
       "chapter": 700,
       "title": "Um torneio de streamers de PUBG",
       "file": "capitulos/700 - Um torneio de streamers de PUBG.txt"
+    },
+    {
+      "source": 701,
+      "chapter": 701,
+      "title": "Os reforços recomendados por Chen Mo",
+      "file": "capitulos/701 - Os reforços recomendados por Chen Mo.txt"
+    },
+    {
+      "source": 702,
+      "chapter": 702,
+      "title": "Uma equipe forte demais",
+      "file": "capitulos/702 - Uma equipe forte demais.txt"
+    },
+    {
+      "source": 703,
+      "chapter": 703,
+      "title": "Um reforço de fora, o deus europeu dos tiros de precisão?",
+      "file": "capitulos/703 - Um reforço de fora, o deus europeu dos tiros de precisão.txt"
+    },
+    {
+      "source": 704,
+      "chapter": 704,
+      "title": "A primeira partida do torneio",
+      "file": "capitulos/704 - A primeira partida do torneio.txt"
+    },
+    {
+      "source": 705,
+      "chapter": 705,
+      "title": "O AWM que mudou o confronto",
+      "file": "capitulos/705 - O AWM que mudou o confronto.txt"
+    },
+    {
+      "source": 706,
+      "chapter": 706,
+      "title": "Dois fuzis de precisão",
+      "file": "capitulos/706 - Dois fuzis de precisão.txt"
+    },
+    {
+      "source": 707,
+      "chapter": 707,
+      "title": "A pedra no centro da zona segura",
+      "file": "capitulos/707 - A pedra no centro da zona segura.txt"
+    },
+    {
+      "source": 708,
+      "chapter": 708,
+      "title": "O duelo decisivo contra Hanson",
+      "file": "capitulos/708 - O duelo decisivo contra Hanson.txt"
+    },
+    {
+      "source": 709,
+      "chapter": 709,
+      "title": "Em busca de seis vitórias consecutivas",
+      "file": "capitulos/709 - Em busca de seis vitórias consecutivas.txt"
+    },
+    {
+      "source": 710,
+      "chapter": 710,
+      "title": "Seis vitórias e uma homenagem",
+      "file": "capitulos/710 - Seis vitórias e uma homenagem.txt"
+    },
+    {
+      "source": 711,
+      "chapter": 711,
+      "title": "Um mortal no topo dos deuses",
+      "file": "capitulos/711 - Um mortal no topo dos deuses.txt"
+    },
+    {
+      "source": 712,
+      "chapter": 712,
+      "title": "A pobreza me fez evoluir",
+      "file": "capitulos/712 - A pobreza me fez evoluir.txt"
+    },
+    {
+      "source": 713,
+      "chapter": 713,
+      "title": "O novo negócio dos criadores de cheats",
+      "file": "capitulos/713 - O novo negócio dos criadores de cheats.txt"
+    },
+    {
+      "source": 714,
+      "chapter": 714,
+      "title": "O estoque encalhado dos criadores de cheats",
+      "file": "capitulos/714 - O estoque encalhado dos criadores de cheats.txt"
+    },
+    {
+      "source": 715,
+      "chapter": 715,
+      "title": "Tolerância zero e uma versão de treinamento",
+      "file": "capitulos/715 - Tolerância zero e uma versão de treinamento.txt"
+    },
+    {
+      "source": 716,
+      "chapter": 716,
+      "title": "Treinamento Especial na Ilha",
+      "file": "capitulos/716 - Treinamento Especial na Ilha.txt"
+    },
+    {
+      "source": 717,
+      "chapter": 717,
+      "title": "O lucro dos cosméticos e os bots para iniciantes",
+      "file": "capitulos/717 - O lucro dos cosméticos e os bots para iniciantes.txt"
+    },
+    {
+      "source": 718,
+      "chapter": 718,
+      "title": "Um filme de caça ao tesouro",
+      "file": "capitulos/718 - Um filme de caça ao tesouro.txt"
+    },
+    {
+      "source": 719,
+      "chapter": 719,
+      "title": "Um jogo com a experiência de um filme",
+      "file": "capitulos/719 - Um jogo com a experiência de um filme.txt"
+    },
+    {
+      "source": 720,
+      "chapter": 720,
+      "title": "Cada detalhe de Uncharted",
+      "file": "capitulos/720 - Cada detalhe de Uncharted.txt"
     }
   ],
-  "notes": "Leitor local 1–700, com 700 capítulos consecutivos. Lote 687–700 revisado contextualmente e integrado em 10/12/2026. Nenhum TXT pendente nesta obra. Próximo envio 701; próxima revisão desde 701. Commit/push manuais."
+  "notes": "Leitor local 1–720, com vinte capítulos 701–720 revisados e integrados. Nenhum TXT pendente nesta obra. Próximo envio e próxima revisão: 721. Commit, push e implantação remota manuais."
 }
