@@ -4327,7 +4327,787 @@
       "chapter": 720,
       "title": "Cada detalhe de Uncharted",
       "file": "capitulos/720 - Cada detalhe de Uncharted.txt"
+    },
+    {
+      "source": 721,
+      "chapter": 721,
+      "title": "A apresentação de Nathan Drake",
+      "file": "capitulos/721 - A apresentação de Nathan Drake.txt"
+    },
+    {
+      "source": 722,
+      "chapter": 722,
+      "title": "Emprestar a popularidade alheia",
+      "file": "capitulos/722 - Emprestar a popularidade alheia.txt"
+    },
+    {
+      "source": 723,
+      "chapter": 723,
+      "title": "Todas as cenas são do jogo",
+      "file": "capitulos/723 - Todas as cenas são do jogo.txt"
+    },
+    {
+      "source": 724,
+      "chapter": 724,
+      "title": "Olhando-se no espelho como Nathan",
+      "file": "capitulos/724 - Olhando-se no espelho como Nathan.txt"
+    },
+    {
+      "source": 725,
+      "chapter": 725,
+      "title": "Uma semana à frente da GA",
+      "file": "capitulos/725 - Uma semana à frente da GA.txt"
+    },
+    {
+      "source": 726,
+      "chapter": 726,
+      "title": "O capítulo de teste gratuito",
+      "file": "capitulos/726 - O capítulo de teste gratuito.txt"
+    },
+    {
+      "source": 727,
+      "chapter": 727,
+      "title": "Um homem em busca da própria fortuna",
+      "file": "capitulos/727 - Um homem em busca da própria fortuna.txt"
+    },
+    {
+      "source": 728,
+      "chapter": 728,
+      "title": "Cão que corta capítulos, você sabe?",
+      "file": "capitulos/728 - Cão que corta capítulos, você sabe.txt"
+    },
+    {
+      "source": 729,
+      "chapter": 729,
+      "title": "Quatrocentos milhões em ouro e joias",
+      "file": "capitulos/729 - Quatrocentos milhões em ouro e joias.txt"
+    },
+    {
+      "source": 730,
+      "chapter": 730,
+      "title": "Cadê a barra de carregamento?",
+      "file": "capitulos/730 - Cadê a barra de carregamento.txt"
+    },
+    {
+      "source": 731,
+      "chapter": 731,
+      "title": "Sem telas de carregamento",
+      "file": "capitulos/731 - Sem telas de carregamento.txt"
+    },
+    {
+      "source": 732,
+      "chapter": 732,
+      "title": "O lançamento de Uncharted",
+      "file": "capitulos/732 - O lançamento de Uncharted.txt"
+    },
+    {
+      "source": 733,
+      "chapter": 733,
+      "title": "O adiamento do Tesouro Perdido",
+      "file": "capitulos/733 - O adiamento do Tesouro Perdido.txt"
+    },
+    {
+      "source": 734,
+      "chapter": 734,
+      "title": "O mercado de Madagascar",
+      "file": "capitulos/734 - O mercado de Madagascar.txt"
+    },
+    {
+      "source": 735,
+      "chapter": 735,
+      "title": "A Mansão à Beira-Mar",
+      "file": "capitulos/735 - A Mansão à Beira-Mar.txt"
+    },
+    {
+      "source": 736,
+      "chapter": 736,
+      "title": "Um anúncio gigante",
+      "file": "capitulos/736 - Um anúncio gigante.txt"
+    },
+    {
+      "source": 737,
+      "chapter": 737,
+      "title": "Dez milhões para testar as águas",
+      "file": "capitulos/737 - Dez milhões para testar as águas.txt"
+    },
+    {
+      "source": 738,
+      "chapter": 738,
+      "title": "A visita de Nuannuan",
+      "file": "capitulos/738 - A visita de Nuannuan.txt"
+    },
+    {
+      "source": 739,
+      "chapter": 739,
+      "title": "A garota de inteligência artificial",
+      "file": "capitulos/739 - A garota de inteligência artificial.txt"
+    },
+    {
+      "source": 740,
+      "chapter": 740,
+      "title": "O guarda-roupa de Nuannuan",
+      "file": "capitulos/740 - O guarda-roupa de Nuannuan.txt"
+    },
+    {
+      "source": 741,
+      "chapter": 741,
+      "title": "A volta de Nuannuan",
+      "file": "capitulos/741 - A volta de Nuannuan.txt"
+    },
+    {
+      "source": 742,
+      "chapter": 742,
+      "title": "Avaliação A",
+      "file": "capitulos/742 - Avaliação A.txt"
+    },
+    {
+      "source": 743,
+      "chapter": 743,
+      "title": "Roupa de esporte improvisada",
+      "file": "capitulos/743 - Roupa de esporte improvisada.txt"
+    },
+    {
+      "source": 744,
+      "chapter": 744,
+      "title": "Avaliação B",
+      "file": "capitulos/744 - Avaliação B.txt"
+    },
+    {
+      "source": 745,
+      "chapter": 745,
+      "title": "Moldar o rosto",
+      "file": "capitulos/745 - Moldar o rosto.txt"
+    },
+    {
+      "source": 746,
+      "chapter": 746,
+      "title": "A imagem virtual de Lin Xue",
+      "file": "capitulos/746 - A imagem virtual de Lin Xue.txt"
+    },
+    {
+      "source": 747,
+      "chapter": 747,
+      "title": "Um provador virtual",
+      "file": "capitulos/747 - Um provador virtual.txt"
+    },
+    {
+      "source": 748,
+      "chapter": 748,
+      "title": "O Guarda-Roupa da Nuannuan na vida real",
+      "file": "capitulos/748 - O Guarda-Roupa da Nuannuan na vida real.txt"
+    },
+    {
+      "source": 749,
+      "chapter": 749,
+      "title": "A revolução do provador on-line",
+      "file": "capitulos/749 - A revolução do provador on-line.txt"
+    },
+    {
+      "source": 750,
+      "chapter": 750,
+      "title": "O Projeto Z da GA",
+      "file": "capitulos/750 - O Projeto Z da GA.txt"
+    },
+    {
+      "source": 751,
+      "chapter": 751,
+      "title": "Um enredo profundo o bastante",
+      "file": "capitulos/751 - Um enredo profundo o bastante.txt"
+    },
+    {
+      "source": 752,
+      "chapter": 752,
+      "title": "Um senhor na loja de experiências",
+      "file": "capitulos/752 - Um senhor na loja de experiências.txt"
+    },
+    {
+      "source": 753,
+      "chapter": 753,
+      "title": "Contra a GA?",
+      "file": "capitulos/753 - Contra a GA.txt"
+    },
+    {
+      "source": 754,
+      "chapter": 754,
+      "title": "Apocalipse, zumbi, sobrevivência",
+      "file": "capitulos/754 - Apocalipse, zumbi, sobrevivência.txt"
+    },
+    {
+      "source": 755,
+      "chapter": 755,
+      "title": "Sobrevivência no Apocalipse",
+      "file": "capitulos/755 - Sobrevivência no Apocalipse.txt"
+    },
+    {
+      "source": 756,
+      "chapter": 756,
+      "title": "O vídeo de divulgação",
+      "file": "capitulos/756 - O vídeo de divulgação.txt"
+    },
+    {
+      "source": 757,
+      "chapter": 757,
+      "title": "Filho da madrasta?",
+      "file": "capitulos/757 - Filho da madrasta.txt"
+    },
+    {
+      "source": 758,
+      "chapter": 758,
+      "title": "O teste de The Last of Us",
+      "file": "capitulos/758 - O teste de The Last of Us.txt"
+    },
+    {
+      "source": 759,
+      "chapter": 759,
+      "title": "A noite do surto",
+      "file": "capitulos/759 - A noite do surto.txt"
+    },
+    {
+      "source": 760,
+      "chapter": 760,
+      "title": "Vinte anos depois",
+      "file": "capitulos/760 - Vinte anos depois.txt"
+    },
+    {
+      "source": 761,
+      "chapter": 761,
+      "title": "O sistema de combate de The Last of Us",
+      "file": "capitulos/761 - O sistema de combate de The Last of Us.txt"
+    },
+    {
+      "source": 762,
+      "chapter": 762,
+      "title": "Uma jornada inseparável",
+      "file": "capitulos/762 - Uma jornada inseparável.txt"
+    },
+    {
+      "source": 763,
+      "chapter": 763,
+      "title": "Eu juro",
+      "file": "capitulos/763 - Eu juro.txt"
+    },
+    {
+      "source": 764,
+      "chapter": 764,
+      "title": "Uma obra divina, sem spoilers",
+      "file": "capitulos/764 - Uma obra divina, sem spoilers.txt"
+    },
+    {
+      "source": 765,
+      "chapter": 765,
+      "title": "Nota máxima em toda a mídia",
+      "file": "capitulos/765 - Nota máxima em toda a mídia.txt"
+    },
+    {
+      "source": 766,
+      "chapter": 766,
+      "title": "A carteira não aguenta mais",
+      "file": "capitulos/766 - A carteira não aguenta mais.txt"
+    },
+    {
+      "source": 767,
+      "chapter": 767,
+      "title": "Para o inferno a humanidade",
+      "file": "capitulos/767 - Para o inferno a humanidade.txt"
+    },
+    {
+      "source": 768,
+      "chapter": 768,
+      "title": "O capitão da demolição",
+      "file": "capitulos/768 - O capitão da demolição.txt"
+    },
+    {
+      "source": 769,
+      "chapter": 769,
+      "title": "Três jogos indicados",
+      "file": "capitulos/769 - Três jogos indicados.txt"
+    },
+    {
+      "source": 770,
+      "chapter": 770,
+      "title": "A Mansão à Beira-Mar como base",
+      "file": "capitulos/770 - A Mansão à Beira-Mar como base.txt"
+    },
+    {
+      "source": 771,
+      "chapter": 771,
+      "title": "A febre de moldar o rosto",
+      "file": "capitulos/771 - A febre de moldar o rosto.txt"
+    },
+    {
+      "source": 772,
+      "chapter": 772,
+      "title": "Tudo pela metade do preço no 11/11",
+      "file": "capitulos/772 - Tudo pela metade do preço no 11-11.txt"
+    },
+    {
+      "source": 773,
+      "chapter": 773,
+      "title": "Uma Ventobravo quatro vezes maior",
+      "file": "capitulos/773 - Uma Ventobravo quatro vezes maior.txt"
+    },
+    {
+      "source": 774,
+      "chapter": 774,
+      "title": "Finalmente, dinheiro de volta!",
+      "file": "capitulos/774 - Finalmente, dinheiro de volta.txt"
+    },
+    {
+      "source": 775,
+      "chapter": 775,
+      "title": "Voando de grifo para Ventobravo",
+      "file": "capitulos/775 - Voando de grifo para Ventobravo.txt"
+    },
+    {
+      "source": 776,
+      "chapter": 776,
+      "title": "Um passeio por Ventobravo",
+      "file": "capitulos/776 - Um passeio por Ventobravo.txt"
+    },
+    {
+      "source": 777,
+      "chapter": 777,
+      "title": "O clube de luta sob o metrô",
+      "file": "capitulos/777 - O clube de luta sob o metrô.txt"
+    },
+    {
+      "source": 778,
+      "chapter": 778,
+      "title": "Quatro classes em Ventobravo",
+      "file": "capitulos/778 - Quatro classes em Ventobravo.txt"
+    },
+    {
+      "source": 779,
+      "chapter": 779,
+      "title": "Ganhando a vida em Ventobravo",
+      "file": "capitulos/779 - Ganhando a vida em Ventobravo.txt"
+    },
+    {
+      "source": 780,
+      "chapter": 780,
+      "title": "A prisão de Ventobravo",
+      "file": "capitulos/780 - A prisão de Ventobravo.txt"
+    },
+    {
+      "source": 781,
+      "chapter": 781,
+      "title": "Um ano para testemunhar a história",
+      "file": "capitulos/781 - Um ano para testemunhar a história.txt"
+    },
+    {
+      "source": 782,
+      "chapter": 782,
+      "title": "Jogo do Ano",
+      "file": "capitulos/782 - Jogo do Ano.txt"
+    },
+    {
+      "source": 783,
+      "chapter": 783,
+      "title": "A nova sede da Thunderbolt Entertainment",
+      "file": "capitulos/783 - A nova sede da Thunderbolt Entertainment.txt"
+    },
+    {
+      "source": 784,
+      "chapter": 784,
+      "title": "Lojas de experiências em todo o país",
+      "file": "capitulos/784 - Lojas de experiências em todo o país.txt"
+    },
+    {
+      "source": 785,
+      "chapter": 785,
+      "title": "A competição de design de jogos",
+      "file": "capitulos/785 - A competição de design de jogos.txt"
+    },
+    {
+      "source": 786,
+      "chapter": 786,
+      "title": "O dispositivo de atualização do mundo",
+      "file": "capitulos/786 - O dispositivo de atualização do mundo.txt"
+    },
+    {
+      "source": 787,
+      "chapter": 787,
+      "title": "A miniaturização da leitura de consciência",
+      "file": "capitulos/787 - A miniaturização da leitura de consciência.txt"
+    },
+    {
+      "source": 788,
+      "chapter": 788,
+      "title": "Realidade mista",
+      "file": "capitulos/788 - Realidade mista.txt"
+    },
+    {
+      "source": 789,
+      "chapter": 789,
+      "title": "Os óculos inteligentes",
+      "file": "capitulos/789 - Os óculos inteligentes.txt"
+    },
+    {
+      "source": 790,
+      "chapter": 790,
+      "title": "Jogos para os óculos inteligentes",
+      "file": "capitulos/790 - Jogos para os óculos inteligentes.txt"
+    },
+    {
+      "source": 791,
+      "chapter": 791,
+      "title": "Os óculos inteligentes na premiação da TGN",
+      "file": "capitulos/791 - Os óculos inteligentes na premiação da TGN.txt"
+    },
+    {
+      "source": 792,
+      "chapter": 792,
+      "title": "O tradutor nos óculos",
+      "file": "capitulos/792 - O tradutor nos óculos.txt"
+    },
+    {
+      "source": 793,
+      "chapter": 793,
+      "title": "Que óculos são esses?",
+      "file": "capitulos/793 - Que óculos são esses.txt"
+    },
+    {
+      "source": 794,
+      "chapter": 794,
+      "title": "Os óculos Matrix e o Jarvis",
+      "file": "capitulos/794 - Os óculos Matrix e o Jarvis.txt"
+    },
+    {
+      "source": 795,
+      "chapter": 795,
+      "title": "Duzentos mil na pré-venda",
+      "file": "capitulos/795 - Duzentos mil na pré-venda.txt"
+    },
+    {
+      "source": 796,
+      "chapter": 796,
+      "title": "Os óculos da Hise e o Ano-Novo na Capital Imperial",
+      "file": "capitulos/796 - Os óculos da Hise e o Ano-Novo na Capital Imperial.txt"
+    },
+    {
+      "source": 797,
+      "chapter": 797,
+      "title": "O unboxing ao vivo de Zou Zhuo",
+      "file": "capitulos/797 - O unboxing ao vivo de Zou Zhuo.txt"
+    },
+    {
+      "source": 798,
+      "chapter": 798,
+      "title": "Jump e Kill of the Three Kingdoms",
+      "file": "capitulos/798 - Jump e Kill of the Three Kingdoms.txt"
+    },
+    {
+      "source": 799,
+      "chapter": 799,
+      "title": "As regras de Kill of the Three Kingdoms",
+      "file": "capitulos/799 - As regras de Kill of the Three Kingdoms.txt"
+    },
+    {
+      "source": 800,
+      "chapter": 800,
+      "title": "A sorte de Jia Peng",
+      "file": "capitulos/800 - A sorte de Jia Peng.txt"
+    },
+    {
+      "source": 801,
+      "chapter": 801,
+      "title": "O poema profético do azar",
+      "file": "capitulos/801 - O poema profético do azar.txt"
+    },
+    {
+      "source": 802,
+      "chapter": 802,
+      "title": "A câmera que faltava",
+      "file": "capitulos/802 - A câmera que faltava.txt"
+    },
+    {
+      "source": 803,
+      "chapter": 803,
+      "title": "O escândalo da privacidade",
+      "file": "capitulos/803 - O escândalo da privacidade.txt"
+    },
+    {
+      "source": 804,
+      "chapter": 804,
+      "title": "Vendendo como água",
+      "file": "capitulos/804 - Vendendo como água.txt"
+    },
+    {
+      "source": 805,
+      "chapter": 805,
+      "title": "A explosão dos jogos de realidade mista",
+      "file": "capitulos/805 - A explosão dos jogos de realidade mista.txt"
+    },
+    {
+      "source": 806,
+      "chapter": 806,
+      "title": "Sem rivais na China",
+      "file": "capitulos/806 - Sem rivais na China.txt"
+    },
+    {
+      "source": 807,
+      "chapter": 807,
+      "title": "Só 12,9 por cento",
+      "file": "capitulos/807 - Só 12,9 por cento.txt"
+    },
+    {
+      "source": 808,
+      "chapter": 808,
+      "title": "Mundo dos Elfos",
+      "file": "capitulos/808 - Mundo dos Elfos.txt"
+    },
+    {
+      "source": 809,
+      "chapter": 809,
+      "title": "Arroz frio refogado com escavadeira",
+      "file": "capitulos/809 - Arroz frio refogado com escavadeira.txt"
+    },
+    {
+      "source": 810,
+      "chapter": 810,
+      "title": "O vídeo promocional",
+      "file": "capitulos/810 - O vídeo promocional.txt"
+    },
+    {
+      "source": 811,
+      "chapter": 811,
+      "title": "Encontre seu Pokemon",
+      "file": "capitulos/811 - Encontre seu Pokemon.txt"
+    },
+    {
+      "source": 812,
+      "chapter": 812,
+      "title": "Somente nos óculos Matrix",
+      "file": "capitulos/812 - Somente nos óculos Matrix.txt"
+    },
+    {
+      "source": 813,
+      "chapter": 813,
+      "title": "Dez minutos para abrir o servidor",
+      "file": "capitulos/813 - Dez minutos para abrir o servidor.txt"
+    },
+    {
+      "source": 814,
+      "chapter": 814,
+      "title": "Eu escolho você",
+      "file": "capitulos/814 - Eu escolho você.txt"
+    },
+    {
+      "source": 815,
+      "chapter": 815,
+      "title": "A cara feia dos europeus",
+      "file": "capitulos/815 - A cara feia dos europeus.txt"
+    },
+    {
+      "source": 816,
+      "chapter": 816,
+      "title": "Fácil de começar",
+      "file": "capitulos/816 - Fácil de começar.txt"
+    },
+    {
+      "source": 817,
+      "chapter": 817,
+      "title": "Andar mais deixa você mais forte",
+      "file": "capitulos/817 - Andar mais deixa você mais forte.txt"
+    },
+    {
+      "source": 818,
+      "chapter": 818,
+      "title": "A primeira mestre de dojo",
+      "file": "capitulos/818 - A primeira mestre de dojo.txt"
+    },
+    {
+      "source": 819,
+      "chapter": 819,
+      "title": "Capture o pequeno Asa da Morte",
+      "file": "capitulos/819 - Capture o pequeno Asa da Morte.txt"
+    },
+    {
+      "source": 820,
+      "chapter": 820,
+      "title": "O primeiro chefe mundial",
+      "file": "capitulos/820 - O primeiro chefe mundial.txt"
+    },
+    {
+      "source": 821,
+      "chapter": 821,
+      "title": "Tudo predefinido",
+      "file": "capitulos/821 - Tudo predefinido.txt"
+    },
+    {
+      "source": 822,
+      "chapter": 822,
+      "title": "Herança de família",
+      "file": "capitulos/822 - Herança de família.txt"
+    },
+    {
+      "source": 823,
+      "chapter": 823,
+      "title": "Vocês são os próximos",
+      "file": "capitulos/823 - Vocês são os próximos.txt"
+    },
+    {
+      "source": 824,
+      "chapter": 824,
+      "title": "Missão cumprida",
+      "file": "capitulos/824 - Missão cumprida.txt"
+    },
+    {
+      "source": 825,
+      "chapter": 825,
+      "title": "Lin Mu e a Grécia",
+      "file": "capitulos/825 - Lin Mu e a Grécia.txt"
+    },
+    {
+      "source": 826,
+      "chapter": 826,
+      "title": "Assassin's Creed",
+      "file": "capitulos/826 - Assassin's Creed.txt"
+    },
+    {
+      "source": 827,
+      "chapter": 827,
+      "title": "Equipe Abstergo",
+      "file": "capitulos/827 - Equipe Abstergo.txt"
+    },
+    {
+      "source": 828,
+      "chapter": 828,
+      "title": "Origens",
+      "file": "capitulos/828 - Origens.txt"
+    },
+    {
+      "source": 829,
+      "chapter": 829,
+      "title": "Castelo medieval",
+      "file": "capitulos/829 - Castelo medieval.txt"
+    },
+    {
+      "source": 830,
+      "chapter": 830,
+      "title": "Tudo começa com um",
+      "file": "capitulos/830 - Tudo começa com um.txt"
+    },
+    {
+      "source": 831,
+      "chapter": 831,
+      "title": "Jogadores explodem",
+      "file": "capitulos/831 - Jogadores explodem.txt"
+    },
+    {
+      "source": 832,
+      "chapter": 832,
+      "title": "Mundo aberto",
+      "file": "capitulos/832 - Mundo aberto.txt"
+    },
+    {
+      "source": 833,
+      "chapter": 833,
+      "title": "Mestre Lin",
+      "file": "capitulos/833 - Mestre Lin.txt"
+    },
+    {
+      "source": 834,
+      "chapter": 834,
+      "title": "Estilo Egito",
+      "file": "capitulos/834 - Estilo Egito.txt"
+    },
+    {
+      "source": 835,
+      "chapter": 835,
+      "title": "Teste em 1º de junho",
+      "file": "capitulos/835 - Teste em 1º de junho.txt"
+    },
+    {
+      "source": 836,
+      "chapter": 836,
+      "title": "Oásis de Siwa",
+      "file": "capitulos/836 - Oásis de Siwa.txt"
+    },
+    {
+      "source": 837,
+      "chapter": 837,
+      "title": "Infiltração",
+      "file": "capitulos/837 - Infiltração.txt"
+    },
+    {
+      "source": 838,
+      "chapter": 838,
+      "title": "Salto de fé",
+      "file": "capitulos/838 - Salto de fé.txt"
+    },
+    {
+      "source": 839,
+      "chapter": 839,
+      "title": "Templo de Amon",
+      "file": "capitulos/839 - Templo de Amon.txt"
+    },
+    {
+      "source": 840,
+      "chapter": 840,
+      "title": "Prólogo de duas horas",
+      "file": "capitulos/840 - Prólogo de duas horas.txt"
+    },
+    {
+      "source": 841,
+      "chapter": 841,
+      "title": "Simulador do Egito",
+      "file": "capitulos/841 - Simulador do Egito.txt"
+    },
+    {
+      "source": 842,
+      "chapter": 842,
+      "title": "Lançamento em 6 de junho",
+      "file": "capitulos/842 - Lançamento em 6 de junho.txt"
+    },
+    {
+      "source": 843,
+      "chapter": 843,
+      "title": "Missões secundárias",
+      "file": "capitulos/843 - Missões secundárias.txt"
+    },
+    {
+      "source": 844,
+      "chapter": 844,
+      "title": "Nota 9,2",
+      "file": "capitulos/844 - Nota 9,2.txt"
+    },
+    {
+      "source": 845,
+      "chapter": 845,
+      "title": "Evento 618",
+      "file": "capitulos/845 - Evento 618.txt"
+    },
+    {
+      "source": 846,
+      "chapter": 846,
+      "title": "Silent Hill",
+      "file": "capitulos/846 - Silent Hill.txt"
+    },
+    {
+      "source": 847,
+      "chapter": 847,
+      "title": "Mary",
+      "file": "capitulos/847 - Mary.txt"
+    },
+    {
+      "source": 848,
+      "chapter": 848,
+      "title": "Névoa espessa",
+      "file": "capitulos/848 - Névoa espessa.txt"
+    },
+    {
+      "source": 849,
+      "chapter": 849,
+      "title": "Cemitério",
+      "file": "capitulos/849 - Cemitério.txt"
+    },
+    {
+      "source": 850,
+      "chapter": 850,
+      "title": "Rádio",
+      "file": "capitulos/850 - Rádio.txt"
     }
   ],
-  "notes": "Leitor local 1–720, com vinte capítulos 701–720 revisados e integrados. Nenhum TXT pendente nesta obra. Próximo envio e próxima revisão: 721. Commit, push e implantação remota manuais."
+  "notes": "Leitor local 1–850, com capítulos 721–850 revisados e integrados em 12/12/2026. Nenhum TXT pendente nesta obra. Próximo envio e próxima revisão: 851."
 }

@@ -6,3 +6,11 @@ node_modules/
 .env
 .env.*
 !.env.example
+
+# Arquivos de trabalho da tradução (locais, fora do site).
+/CONSUMO-TRADUCAO.md
+/GLOSSARIO-ESTILO-CODEX.md
+/RELATORIO-*.md
+/VERIFICACAO-*.md
+/backup-*/
+fonte-*/
