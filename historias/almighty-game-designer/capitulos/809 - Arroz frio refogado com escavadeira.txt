@@ -1,0 +1,105 @@
+Capítulo 809 — Arroz frio refogado com escavadeira
+
+Depois de escrever o rascunho do conceito de design, era hora da reunião diária.
+
+A maioria das pessoas presentes já tinha adivinhado o que estava acontecendo. Chen Mo tinha se esforçado tanto para impulsionar os óculos, então com certeza desenvolveria um jogo de realidade mista melhor.
+
+A única questão era: o que exatamente era um jogo de realidade mista melhor?
+
+Antes disso, o entendimento de muita gente sobre jogos de realidade mista se concentrava principalmente na combinação de gráficos virtuais e realidade. Todos estavam adivinhando se seria a versão de realidade mista de PlayerUnknown's Battlegrounds ou um jogo do tipo batalha.
+
+Mas Su Jinyu e Qian Kun já tinham rejeitado essa ideia. Afinal, se os jogos não fossem sensacionais o suficiente, outros designers também poderiam fazê-los, então Chen Mo não os faria pessoalmente.
+
+Depois de ver o conceito de design do Mundo dos Elfos, todo mundo ficou atordoado por um momento, mas rapidamente percebeu a diferença entre esse jogo e os jogos anteriores.
+
+— Um jogo em que os jogadores têm que andar?
+
+— Procurar elfos em vários lugares do mundo real? Dá pra usar os elfos pra lutar depois de capturá-los?
+
+— Isso é interessante. Então, esse é um jogo de capturar mascotes no mundo real?
+
+— E a configuração do dojo! Como você decidiu esses dojos?
+
+— Nossa loja de experiências pode ser um dojo? Deve ser, né? Deve ser o maior dojo, né?
+
+— Se for assim, a loja de experiências não ficaria cheia dos espíritozinhos mais poderosos? Afinal, esse lugar deve ser considerado o centro do mundo!
+
+— Você quer usar todas as nossas propriedades intelectuais? O gerente é realmente generoso, esse arroz frio é...
+
+— Isso é como usar uma escavadeira pra refogar arroz frio!
+
+— Qual o problema com arroz frio refogado? Acho que os jogadores vão gostar muito desse tipo de arroz frio refogado. Eles com certeza vão dizer: hum, que cheiro bom!
+
+— Mas qual é a configuração específica? A maioria dos jogadores é estudante ou trabalhador de escritório, então não tem tanto tempo pra andar por aí. Se houver um elfo que só aparece em Xangai, significa que tenho que pegar um avião até lá pra capturá-lo?
+
+Depois de ver o conceito de design, todo mundo ficou bem animado. Afinal, esse era um tipo de jogo que nunca tinha aparecido antes.
+
+Era um jeito novo de jogar, e embora fosse um pouco arriscado, valia a pena tentar.
+
+O mais importante: o jogo ligaria todas as propriedades intelectuais de jogos anteriores da Thunderbolt Entertainment.
+
+Para os fãs de jogos da Thunderbolt, mesmo que fosse arroz frio refogado, seria arroz frio refogado com sinceridade explosiva.
+
+Muita gente provavelmente relembraria os velhos tempos ao ver os elementos de jogo de Plants vs Zombies, Warcraft e Diablo.
+
+Nos mundos de jogo cheios de imaginação, aquelas criaturas legais tinham sido transmigradas para a realidade.
+
+Todo mundo tinha a oportunidade de encontrá-las, capturá-las, e depois lutar lado a lado para competir por dojos de verdade, e lutar com jogadores da mesma cidade.
+
+Era emocionante só de pensar!
+
+Chen Mo bateu na mesa.
+
+— Embora o jogo pareça simples, ainda há alguns aspectos problemáticos. Um é o desempenho visual, o outro são as regras detalhadas, e o sistema de combate e equilíbrio numérico dos elfos.
+
+— Em questão de desempenho visual, temos que fornecer o máximo possível de cenas de batalha legais para os jogadores. Diferentes tipos de elfos precisam ter habilidades especiais, movimentos de ataque únicos e efeitos visuais.
+
+— Ao mesmo tempo, os elfos têm que lutar entre si. Não podem só ficar parados jogando habilidades um no outro. Quanto à luta, precisamos criar um algoritmo especial para calcular em tempo real. O melhor é que os movimentos de luta sejam diferentes a cada luta.
+
+— Alguns elfos voadores até querem aproveitar ao máximo suas vantagens. Na maior parte do tempo, voam no céu e circulam para atacar.
+
+— Durante a batalha, também devemos capturar os obstáculos ao redor para que os elfos possam evitá-los durante a luta, deixando a cena inteira mais realista.
+
+— Em questão de regras detalhadas, também precisamos fazer muitas regulamentações restritivas com base nos grandes dados atuais.
+
+— Por exemplo, a maioria dos jogadores com certeza não tem energia para andar pelo mundo capturando mascotes. O alcance de atividade deles se concentra apenas numa certa cidade.
+
+— Temos que considerar fazer cada cidade ou região ter um número relativamente completo de elfos. Senão, os jogadores de algumas cidades nunca conseguirão capturar alguns elfos poderosos na vida inteira.
+
+— Mas também temos que dar a algumas áreas especiais uma certa taxa de aparição rara, como praças, shoppings e outras áreas movimentadas, para incentivar os jogadores a se reunirem e interagirem através do Mundo dos Elfos.
+
+— Podemos até considerar colocar elfos diferentes em áreas com climas diferentes. Por exemplo, há dragõezinhos de fogo únicos no norte e tartarugas Squirtle no sul.
+
+— Assim, muita gente poderia capturar elfos especiais locais quando viajasse ou fosse a trabalho. Seria um tipo de lembrança. Claro, esse espírito especial não pode ser forte demais. É mais uma recordação, então tem que dominar o equilíbrio.
+
+— Além disso, o design de alguns pontos de atividade, pontos de aparição de elfos e dojos deve ser baseado nos mapas do mundo inteiro. Não pode ser aleatório.
+
+— Felizmente, a IA pode completar o trabalho principal através de configurações. O dojo tem que escolher alguns prédios marcos únicos numa área densamente povoada.
+
+— Ao mesmo tempo, quanto mais concentrado o local, mais forte o dojo, e melhores as recompensas. Os dojos também são divididos em níveis diferentes.
+
+— Por exemplo, na capital imperial, os dojos da nova sede da Thunderbolt Entertainment são definitivamente os mais fortes, e só os melhores jogadores do mundo podem possuí-los.
+
+— A outra coisa é garantir a segurança dos jogadores e não afetar as atividades sociais normais. Não coloquem elfos nem itens em lugares como delegacias e hospitais, e não coloquem elfos aleatoriamente nas ruas.
+
+— Devemos sempre garantir que os jogadores possam se mover dentro do alcance que permitimos. Não quero fazer uma grande notícia um dia e acabar com o Mundo dos Elfos banido.
+
+Chen Mo fez uma pausa antes de continuar.
+
+— A última coisa é o sistema de batalha e equilíbrio dos elfos. Qian Kun ficará encarregado disso. Há alguns princípios.
+
+— Primeiro, a classificação dos espíritos pode ser dividida em animais pequenos, feras selvagens, dragões, elementais, voadores, espíritos, máquinas, e assim por diante.
+
+— Fogo, água, gelo, eletricidade, veneno, pedra, poderes, e assim por diante. Diferentes espíritos podem se conter mutuamente, e cada espírito tem suas habilidades únicas e estilo de luta.
+
+— Depois, o sistema de cultivo de espíritos. Os espíritos podem ser cultivados para evoluir e melhorar continuamente.
+
+— Por exemplo, o raro bebê Dragão Negro pode crescer e virar Asa da Morte, ou o Magikarp pode evoluir para um Gyarados violento. Alguns espíritos são fracos, mas depois da evolução ficam superfortes.
+
+— Além disso, dividi todos os elfos por suas propriedades intelectuais. O conteúdo principal do Mundo dos Elfos é Pokemon e Azeroth, seguido por conteúdo de outras propriedades intelectuais.
+
+— Também tem que considerar o poder de combate dos elfos. O melhor é equilibrar em todos os jogos. Os elfos de topo devem ser de jogos diferentes.
+
+— Chefe, isso não é um pouco complicado demais? — Qian Kun estava confuso.
+
+— Tudo bem — Chen Mo sorriu. — Eu acredito em você.
