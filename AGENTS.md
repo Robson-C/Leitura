@@ -292,3 +292,8 @@ Na revisão de coerência, considerar o período, a métrica e a escala de cada 
 ## Coerência numérica — autorização de 20/11/2026
 
 Ao revisar para publicar, conferir também escalas monetárias, totais, percentuais, quantidades e unidades contra o contexto acumulado. O usuário autorizou corrigir incoerências numéricas demonstráveis sem nova confirmação por ocorrência. Aplicar a menor correção sustentada pelos dados, preservar a narrativa e registrar o raciocínio; correções inferidas permanecem em itálico no TXT e no leitor. Não multiplicar valores arbitrariamente nem apresentar como confirmado um orçamento que a fonte não informa. Quando os dados não distinguirem alternativas, manter a incerteza registrada. Exemplo autorizado: capítulo 256, total de três milhões incompatível com imóvel de cerca de 290 milhões → mais de trezentos milhões, não três bilhões. A preferência atual autoriza esse saneamento contextual e prevalece sobre a regra anterior de não corrigir nenhum número ausente da fonte.
+
+
+## Almighty Game Designer — capítulos do leitor divididos — 13/12/2026
+
+O array `window.GAME_DESIGNER_CHAPTERS` (850 capítulos) fica dividido para o push pelo conector GitHub aceitar os arquivos: `historias/almighty-game-designer/chapters.js` apenas inicializa o array vazio e `chapters-1.js` a `chapters-7.js` (cada um com no máximo ~950 KB) acrescentam os capítulos na ordem via `push`. `index.html` carrega `chapters.js` e as partes em ordem antes de `books.js`; testes e workflow de Pages leem/copiam todas as partes. Ao publicar lote novo, acrescentar os capítulos à última parte (ou criar a próxima, se passar de ~950 KB) e registrar a nova parte em `index.html`. Conteúdo, ids, títulos e corpos inalterados na divisão.

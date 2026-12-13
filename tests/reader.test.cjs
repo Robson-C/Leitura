@@ -36,6 +36,7 @@ function boot(saved, failStorage = false, hash = '', width = 1280, options = {})
   vm.createContext(context); vm.runInContext(chapterSource,context);
   if(options.catalog){
     vm.runInContext(fs.readFileSync(path.join(root,'historias/almighty-game-designer/chapters.js'),'utf8'),context);
+    for(const part of fs.readdirSync(path.join(root,'historias/almighty-game-designer')).filter(name=>/^chapters-\d+\.js$/.test(name)).sort((a,b)=>Number(a.match(/\d+/)[0])-Number(b.match(/\d+/)[0]))) vm.runInContext(fs.readFileSync(path.join(root,'historias/almighty-game-designer',part),'utf8'),context);
     if(options.gameDesignerChapters) browser.GAME_DESIGNER_CHAPTERS=options.gameDesignerChapters;
     vm.runInContext(fs.readFileSync(path.join(root,'books.js'),'utf8'),context);
     vm.runInContext(fs.readFileSync(path.join(root,'catalog.js'),'utf8'),context);
