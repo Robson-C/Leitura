@@ -1,0 +1,95 @@
+Capítulo 747 — Um provador virtual
+
+Muita gente já tivera aquela ideia: se ao menos houvesse um simulador durante as compras pela internet, que gerasse automaticamente imagens renderizadas das roupas no corpo, conforme o próprio corpo e o tamanho das roupas!
+
+Quanto ao motivo de todos terem pensamentos assim, a razão era simples demais. Os compradores pela internet já não haviam aprendido o suficiente com a lição sangrenta?
+
+Era a mesma roupa, mas ficava tão bonita numa modelo e tão antiquada nela.
+
+Se havia algo no mundo que representava a maior diferença entre comprador e vendedor, provavelmente eram as roupas.
+
+Alguns especialistas em compras pela internet até tinham habilidades especiais para determinar se as roupas eram adequadas para compra online imaginando como ficariam. Porém, esses gênios eram minoria, e a maioria das pessoas podia acidentalmente pisar numa mina terrestre ao comprar roupas pela internet.
+
+Era também por isso que muita gente ainda preferia comprar roupas em lojas físicas, mesmo que fosse muito mais caro. Como podiam experimentá-las nas lojas físicas, isso poupava muito trabalho.
+
+Chen Mo não tinha certeza se alguém já pensara em criar um simulador de roupas de verdade antes, mas, pelo visto, mesmo que alguém tivesse pensado, teria fracassado.
+
+A razão era simples: era muito difícil produzir um efeito.
+
+Era fácil determinar o formato do corpo de um jogador medindo-o, mas como as roupas poderiam ser vestidas num jogador?
+
+Nos jogos anteriores, as roupas dos jogadores eram, na verdade, um novo tipo de adesivo e modelo, e as roupas e o corpo eram, na verdade, uma coisa só.
+
+No máximo, era possível confirmar se as roupas podiam ser vestidas. Quanto ao efeito depois de vestidas, não se sabia.
+
+Mas com a ajuda da física, Chen Mo pensou num novo método.
+
+Medir os dados corporais dos jogadores por meio da cabine de jogos e criar um personagem virtual.
+
+Ao fazer cada peça de roupa, as roupas virtuais eram feitas conforme o tamanho das roupas na realidade.
+
+Aquelas roupas virtuais também tinham tamanhos diferentes. Quando o jogador escolhia experimentá-las, as roupas eram automaticamente ajustadas conforme o tamanho do corpo do jogador.
+
+Se o jogador fosse gordo demais e não conseguisse vestir nem as roupas maiores, um aviso seria dado.
+
+Ao mesmo tempo, com base em alguns dados, o sistema geraria automaticamente sugestões de como combinar a roupa.
+
+Em outras palavras, Chen Mo não estava fornecendo aos jogadores um jogo de trocar de roupa, mas um provador virtual.
+
+Se os jogadores criassem uma imagem virtual conforme o tamanho do corpo, poderiam experimentar as roupas que conseguiriam usar no provador virtual.
+
+Depois de perceberem isso, os jogadores ficaram todos animados, porque aquilo era conveniente demais!
+
+Muitos jogadores haviam parado de discutir Nuannuan. Em vez disso, discutiam o possível impacto daquela tecnologia revolucionária nas compras pela internet e até mesmo na vida de todos os jogadores.
+
+Aquilo já ultrapassara completamente o âmbito de um jogo e se tornara um produto tecnológico com enorme impacto na vida das pessoas comuns!
+
+— Vocês todos experimentaram a função de provador da Mansão à Beira-Mar? É poderosa demais! O efeito das roupas no corpo é muito real, é como um provador de verdade!
+
+— Sim, embora o efeito ainda seja um pouco deficiente, já é um salto enorme em comparação com antes! No futuro, quando eu estudar minhas próprias combinações de roupas, não precisarei mais ir à loja física. Posso fazer isso na cabine de jogos!
+
+— É uma pena que estas roupas sejam todas virtuais e não possam ser trazidas para a realidade. Experimentei o vestidinho de Nuannuan e ele fica realmente ótimo. Cheguei a procurar na internet um modelo parecido.
+
+— Vocês acham que existe algum fabricante de roupas no mundo real que produza conforme as roupas de Nuannuan?
+
+— É possível. Esta é uma grande oportunidade de negócio! Não sei se vocês perceberam, mas todas as roupas do guarda-roupa têm tamanhos diferentes!
+
+— Você tem conta? Isso é verdade?
+
+— É verdade. É a mesma roupa, mas Nuannuan usa tamanho M, e quando eu a vesti, o sistema me indicou usar o tamanho GG.
+
+— Autor da postagem anterior, essa é uma história triste...
+
+— Não posso ser alta? Além disso, esse não era o ponto principal! O ponto principal é que o sistema muda automaticamente o tamanho das nossas roupas conforme o formato do nosso corpo. Ou seja, se realmente houver um fabricante de roupas que produza roupas conforme este modelo na realidade, poderemos comprar diretamente as roupas de que gostamos pela internet na Mansão à Beira-Mar!
+
+— Sim! Nesse caso, as compras pela internet não serão enganadas pelo vendedor, desde que você experimente na Mansão à Beira-Mar!
+
+— De repente, descobri uma enorme oportunidade de negócio! Alguém quer cooperar? Vamos falar com *Chen Mo* e pedir que ele produza roupas parecidas com as de Nuannuan!
+
+— Pessoal, descobri algo extraordinário... Hoje de manhã, por curiosidade, procurei “guarda-roupa da Nuannuan” na internet. Adivinhem o que encontrei? Realmente existe uma marca de roupas assim, e ela até tem um site oficial!
+
+— Ah? Alguém já está tentando aproveitar a popularidade tão rápido? Essas empresas da internet realmente acompanham os assuntos em alta!
+
+— Não, não, não, não acho que estejam tentando aproveitar a popularidade. Porque, quando entrei para dar uma olhada, as roupas lá dentro são exatamente as mesmas da loja de Nuannuan. Do estilo ao tamanho, são todas iguais! E estão todas em estoque, dá para encomendar diretamente!
+
+— Em estoque? Este novo modelo só foi atualizado há alguns dias. Mesmo que encontrássemos um designer para copiá-lo, ainda teríamos de encontrar um fabricante para produzi-lo depois. Como pode haver tanto em estoque?
+
+— É por isso que com certeza é uma armação. Nem precisa dizer: com certeza estão trabalhando com a plataforma oficial! Caso contrário, onde conseguiriam tantas informações de primeira mão e já teriam registrado a marca Guarda-Roupa da Nuannuan?
+
+Os jogadores logo perceberam que aquela marca de guarda-roupa na vida real com certeza tinha relação com a Mansão à Beira-Mar oficial!
+
+Mas aquilo não era uma má notícia. Não significava que todas as roupas bonitas compradas no jogo poderiam ser compradas na vida real?
+
+Muitos jogadores ficaram radiantes ao ouvir a notícia. Eles haviam experimentado muitas de suas roupas favoritas no jogo e descoberto que serviam bem, mas não conseguiam comprá-las na vida real!
+
+Mesmo que conseguissem comprar roupas de outras marcas, não tinham certeza se o tamanho serviria.
+
+Agora, não precisavam mais se preocupar com isso. Se realmente encontrassem algo de que gostassem no jogo, bastava ir ao Guarda-Roupa da Nuannuan do mundo real e comprar pela internet!
+
+Nem precisavam se preocupar com o tamanho. Bastava comprar o tamanho recomendado pelo sistema!
+
+Muitos jogadores compraram as roupas do Guarda-Roupa da Nuannuan com a mentalidade de experimentar. Quando a encomenda chegou e eles as experimentaram, perceberam que eram quase exatamente iguais às roupas do jogo!
+
+É claro que era impossível fazê-las perfeitamente. Afinal, um era um jogo e o outro, a realidade. Mas pelo efeito visual, eram muito parecidas.
+
+Além disso, o sistema também daria avisos como “o tamanho do seu braço é mais grosso, este casaco pode ficar um pouco apertado”. Com os efeitos visuais e os avisos do sistema no jogo, aquilo era praticamente um plano à prova de erros para os jogadores comprarem roupas!
