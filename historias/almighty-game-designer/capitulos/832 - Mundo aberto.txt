@@ -1,0 +1,127 @@
+Capítulo 832 — Mundo aberto
+
+O desenvolvimento de Assassin's Creed Origins estava indo suavemente, e basicamente não havia problemas com algumas mudanças para a versão de realidade virtual.
+
+Quanto ao problema de carregamento com que muitas pessoas estavam preocupadas, Chen Mo postou que Assassin's Creed Origins tinha adotado um design relativamente de compromisso.
+
+Assassin's Creed Origins seria um mundo aberto, e só poderia ser um mundo aberto.
+
+Porque era impossível para um jogo linear mostrar todo o vasto Egito antigo, aquelas missões secundárias maravilhosas seriam impossíveis de falar.
+
+Mas o mundo aberto inevitavelmente encontraria um problema, que era como lidar com o carregamento de recursos.
+
+O nível de gráficos de Uncharted basicamente tinha explorado o desempenho da cápsula de jogos de realidade virtual ao extremo, e isso era sob a premissa de que o desempenho da cápsula de jogos de realidade virtual só era usado para lidar com uma pequena parte da cena.
+
+Se ele quisesse fazer um mundo aberto, ele teria que permitir que os jogadores escolhessem qualquer rota para explorar.
+
+Era impossível planejar a rota para os jogadores com antecedência.
+
+Portanto, a versão de realidade virtual de Assassin's Creed Origins tinha um mapa sem emendas, o que significava que o mapa grande era dividido em muitos pedacinhos.
+
+Quando os jogadores alcançavam um pedacinho, os pedacinhos ao redor seriam pré-carregados.
+
+Mas outros jogos que tinham tentado criar um mapa sem emendas como esse não podiam garantir uma taxa de sucesso de 100% em eliminar a barra de carregamento.
+
+Portanto, Assassin's Creed Origins tinha alguns outros métodos.
+
+Por exemplo, em alguns nós de área específicos, como em Uncharted, eles podiam usar cutscenes ou ações especiais para cobrir a barra de carregamento, e ao mesmo tempo, eles podiam ler rapidamente os recursos de área ao redor do protagonista.
+
+A outra coisa era planejar a história principal dos jogadores mais estritamente.
+
+Ao mesmo tempo, através do sistema de inteligência artificial e análise de big data, eles podiam inferir o próximo curso de ação dos jogadores conforme seus hábitos de comportamento.
+
+Eles podiam então pré-carregar os recursos para o próximo objetivo de ação dos jogadores baseado na missão ou atividade.
+
+Em outras palavras, o sistema determinava que o jogador tinha uma alta probabilidade de completar a missão A, então ele pré-carregaria os recursos relacionados à missão A com antecedência, permitindo que o jogador jogasse mais suavemente.
+
+Essa situação era principalmente usada nos seguintes cenários.
+
+Por exemplo, se um jogador recebesse uma missão que estava a algumas centenas de metros de distância, e ele por acaso tivesse um ponto de teletransporte naquele local, a maioria dos jogadores escolheria se teletransportar para lá.
+
+Conforme as configurações usuais, um teletransporte de longa distância assim definitivamente causaria uma tela de carregamento.
+
+Mas, se o sistema pudesse prever que ele seria teletransportado com antecedência, ele poderia carregar os recursos perto do ponto de teletransporte com antecedência, eliminando assim ou reduzindo muito o tempo de carregamento.
+
+Era possível que o carregamento fosse completado com só uma tomada de uma águia voando pelo céu.
+
+Ou, se um jogador morresse enquanto completava uma missão e o ponto de ressurreição estivesse a algumas centenas de metros de distância, também haveria uma tela de carregamento.
+
+Se o sistema ainda armazenasse os recursos no ponto de ressurreição, o tempo de carregamento também poderia ser economizado.
+
+Através desses métodos, Assassin's Creed Origins poderia eliminar a maior parte da tela de carregamento e dar aos jogadores uma experiência de jogo muito coerente.
+
+Pelo menos, a maioria dos jogadores não percebia que o jogo tinha uma tela de carregamento na primeira tentativa.
+
+Claro, os jogadores poderiam de repente ter a ideia de se teletransportar milhares de metros para outro lugar, e o carregamento seria inevitável.
+
+Chen Mo não era um deus, e ele não podia resolver esse problema com tecnologia.
+
+Mas Chen Mo, como o jogo original de Assassin's Creed Origins, também deu aos jogadores um espaço de carregamento legal.
+
+Quando os jogadores estavam carregando, eles podiam correr pelo espaço virtual do Animus e experimentar todo tipo de movimento de ataque.
+
+Também havia alguns bonecos virtuais para os jogadores praticarem, para que eles não se sentissem entediados durante o longo processo de carregamento.
+
+Além disso, Chen Mo também tinha feito algumas melhorias nos níveis e missões principais de Assassin's Creed Origins.
+
+No jogo original, a dificuldade e missões não eram muito razoáveis.
+
+Um dos problemas mais óbvios era que muitas pessoas sentiam que as missões principais eram soltas demais.
+
+Conforme jogavam, eles ficavam confusos e não sabiam o que fazer.
+
+Isso porque, no jogo original, mesmo na dificuldade fácil, a supressão de nível era muito séria.
+
+Se um jogador desafiasse um monstro de nível mais alto, seria muito difícil derrotá-lo mesmo se ele tivesse boas habilidades por causa do design numérico.
+
+Portanto, os jogadores enfrentavam uma escolha difícil.
+
+Se eles só fizessem missões principais, devido à falta de experiência e nível insuficiente, o requisito de nível da missão principal logo seria muito maior que o nível atual dos jogadores.
+
+A missão seria muito difícil de completar, e poderia até ficar completamente travada.
+
+Se os jogadores fossem a um lugar novo e limpassem as missões secundárias depois de limpar a missão principal, a dificuldade realmente seria muito baixa, e a experiência seria suficiente.
+
+Mas, desse jeito, a história principal seria diluída.
+
+Eles tinham acabado de matar um dos antigos detentores da ordem em sua missão anterior, mas a próxima missão exigia que eles encontrassem um marido bêbado ou uma criança desaparecida, ou até um cavalo roubado de um comerciante.
+
+Depois que a missão secundária fosse completada, os jogadores pensariam sobre qual deveria ser a próxima missão principal. Ele tinha esquecido completamente.
+
+Esse tipo de missão principal e missão secundária misturadas diluiria severamente a missão principal, fazendo muitos jogadores se sentirem desconfortáveis ao jogar.
+
+O que devo fazer agora? O nível da missão principal não é alto o suficiente, e eu não quero fazer a missão secundária.
+
+Na verdade, essa supressão de nível era completamente desnecessária.
+
+Muitos jogadores escolhiam a dificuldade fácil só para passar rapidamente a história.
+
+No fim, esse tipo de fluxo de missão equivalia a dificuldade artificial.
+
+Além disso, não fazia sentido do pano de fundo.
+
+Bayek era claramente um guerreiro bem treinado.
+
+Logicamente falando, ele deveria conseguir lidar com qualquer um, então por que ele continuava subindo de nível?
+
+Se ele não subisse de nível, ele não conseguiria derrotar alguns inimigos poderosos. Isso não fazia sentido.
+
+Afinal, Bayek não era um príncipe iniciante. Era ridículo confiar em subir de nível para avançar o enredo.
+
+Como tal, Chen Mo escolheu usar um sistema de nivelamento dinâmico, onde os inimigos atualizados seriam ajustados conforme o nível dos jogadores.
+
+Desse jeito, os jogadores podiam escolher empurrar a missão principal até a conclusão, e depois voltar e limpar lentamente as missões secundárias.
+
+Ele também podia fazer as missões principais e secundárias juntas.
+
+Desse jeito, jogadores diferentes podiam escolher jeitos diferentes de experimentar o enredo, não mais restritos por níveis, e podiam experimentar melhor a diversão do simulador de turismo do Egito.
+
+Além disso, é mais científico em questão de design de personagem.
+
+Eu, Bayek, já sou tão incrível. Por que devo ser espancado por vocês NPCs só porque sou de nível baixo?
+
+Claro, o sistema original de subida de nível e habilidade tinha que ser retido.
+
+Os jogadores ainda encontrariam desafios mais fortes no jogo para garantir a força dos estágios posteriores do jogo.
+
+Mas esse tipo de desafio era mais um desafio técnico, não numérico.
