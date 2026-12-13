@@ -1,0 +1,103 @@
+Capítulo 778 — Quatro classes em Ventobravo
+
+Depois que Lin Xue experimentou o novo sistema de combate, percebeu que ele parecia ser baseado no sistema de combate de Dark Souls como modelo, com algumas habilidades especiais de classe acrescentadas.
+
+Em batalha, os jogadores podiam rolar e usar suas armas para atacar. O acerto ou erro exato era completamente calculado com base no efeito do motor de física.
+
+Lin Xue se lembrou dos dias de sofrimento em Dark Souls. Ela tinha uma aversão natural àquele sistema de combate, mas, depois de pensar um pouco, achou que ele era de fato o melhor sistema de combate até então e mais condizente com o mundo ocidental.
+
+O que deixou Lin Xue mais interessada foram as novas habilidades de ladrão.
+
+[Furtividade] podia deixar o corpo translúcido, quase invisível, e só quando se estava muito perto do inimigo era possível ver um pouco do contorno.
+
+Apunhalar pelas Costas podia lançar um ataque especial nas costas do inimigo, causando muito dano extra.
+
+Golpe nos Rins, por sua vez, podia atordoar o alvo por um curto período.
+
+Porém, Apunhalar pelas Costas e Golpe nos Rins não tinham acerto garantido. Se o jogador controlasse bem a habilidade, podia evitar o ataque.
+
+Era só que habilidades diferentes tinham parâmetros diferentes. Por exemplo, Golpe nos Rins era uma habilidade-chave para ladrões, então sua área de julgamento era maior. Mesmo que o inimigo rolasse, talvez não conseguisse evitá-lo.
+
+No começo, Lin Xue ficou um pouco confusa. Depois de acrescentar aquela habilidade, não ficava desequilibrado demais?
+
+Conforme os dados de Dark Souls, um único Apunhalar pelas Costas tirava diretamente um terço dos pontos de vida do jogador. Se fosse assim, um ladrão não ganharia uma vantagem enorme ao se infiltrar nas costas do jogador e apunhalá-lo?
+
+Mas Lin Xue percebeu imediatamente que Chen Mo não tinha copiado todo o sistema numérico de Dark Souls, mas feito alguns ajustes.
+
+No sistema de combate atual, as vidas dos jogadores já não eram finas como papel. Mesmo um Apunhalar pelas Costas no começo não determinaria completamente o resultado de uma batalha.
+
+Lin Xue ficou um pouco curiosa. Ela já tinha mudado de classe com sucesso para ladra, então que classes os outros jogadores tinham escolhido? Quantas classes estavam disponíveis agora?
+
+Lin Xue vagou por Ventobravo e conheceu muitos outros jogadores.
+
+Aqueles jogadores eram iguais a Lin Xue, imersos na bela paisagem de Ventobravo. Eles corriam para cá e para lá, como se estivessem fazendo turismo.
+
+Na praça diante da casa de leilões da área comercial, os jogadores conversavam em grupos de três a cinco. Depois que Lin Xue mudou seu canal de voz para o [canal da área], pôde ouvir o que aquelas pessoas estavam dizendo.
+
+— Acabei de dar uma volta por Ventobravo. É incrível demais! Um cenário tão grande, é simplesmente espantoso!
+
+— Vocês encontraram o ponto de recarga? Estou pobre como um cachorro, quero muito ir comprar alguma coisa! Mas agora estou tão pobre que nem consigo pagar uma garrafa de vinho!
+
+— Não sei. Ainda estou perdido. Também não há guia para iniciantes.
+
+— Para que você precisa de um guia para novatos? Não acha que assim é mais interessante? Explorar a cidade inteira por conta própria e conversar com os NPCs para acionar missões aleatórias. Desse jeito, será mais realista!
+
+— Hmm, é alto, mas é um pouco trabalhoso de jogar. Prefiro ter um ponto de exclamação sobre a cabeça do NPC. Posso simplesmente aceitar a missão e terminá-la.
+
+— Não sei, talvez o Chen Mo também esteja testando. Ele vai decidir que modo fazer com base no retorno dos jogadores.
+
+— Vocês acham que o Chen Mo construiu Ventobravo para preparar o caminho para o mundo de Azeroth? Se ele conseguir fazer Azeroth inteira, então... Tsc, tsc, tsc, vai ser incrível demais!
+
+— É difícil dizer. O investimento é grande demais. Um mundo de realidade virtual tão grande é centenas de vezes maior que Ventobravo sozinha. Os fundos estão queimando...
+
+— Droga! Vou me tornar o homem mais rico do mundo, e você está falando de dinheiro comigo?
+
+— Ah, certo, descobri que posso acionar missões especiais de classe! Acho que já encontrei quatro classes.
+
+Os jogadores estavam todos falando sobre o que tinham visto e ouvido em Ventobravo.
+
+Naquele momento, os jogadores já tinham confirmado quatro classes: guerreiro, ladrão, mago e sacerdote. A condição específica de acionamento era que os jogadores precisavam escolher um conjunto de armadura ao entrar em Ventobravo.
+
+Se escolhessem cota de malha, seriam recrutados por instrutores de guerreiro; se escolhessem armadura de couro, seriam recrutados por instrutores de ladrão; e, se escolhessem armadura de tecido, podiam escolher entre mago ou sacerdote.
+
+As habilidades das quatro classes também eram diferentes. Por exemplo, as habilidades do sacerdote eram *Escudo da Palavra da Verdade*, *Feitiço de Cura* e *Feitiço de Punição*. Pelo posicionamento, era óbvio que eram classes de suporte.
+
+Mas isso não significava que um sacerdote fosse inútil além de curar. Do ponto de vista do posicionamento, aquele sujeito parecia mais um sacerdote de batalha.
+
+Assim como os clérigos de Dark Souls, que podiam bater nas pessoas com um martelinho, os clérigos dali também tinham habilidades de combate corpo a corpo. Embora seu dano fosse um pouco reduzido, eles estavam em pé de igualdade com outras classes em uma luta um contra um por causa de sua capacidade de cura.
+
+O que Lin Xue não sabia era que, na versão oficial, os sacerdotes também teriam outras habilidades de combate.
+
+Conforme o design tradicional, o sacerdote deveria ser uma classe de cura pura: tanque, causador de dano e curandeiro, um modelo de Triângulo de Ferro.
+
+Mas com base na ideia de design atual, aquele modo de Triângulo de Ferro colocava ênfase demais na cooperação em equipe. Para tanques e curandeiros, a experiência de jogo não era boa.
+
+A maioria dos jogadores queria causar dano, então isso certamente causaria um desequilíbrio no número de classes de dano, tanques e curandeiros, o que levaria a uma série de problemas.
+
+Por exemplo, exigências de equipamentos, filas para masmorras e assim por diante.
+
+Portanto, Chen Mo tinha dois princípios quando se tratava de suas novas classes.
+
+O primeiro era que as características das classes tinham de ser marcantes, para evitar o problema de assimilação das classes.
+
+Uma determinada habilidade só podia estar disponível para uma determinada classe especial. Não podia ser algo que eu tenho e você também tem.
+
+O segundo era que cada classe precisava ter uma diversão completa no jogo, especialmente tanques e curandeiros, que tinham boa capacidade de causar dano.
+
+É claro que, como aumentava o dano de tanques e curandeiros, sua capacidade de aguentar dano e de curar certamente seria reduzida de acordo.
+
+Em outras palavras, todo mundo era um guerreiro e tinha a capacidade de lutar sozinho. Era só que classes diferentes tinham ênfases diferentes em características diferentes, e seus métodos de luta eram diferentes.
+
+Aquilo também era uma tentativa relativamente básica, feita conforme o pensamento de Dark Souls.
+
+Na vida anterior de Chen Mo, World of Warcraft separava PvE de PvP, e os dois eram jogados de maneiras completamente diferentes.
+
+Havia prós e contras nisso, mas Chen Mo não concordava.
+
+O maior problema era que o equilíbrio das classes era praticamente um desastre. Para a mesma habilidade e classe, ao ajustar, era preciso considerar tanto PvP quanto PvE.
+
+E aqueles dois sistemas aconteciam de ser completamente diferentes. O resultado final era que, quanto mais se ajustava, mais caótico ficava, dificultando equilibrar os dois.
+
+Ao mesmo tempo, a separação de PvP e PvE significava que, se um jogador quisesse dominar os dois, mesmo que suas habilidades estivessem à altura, teria de trabalhar o dobro do tempo para obter os equipamentos correspondentes.
+
+Se ele estivesse fazendo aquilo para vender mais cartões de tempo, então não havia nada a dizer, mas, se Chen Mo não considerasse usar cartões de tempo para ganhar dinheiro, não havia sentido em desperdiçar tempo.
