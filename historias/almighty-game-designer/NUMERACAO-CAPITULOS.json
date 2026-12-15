@@ -5107,7 +5107,1987 @@
       "chapter": 850,
       "title": "Rádio",
       "file": "capitulos/850 - Rádio.txt"
+    },
+    {
+      "source": 851,
+      "chapter": 851,
+      "title": "Uma faca sem fio",
+      "file": "capitulos/851 - Uma faca sem fio.txt"
+    },
+    {
+      "source": 852,
+      "chapter": 852,
+      "title": "Cabeça de triângulo",
+      "file": "capitulos/852 - Cabeça de triângulo.txt"
+    },
+    {
+      "source": 853,
+      "chapter": 853,
+      "title": "Pyramid Head",
+      "file": "capitulos/853 - Pyramid Head.txt"
+    },
+    {
+      "source": 854,
+      "chapter": 854,
+      "title": "Recompensa aumentada",
+      "file": "capitulos/854 - Recompensa aumentada.txt"
+    },
+    {
+      "source": 855,
+      "chapter": 855,
+      "title": "Hotel à beira do lago",
+      "file": "capitulos/855 - Hotel à beira do lago.txt"
+    },
+    {
+      "source": 856,
+      "chapter": 856,
+      "title": "Promise",
+      "file": "capitulos/856 - Promise.txt"
+    },
+    {
+      "source": 857,
+      "chapter": 857,
+      "title": "Três finais",
+      "file": "capitulos/857 - Três finais.txt"
+    },
+    {
+      "source": 858,
+      "chapter": 858,
+      "title": "Significado dos monstros",
+      "file": "capitulos/858 - Significado dos monstros.txt"
+    },
+    {
+      "source": 859,
+      "chapter": 859,
+      "title": "Oásis",
+      "file": "capitulos/859 - Oásis.txt"
+    },
+    {
+      "source": 860,
+      "chapter": 860,
+      "title": "Guia turístico",
+      "file": "capitulos/860 - Guia turístico.txt"
+    },
+    {
+      "source": 861,
+      "chapter": 861,
+      "title": "Orgrimmar",
+      "file": "capitulos/861 - Orgrimmar.txt"
+    },
+    {
+      "source": 862,
+      "chapter": 862,
+      "title": "Nova sede",
+      "file": "capitulos/862 - Nova sede.txt"
+    },
+    {
+      "source": 863,
+      "chapter": 863,
+      "title": "Abertura da sede",
+      "file": "capitulos/863 - Abertura da sede.txt"
+    },
+    {
+      "source": 864,
+      "chapter": 864,
+      "title": "Novo conteúdo do Animus",
+      "file": "capitulos/864 - Novo conteúdo do Animus.txt"
+    },
+    {
+      "source": 865,
+      "chapter": 865,
+      "title": "Nós somos assassinos",
+      "file": "capitulos/865 - Nós somos assassinos.txt"
+    },
+    {
+      "source": 866,
+      "chapter": 866,
+      "title": "Preço de Revelations",
+      "file": "capitulos/866 - Preço de Revelations.txt"
+    },
+    {
+      "source": 867,
+      "chapter": 867,
+      "title": "Velho Song",
+      "file": "capitulos/867 - Velho Song.txt"
+    },
+    {
+      "source": 868,
+      "chapter": 868,
+      "title": "Altaïr",
+      "file": "capitulos/868 - Altaïr.txt"
+    },
+    {
+      "source": 869,
+      "chapter": 869,
+      "title": "Ezio",
+      "file": "capitulos/869 - Ezio.txt"
+    },
+    {
+      "source": 870,
+      "chapter": 870,
+      "title": "Três assassinos",
+      "file": "capitulos/870 - Três assassinos.txt"
+    },
+    {
+      "source": 871,
+      "chapter": 871,
+      "title": "Nota 9,3",
+      "file": "capitulos/871 - Nota 9,3.txt"
+    },
+    {
+      "source": 872,
+      "chapter": 872,
+      "title": "Jogos lineares",
+      "file": "capitulos/872 - Jogos lineares.txt"
+    },
+    {
+      "source": 873,
+      "chapter": 873,
+      "title": "Só quero mudar",
+      "file": "capitulos/873 - Só quero mudar.txt"
+    },
+    {
+      "source": 874,
+      "chapter": 874,
+      "title": "Interação com o ambiente",
+      "file": "capitulos/874 - Interação com o ambiente.txt"
+    },
+    {
+      "source": 875,
+      "chapter": 875,
+      "title": "Motor químico",
+      "file": "capitulos/875 - Motor químico.txt"
+    },
+    {
+      "source": 876,
+      "chapter": 876,
+      "title": "Sun Hao",
+      "file": "capitulos/876 - Sun Hao.txt"
+    },
+    {
+      "source": 877,
+      "chapter": 877,
+      "title": "Breath of the Wild",
+      "file": "capitulos/877 - Breath of the Wild.txt"
+    },
+    {
+      "source": 878,
+      "chapter": 878,
+      "title": "Melhor mundo aberto",
+      "file": "capitulos/878 - Melhor mundo aberto.txt"
+    },
+    {
+      "source": 879,
+      "chapter": 879,
+      "title": "Switch Pro",
+      "file": "capitulos/879 - Switch Pro.txt"
+    },
+    {
+      "source": 880,
+      "chapter": 880,
+      "title": "Arte conceitual",
+      "file": "capitulos/880 - Arte conceitual.txt"
+    },
+    {
+      "source": 881,
+      "chapter": 881,
+      "title": "Estilo de arte",
+      "file": "capitulos/881 - Estilo de arte.txt"
+    },
+    {
+      "source": 882,
+      "chapter": 882,
+      "title": "Realidade virtual portátil",
+      "file": "capitulos/882 - Realidade virtual portátil.txt"
+    },
+    {
+      "source": 883,
+      "chapter": 883,
+      "title": "Vídeo promocional",
+      "file": "capitulos/883 - Vídeo promocional.txt"
+    },
+    {
+      "source": 884,
+      "chapter": 884,
+      "title": "Acorde, Link",
+      "file": "capitulos/884 - Acorde, Link.txt"
+    },
+    {
+      "source": 885,
+      "chapter": 885,
+      "title": "Planalto Inicial",
+      "file": "capitulos/885 - Planalto Inicial.txt"
+    },
+    {
+      "source": 886,
+      "chapter": 886,
+      "title": "Yahaha",
+      "file": "capitulos/886 - Yahaha.txt"
+    },
+    {
+      "source": 887,
+      "chapter": 887,
+      "title": "Torre Sheikah",
+      "file": "capitulos/887 - Torre Sheikah.txt"
+    },
+    {
+      "source": 888,
+      "chapter": 888,
+      "title": "Quatro santuários",
+      "file": "capitulos/888 - Quatro santuários.txt"
+    },
+    {
+      "source": 889,
+      "chapter": 889,
+      "title": "Tutorial luxuoso",
+      "file": "capitulos/889 - Tutorial luxuoso.txt"
+    },
+    {
+      "source": 890,
+      "chapter": 890,
+      "title": "Fórum explodiu",
+      "file": "capitulos/890 - Fórum explodiu.txt"
+    },
+    {
+      "source": 891,
+      "chapter": 891,
+      "title": "Nota perfeita",
+      "file": "capitulos/891 - Nota perfeita.txt"
+    },
+    {
+      "source": 892,
+      "chapter": 892,
+      "title": "Sete minutos",
+      "file": "capitulos/892 - Sete minutos.txt"
+    },
+    {
+      "source": 893,
+      "chapter": 893,
+      "title": "2,6 milhões",
+      "file": "capitulos/893 - 2,6 milhões.txt"
+    },
+    {
+      "source": 894,
+      "chapter": 894,
+      "title": "Que cheiro bom",
+      "file": "capitulos/894 - Que cheiro bom.txt"
+    },
+    {
+      "source": 895,
+      "chapter": 895,
+      "title": "Mundo aberto",
+      "file": "capitulos/895 - Mundo aberto.txt"
+    },
+    {
+      "source": 896,
+      "chapter": 896,
+      "title": "Durabilidade",
+      "file": "capitulos/896 - Durabilidade.txt"
+    },
+    {
+      "source": 897,
+      "chapter": 897,
+      "title": "Detalhes",
+      "file": "capitulos/897 - Detalhes.txt"
+    },
+    {
+      "source": 898,
+      "chapter": 898,
+      "title": "Novo começo",
+      "file": "capitulos/898 - Novo começo.txt"
+    },
+    {
+      "source": 899,
+      "chapter": 899,
+      "title": "Dois jogadores",
+      "file": "capitulos/899 - Dois jogadores.txt"
+    },
+    {
+      "source": 900,
+      "chapter": 900,
+      "title": "Jogo para dois",
+      "file": "capitulos/900 - Jogo para dois.txt"
+    },
+    {
+      "source": 901,
+      "chapter": 901,
+      "title": "A Way Out",
+      "file": "capitulos/901 - A Way Out.txt"
+    },
+    {
+      "source": 902,
+      "chapter": 902,
+      "title": "Um paga, dois jogam",
+      "file": "capitulos/902 - Um paga, dois jogam.txt"
+    },
+    {
+      "source": 903,
+      "chapter": 903,
+      "title": "Velho P e Qin An",
+      "file": "capitulos/903 - Velho P e Qin An.txt"
+    },
+    {
+      "source": 904,
+      "chapter": 904,
+      "title": "Vincent e Leo",
+      "file": "capitulos/904 - Vincent e Leo.txt"
+    },
+    {
+      "source": 905,
+      "chapter": 905,
+      "title": "Fuga da prisão",
+      "file": "capitulos/905 - Fuga da prisão.txt"
+    },
+    {
+      "source": 906,
+      "chapter": 906,
+      "title": "Sou policial",
+      "file": "capitulos/906 - Sou policial.txt"
+    },
+    {
+      "source": 907,
+      "chapter": 907,
+      "title": "Final escondido",
+      "file": "capitulos/907 - Final escondido.txt"
+    },
+    {
+      "source": 908,
+      "chapter": 908,
+      "title": "Vínculo",
+      "file": "capitulos/908 - Vínculo.txt"
+    },
+    {
+      "source": 909,
+      "chapter": 909,
+      "title": "Por que não feliz",
+      "file": "capitulos/909 - Por que não feliz.txt"
+    },
+    {
+      "source": 910,
+      "chapter": 910,
+      "title": "Livro 3D",
+      "file": "capitulos/910 - Livro 3D.txt"
+    },
+    {
+      "source": 911,
+      "chapter": 911,
+      "title": "Piano de papelão",
+      "file": "capitulos/911 - Piano de papelão.txt"
+    },
+    {
+      "source": 912,
+      "chapter": 912,
+      "title": "Labo",
+      "file": "capitulos/912 - Labo.txt"
+    },
+    {
+      "source": 913,
+      "chapter": 913,
+      "title": "Criatividade",
+      "file": "capitulos/913 - Criatividade.txt"
+    },
+    {
+      "source": 914,
+      "chapter": 914,
+      "title": "Inteligência artificial",
+      "file": "capitulos/914 - Inteligência artificial.txt"
+    },
+    {
+      "source": 915,
+      "chapter": 915,
+      "title": "Cão",
+      "file": "capitulos/915 - Cão.txt"
+    },
+    {
+      "source": 916,
+      "chapter": 916,
+      "title": "Tecnologia negra",
+      "file": "capitulos/916 - Tecnologia negra.txt"
+    },
+    {
+      "source": 917,
+      "chapter": 917,
+      "title": "Cachorro diferente",
+      "file": "capitulos/917 - Cachorro diferente.txt"
+    },
+    {
+      "source": 918,
+      "chapter": 918,
+      "title": "Cachorro vivo",
+      "file": "capitulos/918 - Cachorro vivo.txt"
+    },
+    {
+      "source": 919,
+      "chapter": 919,
+      "title": "Animais de estimação",
+      "file": "capitulos/919 - Animais de estimação.txt"
+    },
+    {
+      "source": 920,
+      "chapter": 920,
+      "title": "Monster Hunter",
+      "file": "capitulos/920 - Monster Hunter.txt"
+    },
+    {
+      "source": 921,
+      "chapter": 921,
+      "title": "Meia hora",
+      "file": "capitulos/921 - Meia hora.txt"
+    },
+    {
+      "source": 922,
+      "chapter": 922,
+      "title": "Barqueiro ilegal",
+      "file": "capitulos/922 - Barqueiro ilegal.txt"
+    },
+    {
+      "source": 923,
+      "chapter": 923,
+      "title": "Jogo de cortar grama",
+      "file": "capitulos/923 - Jogo de cortar grama.txt"
+    },
+    {
+      "source": 924,
+      "chapter": 924,
+      "title": "Teste grátis",
+      "file": "capitulos/924 - Teste grátis.txt"
+    },
+    {
+      "source": 925,
+      "chapter": 925,
+      "title": "Quinta equipe",
+      "file": "capitulos/925 - Quinta equipe.txt"
+    },
+    {
+      "source": 926,
+      "chapter": 926,
+      "title": "Novo Mundo",
+      "file": "capitulos/926 - Novo Mundo.txt"
+    },
+    {
+      "source": 927,
+      "chapter": 927,
+      "title": "Katana",
+      "file": "capitulos/927 - Katana.txt"
+    },
+    {
+      "source": 928,
+      "chapter": 928,
+      "title": "Lâmina espiritual",
+      "file": "capitulos/928 - Lâmina espiritual.txt"
+    },
+    {
+      "source": 929,
+      "chapter": 929,
+      "title": "Bonito",
+      "file": "capitulos/929 - Bonito.txt"
+    },
+    {
+      "source": 930,
+      "chapter": 930,
+      "title": "Cortar grama de verdade",
+      "file": "capitulos/930 - Cortar grama de verdade.txt"
+    },
+    {
+      "source": 931,
+      "chapter": 931,
+      "title": "Grande Jagras",
+      "file": "capitulos/931 - Grande Jagras.txt"
+    },
+    {
+      "source": 932,
+      "chapter": 932,
+      "title": "Cachorro de capítulo quebrado",
+      "file": "capitulos/932 - Cachorro de capítulo quebrado.txt"
+    },
+    {
+      "source": 933,
+      "chapter": 933,
+      "title": "Cheiro bom",
+      "file": "capitulos/933 - Cheiro bom.txt"
+    },
+    {
+      "source": 934,
+      "chapter": 934,
+      "title": "Perigo se aproxima",
+      "file": "capitulos/934 - Perigo se aproxima.txt"
+    },
+    {
+      "source": 935,
+      "chapter": 935,
+      "title": "Diablos",
+      "file": "capitulos/935 - Diablos.txt"
+    },
+    {
+      "source": 936,
+      "chapter": 936,
+      "title": "Carro de gato",
+      "file": "capitulos/936 - Carro de gato.txt"
+    },
+    {
+      "source": 937,
+      "chapter": 937,
+      "title": "Estratégia",
+      "file": "capitulos/937 - Estratégia.txt"
+    },
+    {
+      "source": 938,
+      "chapter": 938,
+      "title": "Três katanas",
+      "file": "capitulos/938 - Três katanas.txt"
+    },
+    {
+      "source": 939,
+      "chapter": 939,
+      "title": "Igreja cortante",
+      "file": "capitulos/939 - Igreja cortante.txt"
+    },
+    {
+      "source": 940,
+      "chapter": 940,
+      "title": "Transmissão ao vivo",
+      "file": "capitulos/940 - Transmissão ao vivo.txt"
+    },
+    {
+      "source": 941,
+      "chapter": 941,
+      "title": "Jogadora normal",
+      "file": "capitulos/941 - Jogadora normal.txt"
+    },
+    {
+      "source": 942,
+      "chapter": 942,
+      "title": "Equilíbrio",
+      "file": "capitulos/942 - Equilíbrio.txt"
+    },
+    {
+      "source": 943,
+      "chapter": 943,
+      "title": "Caçadora de monstros",
+      "file": "capitulos/943 - Caçadora de monstros.txt"
+    },
+    {
+      "source": 944,
+      "chapter": 944,
+      "title": "Plano Oásis",
+      "file": "capitulos/944 - Plano Oásis.txt"
+    },
+    {
+      "source": 945,
+      "chapter": 945,
+      "title": "Mundo de artes marciais",
+      "file": "capitulos/945 - Mundo de artes marciais.txt"
+    },
+    {
+      "source": 946,
+      "chapter": 946,
+      "title": "Disfarce",
+      "file": "capitulos/946 - Disfarce.txt"
+    },
+    {
+      "source": 947,
+      "chapter": 947,
+      "title": "Bem e mal",
+      "file": "capitulos/947 - Bem e mal.txt"
+    },
+    {
+      "source": 948,
+      "chapter": 948,
+      "title": "Soma zero",
+      "file": "capitulos/948 - Soma zero.txt"
+    },
+    {
+      "source": 949,
+      "chapter": 949,
+      "title": "Círculo azul",
+      "file": "capitulos/949 - Círculo azul.txt"
+    },
+    {
+      "source": 950,
+      "chapter": 950,
+      "title": "Nergigante",
+      "file": "capitulos/950 - Nergigante.txt"
+    },
+    {
+      "source": 951,
+      "chapter": 951,
+      "title": "Bomba de fedor",
+      "file": "capitulos/951 - Bomba de fedor.txt"
+    },
+    {
+      "source": 952,
+      "chapter": 952,
+      "title": "Matar rápido",
+      "file": "capitulos/952 - Matar rápido.txt"
+    },
+    {
+      "source": 953,
+      "chapter": 953,
+      "title": "Escritura",
+      "file": "capitulos/953 - Escritura.txt"
+    },
+    {
+      "source": 954,
+      "chapter": 954,
+      "title": "14 de dezembro",
+      "file": "capitulos/954 - 14 de dezembro.txt"
+    },
+    {
+      "source": 955,
+      "chapter": 955,
+      "title": "Pousada",
+      "file": "capitulos/955 - Pousada.txt"
+    },
+    {
+      "source": 956,
+      "chapter": 956,
+      "title": "Wudang",
+      "file": "capitulos/956 - Wudang.txt"
+    },
+    {
+      "source": 957,
+      "chapter": 957,
+      "title": "Traidor",
+      "file": "capitulos/957 - Traidor.txt"
+    },
+    {
+      "source": 958,
+      "chapter": 958,
+      "title": "Aldeia Dukang",
+      "file": "capitulos/958 - Aldeia Dukang.txt"
+    },
+    {
+      "source": 959,
+      "chapter": 959,
+      "title": "Bêbado",
+      "file": "capitulos/959 - Bêbado.txt"
+    },
+    {
+      "source": 960,
+      "chapter": 960,
+      "title": "Segredos Jianghu",
+      "file": "capitulos/960 - Segredos Jianghu.txt"
+    },
+    {
+      "source": 961,
+      "chapter": 961,
+      "title": "Olho de Deus",
+      "file": "capitulos/961 - Olho de Deus.txt"
+    },
+    {
+      "source": 962,
+      "chapter": 962,
+      "title": "Líder",
+      "file": "capitulos/962 - Líder.txt"
+    },
+    {
+      "source": 963,
+      "chapter": 963,
+      "title": "Maior",
+      "file": "capitulos/963 - Maior.txt"
+    },
+    {
+      "source": 964,
+      "chapter": 964,
+      "title": "TIME",
+      "file": "capitulos/964 - TIME.txt"
+    },
+    {
+      "source": 965,
+      "chapter": 965,
+      "title": "Mudar o mundo",
+      "file": "capitulos/965 - Mudar o mundo.txt"
+    },
+    {
+      "source": 966,
+      "chapter": 966,
+      "title": "Árvore de tecnologia",
+      "file": "capitulos/966 - Árvore de tecnologia.txt"
+    },
+    {
+      "source": 967,
+      "chapter": 967,
+      "title": "Patente",
+      "file": "capitulos/967 - Patente.txt"
+    },
+    {
+      "source": 968,
+      "chapter": 968,
+      "title": "300 mil",
+      "file": "capitulos/968 - 300 mil.txt"
+    },
+    {
+      "source": 969,
+      "chapter": 969,
+      "title": "Detroit",
+      "file": "capitulos/969 - Detroit.txt"
+    },
+    {
+      "source": 970,
+      "chapter": 970,
+      "title": "Teste",
+      "file": "capitulos/970 - Teste.txt"
+    },
+    {
+      "source": 971,
+      "chapter": 971,
+      "title": "Elevador",
+      "file": "capitulos/971 - Elevador.txt"
+    },
+    {
+      "source": 972,
+      "chapter": 972,
+      "title": "Connor",
+      "file": "capitulos/972 - Connor.txt"
+    },
+    {
+      "source": 973,
+      "chapter": 973,
+      "title": "Negociação",
+      "file": "capitulos/973 - Negociação.txt"
+    },
+    {
+      "source": 974,
+      "chapter": 974,
+      "title": "Matrix",
+      "file": "capitulos/974 - Matrix.txt"
+    },
+    {
+      "source": 975,
+      "chapter": 975,
+      "title": "Segunda vida",
+      "file": "capitulos/975 - Segunda vida.txt"
+    },
+    {
+      "source": 976,
+      "chapter": 976,
+      "title": "Fila",
+      "file": "capitulos/976 - Fila.txt"
+    },
+    {
+      "source": 977,
+      "chapter": 977,
+      "title": "298.888",
+      "file": "capitulos/977 - 298.888.txt"
+    },
+    {
+      "source": 978,
+      "chapter": 978,
+      "title": "Esgotado",
+      "file": "capitulos/978 - Esgotado.txt"
+    },
+    {
+      "source": 979,
+      "chapter": 979,
+      "title": "Kara",
+      "file": "capitulos/979 - Kara.txt"
+    },
+    {
+      "source": 980,
+      "chapter": 980,
+      "title": "Markus",
+      "file": "capitulos/980 - Markus.txt"
+    },
+    {
+      "source": 981,
+      "chapter": 981,
+      "title": "Vantagens centrais",
+      "file": "capitulos/981 - Vantagens centrais.txt"
+    },
+    {
+      "source": 982,
+      "chapter": 982,
+      "title": "Linhas sobrepostas",
+      "file": "capitulos/982 - Linhas sobrepostas.txt"
+    },
+    {
+      "source": 983,
+      "chapter": 983,
+      "title": "Controvérsia",
+      "file": "capitulos/983 - Controvérsia.txt"
+    },
+    {
+      "source": 984,
+      "chapter": 984,
+      "title": "Ficção científica",
+      "file": "capitulos/984 - Ficção científica.txt"
+    },
+    {
+      "source": 985,
+      "chapter": 985,
+      "title": "Refazer",
+      "file": "capitulos/985 - Refazer.txt"
+    },
+    {
+      "source": 986,
+      "chapter": 986,
+      "title": "Preço do remake",
+      "file": "capitulos/986 - Preço do remake.txt"
+    },
+    {
+      "source": 987,
+      "chapter": 987,
+      "title": "Lafite 1982",
+      "file": "capitulos/987 - Lafite 1982.txt"
+    },
+    {
+      "source": 988,
+      "chapter": 988,
+      "title": "GTA",
+      "file": "capitulos/988 - GTA.txt"
+    },
+    {
+      "source": 989,
+      "chapter": 989,
+      "title": "Detalhes",
+      "file": "capitulos/989 - Detalhes.txt"
+    },
+    {
+      "source": 990,
+      "chapter": 990,
+      "title": "Shopping Matrix",
+      "file": "capitulos/990 - Shopping Matrix.txt"
+    },
+    {
+      "source": 991,
+      "chapter": 991,
+      "title": "Comida virtual",
+      "file": "capitulos/991 - Comida virtual.txt"
+    },
+    {
+      "source": 992,
+      "chapter": 992,
+      "title": "Tesouros",
+      "file": "capitulos/992 - Tesouros.txt"
+    },
+    {
+      "source": 993,
+      "chapter": 993,
+      "title": "Restaurante sem nome",
+      "file": "capitulos/993 - Restaurante sem nome.txt"
+    },
+    {
+      "source": 994,
+      "chapter": 994,
+      "title": "Não suficiente",
+      "file": "capitulos/994 - Não suficiente.txt"
+    },
+    {
+      "source": 995,
+      "chapter": 995,
+      "title": "Preocupações na indústria de comida e bebida",
+      "file": "capitulos/995 - Preocupações na indústria de comida e bebida.txt"
+    },
+    {
+      "source": 996,
+      "chapter": 996,
+      "title": "Fofoca",
+      "file": "capitulos/996 - Fofoca.txt"
+    },
+    {
+      "source": 997,
+      "chapter": 997,
+      "title": "Início de um vídeo",
+      "file": "capitulos/997 - Início de um vídeo.txt"
+    },
+    {
+      "source": 998,
+      "chapter": 998,
+      "title": "Alguém se exibindo",
+      "file": "capitulos/998 - Alguém se exibindo.txt"
+    },
+    {
+      "source": 999,
+      "chapter": 999,
+      "title": "Enganação diária",
+      "file": "capitulos/999 - Enganação diária.txt"
+    },
+    {
+      "source": 1000,
+      "chapter": 1000,
+      "title": "Obra divina",
+      "file": "capitulos/1000 - Obra divina.txt"
+    },
+    {
+      "source": 1001,
+      "chapter": 1001,
+      "title": "Sou um ladrão",
+      "file": "capitulos/1001 - Sou um ladrão.txt"
+    },
+    {
+      "source": 1002,
+      "chapter": 1002,
+      "title": "Prólogo",
+      "file": "capitulos/1002 - Prólogo.txt"
+    },
+    {
+      "source": 1003,
+      "chapter": 1003,
+      "title": "Dirigindo ao redor",
+      "file": "capitulos/1003 - Dirigindo ao redor.txt"
+    },
+    {
+      "source": 1004,
+      "chapter": 1004,
+      "title": "Corrupção do capitalismo",
+      "file": "capitulos/1004 - Corrupção do capitalismo.txt"
+    },
+    {
+      "source": 1005,
+      "chapter": 1005,
+      "title": "Três linhas de história",
+      "file": "capitulos/1005 - Três linhas de história.txt"
+    },
+    {
+      "source": 1006,
+      "chapter": 1006,
+      "title": "Massacrando o site",
+      "file": "capitulos/1006 - Massacrando o site.txt"
+    },
+    {
+      "source": 1007,
+      "chapter": 1007,
+      "title": "Três felicidades",
+      "file": "capitulos/1007 - Três felicidades.txt"
+    },
+    {
+      "source": 1008,
+      "chapter": 1008,
+      "title": "Competição de fotografia",
+      "file": "capitulos/1008 - Competição de fotografia.txt"
+    },
+    {
+      "source": 1009,
+      "chapter": 1009,
+      "title": "Guia de roubo",
+      "file": "capitulos/1009 - Guia de roubo.txt"
+    },
+    {
+      "source": 1010,
+      "chapter": 1010,
+      "title": "Três finais",
+      "file": "capitulos/1010 - Três finais.txt"
+    },
+    {
+      "source": 1011,
+      "chapter": 1011,
+      "title": "Nota perfeita",
+      "file": "capitulos/1011 - Nota perfeita.txt"
+    },
+    {
+      "source": 1012,
+      "chapter": 1012,
+      "title": "Pedido de Chen Mo",
+      "file": "capitulos/1012 - Pedido de Chen Mo.txt"
+    },
+    {
+      "source": 1013,
+      "chapter": 1013,
+      "title": "Programa de atualidades",
+      "file": "capitulos/1013 - Programa de atualidades.txt"
+    },
+    {
+      "source": 1014,
+      "chapter": 1014,
+      "title": "Cristal cultural",
+      "file": "capitulos/1014 - Cristal cultural.txt"
+    },
+    {
+      "source": 1015,
+      "chapter": 1015,
+      "title": "Réplica",
+      "file": "capitulos/1015 - Réplica.txt"
+    },
+    {
+      "source": 1016,
+      "chapter": 1016,
+      "title": "Jogo e ensaio",
+      "file": "capitulos/1016 - Jogo e ensaio.txt"
+    },
+    {
+      "source": 1017,
+      "chapter": 1017,
+      "title": "Véu feio do capitalismo",
+      "file": "capitulos/1017 - Véu feio do capitalismo.txt"
+    },
+    {
+      "source": 1018,
+      "chapter": 1018,
+      "title": "Futuro virtual",
+      "file": "capitulos/1018 - Futuro virtual.txt"
+    },
+    {
+      "source": 1019,
+      "chapter": 1019,
+      "title": "Fazendo um filme",
+      "file": "capitulos/1019 - Fazendo um filme.txt"
+    },
+    {
+      "source": 1020,
+      "chapter": 1020,
+      "title": "Movimento de mão",
+      "file": "capitulos/1020 - Movimento de mão.txt"
+    },
+    {
+      "source": 1021,
+      "chapter": 1021,
+      "title": "Carro esporte no Oásis",
+      "file": "capitulos/1021 - Carro esporte no Oásis.txt"
+    },
+    {
+      "source": 1022,
+      "chapter": 1022,
+      "title": "Cinco 648",
+      "file": "capitulos/1022 - Cinco 648.txt"
+    },
+    {
+      "source": 1023,
+      "chapter": 1023,
+      "title": "Teste de direção",
+      "file": "capitulos/1023 - Teste de direção.txt"
+    },
+    {
+      "source": 1024,
+      "chapter": 1024,
+      "title": "Experiência de filme",
+      "file": "capitulos/1024 - Experiência de filme.txt"
+    },
+    {
+      "source": 1025,
+      "chapter": 1025,
+      "title": "Nome desconhecido",
+      "file": "capitulos/1025 - Nome desconhecido.txt"
+    },
+    {
+      "source": 1026,
+      "chapter": 1026,
+      "title": "Quem é Heath Ledger",
+      "file": "capitulos/1026 - Quem é Heath Ledger.txt"
+    },
+    {
+      "source": 1027,
+      "chapter": 1027,
+      "title": "Joelho do morto-vivo",
+      "file": "capitulos/1027 - Joelho do morto-vivo.txt"
+    },
+    {
+      "source": 1028,
+      "chapter": 1028,
+      "title": "Dispositivo de cobertura",
+      "file": "capitulos/1028 - Dispositivo de cobertura.txt"
+    },
+    {
+      "source": 1029,
+      "chapter": 1029,
+      "title": "Jarvis real",
+      "file": "capitulos/1029 - Jarvis real.txt"
+    },
+    {
+      "source": 1030,
+      "chapter": 1030,
+      "title": "Casca de ferro",
+      "file": "capitulos/1030 - Casca de ferro.txt"
+    },
+    {
+      "source": 1031,
+      "chapter": 1031,
+      "title": "De onde veio o robô",
+      "file": "capitulos/1031 - De onde veio o robô.txt"
+    },
+    {
+      "source": 1032,
+      "chapter": 1032,
+      "title": "Jarvis, hora de trabalhar",
+      "file": "capitulos/1032 - Jarvis, hora de trabalhar.txt"
+    },
+    {
+      "source": 1033,
+      "chapter": 1033,
+      "title": "Prepare-se super-herói",
+      "file": "capitulos/1033 - Prepare-se super-herói.txt"
+    },
+    {
+      "source": 1034,
+      "chapter": 1034,
+      "title": "Cabelo adulto",
+      "file": "capitulos/1034 - Cabelo adulto.txt"
+    },
+    {
+      "source": 1035,
+      "chapter": 1035,
+      "title": "Felicidade dos ricos",
+      "file": "capitulos/1035 - Felicidade dos ricos.txt"
+    },
+    {
+      "source": 1036,
+      "chapter": 1036,
+      "title": "Experiência transdimensional",
+      "file": "capitulos/1036 - Experiência transdimensional.txt"
+    },
+    {
+      "source": 1037,
+      "chapter": 1037,
+      "title": "Escolha livre",
+      "file": "capitulos/1037 - Escolha livre.txt"
+    },
+    {
+      "source": 1038,
+      "chapter": 1038,
+      "title": "Voo teste",
+      "file": "capitulos/1038 - Voo teste.txt"
+    },
+    {
+      "source": 1039,
+      "chapter": 1039,
+      "title": "Quanto custa",
+      "file": "capitulos/1039 - Quanto custa.txt"
+    },
+    {
+      "source": 1040,
+      "chapter": 1040,
+      "title": "Jogo viagem chocante",
+      "file": "capitulos/1040 - Jogo viagem chocante.txt"
+    },
+    {
+      "source": 1041,
+      "chapter": 1041,
+      "title": "Decidido perder",
+      "file": "capitulos/1041 - Decidido perder.txt"
+    },
+    {
+      "source": 1042,
+      "chapter": 1042,
+      "title": "Jogadores agitados",
+      "file": "capitulos/1042 - Jogadores agitados.txt"
+    },
+    {
+      "source": 1043,
+      "chapter": 1043,
+      "title": "Junte caça",
+      "file": "capitulos/1043 - Junte caça.txt"
+    },
+    {
+      "source": 1044,
+      "chapter": 1044,
+      "title": "Conferência imprensa",
+      "file": "capitulos/1044 - Conferência imprensa.txt"
+    },
+    {
+      "source": 1045,
+      "chapter": 1045,
+      "title": "Quando disse escudo",
+      "file": "capitulos/1045 - Quando disse escudo.txt"
+    },
+    {
+      "source": 1046,
+      "chapter": 1046,
+      "title": "Corpo alma negra",
+      "file": "capitulos/1046 - Corpo alma negra.txt"
+    },
+    {
+      "source": 1047,
+      "chapter": 1047,
+      "title": "Competição licença",
+      "file": "capitulos/1047 - Competição licença.txt"
+    },
+    {
+      "source": 1048,
+      "chapter": 1048,
+      "title": "Onde arma",
+      "file": "capitulos/1048 - Onde arma.txt"
+    },
+    {
+      "source": 1049,
+      "chapter": 1049,
+      "title": "Rasgando aldeões",
+      "file": "capitulos/1049 - Rasgando aldeões.txt"
+    },
+    {
+      "source": 1050,
+      "chapter": 1050,
+      "title": "Fodido",
+      "file": "capitulos/1050 - Fodido.txt"
+    },
+    {
+      "source": 1051,
+      "chapter": 1051,
+      "title": "Arma sangue",
+      "file": "capitulos/1051 - Arma sangue.txt"
+    },
+    {
+      "source": 1052,
+      "chapter": 1052,
+      "title": "Sofreu muito",
+      "file": "capitulos/1052 - Sofreu muito.txt"
+    },
+    {
+      "source": 1053,
+      "chapter": 1053,
+      "title": "Padre Gascoigne",
+      "file": "capitulos/1053 - Padre Gascoigne.txt"
+    },
+    {
+      "source": 1054,
+      "chapter": 1054,
+      "title": "Forasteiro desprezível",
+      "file": "capitulos/1054 - Forasteiro desprezível.txt"
+    },
+    {
+      "source": 1055,
+      "chapter": 1055,
+      "title": "História fonte sangue",
+      "file": "capitulos/1055 - História fonte sangue.txt"
+    },
+    {
+      "source": 1056,
+      "chapter": 1056,
+      "title": "Mistério fonte sangue",
+      "file": "capitulos/1056 - Mistério fonte sangue.txt"
+    },
+    {
+      "source": 1057,
+      "chapter": 1057,
+      "title": "Mistério fonte sangue 2",
+      "file": "capitulos/1057 - Mistério fonte sangue 2.txt"
+    },
+    {
+      "source": 1058,
+      "chapter": 1058,
+      "title": "Verdade fonte sangue",
+      "file": "capitulos/1058 - Verdade fonte sangue.txt"
+    },
+    {
+      "source": 1059,
+      "chapter": 1059,
+      "title": "Verdade fonte sangue 2",
+      "file": "capitulos/1059 - Verdade fonte sangue 2.txt"
+    },
+    {
+      "source": 1060,
+      "chapter": 1060,
+      "title": "Verdade fonte sangue 3",
+      "file": "capitulos/1060 - Verdade fonte sangue 3.txt"
+    },
+    {
+      "source": 1061,
+      "chapter": 1061,
+      "title": "Verdade fonte sangue 4",
+      "file": "capitulos/1061 - Verdade fonte sangue 4.txt"
+    },
+    {
+      "source": 1062,
+      "chapter": 1062,
+      "title": "Fim essência sangue",
+      "file": "capitulos/1062 - Fim essência sangue.txt"
+    },
+    {
+      "source": 1063,
+      "chapter": 1063,
+      "title": "Bloodborne e Cthulhu",
+      "file": "capitulos/1063 - Bloodborne e Cthulhu.txt"
+    },
+    {
+      "source": 1064,
+      "chapter": 1064,
+      "title": "Ainda sofrendo",
+      "file": "capitulos/1064 - Ainda sofrendo.txt"
+    },
+    {
+      "source": 1065,
+      "chapter": 1065,
+      "title": "Futuro virtual",
+      "file": "capitulos/1065 - Futuro virtual.txt"
+    },
+    {
+      "source": 1066,
+      "chapter": 1066,
+      "title": "Modo sono profundo",
+      "file": "capitulos/1066 - Modo sono profundo.txt"
+    },
+    {
+      "source": 1067,
+      "chapter": 1067,
+      "title": "CG busca quente",
+      "file": "capitulos/1067 - CG busca quente.txt"
+    },
+    {
+      "source": 1068,
+      "chapter": 1068,
+      "title": "Rei Lich acordou",
+      "file": "capitulos/1068 - Rei Lich acordou.txt"
+    },
+    {
+      "source": 1069,
+      "chapter": 1069,
+      "title": "E você será coroado rei",
+      "file": "capitulos/1069 - E você será coroado rei.txt"
+    },
+    {
+      "source": 1070,
+      "chapter": 1070,
+      "title": "Sete anos esperando",
+      "file": "capitulos/1070 - Sete anos esperando.txt"
+    },
+    {
+      "source": 1071,
+      "chapter": 1071,
+      "title": "Já enterrado",
+      "file": "capitulos/1071 - Já enterrado.txt"
+    },
+    {
+      "source": 1072,
+      "chapter": 1072,
+      "title": "Taxa hora",
+      "file": "capitulos/1072 - Taxa hora.txt"
+    },
+    {
+      "source": 1073,
+      "chapter": 1073,
+      "title": "Consideração modelo cobrando",
+      "file": "capitulos/1073 - Consideração modelo cobrando.txt"
+    },
+    {
+      "source": 1074,
+      "chapter": 1074,
+      "title": "Design World of Warcraft",
+      "file": "capitulos/1074 - Design World of Warcraft.txt"
+    },
+    {
+      "source": 1075,
+      "chapter": 1075,
+      "title": "CEO trabalha Weibo",
+      "file": "capitulos/1075 - CEO trabalha Weibo.txt"
+    },
+    {
+      "source": 1076,
+      "chapter": 1076,
+      "title": "Novos componentes funcionais",
+      "file": "capitulos/1076 - Novos componentes funcionais.txt"
+    },
+    {
+      "source": 1077,
+      "chapter": 1077,
+      "title": "Dia esperando servidor abrir",
+      "file": "capitulos/1077 - Dia esperando servidor abrir.txt"
+    },
+    {
+      "source": 1078,
+      "chapter": 1078,
+      "title": "Equilíbrio facções",
+      "file": "capitulos/1078 - Equilíbrio facções.txt"
+    },
+    {
+      "source": 1079,
+      "chapter": 1079,
+      "title": "Escolho Tauren",
+      "file": "capitulos/1079 - Escolho Tauren.txt"
+    },
+    {
+      "source": 1080,
+      "chapter": 1080,
+      "title": "Oh meu Deus, sou tão alto",
+      "file": "capitulos/1080 - Oh meu Deus sou tão alto.txt"
+    },
+    {
+      "source": 1081,
+      "chapter": 1081,
+      "title": "Por que todos verdes",
+      "file": "capitulos/1081 - Por que todos verdes.txt"
+    },
+    {
+      "source": 1082,
+      "chapter": 1082,
+      "title": "Experiência sufocante morto-vivo",
+      "file": "capitulos/1082 - Experiência sufocante morto-vivo.txt"
+    },
+    {
+      "source": 1083,
+      "chapter": 1083,
+      "title": "Ruínas Lordaeron",
+      "file": "capitulos/1083 - Ruínas Lordaeron.txt"
+    },
+    {
+      "source": 1084,
+      "chapter": 1084,
+      "title": "Elevador morte Cidade Baixa",
+      "file": "capitulos/1084 - Elevador morte Cidade Baixa.txt"
+    },
+    {
+      "source": 1085,
+      "chapter": 1085,
+      "title": "Duelo",
+      "file": "capitulos/1085 - Duelo.txt"
+    },
+    {
+      "source": 1086,
+      "chapter": 1086,
+      "title": "Primeira masmorra trágica",
+      "file": "capitulos/1086 - Primeira masmorra trágica.txt"
+    },
+    {
+      "source": 1087,
+      "chapter": 1087,
+      "title": "Não terminamos masmorra",
+      "file": "capitulos/1087 - Não terminamos masmorra.txt"
+    },
+    {
+      "source": 1088,
+      "chapter": 1088,
+      "title": "Jogador novato fazendo papel bobo",
+      "file": "capitulos/1088 - Jogador novato fazendo papel bobo.txt"
+    },
+    {
+      "source": 1089,
+      "chapter": 1089,
+      "title": "Moinho Tarren",
+      "file": "capitulos/1089 - Moinho Tarren.txt"
+    },
+    {
+      "source": 1090,
+      "chapter": 1090,
+      "title": "Causando problema",
+      "file": "capitulos/1090 - Causando problema.txt"
+    },
+    {
+      "source": 1091,
+      "chapter": 1091,
+      "title": "Chamas PVP",
+      "file": "capitulos/1091 - Chamas PVP.txt"
+    },
+    {
+      "source": 1092,
+      "chapter": 1092,
+      "title": "Vingança Helcular",
+      "file": "capitulos/1092 - Vingança Helcular.txt"
+    },
+    {
+      "source": 1093,
+      "chapter": 1093,
+      "title": "CEO Thunderbolt Entertainment",
+      "file": "capitulos/1093 - CEO Thunderbolt Entertainment.txt"
+    },
+    {
+      "source": 1094,
+      "chapter": 1094,
+      "title": "Esquematizando",
+      "file": "capitulos/1094 - Esquematizando.txt"
+    },
+    {
+      "source": 1095,
+      "chapter": 1095,
+      "title": "Mosteiro Escarlate",
+      "file": "capitulos/1095 - Mosteiro Escarlate.txt"
+    },
+    {
+      "source": 1096,
+      "chapter": 1096,
+      "title": "Reviva, meu guerreiro",
+      "file": "capitulos/1096 - Reviva meu guerreiro.txt"
+    },
+    {
+      "source": 1097,
+      "chapter": 1097,
+      "title": "Vantagem única World of Warcraft",
+      "file": "capitulos/1097 - Vantagem única World of Warcraft.txt"
+    },
+    {
+      "source": 1098,
+      "chapter": 1098,
+      "title": "Habilidades montando",
+      "file": "capitulos/1098 - Habilidades montando.txt"
+    },
+    {
+      "source": 1099,
+      "chapter": 1099,
+      "title": "Para equipamento roxo",
+      "file": "capitulos/1099 - Para equipamento roxo.txt"
+    },
+    {
+      "source": 1100,
+      "chapter": 1100,
+      "title": "Espada divina Sul'thraze",
+      "file": "capitulos/1100 - Espada divina Sul'thraze.txt"
+    },
+    {
+      "source": 1101,
+      "chapter": 1101,
+      "title": "Princesa Theradras",
+      "file": "capitulos/1101 - Princesa Theradras.txt"
+    },
+    {
+      "source": 1102,
+      "chapter": 1102,
+      "title": "Vale Alterac",
+      "file": "capitulos/1102 - Vale Alterac.txt"
+    },
+    {
+      "source": 1103,
+      "chapter": 1103,
+      "title": "Caso secreto",
+      "file": "capitulos/1103 - Caso secreto.txt"
+    },
+    {
+      "source": 1104,
+      "chapter": 1104,
+      "title": "Matança armadilha",
+      "file": "capitulos/1104 - Matança armadilha.txt"
+    },
+    {
+      "source": 1105,
+      "chapter": 1105,
+      "title": "Reunindo",
+      "file": "capitulos/1105 - Reunindo.txt"
+    },
+    {
+      "source": 1106,
+      "chapter": 1106,
+      "title": "Terreno Vale Alterac",
+      "file": "capitulos/1106 - Terreno Vale Alterac.txt"
+    },
+    {
+      "source": 1107,
+      "chapter": 1107,
+      "title": "Descascar cebolas",
+      "file": "capitulos/1107 - Descascar cebolas.txt"
+    },
+    {
+      "source": 1108,
+      "chapter": 1108,
+      "title": "Senhor Fordring Terras Pestilentas",
+      "file": "capitulos/1108 - Senhor Fordring Terras Pestilentas.txt"
+    },
+    {
+      "source": 1109,
+      "chapter": 1109,
+      "title": "Missão Terras Pestilentas orientais",
+      "file": "capitulos/1109 - Missão Terras Pestilentas orientais.txt"
+    },
+    {
+      "source": 1110,
+      "chapter": 1110,
+      "title": "História Darrowshire",
+      "file": "capitulos/1110 - História Darrowshire.txt"
+    },
+    {
+      "source": 1111,
+      "chapter": 1111,
+      "title": "Batalha Darrowshire",
+      "file": "capitulos/1111 - Batalha Darrowshire.txt"
+    },
+    {
+      "source": 1112,
+      "chapter": 1112,
+      "title": "História linha missão terras pestilentas",
+      "file": "capitulos/1112 - História linha missão terras pestilentas.txt"
+    },
+    {
+      "source": 1113,
+      "chapter": 1113,
+      "title": "Nível máximo só início",
+      "file": "capitulos/1113 - Nível máximo só início.txt"
+    },
+    {
+      "source": 1114,
+      "chapter": 1114,
+      "title": "Reação química Profundezas Rocha Negra",
+      "file": "capitulos/1114 - Reação química Profundezas Rocha Negra.txt"
+    },
+    {
+      "source": 1115,
+      "chapter": 1115,
+      "title": "Onyxia (1)",
+      "file": "capitulos/1115 - Onyxia 1.txt"
+    },
+    {
+      "source": 1116,
+      "chapter": 1116,
+      "title": "Recuperação terra devastada",
+      "file": "capitulos/1116 - Recuperação terra devastada.txt"
+    },
+    {
+      "source": 1117,
+      "chapter": 1117,
+      "title": "Destruído ponto duvidando vida",
+      "file": "capitulos/1117 - Destruído ponto duvidando vida.txt"
+    },
+    {
+      "source": 1118,
+      "chapter": 1118,
+      "title": "Popular todo mundo",
+      "file": "capitulos/1118 - Popular todo mundo.txt"
+    },
+    {
+      "source": 1119,
+      "chapter": 1119,
+      "title": "Receita serpente vento deliciosa",
+      "file": "capitulos/1119 - Receita serpente vento deliciosa.txt"
+    },
+    {
+      "source": 1120,
+      "chapter": 1120,
+      "title": "Por que não deixou equipamento?",
+      "file": "capitulos/1120 - Por que não deixou equipamento.txt"
+    },
+    {
+      "source": 1121,
+      "chapter": 1121,
+      "title": "Ainda consegue lutar jogo tipo filme",
+      "file": "capitulos/1121 - Ainda consegue lutar jogo tipo filme.txt"
+    },
+    {
+      "source": 1122,
+      "chapter": 1122,
+      "title": "Deus guerra",
+      "file": "capitulos/1122 - Deus guerra.txt"
+    },
+    {
+      "source": 1123,
+      "chapter": 1123,
+      "title": "Pulando Monte Olimpo",
+      "file": "capitulos/1123 - Pulando Monte Olimpo.txt"
+    },
+    {
+      "source": 1124,
+      "chapter": 1124,
+      "title": "Na verdade era QTE?",
+      "file": "capitulos/1124 - Na verdade era QTE.txt"
+    },
+    {
+      "source": 1125,
+      "chapter": 1125,
+      "title": "Incrível",
+      "file": "capitulos/1125 - Incrível.txt"
+    },
+    {
+      "source": 1126,
+      "chapter": 1126,
+      "title": "Capítulo quebrado de novo",
+      "file": "capitulos/1126 - Capítulo quebrado de novo.txt"
+    },
+    {
+      "source": 1127,
+      "chapter": 1127,
+      "title": "Vamos comprar coleção",
+      "file": "capitulos/1127 - Vamos comprar coleção.txt"
+    },
+    {
+      "source": 1128,
+      "chapter": 1128,
+      "title": "Kratos morreu?",
+      "file": "capitulos/1128 - Kratos morreu.txt"
+    },
+    {
+      "source": 1129,
+      "chapter": 1129,
+      "title": "Kratos tem filho?",
+      "file": "capitulos/1129 - Kratos tem filho.txt"
+    },
+    {
+      "source": 1130,
+      "chapter": 1130,
+      "title": "Pirralho irritante",
+      "file": "capitulos/1130 - Pirralho irritante.txt"
+    },
+    {
+      "source": 1131,
+      "chapter": 1131,
+      "title": "Para que pirralho diabólico?",
+      "file": "capitulos/1131 - Para que pirralho diabólico.txt"
+    },
+    {
+      "source": 1132,
+      "chapter": 1132,
+      "title": "Deus guerra e pai envelhecido",
+      "file": "capitulos/1132 - Deus guerra e pai envelhecido.txt"
+    },
+    {
+      "source": 1133,
+      "chapter": 1133,
+      "title": "Grande quebra Chen Mo consegue quebrar tudo mundo",
+      "file": "capitulos/1133 - Grande quebra Chen Mo consegue quebrar tudo.txt"
+    },
+    {
+      "source": 1134,
+      "chapter": 1134,
+      "title": "Pequeno dragão vermelho",
+      "file": "capitulos/1134 - Pequeno dragão vermelho.txt"
+    },
+    {
+      "source": 1135,
+      "chapter": 1135,
+      "title": "Oásis 1.0 (parte três)",
+      "file": "capitulos/1135 - Oásis 1.0 parte três.txt"
+    },
+    {
+      "source": 1136,
+      "chapter": 1136,
+      "title": "Convite lendário",
+      "file": "capitulos/1136 - Convite lendário.txt"
+    },
+    {
+      "source": 1137,
+      "chapter": 1137,
+      "title": "Reunindo juntos",
+      "file": "capitulos/1137 - Reunindo juntos.txt"
+    },
+    {
+      "source": 1138,
+      "chapter": 1138,
+      "title": "Cerimônia grandiosa inicia",
+      "file": "capitulos/1138 - Cerimônia grandiosa inicia.txt"
+    },
+    {
+      "source": 1139,
+      "chapter": 1139,
+      "title": "Formação convidado mais forte história",
+      "file": "capitulos/1139 - Formação convidado mais forte história.txt"
+    },
+    {
+      "source": 1140,
+      "chapter": 1140,
+      "title": "Abrindo novo mundo",
+      "file": "capitulos/1140 - Abrindo novo mundo.txt"
+    },
+    {
+      "source": 1141,
+      "chapter": 1141,
+      "title": "Atuando Gundyr",
+      "file": "capitulos/1141 - Atuando Gundyr.txt"
+    },
+    {
+      "source": 1142,
+      "chapter": 1142,
+      "title": "O que você olha",
+      "file": "capitulos/1142 - O que você olha.txt"
+    },
+    {
+      "source": 1143,
+      "chapter": 1143,
+      "title": "Quem é espião",
+      "file": "capitulos/1143 - Quem é espião.txt"
+    },
+    {
+      "source": 1144,
+      "chapter": 1144,
+      "title": "Esquematizando",
+      "file": "capitulos/1144 - Esquematizando.txt"
+    },
+    {
+      "source": 1145,
+      "chapter": 1145,
+      "title": "Modos jogo ricos",
+      "file": "capitulos/1145 - Modos jogo ricos.txt"
+    },
+    {
+      "source": 1146,
+      "chapter": 1146,
+      "title": "Futuro dentro alcance",
+      "file": "capitulos/1146 - Futuro dentro alcance.txt"
+    },
+    {
+      "source": 1147,
+      "chapter": 1147,
+      "title": "Sétimo nível tecnologia",
+      "file": "capitulos/1147 - Sétimo nível tecnologia.txt"
+    },
+    {
+      "source": 1148,
+      "chapter": 1148,
+      "title": "Fera demoníaca, dez anos",
+      "file": "capitulos/1148 - Fera demoníaca dez anos.txt"
+    },
+    {
+      "source": 1149,
+      "chapter": 1149,
+      "title": "Queda Rei Lich",
+      "file": "capitulos/1149 - Queda Rei Lich.txt"
+    },
+    {
+      "source": 1150,
+      "chapter": 1150,
+      "title": "Jogo muda mundo",
+      "file": "capitulos/1150 - Jogo muda mundo.txt"
+    },
+    {
+      "source": 1151,
+      "chapter": 1151,
+      "title": "Obrigado jogando meu jogo",
+      "file": "capitulos/1151 - Obrigado jogando meu jogo.txt"
+    },
+    {
+      "source": 1152,
+      "chapter": 1152,
+      "title": "Competição design jogos horror",
+      "file": "capitulos/1152 - Competição design jogos horror.txt"
+    },
+    {
+      "source": 1153,
+      "chapter": 1153,
+      "title": "Ensino pesquisa desenvolvimento jogo horror",
+      "file": "capitulos/1153 - Ensino pesquisa desenvolvimento jogo horror.txt"
+    },
+    {
+      "source": 1154,
+      "chapter": 1154,
+      "title": "Perspectiva Batman",
+      "file": "capitulos/1154 - Perspectiva Batman.txt"
+    },
+    {
+      "source": 1155,
+      "chapter": 1155,
+      "title": "Loop sem fim som",
+      "file": "capitulos/1155 - Loop sem fim som.txt"
+    },
+    {
+      "source": 1156,
+      "chapter": 1156,
+      "title": "Pesadelo sufocante",
+      "file": "capitulos/1156 - Pesadelo sufocante.txt"
+    },
+    {
+      "source": 1157,
+      "chapter": 1157,
+      "title": "Como novo designer videogame deve fazer jogo",
+      "file": "capitulos/1157 - Como novo designer videogame deve fazer jogo.txt"
+    },
+    {
+      "source": 1158,
+      "chapter": 1158,
+      "title": "Conferência notícias óculos matrix mais recentes",
+      "file": "capitulos/1158 - Conferência notícias óculos matrix mais recentes.txt"
+    },
+    {
+      "source": 1159,
+      "chapter": 1159,
+      "title": "Primeira vez visto tal jogo música legal",
+      "file": "capitulos/1159 - Primeira vez visto tal jogo música legal.txt"
+    },
+    {
+      "source": 1160,
+      "chapter": 1160,
+      "title": "Selecionando músicas ponto",
+      "file": "capitulos/1160 - Selecionando músicas ponto.txt"
+    },
+    {
+      "source": 1161,
+      "chapter": 1161,
+      "title": "Dificuldade especialista e dificuldade colapso",
+      "file": "capitulos/1161 - Dificuldade especialista e dificuldade colapso.txt"
+    },
+    {
+      "source": 1162,
+      "chapter": 1162,
+      "title": "Diretamente sentou abaixo",
+      "file": "capitulos/1162 - Diretamente sentou abaixo.txt"
+    },
+    {
+      "source": 1163,
+      "chapter": 1163,
+      "title": "Livestreaming perder peso ganhando milhão mês",
+      "file": "capitulos/1163 - Livestreaming perder peso ganhando milhão mês.txt"
+    },
+    {
+      "source": 1164,
+      "chapter": 1164,
+      "title": "Variedade maneiras jogar",
+      "file": "capitulos/1164 - Variedade maneiras jogar.txt"
+    },
+    {
+      "source": 1165,
+      "chapter": 1165,
+      "title": "Novo jogo divertido",
+      "file": "capitulos/1165 - Novo jogo divertido.txt"
+    },
+    {
+      "source": 1166,
+      "chapter": 1166,
+      "title": "Realmente era jogo divertido",
+      "file": "capitulos/1166 - Realmente era jogo divertido.txt"
+    },
+    {
+      "source": 1167,
+      "chapter": 1167,
+      "title": "Ramificação bom e mau",
+      "file": "capitulos/1167 - Ramificação bom e mau.txt"
+    },
+    {
+      "source": 1168,
+      "chapter": 1168,
+      "title": "Três terminandos",
+      "file": "capitulos/1168 - Três terminandos.txt"
+    },
+    {
+      "source": 1169,
+      "chapter": 1169,
+      "title": "Disputa entre bom e mau",
+      "file": "capitulos/1169 - Disputa entre bom e mau.txt"
+    },
+    {
+      "source": 1170,
+      "chapter": 1170,
+      "title": "Testador jogo Thunderbolt",
+      "file": "capitulos/1170 - Testador jogo Thunderbolt.txt"
+    },
+    {
+      "source": 1171,
+      "chapter": 1171,
+      "title": "Testando",
+      "file": "capitulos/1171 - Testando.txt"
+    },
+    {
+      "source": 1172,
+      "chapter": 1172,
+      "title": "Inicie teste",
+      "file": "capitulos/1172 - Inicie teste.txt"
+    },
+    {
+      "source": 1173,
+      "chapter": 1173,
+      "title": "Exploração",
+      "file": "capitulos/1173 - Exploração.txt"
+    },
+    {
+      "source": 1174,
+      "chapter": 1174,
+      "title": "Roteiro não parece direito",
+      "file": "capitulos/1174 - Roteiro não parece direito.txt"
+    },
+    {
+      "source": 1175,
+      "chapter": 1175,
+      "title": "Isso realmente jogo horror",
+      "file": "capitulos/1175 - Isso realmente jogo horror.txt"
+    },
+    {
+      "source": 1176,
+      "chapter": 1176,
+      "title": "Isso mais como jogo horror",
+      "file": "capitulos/1176 - Isso mais como jogo horror.txt"
+    },
+    {
+      "source": 1177,
+      "chapter": 1177,
+      "title": "Plano jogador extraordinário",
+      "file": "capitulos/1177 - Plano jogador extraordinário.txt"
+    },
+    {
+      "source": 1178,
+      "chapter": 1178,
+      "title": "Complemento experiência jogo",
+      "file": "capitulos/1178 - Complemento experiência jogo.txt"
+    },
+    {
+      "source": 1179,
+      "chapter": 1179,
+      "title": "Não preciso esse modo",
+      "file": "capitulos/1179 - Não preciso esse modo.txt"
+    },
+    {
+      "source": 1180,
+      "chapter": 1180,
+      "title": "Significado modo especial",
+      "file": "capitulos/1180 - Significado modo especial.txt"
     }
   ],
-  "notes": "Leitor local 1–850, com capítulos 721–850 revisados e integrados em 12/12/2026. Nenhum TXT pendente nesta obra. Próximo envio e próxima revisão: 851."
+  "notes": "Leitor local 1–1180, com capítulos 851–1180 traduzidos e integrados em 14/12/2026. Nenhum TXT pendente nesta obra. Capítulo 1181 indisponível na novellunar.com em 14/12/2026."
 }

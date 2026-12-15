@@ -12,7 +12,7 @@ Não inventar explicações, números, nomes ausentes ou acontecimentos para enc
 
 Quando o usuário enviar um trecho cortado, presumir que a continuação não está disponível. Na revisão acionada por “publique”, completar a frase interrompida com a menor intervenção que preserve a coerência com o capítulo e a sequência. Marcar somente o trecho acrescentado em itálico no TXT e no leitor e registrar o corte e o complemento na tabela. Considerar o capítulo completo para publicação. Consultar o usuário apenas quando o contexto não permitir um fechamento coerente.
 
-Último lote revisado e integrado em Almighty Game Designer: 721–850 (12/12/2026). Leitor local até 850, nenhum TXT pendente nesta obra. Próximo envio e próxima revisão a partir do 851.
+Último lote revisado e integrado em Almighty Game Designer: 851–1180 (14/12/2026). Leitor local até 1180, nenhum TXT pendente nesta obra. Capítulo 1181 indisponível na novellunar.com em 14/12/2026; obra considerada concluída até a fonte publicar continuação.
 
 
 ## Esclarecimento vigente do usuário — 21/10/2026
@@ -296,4 +296,4 @@ Ao revisar para publicar, conferir também escalas monetárias, totais, percentu
 
 ## Almighty Game Designer — capítulos do leitor divididos — 13/12/2026
 
-O array `window.GAME_DESIGNER_CHAPTERS` (850 capítulos) fica dividido para o push pelo conector GitHub aceitar os arquivos: `historias/almighty-game-designer/chapters.js` apenas inicializa o array vazio e `chapters-1.js` a `chapters-7.js` (cada um com no máximo ~950 KB) acrescentam os capítulos na ordem via `push`. `index.html` carrega `chapters.js` e as partes em ordem antes de `books.js`; testes e workflow de Pages leem/copiam todas as partes. Ao publicar lote novo, acrescentar os capítulos à última parte (ou criar a próxima, se passar de ~950 KB) e registrar a nova parte em `index.html`. Conteúdo, ids, títulos e corpos inalterados na divisão.
+O array `window.GAME_DESIGNER_CHAPTERS` (1180 capítulos) fica dividido para o push pelo conector GitHub aceitar os arquivos: `historias/almighty-game-designer/chapters.js` apenas inicializa o array vazio e `chapters-1.js` a `chapters-10.js` (cada um com no máximo ~950 KB) acrescentam os capítulos na ordem via `push`. `index.html` carrega `chapters.js` e as partes em ordem antes de `books.js`; testes e workflow de Pages leem/copiam todas as partes. Ao publicar lote novo, acrescentar os capítulos à última parte (ou criar a próxima, se passar de ~950 KB) e registrar a nova parte em `index.html`. Conteúdo, ids, títulos e corpos inalterados na divisão.

@@ -8494,3 +8494,18 @@ Arcos do lote: lançamento de Uncharted (721–732), Nuannuan/Mansão à Beira-M
 Correções de coerência na integração: TGNN→TGN no 844 (padronizado no lote em 782/791); asterisco de multiplicação no 846 trocado por × para não quebrar a marcação de itálico. Incertezas marcadas com asteriscos no TXT preservadas e renderizadas em itálico no leitor, conforme o padrão. Dúvida "Qian Hua" do fim do 752 resolvida pelo 753 (Qian Kun). Valores conferidos na janela dos capítulos vizinhos.
 
 Backup prévio: backups/agd-publicar-721-850-20261213T023333Z/ e manifest no backup da integração, com SHA256. Reversão: restaurar chapters.js, NUMERACAO-CAPITULOS.json, registros e testes do backup, retornando o leitor a 720.
+
+
+## Revisão e publicação offline 851–1180 — 14/12/2026
+
+Tradução estilo Codex concluída do capítulo 851 ao 1180, total de 330 capítulos novos, e integração integral ao leitor local. A URL do capítulo 1181 na novellunar.com retornou “Chapter Not Available / This chapter is being updated. Please come back later.” em 14/12/2026; portanto, 1180 é o último capítulo existente confirmado nesta consulta. Leitor local 1–1180, nenhum TXT pendente nesta obra.
+
+Arcos do lote: desfecho e interpretação de Silent Hill (851–858); Oásis, Orgrimmar, Assassin's Creed Revelations, debate de mundo aberto e Breath of the Wild (859–894); Super Mario Odyssey, A Way Out e Labo (895–916); IA animal, pets e Monster Hunter (917–954); Plano Oásis e Mundo de Artes Marciais (944–965); conexão neural, cabine Matrix e Detroit: Become Human (966–984); GTA, cinema VR/Batman, Homem de Ferro e Bloodborne (985–1064); modo sono, World of Warcraft, God of War e Oásis 1.0/casamento (1065–1146); lua de mel, queda do Rei Lich, Oásis 2.0 e encerramento do enredo principal (1147–1151); extras de horror, jogo de ritmo, inFamous Second Son, Resident Evil 7 e modo jogador extraordinário (1152–1180).
+
+Leitor dividido em `chapters-1.js` a `chapters-10.js`. Neste lote, `chapters-7.js` passou a conter 786–903 (948.956 bytes), `chapters-8.js` contém 904–1017 (944.045 bytes), `chapters-9.js` contém 1018–1132 (946.405 bytes) e `chapters-10.js` contém 1133–1180 (395.132 bytes). `index.html` carrega as dez partes em ordem antes de `books.js`.
+
+Correção de integração: no capítulo 934, o asterisco de multiplicação em “*n vezes” foi trocado por “× n vezes” para não quebrar a marcação de itálico. O capítulo 852 terminava abruptamente na fonte e foi fechado com o acréscimo marcado `*, sem parar*`. Dúvidas preservadas: alguns títulos internos da fonte aparecem deslocados em um número em relação à URL; foi seguida a sequência da URL e a continuidade narrativa. O capítulo 1151 indica o fim do enredo principal, e 1152–1180 funcionam como extras/epílogos temáticos, sem marca explícita de “fim” no 1180.
+
+Backup prévio local ignorado pelo Git: `backups/agd-publicar-851-1180-20261214T173007Z/`, com manifest SHA256 dos arquivos alterados e registro das partes novas ainda ausentes. Reversão: restaurar os arquivos do manifest e remover `chapters-8.js`, `chapters-9.js` e `chapters-10.js`, retornando o leitor a 850; os TXT 851–1180 podem ser mantidos ou removidos separadamente conforme a reversão desejada.
+
+Validações aprovadas: `node --check` em `chapters.js`, `chapters-1.js` a `chapters-10.js` e `tests/reader.test.cjs`; `node tests/reader.test.cjs` com mensagem final “Almighty Game Designer 1–1180”; conferência própria de sequência 1–1180 sem lacunas, igualdade de títulos/corpos entre os 1.180 TXT e o leitor, UTF-8 sem caractere de substituição e asteriscos equilibrados; `git diff --check`.

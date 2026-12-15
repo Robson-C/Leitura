@@ -1169,3 +1169,12 @@ Aplicação, Extra ampla, controles, progresso, preferências e Clube da Longevi
 ## Revisão e publicação offline 721–850 — 12/12/2026
 
 Lote 721–850 traduzido no estilo Codex (glossário localizado: Peixinho Dourado, chefe, ranking, realidade virtual) com coerência de janela de ~10 capítulos e marcos conferidos; integrado integralmente ao leitor a pedido do Robson. Correções na integração: TGNN→TGN (844) e × no lugar de asterisco de multiplicação (846). Incertezas em asteriscos preservadas. Leitor 1–850, nenhum TXT pendente, próximo 851. Backup em backups/agd-publicar-721-850-20261213T023333Z/.
+
+
+## Revisão e publicação offline 851–1180 — 14/12/2026
+
+Lote de 330 capítulos traduzido no estilo Codex, com localização agradável, coerência/história acima de palavras literais e valores/nomes conferidos em janela de aproximadamente dez capítulos. Termos e nomes corrompidos da tradução automática da fonte foram normalizados pelo contexto quando a identificação era segura, incluindo jogos, personagens e lugares de Silent Hill, Zelda, Detroit: Become Human, GTA, Batman, Homem de Ferro, Bloodborne, World of Warcraft, God of War, inFamous Second Son e Resident Evil 7.
+
+Correções e decisões: capítulo 852 fechado com `*, sem parar*` por corte abrupto da fonte; capítulo 934 teve “*n vezes” alterado para “× n vezes” na integração para preservar a marcação de itálico. Alguns títulos internos da página vêm deslocados em um número em relação à URL; a numeração adotada segue a URL e a continuidade narrativa. O capítulo 1151 encerra o enredo principal segundo a própria fonte, enquanto 1152–1180 são extras/epílogos temáticos; o 1180 não traz marca explícita de fim, mas o 1181 estava indisponível na novellunar.com em 14/12/2026.
+
+Integração: leitor local 1–1180, partes `chapters-1.js` a `chapters-10.js`, novas faixas 851–903 na parte 7, 904–1017 na parte 8, 1018–1132 na parte 9 e 1133–1180 na parte 10. Backup prévio: `backups/agd-publicar-851-1180-20261214T173007Z/` com manifest SHA256. Validações aprovadas: sintaxe Node das partes e dos testes, suíte `tests/reader.test.cjs`, igualdade integral TXT/leitor para 1–1180, sequência sem lacunas, UTF-8/asteriscos e `git diff --check`.
