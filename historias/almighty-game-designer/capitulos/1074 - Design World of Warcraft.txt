@@ -1,0 +1,131 @@
+Capítulo 1074 — Design World of Warcraft
+
+Chen Mo não ficou ocioso enquanto os jogadores tentavam comprar as cabines jogo.
+
+Eles tinham preparado muitos recursos arte para World of Warcraft, como várias cidades maiores, Masmorras Time, e algumas cenas clássicas do velho mundo, e elas basicamente todas eram completadas.
+
+O resto conseguia ser completado rapidamente com trabalho duro de Jarvis.
+
+Claro, lá ainda era muitas outras tarefas fazer, como projetando habilidades classe, projetando árvores talento, projetando Masmorras time, projetando linhas missão, e assim por diante.
+
+Mas, ele já tinha acumulado essa informação.
+
+Por exemplo, as missões em World of Warcraft eram complicadas, mas com a ajuda do universo de Azeroth e a participação de muitos designers sob a empresa, as missões eram completadas rapidamente.
+
+Chen Mo e Zheng Hongxi tinham que ser em carga das missões chave, como a Missão Espada vento, amor e família, e Ahn'Qiraj abrindo a porta.
+
+Quanto às outras coisas, eles precisaram matar alguns monstros, correr recados, coletar emblemas, e causar destruição nos campos monstro.
+
+Na verdade, um designer ordinário conseguia fazer ele.
+
+Enquanto eles tinham um bom entendimento do universo de Azeroth, eles não desviariam da tarefa.
+
+Claro, lá era outra questão mais importante, que era versão do jogo.
+
+Como um jogo online com uma longa vida, um dos segredos a longevidade de World of Warcraft era a mudança de versões.
+
+Não importa quão bem projetada uma masmorra time era, todos obteriam cansado dela depois de alguns meses.
+
+Não mencionar, a nova tecnologia permitiu todos ter 10 horas de hora jogo, que era equivalente fazendo a maioria dos jogadores virar Reis fígado.
+
+A hora ele pegou para jogadores obter cansado de uma versão talvez fosse até mais curta.
+
+Por isso, uma atualização versão era necessária.
+
+Se a versão ira do Rei Lich era dada aos jogadores assim que o jogo era liberado, ele seria sem significado para os jogadores lutar as versões de ninho Asa Negra e Núcleo Derretido.
+
+Como tal, Chen Mo criaria todo o conteúdo em Wrath of the Lich King no jogo, mas não deixaria os jogadores ter ele.
+
+Em vez disso, ele asseguraria que cada nível de masmorra time conseguia ser o personagem principal para um período de hora, e depois liberar a próxima masmorra time baseado no progresso atual do servidor.
+
+T1 Núcleo Derretido, T2 ninho Asa Negra, T2.5 Ahn'Qiraj, T3 Naxxramas, T4 Karazhan, T5 Fortaleza Ventobravo e templo Víbora, T6 Santuário Negro, montanha Hyjal e Nascente do Sol, T7 novo Naxxramas, T8 Ulduar, T9 julgamento Cruzado, e T10 fortaleza Coroa Gelo.
+
+O conteúdo de cada masmorra time era muito rico.
+
+Se a versão era liberada rápido demais, os jogadores pulariam à nova masmorra antes que eles conseguiam descobrir a velha masmorra.
+
+Ele era equivalente a um desperdício de recursos.
+
+Se a atualização versão era lenta demais, os jogadores teriam nada fazer, que não era bom.
+
+Além disso, nivelando acima e missões eram os destaques de World of Warcraft, e muitos jogadores preferiram nivelando acima e nivelando acima rapidamente, então eles perderam fora nesses destaques a certa extensão.
+
+Por isso, algumas melhorias numéricas eram feitas lidar com esses fatores; quando jogadores nível alto trouxeram jogadores nível baixo limpar Masmorras, a experiência obtida por jogadores nível baixo de monstros seria reduzida a quase zero; quando um jogador matou um monstro que era muito maior nível que ele mesmo, EXP e recompensa seriam calculados baseado na porcentagem de dano lidado ao monstro.
+
+O último principalmente era colocar um fim à situação onde grandes e pequenos jogadores não formaram festas ajudar matar monstros.
+
+Além disso, quando jogadores limparam todas as linhas missão numa certa área e obtiveram a conquista correspondente, eles seriam dados algum equipamento especial adicional.
+
+Essas peças de equipamento tinham uma aparência única, e os atributos eram maiores que o equipamento missão médio, mas menores que o primeiro equipamento masmorra time no nível atual.
+
+Em outras palavras, o jogo encorajou jogadores melhorar eles mesmos.
+
+Se eles formaram um time com pessoas do mesmo nível ou fizeram missões por conta própria, enquanto eles não nivelaram acima, eles conseguiriam obter boas recompensas.
+
+Esse conjunto de equipamento missão conseguia ser usado como uma transição entrando uma masmorra nível alto.
+
+Ao mesmo tempo, ele também tinha uma aparência única e tinha certo valor coleta.
+
+Além daquilo, lá também era o mecanismo servidor de World of Warcraft.
+
+Ele era impossível ter 20 milhões de pessoas no mesmo servidor, então ele só conseguia ser um desejo bonito.
+
+Tal grande mapa conseguia caber 20 milhões de pessoas, e mesmo se a cidade principal expandiu dez vezes, ela não conseguiria caber elas.
+
+Mas, ele conseguia ser muito próximo ao servidor global.
+
+World of Warcraft adotaria uma definição servidor dinâmico.
+
+Na superfície, os servidores eram divididos, mas na verdade, os jogadores tinham um grau alto de liberdade.
+
+Segundo plano de Chen Mo, cada servidor conseguia suportar até dez mil jogadores ao mesmo tempo.
+
+Na verdade, ele conseguia ser qualquer maior, mas se aquilo era o caso, a cidade principal talvez fosse apertada ao ponto de virando um cão.
+
+Quando um jogador primeiro logou dentro e escolheu um servidor, eles seriam recomendados entrar o mesmo servidor como o amigo baseado no Game Pass da Thunderbolt.
+
+Mesmo se eles não entraram, ele não importou.
+
+O jogo suportou o serviço de mudando servidores, e a primeira hora era grátis.
+
+O jogo também suportou festas cruzando servidor, mas eles não conseguiam desafiar a masmorra festa maior nível juntos.
+
+O ecossistema de cada servidor era equivalente a uma parte do jogo, e cada servidor era equivalente a um mundo independente com ecossistema diferente.
+
+Lá seria campos batalha cruzando servidor no futuro, então as fronteiras entre servidores não conseguiam ser completamente eliminadas.
+
+Além disso, essa formação festa cruzando servidor e serviço transferência servidor não era limitada a uma grande área.
+
+As grandes áreas aqui referiram ao servidor chinês, servidor europeu, servidor americano, e assim por diante.
+
+O sistema teria um acelerador rede embutido.
+
+Quando jogadores do servidor chinês formaram uma festa com amigos do servidor americano, a cabine jogo automaticamente mudaria o acelerador rede.
+
+Lá talvez fosse certo atraso, mas eles ainda conseguiam jogar.
+
+Além disso, a versão realidade virtual de World of Warcraft usaria tecnologia distribuição espelho assegurar que os jogadores conseguiam experimentar o jogo em horas especiais.
+
+Ser específico, ele era evitar a situação onde lá era mais pessoas que monstros na aldeia novato...
+
+Cada hora um novo servidor ou uma nova versão era liberada, um número grande de jogadores imediatamente apressaria num certo mapa.
+
+No fim, muitos jogadores encontrariam que lá era mais pessoas que monstros.
+
+Se eles quiseram matar oito monstros completar a missão, eles teriam que lutar acima eles.
+
+Ele seria uma dor na bunda se eles tinham que esperar para mais que meia hora completar uma missão...
+
+A técnica desvio imagem espelho automaticamente criaria uma imagem espelho de uma área quando lá era jogadores demais na área atual.
+
+Isso asseguraria que o número de jogadores numa certa área permaneceu dentro de uma faixa razoável.
+
+Eles conseguiam ver outros jogadores e formar times livremente sem causando congestionamento e afetando jogo normal dos jogadores.
+
+Todas essas definições eram assegurar que os jogadores obteriam uma experiência consistente no jogo, maximizar o senso de imersão e substituição no jogo, para que eles esqueceriam que isso era um jogo.
+
+Claro, a maioria da jogabilidade na versão realidade virtual de World of Warcraft seguiu a versão PC de World of Warcraft, que talvez não fosse a forma final de MMORPGs.
+
+Isso mais era como uma exploração, uma exploração ver se um grande jogo online multijogador conseguia suceder na plataforma realidade virtual próxima geração.
+
+Mas, enquanto essa exploração era sucesso, o dia quando todos os jogadores eram trazidos no mundo virtual não devia ser longe longe.
