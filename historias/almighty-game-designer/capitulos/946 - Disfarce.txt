@@ -1,0 +1,149 @@
+Capítulo 946 — Disfarce
+
+Chen Mo sorriu para a multidão chocada.
+
+— Vocês conseguem pensar no projeto novo Mundo de Artes Marciais como a versão multijogador de realidade virtual de Lenda Wulin.
+
+— Enquanto ele retém o núcleo da cultura wuxia, a história, sistema de combate, mecânicas de jogo, recursos de arte e assim por diante serão todos refeitos.
+
+Qian Kun: gerente, isso não é um jogo novo? Você refez tudo, até o enredo e personagens se foram. Ele não tem nada a ver com Lenda Wulin de jeito nenhum!
+
+Chen Mo riu.
+
+— Claro, ele é só um jogo novo. Ele realmente não tem nada a ver com Lenda Wulin. Digo isso principalmente para tornar mais fácil para todos entenderem.
+
+— Em seguida, falarei brevemente sobre a ideia de design desse jogo.
+
+Todos ouviam atentamente.
+
+Lenda Wulin realmente era um bom jogo de PC, mas Chen Mo tinha feito jogos demais que Lenda Wulin só podia ser considerado abaixo da média.
+
+Mesmo embora ainda houvesse alguns fãs obstinados jogando ele, tinha que ser dito que ele era um jogo de nicho e tinha se tornado desatualizado.
+
+Chen Mo era só um designer de videogames de classificação C quando ele criou Lenda Wulin.
+
+Ele não tinha nenhum dinheiro ou pessoas, então o jogo tinha algumas falhas, principalmente devido a condições objetivas.
+
+Mas agora que Chen Mo tinha recursos e capacidades suficientes, haveria alguma mudança revolucionária a esse jogo?
+
+Chen Mo explicou conforme ele folheava o conceito de design para Mundo de Artes Marciais.
+
+— Primeiro de tudo, esse é um jogo de realidade virtual que vai contra jogos triplo A.
+
+— Em outras palavras, os recursos de arte, física etc. serão feitos com os padrões mais altos de Uncharted, e a imagem será fina até cada poro.
+
+— Claro, o problema que vem com isso é que precisamos refazer um conjunto inteiro de sistemas de combate, incluindo energia interna, movimentos, qinggong e outros aspectos.
+
+— O sistema de combate usará o motor físico de Monster Hunter. Ferimentos diferentes produzirão efeitos diferentes.
+
+— Energia interna determina a resistência dos jogadores (incluindo combate, qinggong, correr etc.) e o poder dos movimentos. Habilidades brilhantes de qi interno são os recursos mais preciosos em Mundo de Artes Marciais.
+
+— Os movimentos determinam o método de ataque dos jogadores e têm efeitos especiais.
+
+— Por exemplo, artes marciais que vieram com o efeito de movimentos de bloqueio ao ver eles forneceriam alguns efeitos automáticos de combate.
+
+— Além disso, todos os tipos de armas divinas preciosas também aumentarão o poder de combate de um jogador.
+
+— Qinggong permite que jogadores escalem qualquer edifício. Quanto mais alto o nível de qinggong, mais rápido eles conseguem correr, e mais difícil é encontrar os rastros que eles deixam para trás.
+
+— Isso pode ser considerado os elementos de escalada e infiltração no jogo.
+
+— Não entrarei nos detalhes do sistema de combate.
+
+— Para simplificar, o sistema de combate de Mundo de Artes Marciais pode ser considerado Dark Souls ou Monster Hunter, que têm qi, habilidades de leveza e movimentos específicos adicionados a ele.
+
+— Ele pode ser usado para distinguir os níveis de habilidade dos jogadores.
+
+— Além disso, Mundo de Artes Marciais é similar a Lenda Wulin. Haverá uma rica variedade de habilidades de vida, como caçar, pescar, minerar, alquimia e assim por diante.
+
+— Elas podem ser usadas como habilidades auxiliares para aumentar a força de combate de alguém.
+
+— Mas o sistema de habilidades de vida será muito simplificado em Mundo de Artes Marciais.
+
+— Por exemplo, as duas habilidades de minerar e forjar serão combinadas numa, e as duas habilidades de pegar ervas e refinar pílulas serão combinadas numa.
+
+— O tempo necessário para subir de nível também será muito reduzido... quanto a por quê, explicarei depois.
+
+— O sistema de artes marciais também foi muito simplificado. Fosse energia interna ou movimentos, só uma parte dele é retida.
+
+— Ele não precisa ser tão complicado quanto Lenda Wulin. Contanto que o sistema de táticas seja um pouco mais complicado que Monster Hunter, ele será suficiente.
+
+— Não pode haver mais, senão ele matará os jogadores restantes.
+
+— Quanto a por que a maioria do conteúdo é simplificada... é porque esse é um jogo multijogador com tempo fragmentado.
+
+— Além disso, o modo dele não é um jogo online tradicional. A rigor, o modo de jogo dele é um pouco similar a A Way Out.
+
+— Em outras palavras, muitas pessoas jogam o jogo na mesma história, e o comportamento um do outro afetará todo o processo do jogo.
+
+— Ao mesmo tempo, todos têm uma identidade única, que pode perfeitamente integrar com a história de fundo do jogo.
+
+Olhando a multidão atordoada, Chen Mo continuou a explicar.
+
+— O próprio jogo é um mundo aberto, e o tamanho de todo o mapa é comparável ao de Assassin's Creed Origins e The Legend of Zelda, era um nível um pouco mais baixo, um pouco mais alto que PlayerUnknown's Battlegrounds.
+
+— Cidades, seitas e locais especiais eram distribuídos através de todo o mapa, e eles tinham que completamente eliminar qualquer barra de carregamento.
+
+— 24 jogadores jogarão o jogo simultaneamente no mundo aberto. O tempo padrão de jogo é 2 horas.
+
+— O jogo fornece modos de combinação para um, dois e quatro pessoas, e uma equipe máxima de quatro pessoas é apoiada.
+
+— Em duas horas, jogadores rapidamente experimentarão todo o processo de ser um novato a se tornar famoso.
+
+— A parte relativamente chata do jogo será eliminada, e o ritmo do jogo será acelerado. O prazer de todo o jogo será apresentado aos jogadores em duas horas.
+
+— O jeito para o jogador vencer é se tornar o líder ou soberano do mundo de artes marciais.
+
+— O fundo de toda a história era a oposição entre bem e mal, e todo o Jianghu estava em tumulto.
+
+— Os jogadores desempenharão o papel dos jovens discípulos de várias seitas que acabaram de sair das seitas.
+
+— Eles buscarão encontros fortuitos em todo o mundo de artes marciais para aumentar a força. Eles se tornarão os vencedores finais através da conferência de artes marciais e a batalha entre o bem e o mal.
+
+Qian Kun ficou surpreso.
+
+— Então você diz que ele é similar a PlayerUnknown's Battlegrounds? 24 jogadores, e só um jogador venceu?
+
+Chen Mo assentiu.
+
+— Você consegue entender desse jeito.
+
+— Os vários movimentos de artes marciais e encontros fortuitos eram como as armas e equipamentos espalhados por todo o chão em PlayerUnknown's Battlegrounds, enquanto o enredo em Mundo de Artes Marciais continuou a avançar, assim como o círculo venenoso em PlayerUnknown's Battlegrounds que continuou encolhendo.
+
+— Devemos rigorosamente controlar o fluxo de toda a linha de história e garantir que a duração de cada jogo seja dentro de duas horas, ou até mais curta...
+
+— Afinal, os jogadores atuais preferem um modo de jogo fragmentado.
+
+— Em questão de modos de jogo, PUBG e PUBG talvez tenham algumas similaridades, mas a experiência é completamente diferente. Isso é porque jogadores conseguem usar estratégias mais diferentes.
+
+— Em PlayerUnknown's Battlegrounds, jogadores estão num relacionamento absolutamente oposto. Contanto que eles se encontrem, é ou você morre ou eu morro.
+
+— Mas ele é diferente em Mundo de Artes Marciais. O relacionamento entre jogadores pode ser o de ser inimigos, trabalhar juntos, enganar, disfarçar e assim por diante.
+
+Su Jinyu ficou confusa.
+
+— Disfarce? Como eu me disfarço?
+
+Chen Mo explicou:
+
+— O jogo terá mais de 100 personagens Wulin, mas só 24 jogadores. Cada vez que um jogador entrasse, o personagem que eles escolheram era diferente.
+
+— Em outras palavras, os jogadores não sabem se certo personagem de artes marciais é um NPC ou um jogador.
+
+Qian Kun ficou chocado.
+
+— Você consegue fazer isso? Deixar um NPC fingir ser um jogador? Nossa tecnologia de inteligência artificial ainda não alcançou esse nível, certo?
+
+— Se ele for só uma batalha, então não há problema. Mas, se você quiser avançar o fluxo do jogo e falar com os jogadores, os NPCs logo serão expostos, certo?
+
+Chen Mo sorriu.
+
+— Sim, ainda não. Mas por que eles tinham que deixar NPCs se disfarçarem de jogadores? Conseguimos usar o mecanismo do jogo para encorajar jogadores a fingir ser NPCs.
+
+— Pense nisso, se um jogador expusesse a identidade como jogador, qual seria o resultado?
+
+— Os outros jogadores definitivamente tentariam matar ele, porque esse era um jogo de soma zero, e só podia haver um vencedor no fim.
+
+— Por isso, o jeito mais sábio para jogadores é fingir ser um NPC e se esconder no escuro.
+
+— Quanto a como instalar NPCs... precisaremos fornecer o mecanismo de jogo correspondente.

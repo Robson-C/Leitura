@@ -1,0 +1,135 @@
+Capítulo 949 — Círculo azul
+
+Chen Mo de repente lembrou de alguma coisa.
+
+— Oh certo, também há o problema do ritmo do jogo.
+
+— Não é certo se um jogo realmente tem duas horas. Temos que ajustá-lo segundo o tamanho do mapa e o ritmo do jogo, mas ele só pode ser mais curto, não mais longo.
+
+— Na verdade, duas horas já é bem cansativo para jogadores. Seria melhor se conseguíssemos encurtá-lo para uma hora.
+
+— Mas duas horas não é longo demais. Na verdade, ele só é equivalente ao tempo de algumas masmorras pequenas de instância em jogos online.
+
+— Leva mais de uma hora para limpar uma prisão em Ventobravo.
+
+— Nessas duas horas, os jogadores gastam a maioria do tempo buscando e farmando. Só uma pequena parte do tempo é gasta lutando, então ele não será tão cansativo.
+
+— Por outro lado, muitos jogadores talvez sejam mortos em dez minutos, então eles não se sentirão cansados mesmo se eles lutarem uma vez cada alguns minutos.
+
+— Isso é diferente de PlayerUnknown's Battlegrounds. PlayerUnknown's Battlegrounds é um jogo de tiro em primeira pessoa.
+
+— Embora ele seja mais relaxante quando você busca itens, você tem que constantemente fugir do círculo azul.
+
+— Além disso, você tem que ser altamente focado na estrada e batalhas de rua, então ele é mais cansativo.
+
+— Mas há jogadores menos em Mundo de Artes Marciais comparado a PlayerUnknown's Battlegrounds.
+
+— Além disso, ele não é como um jogo de tiro em primeira pessoa onde você tem que prestar atenção a uma distância o tempo todo, então ele é relativamente mais fácil para você.
+
+— Além disso, precisamos de um mecanismo de círculo azul similar ao em PlayerUnknown's Battlegrounds.
+
+— A distribuição dessas seitas é com base na localização geográfica delas. Essa localização geográfica serve o mecanismo do jogo e não precisa corresponder à localização geográfica em histórias wuxia.
+
+— Templo Shaolin, Seita Wudang e Seita dos Mendigos eram localizados no centro do mapa.
+
+— As outras seitas justas estão mais longe, enquanto as três seitas malignas estão mais longe em direções diferentes.
+
+— Fora dessas seitas, há muitos outros lugares onde você consegue aleatoriamente encontrar encontros novos, artes marciais e assim por diante. Todo o jogo é de fora para dentro.
+
+— No primeiro estágio, os jogadores justos eram ativos ao redor das próprias seitas enquanto os jogadores malignos tentavam causar problema.
+
+— O conflito entre os dois lados era concentrado na periferia do mapa grande.
+
+— Conforme o jogo progredia, a maioria das aventuras laterais era pegada e os jogadores começaram a se reunir no centro.
+
+— Ao mesmo tempo, os jogadores começaram a ter a força para organizar uma guerra de extermínio de clã.
+
+— As seitas malignas conseguiam destruir as seitas malignas e as seitas justas, e as seitas justas só conseguiam destruir as seitas malignas.
+
+— Se você tiver sucesso, você conseguirá obter uma grande quantidade de recursos.
+
+— Além disso, há mais e melhores aventuras laterais dentro do mapa grande, mas a maioria delas só pode ser obtida com certas condições, então não conseguimos ir lá imediatamente.
+
+— Através de um cabo de guerra, o foco dos jogadores justos e malignos se tornará cada vez mais concentrado no círculo interno.
+
+— No fim, o lado justo elegerá um líder do mundo de artes marciais, e os lados justo e maligno forçarão uma batalha decisiva para determinar o vencedor final.
+
+— Certo, esse é o design geral. Falaremos sobre as regras detalhadas quando estivermos fazendo. Vocês todos entendem?
+
+— Entendido — todos assentiram.
+
+Uma vez que eles terminaram de apresentar o conceito para Mundo de Artes Marciais, todos se dividiram e foram sobre os próprios negócios.
+
+Na verdade, havia muitas versões wuxia de PlayerUnknown's Battlegrounds na vida anterior de Chen Mo, mas nenhuma delas era particularmente boa.
+
+Elas geralmente eram só para show, e a diversão estava longe de PlayerUnknown's Battlegrounds.
+
+A maioria dos jogos de RPG e MOBA não tinha um modo de jantar de frango, já que o sistema de combate não era adequado.
+
+O charme de vencer o jantar de frango era que jogadores diferentes conseguiam adotar estratégias diferentes.
+
+Os jogadores novatos conseguiam ir farmar e se tornar um jogador deitado, e eles ainda conseguiam jogar sujo nos jogadores atiradores habilidosos.
+
+Ao mesmo tempo, jogadores com boa pontaria tinham uma enorme vantagem.
+
+Mas a maioria dos jogos de RPG projetados para PUBG eram dirigidos por valores numéricos.
+
+Em outras palavras, meu equipamento é melhor que o seu, então quando nos encontrarmos, apenas atacarei você sem pensar. Você basicamente não tem nenhuma boa ideia. A diferença em força entre os dois lados é muito grande.
+
+O que é tão bom sobre jantar de frango? A coisa boa era que, mesmo se você tivesse um AWM com uma mira 8x, um capacete nível três e uma armadura nível três, ele só levaria alguns tiros do meu M4 para chegar a você.
+
+Contanto que o equipamento de um jogador fosse passável, ele conseguiria continuar jogando.
+
+Mas e jogos de RPG e jogos MOBA? Se eu tiver seis peças de equipamento e você tiver quatro, então apenas fecharei os olhos e lutarei contra você.
+
+Por isso, se ele não conseguisse resolver esse problema, ele não conseguiria jogar o jogo.
+
+Jogos PUBG com fundos wuxia tinham que resolver o problema do sistema de combate e dar aos jogadores que lançaram ataques furtivos e o primeiro movimento vantagens suficientes.
+
+Mas, devido às limitações do sistema de combate desses jogos, poucos deles eram particularmente bons.
+
+Além disso, a maioria dos jogos similares era só para show e não mostrava as vantagens de jogos wuxia de jeito nenhum.
+
+Depois que jogadores jogassem algumas rodadas e percebessem que eles estavam longe de PlayerUnknown's Battlegrounds, eles parariam de jogar.
+
+Por isso, se ele quisesse fazer um jogo PUBG com um fundo wuxia, ele não conseguia só copiar PlayerUnknown's Battlegrounds. Ele tinha que resolver dois problemas.
+
+Um era o equilíbrio dinâmico de força entre jogadores, que deu a especialistas certa vantagem, e até novatos tinham a possibilidade de vencer.
+
+O outro era mostrar elementos wuxia suficientes no jogo.
+
+Fosse o sistema de combate ou o jogo entre seitas, eles tinham que fazer as próprias características e vantagens.
+
+Só alcançando esses dois pontos ele podia ser considerado um jogo qualificado.
+
+Senão, ele só seria uma imitação áspera com uma camada de pele, tornando difícil para jogadores entrarem profundamente no jogo.
+
+Claro, havia outro motivo importante de ninguém na vida anterior de Chen Mo conseguir fazer um jogo assim: eles não eram bons o suficiente.
+
+Ele não conseguia criar um sistema de combate no nível de Dark Souls, uma inteligência artificial de alto nível, ou uma imagem de alto nível.
+
+No fim do dia, ele não tinha dinheiro, nenhuma mão de obra e nenhum recurso. Ele só conseguia usar o PUBG em troca de uma pele wuxia para enganar os jogadores do dinheiro deles.
+
+Mas Chen Mo era diferente dos outros desenvolvedores. Ele tinha os recursos para fazer esse jogo.
+
+O tempo de jogo fragmentado, modo de jogo de soma zero, certo grau de aleatoriedade, um sistema de combate de primeira classe, um fundo wuxia profundo e uma variedade de jeitos de jogá-lo...
+
+Tudo isso faria Mundo de Artes Marciais completamente diferente dos outros jogos no mercado.
+
+Para jogadores que gostavam de estilo chinês e jogos wuxia, esse era um jogo que eles não conseguiam perder.
+
+Afinal, não havia jogos demais assim, e era Chen Mo que fez ele. Quem sabia quando o próximo sairia?
+
+Mas o objetivo de Chen Mo não era só na China.
+
+Não havia fãs wuxia demais no exterior que gostavam do estilo chinês, e eles não entendiam o significado por trás do espírito wuxia também.
+
+Mas, além do fundo cultural do jogo, Mundo de Artes Marciais era uma obra excelente em todos os outros aspectos.
+
+Mesmo se essa obra não conseguisse se tornar popular no exterior, ela definitivamente atrairia um grupo de jogadores estrangeiros para jogar.
+
+Ela podia ser considerada espalhar cultura chinesa até certo ponto.
+
+Isso era por que Chen Mo escolheu esse jogo como o produto final para o ano.
+
+Depois de jogos demais, ele finalmente tinha a confiança para lançar mais jogos de tema chinês.

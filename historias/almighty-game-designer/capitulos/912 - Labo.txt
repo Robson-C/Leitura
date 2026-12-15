@@ -1,0 +1,131 @@
+Capítulo 912 — Labo
+
+Você realmente consegue fazer um som?
+
+Zhou Jiangping ficou chocado. Que tipo de tecnologia negra era essa?
+
+O problema era que Zhou Jiangping estava envolvido no design do Switch. Até ele não entendeu imediatamente o princípio sonoro dessa coisa, o que era muito confuso.
+
+Zhou Jiangping conhecia as funções e a estrutura do Switch muito bem, sem mencionar as caixas de papel. Zhou Jiangping tinha assistido Chen Mo montá-las o tempo todo.
+
+Como podia haver uma reação química dessas quando elas eram juntadas?
+
+Zhou Jiangping virou o piano de papel de novo e observou a estrutura dele.
+
+A única coisa de que ele tinha certeza era que a função vocal era feita pelo próprio Switch. O jogo que Chen Mo tinha acabado de fazer provavelmente era um simulador simples de piano.
+
+Contanto que o jogador soubesse qual tecla ele pressionou, ele conseguiria fazer o som correspondente no Switch.
+
+Mas o problema era: como o Switch sabia qual botão o jogador pressionou?
+
+Zhou Jiangping voltou a atenção ao controle atrás do piano de papel.
+
+Podia ser... uma câmera infravermelha?
+
+Zhou Jiangping lembrou que havia uma câmera infravermelha no controle direito do Switch. Obviamente, ela podia ler o movimento das teclas dentro do piano e enviar essas informações ao Switch, e depois fazer o som correspondente.
+
+Divertido! Essa coisa é bem resistente! — Zhou Jiangping segurou o piano de papel nas mãos e não suportava colocá-lo para baixo. — Mas... você realmente consegue tocar uma música com essa coisa?
+
+— Claro que consigo.
+
+Chen Mo pegou o piano de papel de Zhou Jiangping e começou a tocar Gokuraku Jodo.
+
+Zhou Jiangping ficou chocado. Ele realmente conseguia tocar?
+
+E o tom era bem bom?
+
+Claro, não havia padrão absoluto para o tom. Zhou Jiangping não era um profissional de música. Na opinião dele, não havia diferença entre fones de ouvido de mais de cem e fones de ouvido de dez ou vinte mil.
+
+O tom desse piano de papel dependia do alto-falante do Switch, mas de qualquer forma, para um amador como Zhou Jiangping, esse som já era aceitável. Ele não era muito diferente dos alto-falantes gerais de celular ou piano eletrônico.
+
+Zhou Jiangping olhou o piano de papel e pensou: isso é incrível! Presidente Chen, como você criou isso?
+
+Chen Mo sorriu.
+
+— Essa é uma função reservada do Switch. Quando fizemos os sensores infravermelhos e de movimento, já tínhamos isso em mente.
+
+— Então... além desse piano de papel, você consegue fazer qualquer outra coisa? — perguntou Zhou Jiangping.
+
+Chen Mo assentiu.
+
+— Claro que consigo. Não consigo pensar, consigo fazer. Farei outro.
+
+Chen Mo depois foi à pilha de caixas de papelão, encontrou um pedaço maior de papelão e terminou de uma vez.
+
+Dessa vez, o aparelho que ele fez era muito simples. Ele parecia um robô estranho com seis pernas.
+
+Claro, chamá-lo de robô era um exagero. Essa coisa só precisava de um pedaço de papelão para fazer, e as seis pernas eram só para mantê-lo equilibrado.
+
+Zhou Jiangping ainda ficou intrigado. Que porra era essa?
+
+Chen Mo colocou os dois controles nos lados esquerdo e direito do robô, depois pegou a tela do Switch.
+
+Havia só dois botões simples na tela. Chen Mo pressionou o esquerdo e a perna esquerda do robô de seis pernas avançou.
+
+Ele pressionou o botão à direita e o pé direito do robô avançou. Se os dois fossem pressionados juntos, o robô giraria no lugar. Se os dois fossem pressionados juntos, o robô avançaria em linha reta.
+
+Zhou Jiangping ficou atordoado. Que tipo de tecnologia negra é essa?!
+
+Chen Mo entregou a tela do Switch a Zhou Jiangping, que brincava como uma criança.
+
+A estrutura do robô era muito simples, e ele só conseguia avançar, mas uma coisinha simples dessas fez Zhou Jiangping se sentir extremamente surpreso.
+
+A pergunta era: como ele fez isso?
+
+Zhou Jiangping também deu uma olhada. Esse pequeno robô era completamente dobrado de um pedaço de papel amassado, e não havia dispositivo de energia nas seis pernas embaixo, então era impossível até dobrá-las.
+
+Então, como essa coisinha se move segundo os requisitos do Switch?
+
+Zhou Jiangping encarou por muito tempo e descobriu que o segredo dessa coisa era a vibração do controle.
+
+Quando o controle esquerdo vibrava, o lado esquerdo do robô de papel avançaria sob o efeito da vibração.
+
+Quanto ao princípio específico, Zhou Jiangping não conseguia explicar claramente, mas ele tinha certeza de que a caixa de papel era mais leve, e os pés do robô eram deliberadamente feitos num formato de ângulo agudo de 30 graus para fazê-lo andar mais suavemente.
+
+Sem esses dois pontos, a capacidade de movimento do robô podia ter se tornado muito ruim.
+
+— Há um jeito especial de brincar com essa coisa — disse Chen Mo. — Você pode tentar o botão embaixo da tela.
+
+Zhou Jiangping tocou na tela, e o robô de papel parou de se mover.
+
+Chen Mo colocou a mão cerca de 15 centímetros na frente do robô de papel.
+
+Zhou Jiangping ficou muito surpreso ao descobrir que o robô realmente se moveu!
+
+Zhou Jiangping não pressionou a tela do Switch ele mesmo, nem deu ao robô nenhum comando de movimento, mas o robô começou a se mover depois da mão de Chen Mo!
+
+Os movimentos eram extremamente precisos. Chen Mo propositalmente moveu a mão em direções diferentes e virou todo tipo de esquina, mas o robô de papel conseguia acompanhar sem nenhum problema.
+
+Ele também era muito responsivo, quase em sincronia com os movimentos da mão de Chen Mo, não importava se era virando à esquerda ou à direita.
+
+Parecia que ele provocava um cachorrinho com um pedaço de salsicha.
+
+Isso também é o trabalho da câmera infravermelha?
+
+Zhou Jiangping olhou a tela do Switch cuidadosamente e descobriu que havia uma pequena exibição na tela, e nela estava a imagem tirada pela câmera infravermelha do controle do Switch.
+
+Obviamente, a câmera conseguia ver a posição da mão de Chen Mo. Depois de enviá-la ao Switch, o Switch controlaria os dois controles para vibrar e se mover para a mão de Chen Mo.
+
+Zhou Jiangping também tentou ele mesmo e descobriu que a taxa de reconhecimento dessa coisa era realmente alta, e a suavidade estava além da imaginação.
+
+Isso é incrível. Os outros jogam o Switch com o controle, mas esse é o Switch jogando com o controle!
+
+Zhou Jiangping ficou completamente convencido. Se o princípio do piano de papel era um pouco mais fácil de entender, o princípio desse robô de papel era muito confuso.
+
+Com só dois pequenos controles do Switch, tantas coisas podiam ser feitas?
+
+Usando vibrações para fazer a caixa de papel andar? Essa era a criatividade de um gênio!
+
+— Sr. Chen, você me diz que há jeitos mais divertidos de fazer isso? — perguntou Zhou Jiangping.
+
+Chen Mo achou graça.
+
+— Claro que há mais. O controle do Switch é muito poderoso. Ele é um dispositivo sensorial muito poderoso.
+
+— Quando ele estiver à venda, haverá jeitos mais interessantes de jogá-lo, e os jogadores até podem criar os próprios jeitos de jogá-lo.
+
+Zhou Jiangping ficou em silêncio por um momento, depois suspirou:
+
+— Essa coisa... ela é realmente muito mais incrível que o livro dimensional. Esse conjunto de caixa de papel... qual é o nome dele?
+
+— Vou chamá-lo de Labo! — Chen Mo sorriu.

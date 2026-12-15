@@ -1,0 +1,99 @@
+Capítulo 875 — Motor químico
+
+Mecanismo de interação com o ambiente?
+
+Todos os formados ficaram surpresos. Eles acharam que Chen Mo faria uma pergunta grande, pelo menos sobre um certo tipo de jogo, mas no fim, ele só pediu para eles projetarem um sistema pequeno.
+
+A rigor, esse mecanismo de interação com o ambiente era só uma parte importante do sistema de combate, ou se fosse separado do sistema de combate, também era uma parte importante do mecanismo do jogo.
+
+Ele não ocupava muito conteúdo de jogo, e não era difícil projetá-lo. Não haveria problema em criar um primeiro rascunho em três horas.
+
+Mas todo mundo sabia que, mesmo que as perguntas parecessem simples, seria extremamente difícil fazer bem.
+
+Esse era um tema muito geral. Do exemplo mais simples de morte por terreno ao sistema de clima mais complicado ou a estrutura inteira do ambiente de combate, todos pertenciam à categoria de mecanismo de interação com o ambiente.
+
+Além disso, o ambiente era algo criado pelo designer, então eles podiam adicionar todo tipo de elemento rico. Quanto mais complexo o ambiente, mais rico o mecanismo de interação com o ambiente.
+
+Por isso, essa era uma pergunta sem limite superior. Contanto que o cérebro de alguém fosse grande o suficiente, o sistema podia fazê-lo infinitamente.
+
+Mas ele também não podia fazê-lo grande demais. Ele tinha que considerar o investimento e a produção gerais do mecanismo de interação com o ambiente, o custo-benefício da produção e a compatibilidade com o jogo em si.
+
+Era muito provável que houvesse 100 ideias na cabeça dele quando ele teve a ideia, mas no fim, limitado pelo jogo em si, só cinco podiam ser usadas.
+
+Todo mundo começou a quebrar a cabeça para ter ideias.
+
+Quando eles saíram da sala de reuniões, Qian Kun esperava na porta.
+
+— Vejo que as reações desses formados são bem calmas — disse Qian Kun.
+
+— É — Chen Mo riu. — Afinal, ele é um talento cuidadosamente selecionado de todo o país. Ele pode ser travado por uma pergunta tão simples?
+
+Qian Kun ficou sem palavras.
+
+— Essa pergunta é simples? Não é esse o motor químico que você projetou para o nosso projeto novo há um tempo? Usando o design de sistema mais avançado e de primeira classe do mundo para fazer perguntas para esses calouros, eu realmente não consigo ver como é fácil.
+
+— Não é como se eles fossem fazer o motor químico inteiro — disse Chen Mo. — Eles só precisam fazer um esboço.
+
+— É difícil alcançar seu padrão quase... chefe! — Qian Kun reclamou.
+
+Chen Mo não tinha contado a ninguém sobre o tema do projeto novo.
+
+Mas, duas semanas atrás, Chen Mo já tinha designado a ele uma missão especial: pesquisa e desenvolvimento do motor químico.
+
+Todo mundo ficou atordoado quando ouviu a palavra. Que porra é essa? Eu já ouvi falar de física, mas que porra é química?
+
+O motor físico significava dar atributos físicos reais aos objetos no jogo, como gravidade, dureza, afiação e assim por diante. Quando eles giravam ou colidiam, o motor físico podia calcular os efeitos sozinho através dos atributos físicos desses objetos.
+
+Em outras palavras, a teoria da física equivalia a criar outro Newton. No mundo virtual, um conjunto completo de leis físicas tinha sido construído.
+
+Então, o que era o motor químico?
+
+Chen Mo sorriu e explicou:
+
+— Um motor químico é um catalisador físico que pode causar uma reação química. É só uma metáfora, equivale a uma forma superior de física.
+
+O chamado motor químico significava que não havia só colisões físicas, atrito e ataques entre objetos no ambiente do jogo, mas também reações químicas.
+
+Para dar um exemplo simples, grama pode ser queimada. Depois de queimar, o ar quente subirá e produzirá correntes de ar. Os objetos inflamáveis ao redor serão acesos. Se frutas e carne forem assadas, elas ficarão carbonizadas ou até completamente queimadas.
+
+No mundo real, essas eram todas reações químicas, e eram todas coisas com que todo mundo estava acostumado.
+
+Mas o jogo não tinha as mesmas regras químicas que o mundo real. Por isso, para produzir um efeito desses no jogo, um design novo era necessário. Isso era chamado de motor químico.
+
+Um motor químico era na verdade um conjunto de regras muito complicado. Através dessas regras, um sistema químico altamente realista era construído no jogo.
+
+Desse jeito, ao dar atributos químicos diferentes aos objetos, como inflamável ou condutor, eles mudariam conforme o ambiente depois de serem colocados no motor químico.
+
+Parecia simples, mas na realidade, o design envolvia conteúdo demais.
+
+Segundo o design de Chen Mo, todo o motor químico incluía um grande número de sistemas complexos que incluíam todos os aspectos das regras do mundo.
+
+Sistema de escalada, sistema de culinária, sistema de combate, sistema de furtividade, sistema de equipamento, sistema de chamas, sistema de congelamento, sistema de raios, sistema de vento, sistema de clima, sistema de temperatura, sistema de bombas, sistema de parada do tempo, sistema magnético, sistema de gelo...
+
+Cada sistema tinha o próprio conjunto de regras.
+
+Por exemplo, o sistema de escalada permitia que os jogadores escalassem qualquer parede, mas seria limitado pela força física. Quando os jogadores ficassem sem resistência, podiam encontrar um apoio na montanha para recuperar a resistência.
+
+O sistema de escalada seria ligado ao sistema de clima. Em dias chuvosos, as paredes ficariam molhadas e escorregadias, e os jogadores escorregariam ao escalar, o que afetaria seriamente a eficiência da escalada.
+
+Outro exemplo era o sistema de raios. Havia muitos elementos do atributo raio, como raios e os mecanismos elétricos nas ruínas.
+
+Metais eram condutores, então quando os jogadores corriam na estrada com armas de metal num dia chuvoso, eles seriam atingidos por um raio.
+
+Ou, quando você precisasse conectar a rota de energia para abrir o mecanismo nas ruínas, podia conectar a própria arma de metal a um fio em vez de procurar objetos de metal nas ruínas.
+
+Outro exemplo era o sistema de temperatura. Regiões diferentes e condições climáticas diferentes resultariam em temperaturas ambientais diferentes. Os jogadores tinham certa tolerância à temperatura.
+
+Acima dessa temperatura era superaquecimento, abaixo dessa temperatura era congelamento. Os dois causariam dano contínuo ao HP. Os jogadores podiam usar muitos jeitos de resistir ao frio, como acender um fogo, segurar uma tocha, usar roupas de inverno e assim por diante.
+
+Além disso, esses sistemas reagiriam uns com os outros, que era a parte mais complicada.
+
+Em outras palavras, nesse conjunto de gatilhos químicos, cada ação que os jogadores fizessem podia causar uma série de reações em cadeia.
+
+Se os jogadores pudessem prever os resultados dessa reação em cadeia, então podiam criar artificialmente um efeito borboleta. Eles podiam bater levemente as asas num canto e trazer desastre aos monstros próximos.
+
+Conforme a pesquisa e o desenvolvimento de todo o motor químico continuavam avançando, todo mundo ficava cada vez mais espantado com a requinte do sistema.
+
+Esses sistemas complexos não eram forçosamente amassados juntos, mas formavam um todo unificado. Puxar um fio de cabelo afetaria o corpo inteiro.
+
+Muita gente estava muito curiosa sobre que tipo de jogo um sistema tão poderoso criaria com esse novo motor químico.
