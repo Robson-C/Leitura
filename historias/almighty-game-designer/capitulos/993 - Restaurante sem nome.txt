@@ -20,7 +20,7 @@ Cada material tinha os próprios parâmetros, e a textura e gosto que ele deu ao
 
 Mesmo se o gosto de cada prato fosse levemente diferente, ele definitivamente só ajustaria algumas variáveis numa faixa muito pequena.
 
-Afinal, isso era um mundo virtual, e ele era impossível ter um chef real replicar todo o processo de cozinhar.
+Afinal, isso era um mundo virtual, e era impossível ter um chef real replicar todo o processo de cozinhar.
 
 Mas, quando ela achou sobre como esses pratos eram só dados virtuais, Lin Xue ainda sentiu um pouco de pena.
 
@@ -138,7 +138,7 @@ Não consigo encomendar? Comerei o que você cozinhar? Os consumidores nem tinha
 
 E pelo olhar disso, ele só serviu 100 clientes por dia, que significava que cada pessoa só conseguia comer um prato por dia.
 
-Ele era impossível encomendar uma mesa cheia de pratos...
+Era impossível encomendar uma mesa cheia de pratos...
 
 Por exemplo, o cara agora só conseguia obter uma panqueca mesmo se ele esperasse na fila...
 

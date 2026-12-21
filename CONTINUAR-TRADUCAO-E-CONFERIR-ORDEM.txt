@@ -1,3 +1,9 @@
+REVISÃO 851–1180 — PRIMEIRA PASSAGEM
+Triagem dos 330 arquivos; correções seguras aplicadas em 105 capítulos, TXT/leitor sincronizados. Revisão integral de fluência permanece pendente: consultar TRIAGEM.json e DUVIDAS.json em backups/agd-revisao-contextual-851-1180-20261221T142016Z/. Não afirmar revisão semântica integral concluída. Fonte online bloqueada pelo navegador interno indisponível. Primeiros 850 preservados. Testes aprovados e 1180 TXT/leitor conferidos. Dúvidas persistidas em historias/almighty-game-designer/REVISAO-PENDENCIAS-851-1180.md. Sem ações remotas.
+
+REVISÃO CONTEXTUAL 721–850 — ESTADO VIGENTE
+Aplicadas correções de sentido em 17 capítulos, TXT/leitor sincronizados; total 1180 preservado. Consulta à fonte bloqueada: navegador interno indisponível. Dúvidas numéricas, parentescos e piadas ainda preservadas; consultar última revisão operacional e backups/agd-revisao-contextual-721-850-20261221T141432Z/ALTERACOES.json. Nenhuma ação remota. Validações aprovadas: sintaxe, testes leitor 1–1180, igualdade TXT/leitor, exatamente 17 capítulos alterados e 1163 preservados. Fonte online ainda bloqueada.
+
 ESTADO ATUAL — 11/12/2026 — ALMIGHTY GAME DESIGNER
 Leitor local 1–720, com vinte capítulos 701–720 revisados e integrados. Nenhum TXT pendente nesta obra. Próximo envio e próxima revisão: 721. Commit, push e implantação remota manuais. Backup: backups/agd-publicar-revisar-701-720-20261211T161526Z/. Uncharted confirmado por Nathan Drake, 719 ajustado. Cotações 702 mantidas literalmente 140/180/18 em itálico por fonte corrompida; hipótese anterior quatro/oito por um revogada. Nenhum corte precisou complemento. Validações aprovadas: sintaxe Node, testes do leitor/catálogo, integridade 720 TXT/JS, 700 objetos anteriores e arquivos protegidos preservados, git diff --check. Preparação offline concluída; commit/push manuais. Estados anteriores abaixo são históricos.
 

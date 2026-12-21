@@ -78,7 +78,7 @@ Porém, se fosse assim, as atualizações de Mansão à Beira-Mar para aqueles g
 
 Isso porque, para fazer aquilo, primeiro precisavam coletar uma grande quantidade de dados dos jogadores. Precisavam ter um algoritmo único para analisar as características de personalidade dos jogadores, e também precisavam de muitas pesquisas para fornecer retorno.
 
-Em segundo lugar, embora a inteligência artificial tivesse a capacidade de aprender por conta própria, conversar e conviver com humanos conforme suas personalidades obviamente não era tão difícil quanto aprender a jogar jogos. Ainda havia um longo caminho a percorrer para fazer a inteligência artificial realmente passar o falso como real.
+Em segundo lugar, embora a inteligência artificial tivesse a capacidade de aprender por conta própria, conversar e conviver naturalmente com humanos, adaptando-se às suas personalidades, era *muito mais complexo do que aprender a jogar*. Ainda havia um longo caminho a percorrer para fazer a inteligência artificial realmente passar o falso como real.
 
 Mas Chen Mo também preparara outras atualizações para Mansão à Beira-Mar.
 
@@ -86,7 +86,7 @@ Aquela atualização cobriria uma ampla gama de jogos.
 
 A atualização era muito simples: era ligar Mansão à Beira-Mar a alguns jogos clássicos de realidade virtual da Thunderbolt Entertainment. Os jogadores podiam usar os personagens em Mansão à Beira-Mar para mudar para o modo online de outros jogos de realidade virtual.
 
-Claro, devido à questão de *Yin Qing*, alguns dos jogos anteriores realmente podiam fazer o mesmo, mas o efeito não seria muito bom. Foi por isso que apenas quatro jogos foram lançados desta vez.
+Claro, por causa das limitações dos *motores de jogos usados anteriormente*, alguns títulos até permitiriam fazer o mesmo, mas o resultado não seria tão bom. Foi por isso que apenas quatro jogos foram lançados desta vez.
 
 Dark Souls, Uncharted, The Last of Us e PlayerUnknown's Battlegrounds.
 

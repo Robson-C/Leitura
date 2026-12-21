@@ -166,7 +166,7 @@ As cabines jogo matrix tinham permitido jogadores entrar um mundo jogo louco e b
 
 Isso era equivalente a uma tentativa, ou até um experimento.
 
-Ele era impossível lançar esses jogos diretamente.
+Era impossível lançar esses jogos diretamente.
 
 Eles tinham que ser testados por os testadores primeiro.
 
