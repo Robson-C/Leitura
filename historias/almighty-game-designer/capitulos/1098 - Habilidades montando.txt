@@ -38,7 +38,7 @@ Se os minérios fossem vendidos a um preço alto, isso afetaria o preço dos pro
 
 Nessa hora, um grupo de jogadores passaria a aprender mineração, e gradualmente o preço dos minérios em todo o servidor cairia de volta a níveis normais.
 
-No processo desse ciclo dinâmico, alguns “*goblins*” especializados conseguiam fazer uma fortuna através de acumulação, revenda e outros meios, obtendo uma grande quantidade de moedas de ouro.
+No processo desse ciclo dinâmico, alguns “goblins” especializados conseguiam fazer uma fortuna através de acumulação, revenda e outros meios, obtendo uma grande quantidade de moedas de ouro.
 
 Claro, também era possível que eles perdessem tudo numa guerra comercial se não fossem cuidadosos, e eles perderiam todo o capital acumulando bens.
 

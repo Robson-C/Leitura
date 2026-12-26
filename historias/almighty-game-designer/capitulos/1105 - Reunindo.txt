@@ -10,7 +10,7 @@ Afinal, para o lado que era morto, isso era uma batalha completamente unilateral
 
 Sob tais circunstâncias, o indivíduo não tinha nenhum poder para lutar de volta.
 
-A chave era que Chen Mo adicionou um novo mecanismo a essa versão de World of Warcraft: o líder do campo de batalha podia escolher desligar o mecanismo de ressurreição de certo cemitério.
+A chave era que Chen Mo adicionou um novo mecanismo a essa versão de World of Warcraft: os jogadores podiam escolher em qual cemitério ressuscitar.
 
 Na versão original de Wrath of the Lich King, embora o Vale Alterac tivesse um sistema de reserva, os jogadores mortos automaticamente seriam ressuscitados no cemitério mais próximo.
 
@@ -20,7 +20,7 @@ Mas definitivamente desperdiçaria muito tempo se alguém quisesse correr como a
 
 A maioria dos jogadores era preguiçosa e não sabia como fazer isso, o que era por que muitos jogadores odiavam a tática da ‘matança armadilha’.
 
-Depois de adicionar esse mecanismo, a “matança no poço” não era mais uma estratégia insolúvel, e Chen Mo não podia confiar nela para obter mais reforços.
+Depois de adicionar esse mecanismo, a “matança no poço” não era mais uma estratégia insolúvel, e Chen Mo não podia contar com ela para drenar os reforços do inimigo.
 
 Por isso, essa versão da tática da matança no poço do Vale Alterac não era tão invencível como muitas pessoas achavam.
 
@@ -34,9 +34,9 @@ Primeiro, o grupo tinha que esmagar o inimigo numa batalha frontal e manter uma 
 
 Esse era o único jeito de bloquear a multidão que tinha acabado de ressuscitar no ponto de ressurreição.
 
-Segundo, eles não tinham nenhum jogador novato ou delator fazendo a missão do campo de batalha.
+Segundo, não havia jogadores novatos nem traidores do nosso lado abrindo bandeiras para missões do campo de batalha.
 
-Terceiro, o líder inimigo não se importava com as pessoas que eram mortas.
+Terceiro, os jogadores inimigos não sabiam trocar de cemitério para ressuscitar.
 
 Se ele não conseguisse completar qualquer das três condições, ele não conseguiria fazer a ‘matança armadilha’.
 
@@ -104,7 +104,7 @@ Mas o líder da Horda rapidamente percebeu a situação perigosa em que eles est
 
 Depois de ser morto duas ou três vezes, ele imediatamente deu uma ordem decisiva:
 
-“Fechei o ponto de ressurreição no Cemitério Lança-Trovão. Todos, reúnam-se no Cemitério da Nevasca imediatamente!”
+“Todos, troquem de cemitério para ressuscitar! Mudem direto para o Cemitério da Nevasca!”
 
 Nenhuma tática era perfeita.
 
@@ -114,7 +114,7 @@ Tudo o que eles tinham que fazer era mudar o cemitério.
 
 Nessa hora, o Cemitério Forno de Pedra já tinha sido aberto pela Aliança.
 
-A Horda escolheu fechar o Cemitério Lança-Trovão, e as pessoas na linha de frente automaticamente retornaram ao Cemitério da Nevasca para ressuscitar.
+A Horda escolheu voltar ao Cemitério da Nevasca para ressuscitar, e as pessoas na linha de frente foram retornando para lá.
 
 Mas a diferença entre os dois lados ainda era enorme.
 
@@ -152,15 +152,15 @@ Também havia um grande grupo de pessoas reunidas perto das torres da Nevasca e 
 
 Mas o grupo furtivo da Aliança já tinha passado furtivamente para dentro do Forte Lobo do Gelo.
 
-Os dois grupos se reuniram, determinados a obter os itens da Torre Sentinela Lobo do Gelo.
+Os dois grupos se reuniram, determinados a tomar a Torre Sentinela Lobo do Gelo.
 
 A habilidade de um ladino de bater primeiro e o poder de combate individual não deviam ser subestimados, especialmente no terreno estreito da torre.
 
-Basicamente não havia possibilidade de ser empinado.
+Basicamente não havia possibilidade de ser mantido à distância com kite.
 
 Com vários ladinos cada um dando um golpe nas costas, mesmo uma classe de armadura de placas não conseguiria durar muito.
 
-Além disso, mesmo se os caçadores tivessem sinalizador que podia expor os ladinos em furtividade, os ladinos só podiam avançar e se juntar contra eles.
+Além disso, mesmo se os caçadores tivessem sinalizador que podia expor os ladinos em furtividade, os ladinos podiam avançar direto para lutar em grupo contra eles.
 
 Nessa situação, o único jeito era lutar como um grupo.
 
