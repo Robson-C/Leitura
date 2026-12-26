@@ -1,161 +1,161 @@
 Capítulo 1102 — Vale Alterac
 
-Na primeira versão do Vale Alterac, lá não era tal coisa como reforços.
+Na primeira versão do Vale Alterac, não havia tal coisa como reforços.
 
-Naquela versão, o fator decidindo para vitória não era táticas, mas o número de pessoas.
+Naquela versão, o fator decisivo para a vitória não eram táticas, mas o número de pessoas.
 
-Porque lá não era conceito de reforços, todo o campo batalha de Monte Olimpo provavelmente lutaria de dia a noite.
+Porque não havia conceito de reforços, todo o campo de batalha do Vale Alterac provavelmente lutaria do dia à noite.
 
-Naquela hora, lá não era conceito de campos batalha cruzando servidor.
+Naquela época, não havia conceito de campos de batalha entre servidores.
 
 Para aqueles servidores com facções desequilibradas, a vitória era decidida quando um lado não tinha pessoas suficientes no meio da noite.
 
-Nas versões depois, Vale Alterac sofreu uma série de mudanças, principalmente em dois aspectos.
+Nas versões posteriores, o Vale Alterac sofreu uma série de mudanças, principalmente em dois aspectos.
 
-O primeiro era que os vários mecanismos complexos tinham sido compreensivamente enfraquecidos, incluindo a remoção da maioria NPCs neutros, o enfraquecimento de atributos dos guardas, e o desaparecimento de muitos NPCs convocáveis poderosos.
+O primeiro era que os vários mecanismos complexos tinham sido abrangentemente enfraquecidos, incluindo a remoção da maioria dos NPCs neutros, o enfraquecimento dos atributos dos guardas e o desaparecimento de muitos NPCs invocáveis poderosos.
 
-O segundo era adicionar o conceito de reforços, para que a duração de cada batalha era controlada.
+O segundo era adicionar o conceito de reforços, para que a duração de cada batalha fosse controlada.
 
-No todo, essas mudanças eram inclinadas acelerar acima o ritmo do campo batalha.
+No todo, essas mudanças eram inclinadas a acelerar o ritmo do campo de batalha.
 
-Afinal, uma batalha conseguia durar de dia a noite sem qualquer resultados, então ele era duro dizer quão boa a experiência jogo era.
+Afinal, uma batalha podia durar do dia à noite sem nenhum resultado, então era difícil dizer quão boa a experiência de jogo era.
 
-Além disso, os pontos honra premiados no campo batalha principalmente vieram de pontos chave como ocupando a fortaleza e vencendo.
+Além disso, os pontos de honra premiados no campo de batalha principalmente vinham de pontos-chave como ocupar a fortaleza e vencer.
 
-A Aliança e horda estavam num impasse sem fim nas Planícies guerra.
+A Aliança e a Horda estavam num impasse sem fim no Campo da Discórdia.
 
-Nem lado conseguia obter pontos honra muitos, que era um desperdício sério de hora.
+Nenhum lado conseguia obter muitos pontos de honra, o que era um desperdício sério de tempo.
 
-No design inicial, ideia design de Ao Shan era um jogo PVE interativo grande escala.
+No design inicial, a ideia de design do Vale Alterac era um jogo PvE interativo em larga escala.
 
-PVP só pegou acima uma parte dele.
+O PvP só ocupava uma parte dele.
 
-Os jogadores tinham que completar várias tarefas e fazer um impacto chave no campo batalha através muitos NPCs chave.
+Os jogadores tinham que completar várias tarefas e causar um impacto-chave no campo de batalha através de muitos NPCs-chave.
 
-Por exemplo, depois que os jogadores resgataram o comandante Força Aérea e entregaram acima todos os tipos de itens, eles ouviriam a Força Aérea rugir e voar dentro território do inimigo iniciar bombardeando.
+Por exemplo, depois que os jogadores resgatassem o comandante da Força Aérea e entregassem todos os tipos de itens, eles ouviriam a Força Aérea rugir e voar para o território do inimigo para começar a bombardear.
 
-Ou jogadores conseguiam capturar os próprios animais no estábulo e matar os animais inimigos (ovelhas para a Aliança e lobos para a Horda).
+Ou os jogadores podiam capturar os próprios animais no estábulo e matar os animais inimigos (ovelhas para a Aliança e lobos para a Horda).
 
-Depois, eles conseguiam convocar a própria cavalaria carregar.
+Depois, eles podiam invocar a própria cavalaria para avançar.
 
-Além disso, eles também conseguiam convocar Forças Especiais para suporte, atualizar defesa do Exército, e até convocar a unidade final comandar o campo batalha.
+Além disso, eles também podiam invocar Forças Especiais para suporte, atualizar a defesa do exército e até invocar a unidade final para comandar o campo de batalha.
 
-Depois de entregando sangue suficiente ou cristais tempestade, os Druidas viriam às Planícies guerra.
+Depois de entregar sangue suficiente ou cristais de tempestade, os druidas viriam ao Campo da Discórdia.
 
-Os jogadores ajudariam eles com o ritual convocando convocar o rei da floresta, Ivus, ou o Rei da Neve, Lokholar.
+Os jogadores os ajudariam com o ritual de invocação para invocar o Rei da Floresta, Ivus, ou o Rei da Neve, Lokholar.
 
-Em outras palavras, a Batalha de Monte Olimpo naquela versão não era uma batalha simples entre jogadores Aliança e horda.
+Em outras palavras, a Batalha do Vale Alterac naquela versão não era uma batalha simples entre jogadores da Aliança e da Horda.
 
-Eles tinham que confiar em vários meios aumentar o poder combate dos aliados em ordem vencer a guerra.
+Eles tinham que confiar em vários meios para aumentar o poder de combate dos aliados a fim de vencer a guerra.
 
-Claro, ele soou bom, mas na verdade, conforme as versões mudaram, alguns problemas apareceram.
+Claro, soava bom, mas na verdade, conforme as versões mudaram, alguns problemas apareceram.
 
-Isso era porque ele pegou muita hora completar essas missões.
+Isso era porque levava muito tempo para completar essas missões.
 
-Por exemplo, os jogadores tinham que dividir acima pegar lobos e ovelhas.
+Por exemplo, os jogadores tinham que se dividir para pegar lobos e ovelhas.
 
-Depois de coletando vários itens, eles tinham que correr atrás entregar eles acima.
+Depois de coletar vários itens, eles tinham que correr de volta para entregá-los.
 
 Isso criou uma contradição.
 
-Se os NPCs eram mais fracos, os jogadores opostos imediatamente reuniriam destruir sua torre guarda, e você ainda seria ocupado coletando itens antes que você era perfurado através.
+Se os NPCs fossem mais fracos, os jogadores opostos imediatamente se reuniriam para destruir sua torre de guarda, e você ainda estaria ocupado coletando itens antes de ser perfurado.
 
-Se os NPCs eram fortes, ambos lados arriscariam as vidas coletar recursos, e o campo batalha viraria uma guerra entre os NPCs.
+Se os NPCs fossem fortes, ambos os lados arriscariam as vidas para coletar recursos, e o campo de batalha viraria uma guerra entre os NPCs.
 
-Além disso, a duração da batalha seria dobrada, que iria contra o objetivo de acelerando acima o ritmo da batalha.
+Além disso, a duração da batalha seria dobrada, o que iria contra o objetivo de acelerar o ritmo da batalha.
 
-Como um resultado, esses mecanismos complexos basicamente eram ignorados por todos.
+Como resultado, esses mecanismos complexos basicamente eram ignorados por todos.
 
-A Aliança e horda eram mais inclinadas a uma batalha ofensiva e defensiva ritmo rápido, e cada jogador era particularmente importante.
+A Aliança e a Horda eram mais inclinadas a uma batalha ofensiva e defensiva de ritmo rápido, e cada jogador era particularmente importante.
 
-Dividindo pessoas coletar essas coisas era equivalente desacelerando abaixo o ritmo.
+Dividir pessoas para coletar essas coisas era equivalente a desacelerar o ritmo.
 
-Como tal, versão de Chen Mo do Vale Alterac ainda reteve os mecanismos NPC, mas adicionou o conceito de reforços.
+Assim, a versão de Chen Mo do Vale Alterac ainda reteve os mecanismos de NPC, mas adicionou o conceito de reforços.
 
-Afinal, ele seria sem significado se a batalha durou para uma noite inteira.
+Afinal, não teria significado se a batalha durasse uma noite inteira.
 
-Por exemplo, a Aliança claramente estava numa desvantagem e depois eles defenderam a ponte à morte.
+Por exemplo, a Aliança claramente estava em desvantagem e depois eles defenderam a ponte até a morte.
 
-No fim, nem lado venceu.
+No fim, nenhum lado venceu.
 
-Ele soou bem emocionante, mas ele não era o caso quando eles iniciaram lutando.
+Soava bem emocionante, mas não era o caso quando eles começaram a lutar.
 
-Chen Mo viu que a Aliança só tinha ao redor 100 reforços deixados, enquanto a Horda só tinha ao redor 400.
+Chen Mo viu que a Aliança só tinha cerca de 100 reforços restantes, enquanto a Horda tinha cerca de 400.
 
 Isso era patético demais.
 
-Não era que a Aliança era fraca.
+Não era que a Aliança fosse fraca.
 
-Lá era muitos motivos por que a Horda tinha a vantagem nos estágios cedo da batalha.
+Havia muitos motivos pelos quais a Horda tinha a vantagem nos estágios iniciais da batalha.
 
-Porque de aparência da tribo, a maioria dos jogadores que escolheram a tribo num início eram homens puros que gostaram matar pessoas.
+Por causa da aparência da Horda, a maioria dos jogadores que escolheram a Horda no começo eram homens puros que gostavam de matar pessoas.
 
-Aqueles que gostaram a aparência e cenário geralmente não escolheriam a tribo.
+Aqueles que gostavam da aparência e do cenário geralmente não escolheriam a Horda.
 
-Aquilo era por que a tribo era mais Unida num início.
+Foi por isso que a Horda era mais unida no começo.
 
-Claro, nas versões depois, a Aliança obteve a mão superior, e a Ilha conquistada virou a Ilha Aliança.
+Claro, nas versões posteriores, a Aliança obteve a mão superior, e a Ilha da Conquista virou a Ilha da Aliança.
 
-Ele era claro que essa batalha era uma batalha de grande disparidade em força.
+Estava claro que essa batalha era uma batalha de grande disparidade em força.
 
-A Aliança tinha perdido muitas torres num início, então eles só conseguiam recuar à ponte.
+A Aliança tinha perdido muitas torres no começo, então eles só podiam recuar até a ponte.
 
-O comandante obviamente não sabia muito sobre o campo batalha.
+O comandante obviamente não sabia muito sobre o campo de batalha.
 
-Felizmente, ele ainda fazia o trabalho bem e manteve spamando a tela, esperando que todos rapidamente conseguiam retornar à ponte defender.
+Felizmente, ele ainda fazia o trabalho bem e continuava spammando a tela, esperando que todos rapidamente pudessem retornar à ponte para defender.
 
-A ponte era muito fácil defender porque terreno da Aliança era solto no fora mas apertado no dentro.
+A ponte era muito fácil de defender porque o terreno da Aliança era solto por fora, mas apertado por dentro.
 
-A linha defesa das primeiras e segundas torres conseguia ser dita ser cheia de buracos, mas a ponte definitivamente era fácil defender e dura atacar.
+A linha de defesa das primeiras e segundas torres podia ser dita cheia de buracos, mas a ponte definitivamente era fácil de defender e difícil de atacar.
 
-Em qualquer caso, com todos os tipos de nevascas, chuva fogo, e habilidades distância longa sendo jogadas na ponte, mesmo uma mosca teria uma hora dura voando acima, deixar sozinho uma horda.
+De qualquer forma, com todos os tipos de nevascas, chuvas de fogo e habilidades de longa distância sendo jogadas na ponte, mesmo uma mosca teria dificuldade voando por cima, quanto mais uma Horda.
 
 Os dois lados estavam num impasse.
 
-Embora a Aliança conseguiu defender a ponte, porque do sistema reforço, a Horda conseguia negociar três cabeças para uma cabeça.
+Embora a Aliança conseguisse defender a ponte, por causa do sistema de reforços, a Horda podia negociar três cabeças por uma cabeça.
 
-Chen Mo enviou uma mensagem no canal campo batalha:
+Chen Mo enviou uma mensagem no canal do campo de batalha:
 
-“Dê mim o líder campo batalha.”
+“Me dá o líder do campo de batalha.”
 
-Ele era medo que o líder campo batalha atual não viu ele, então ele refrescou ele duas mais vezes.
+Ele tinha medo de que o líder atual do campo de batalha não visse, então ele repetiu mais duas vezes.
 
-No fim, o próximo segundo, a classificação de uma hora era mudada a ele.
+No fim, no segundo seguinte, a classificação foi mudada para ele.
 
-Obviamente, o líder campo batalha anterior também era ansioso para alguém rapidamente vir fora e pegar a culpa.
+Obviamente, o líder anterior do campo de batalha também estava ansioso para alguém rapidamente aparecer e levar a culpa.
 
-Chen Mo rapidamente dividiu os times, jogando o ladrão e Druida dentro times 7 e 8.
+Chen Mo rapidamente dividiu os grupos, jogando os ladinos e druidas nos grupos 7 e 8.
 
-Os times na frente também eram focados na combinação de classes, assegurando que cada time tinha uma classe distância e um curandeiro.
+Os grupos na frente também eram focados na combinação de classes, assegurando que cada grupo tinha uma classe à distância e um curandeiro.
 
-“Todos, escutem meu comando. Time 1234 continuará guardar a ponte. Time 56, siga mim à ponte e cubra time 78. Time 78, use furtividade obter passado linha defesa da Horda. Não ataque qualquer um você vê, e use furtividade todo o caminho à planície guerra no meio. Fique em furtividade e espere para meu próximo comando.”
+“Todos, escutem meu comando. Grupos 1, 2, 3 e 4 continuarão guardando a ponte. Grupos 5 e 6, sigam-me até a ponte e cubram os grupos 7 e 8. Grupos 7 e 8, usem furtividade para passar pela linha de defesa da Horda. Não ataquem ninguém que vocês virem, e usem furtividade todo o caminho até o Campo da Discórdia no meio. Fiquem em furtividade e esperem meu próximo comando.”
 
-“Aqueles que ainda são fora, se você é um trabalho furtividade, vá diretamente às Planícies guerra. Se não, rapidamente morra e venha atrás. Se apresse, mova.”
+“Aqueles que ainda estão lá fora, se vocês são uma classe furtiva, vão direto ao Campo da Discórdia. Se não, morram rápido e voltem. Rápido, mexam-se.”
 
-Conforme Chen Mo falou, ele digitou fora a estratégia no canal campo batalha.
+Conforme Chen Mo falava, ele digitava a estratégia no canal do campo de batalha.
 
-Ele tinha que ser dito que o título de líder campo batalha ainda era útil.
+Tinha que ser dito que o título de líder do campo de batalha ainda era útil.
 
-A maioria da Aliança já esperava perder porque eles sentiram que eles não conseguiam vencer esse jeito e não conseguiam recuar (se eles recuaram, eles teriam um prejuízo de desertores).
+A maioria da Aliança já esperava perder porque eles sentiam que não conseguiam vencer desse jeito e não podiam recuar (se eles recuassem, eles teriam uma penalidade de desertores).
 
-Agora que eles viram tal comando forte, eles iniciaram mover.
+Agora que eles viram um comando tão forte, eles começaram a se mover.
 
-Embora muitos deles ainda eram preguiçosos e não sabiam o que eles faziam, pelo menos os jogadores Aliança que defendiam a ponte todos reuniram conforme Chen Mo perguntou.
+Embora muitos deles ainda fossem preguiçosos e não soubessem o que estavam fazendo, pelo menos os jogadores da Aliança que defendiam a ponte todos se reuniram conforme Chen Mo pediu.
 
-A Horda já tinha ocupado o cemitério Lança Trovão no outro lado da ponte.
+A Horda já tinha ocupado o *Cemitério Lança-Trovão* no outro lado da ponte.
 
-Os dois pontos ressurreição eram muito próximos, só separados por uma ponte.
+Os dois pontos de ressurreição eram muito próximos, só separados por uma ponte.
 
-Então, Chen Mo não conseguia pegar o risco de indo tudo fora.
+Então, Chen Mo não podia arriscar ir com tudo.
 
-Se a primeira onda não fez ele abaixo e em vez disso era destruída por a Horda, depois não importa quão bom Chen Mo era jogando, ele não conseguiria salvar a situação.
+Se a primeira onda não derrubasse eles e em vez disso fosse destruída pela Horda, então não importava quão bem Chen Mo jogasse, ele não conseguiria salvar a situação.
 
-A maioria dos jogadores furtivos em time 78 estava em casa.
+A maioria dos jogadores furtivos dos grupos 7 e 8 estava em casa.
 
-Lá também era alguns que furtivamente foram fora e eram espalhados todo ao redor do lugar.
+Também havia alguns que furtivamente foram para fora e estavam espalhados por todo o lugar.
 
-Os outros esperavam para ordem de Chen Mo atrás a ponte.
+Os outros esperavam a ordem de Chen Mo atrás da ponte.
 
-Eles esperavam para Time 56 carregar para frente para que eles conseguiam furtivamente acima enquanto linha defesa da tribo era puxada atrás.
+Eles esperavam os grupos 5 e 6 avançarem para que eles pudessem passar furtivamente enquanto a linha de defesa da Horda era puxada para trás.
 
-Embora ele não sabia se resistência seria de qualquer uso agora, desde que coisas já tinham vindo a isso, ele também conseguia dar ele uma tentativa.
+Embora ele não soubesse se a resistência seria de algum uso agora, como as coisas já tinham chegado a isso, ele também podia tentar.
