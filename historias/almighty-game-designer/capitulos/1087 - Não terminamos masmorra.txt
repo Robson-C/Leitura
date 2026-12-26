@@ -32,7 +32,7 @@ Mas Lin Xue, a xamã, conseguia usar escudo...
 
 Ele viu duas linhas chamativas de informação.
 
-[(Preciso) 1 ponto] [Dorso de Kresh] (*tocando violino para mim*)
+[(Preciso) 1 ponto] [Dorso de Kresh] (Toque o qin para mim)
 
 [(Preciso) 98 pontos] [Dorso de Kresh] (*grande capacidade*)
 
@@ -144,11 +144,11 @@ Claro, o sistema só reconhecia o número depois que ele parava.
 
 Se o jogador rolasse o dado secretamente, não contaria.
 
-*Toque o qin para mim* jogou 1 (1–100)
+Toque o qin para mim jogou 1 (1–100)
 
-*Toque o piano para mim* jogou 12 (1–100)
+Toque o qin para mim jogou 12 (1–100)
 
-*Toque o qin* jogou um 9 (1–100)
+Toque o qin para mim jogou um 9 (1–100)
 
 “Silvo... isso é caramba...”
 

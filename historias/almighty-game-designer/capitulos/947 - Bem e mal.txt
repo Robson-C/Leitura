@@ -56,7 +56,7 @@ No fim, só um deles poderia se tornar o líder do mundo marcial ou o soberano d
 
 — Então, numa situação de grande disparidade de força, quem é fraco e quer derrotar o forte não resolve o problema na força bruta.
 
-— *Ou usa truques e veneno de alto nível, ou conta com a vantagem numérica para cercar o alvo.*
+— Ou usa truques e veneno de alto nível, ou conta com a vantagem numérica para cercar o alvo.
 
 — Em seguida, a questão da identidade dos jogadores.
 
@@ -100,7 +100,7 @@ No fim, só um deles poderia se tornar o líder do mundo marcial ou o soberano d
 
 — Se um jogador nascido no caminho justo quiser terminar como soberano do mundo marcial (ou vice-versa), terá que trair o mestre.
 
-— Depois da primeira traição, *o lado inimigo o aceita incondicionalmente*. Dá para trair de novo, mas aí você só pode seguir como lobo solitário.
+— Depois da primeira traição, o lado inimigo o aceita incondicionalmente. Dá para trair de novo, mas aí você só pode seguir como lobo solitário.
 
 — Como há só três seitas malignas, elas estão em desvantagem. Por isso, fizemos um balanceamento correspondente nas mecânicas do jogo.
 
@@ -124,7 +124,7 @@ No fim, só um deles poderia se tornar o líder do mundo marcial ou o soberano d
 
 — Esse confronto entre bem e mal é, essencialmente, um PvP assimétrico.
 
-— O caminho justo tem muita gente, mas cada um luta por conta própria, *desunido*; o caminho maligno tem pouca gente, mas conta com muitos capangas e pode usar todo tipo de esquema e intriga à vontade.
+— O caminho justo tem muita gente, mas cada um luta por conta própria, desunido; o caminho maligno tem pouca gente, mas conta com muitos capangas e pode usar todo tipo de esquema e intriga à vontade.
 
 — Além disso, eles ficam escondidos nas sombras e podem tomar a iniciativa.
 

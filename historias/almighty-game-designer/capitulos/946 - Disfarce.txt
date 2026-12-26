@@ -40,7 +40,7 @@ Chen Mo explicou enquanto folheava o documento de design de Mundo de Artes Marci
 
 — As técnicas determinam o método de ataque dos jogadores e têm efeitos especiais.
 
-— Por exemplo, *artes marciais com efeito de contra-ataque automático forneceriam certas respostas automáticas em combate*.
+— Por exemplo, artes marciais com efeito de desmontar o golpe ao vê-lo forneceriam certos efeitos automáticos de combate.
 
 — Além disso, armas lendárias de todo tipo também aumentarão o poder de combate do jogador.
 
@@ -146,4 +146,4 @@ Chen Mo sorriu.
 
 — Por isso, o mais sábio para o jogador é fingir ser um NPC e se esconder nas sombras.
 
-— *Quanto a como montar os NPCs... precisaremos fornecer as mecânicas de jogo correspondentes.*
+— Quanto a como fingir ser NPC... precisaremos fornecer as mecânicas de jogo correspondentes.

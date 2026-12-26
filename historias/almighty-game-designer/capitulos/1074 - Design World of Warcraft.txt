@@ -12,7 +12,7 @@ Mas ele já tinha acumulado essa informação.
 
 Por exemplo, as missões em World of Warcraft eram complicadas, mas, com a ajuda do universo de Azeroth e a participação de muitos designers da empresa, as missões foram completadas rapidamente.
 
-Chen Mo e Zheng Hongxi tinham que ficar encarregados das missões chave, como a *missão da Thunderfury*, Amor e Família e a abertura dos portões de Ahn'Qiraj.
+Chen Mo e Zheng Hongxi tinham que ficar encarregados das missões chave, como a missão da Thunderfury, Amor e Família e a abertura dos portões de Ahn'Qiraj.
 
 Quanto às outras coisas, matar alguns monstros, fazer recados, coletar emblemas e causar destruição nos campos de monstros.
 
@@ -80,7 +80,7 @@ Na superfície, os servidores eram divididos, mas, na verdade, os jogadores tinh
 
 Segundo o plano de Chen Mo, cada servidor podia suportar até dez mil jogadores ao mesmo tempo.
 
-Na verdade, podia ser ainda maior, mas, se fosse esse o caso, a cidade principal talvez ficasse apertada a ponto de virar um *canil*.
+Na verdade, podia ser ainda maior, mas, se fosse esse o caso, a cidade principal talvez ficasse apertada a ponto de ficar lotada feito lata de sardinha.
 
 Quando um jogador entrasse pela primeira vez e escolhesse um servidor, ele seria recomendado a entrar no mesmo servidor que o amigo, com base no Game Pass da Thunderbolt.
 

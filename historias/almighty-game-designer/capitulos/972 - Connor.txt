@@ -142,7 +142,7 @@ Ao mesmo tempo, várias linhas vermelhas delinearam a forma de uma pistola, se c
 
 Quando a análise terminou, a silhueta da pistola exibiu as informações específicas da arma.
 
-MS 853 Águia Negra, capacidade de 17 balas (*calibre .335*), comprimento 22 cm / cano 13 cm.
+MS 853 Águia Negra, capacidade de 17 balas (calibre .335), comprimento 22 cm / cano 13 cm.
 
 Depois de analisar a bala ao lado, uma opção [reconstruir] apareceu no campo de visão de Zhou Jiangping.
 

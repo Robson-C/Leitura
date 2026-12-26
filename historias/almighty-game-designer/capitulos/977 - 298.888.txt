@@ -50,7 +50,7 @@ O primeiro lote de vendas era de 17.000 unidades, das quais 3.000 reservadas par
 
 Quanto às vendas no exterior, não havia planos de vender por lá.
 
-Muita gente ficou perplexa. *Por que havia zeros demais nos pedidos?* É tão difícil juntar 20.000 unidades?
+Muita gente ficou perplexa. Por que um número tão quebrado? É tão difícil juntar 20.000 unidades?
 
 Além disso, 17.000 unidades é pouco demais, né?
 
@@ -100,7 +100,7 @@ Felizmente, a cabine Matrix era uma novidade e muita gente ainda observava os ri
 
 Ninguém disputou com tanta força, então conseguiram manter 17.000 unidades, o que já era muito bom.
 
-*Se fossem todas vendidas, seria uma piada esgotar logo depois do anúncio da data de lançamento.*.
+Se esgotassem de verdade, seria uma piada ficar sem estoque logo depois do anúncio da data de lançamento.
 
 Mas Zhou Jiangping não podia explicar isso aos consumidores.
 
@@ -164,6 +164,6 @@ Embora não houvesse cabines demais, era preciso garantir que alguns jogadores q
 
 Claro, diante da febre atual, o próximo passo certamente seria expandir a linha de produção e produzir em massa.
 
-*Afinal, ainda havia o mercado interno e o internacional para atender.*.
+Afinal, ainda havia o mercado interno e o internacional para atender.
 
 Ainda havia um longo caminho até a cabine Matrix saturar de verdade o mundo.

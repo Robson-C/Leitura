@@ -34,7 +34,7 @@ Começando pelo Ermo das Serpes, os jogadores relembraram todo o processo da que
 
 Eles lutaram atravessando todos os obstáculos e finalmente chegaram diante do Rei Lich.
 
-*A linha cinzenta da serpente na grama se estendia por mil milhas.*
+A linha cinzenta da serpente na grama se estendia por mil milhas.
 
 A batalha com o Rei Lich tinha sido planejada desde dez anos atrás.
 
@@ -60,7 +60,7 @@ As classes de dano conjuravam silenciosamente em seus corações, para causar ta
 
 Os curandeiros prestavam atenção à vida de todo o grupo e aos vários malefícios nos colegas de equipe.
 
-“Necrose, corra para *as feras demoníacas* e se prepare para dissipar!”
+“Necrose, corra para as feras demoníacas e se prepare para dissipar!”
 
 “Infestação! Sacerdotes de Disciplina, preparem seus escudos!”
 
@@ -70,7 +70,7 @@ Os curandeiros prestavam atenção à vida de todo o grupo e aos vários malefí
 
 “No terceiro estágio, preparem-se para lutar contra as Val'kyr! Nós as capturamos, mas temos que salvar o mago primeiro! Peguem o controle, tudo bem, troquem o foco!”
 
-“Mais três segundos para a Profanação! Rápido, espalhem-se, espalhem-se, corram com *as botas da besta atingidas pela água negra*, depressa. Tudo bem, muito bonito. Venham, vamos nos reunir.”
+“Mais três segundos para a Profanação! Rápido, espalhem-se, espalhem-se, corram com as botas de besta atingidas pela água negra, depressa. Tudo bem, muito bonito. Venham, vamos nos reunir.”
 
 “Cuidado com a Colheita de Almas, troquem imediatamente para outro tanque provocar! Usem suas habilidades para bloquear. Curandeiros, usem suas habilidades e curem!”
 
@@ -138,7 +138,7 @@ No momento em que o Rei Lich caiu, dois enormes painéis de conquista surgiram d
 
 [Trono Congelado (25 jogadores)]!
 
-[*Queda do Rei Lich* (25)]!
+[Queda do Rei Lich (25)]!
 
 Ao mesmo tempo, fileiras de conquistas surgiram no canal da guilda, e os outros membros da guilda também os parabenizaram.
 

@@ -36,7 +36,7 @@ Com a enorme base de fãs de Chen Mo, os jogadores definitivamente correriam par
 
 Qual era o sentido de jogar na Horda depois?
 
-Já havia dois grandes *bugs* lá, e agora haveria um monte de jogadores.
+Já havia dois grandes bugs lá, e agora haveria um monte de jogadores.
 
 Como Zou Zhuo e os jogadores da Horda conseguiriam sobreviver?
 
@@ -126,13 +126,13 @@ Por um lado, a IA da Cruzada Escarlate era melhorada, fazendo eles parecerem mai
 
 Por outro lado, o layout e a estrutura da masmorra eram ajustados correspondentemente para que a melhoria na IA não afetasse a dificuldade da masmorra.
 
-Embora a masmorra do Mosteiro Escarlate não fosse complicada e basicamente fosse uma masmorra do tipo *caminho reto*, ela sempre tinha sido muito popular.
+Embora a masmorra do Mosteiro Escarlate não fosse complicada e basicamente fosse uma masmorra do tipo linear, ela sempre tinha sido muito popular.
 
 Por um lado, os chefes lá dentro eram muito únicos.
 
 Por outro lado, os drops eram muito bons.
 
-O interrogador na sala de interrogatório, Vishas, estava no *Renegado Vorrel*, e ele até roubou o anel de Vorrel para dar à esposa.
+O interrogador na sala de interrogatório, Vishas tinha roubado o anel do Renegado Vorrel para dar à esposa.
 
 Os jogadores da Horda podiam aceitar a missão de matar a esposa e pegar o anel de volta.
 
@@ -172,6 +172,6 @@ Mas vários livros colocados nas posições-chave estavam disponíveis para leit
 
 Na verdade, havia muitos mais livros como esses, e eles estavam todos escondidos em várias cidades principais, masmorras e residências de NPCs como easter eggs.
 
-“*A Batalha dos Três Martelos, a origem dos mortos-vivos, a Árvore do Mundo e o Sonho Esmeralda, a guerra de Arathor contra os ogros, a Coroa de Gelo e o Trono Congelado, a guerra entre os orcs, a guerra antiga...* Maldito, tem livros demais aqui dentro!”
+“A Batalha dos Três Martelos, a origem dos mortos-vivos, a Árvore do Mundo e o Sonho Esmeralda, a guerra de Arathor contra os ogros, a Coroa de Gelo e o Trono Congelado, a guerra entre os orcs, a guerra antiga... Maldito, tem livros demais aqui dentro!”
 
 “Bem... vou completar uma conquista e ler a história de World of Warcraft em World of Warcraft...”

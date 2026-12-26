@@ -60,9 +60,9 @@ Assim como em muitos romances, escrever o personagem principal alto demais e tod
 
 Escrever o personagem principal como uma pessoa comum, para todos terem a sensação de “eu também consigo fazer isso”, era uma escolha melhor.
 
-Por isso, o jogo não faria um mundo aberto, mas só faria as partes em *áreas delimitadas*.
+Por isso, o jogo não faria um mundo aberto, mas só faria as partes em áreas delimitadas.
 
-Nas *áreas delimitadas*, os jogadores conseguiam explorar livremente e deixar a história se desenvolver segundo a própria vontade.
+Nas áreas delimitadas, os jogadores conseguiam explorar livremente e deixar a história se desenvolver segundo a própria vontade.
 
 Desse jeito, não só dava para garantir que os jogadores tivessem certo grau de liberdade, como também garantir que o enredo não desviasse demais.
 
@@ -128,7 +128,7 @@ Em outras palavras, a inteligência artificial intermediária era como um analfa
 
 Ela não conseguia substituir o designer, mas conseguia ser um assistente para completar algum trabalho básico com eficiência, se você estivesse disposto a investir muitos recursos.
 
-Mesmo o sistema restringindo a inteligência artificial a existir só em jogos, Chen Mo aproveitou a brecha e *contornou o problema*.
+Mesmo o sistema restringindo a inteligência artificial a existir só em jogos, Chen Mo aproveitou a brecha e contornou o problema por um caminho indireto.
 
 Ele primeiro criaria um projeto de jogo, e depois faria o Jarvis dentro do projeto de jogo, que conseguiria ajudá-lo a projetar um jogo.
 

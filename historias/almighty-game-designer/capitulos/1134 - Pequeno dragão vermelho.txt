@@ -54,7 +54,7 @@ Nesse momento, a força principal da Guilda Aurora Sagrada se preparava para inv
 
 Os membros bem equipados escutavam o discurso do líder.
 
-“Vou destacar de novo. A habilidade *Adrenalina Ardente* tornará suas habilidades instantâneas, mas reduzirá continuamente o limite superior de seus pontos de saúde. Você morrerá depois de 20 segundos e, quando morrer, explodirá e causará 10.000 de dano em área. Ela será liberada uma vez a cada 15 segundos no alvo com a maior ameaça. Dois ataques de longa distância e um ataque de curta distância. Essa é uma habilidade à qual devemos prestar atenção especial. Quanto às outras habilidades, Essência do Dragão Vermelho, Nova de Fogo e *Cleave*, todos estão familiarizados com elas, então não falarei delas.”
+“Vou destacar de novo. A habilidade Adrenalina Ardente tornará suas habilidades instantâneas, mas reduzirá continuamente o limite superior de seus pontos de saúde. Você morrerá depois de 20 segundos e, quando morrer, explodirá e causará 10.000 de dano em área. Ela será liberada uma vez a cada 15 segundos no alvo com a maior ameaça. Dois ataques de longa distância e um ataque de curta distância. Essa é uma habilidade à qual devemos prestar atenção especial. Quanto às outras habilidades, Essência do Dragão Vermelho, Nova de Fogo e Cleave, todos estão familiarizados com elas, então não falarei delas.”
 
 “Depois, falarei sobre o posicionamento da nossa raid...”
 
@@ -100,15 +100,15 @@ Mas, se o chefão ainda não estivesse morto depois de 3 minutos, basicamente es
 
 Além disso, a Nova de Fogo do Dragão Vermelho era uma habilidade em área para toda a raid, que colocava muita pressão nos curandeiros.
 
-Quanto às duas habilidades, *Adrenalina Ardente* e *Cleave*, se um jogador cometesse um erro, podia levar a um wipe total.
+Quanto às duas habilidades, Adrenalina Ardente e Cleave, se um jogador cometesse um erro, podia levar a um wipe total.
 
 O líder ainda explicava o posicionamento e até puxou todos para revisar.
 
-“Tudo bem, vou deitar no chão. Vamos dizer que sou o chefão agora. Todos, fiquem ao meu redor e verei se estão no lugar certo. Guerreiro, mova-se um pouco mais para este lado. Isso, sacerdote, mova-se para trás um pouco. Tudo bem, se o mago fosse atingido pela *Adrenalina Ardente*, para onde você correria? Faça uma demonstração para mim...”
+“Tudo bem, vou deitar no chão. Vamos dizer que sou o chefão agora. Todos, fiquem ao meu redor e verei se estão no lugar certo. Guerreiro, mova-se um pouco mais para este lado. Isso, sacerdote, mova-se para trás um pouco. Tudo bem, se o mago fosse atingido pela Adrenalina Ardente, para onde você correria? Faça uma demonstração para mim...”
 
 O tanque principal puxava a cabeça do dragão, os ladinos e outros guerreiros atacavam pela esquerda e pelas costas do chefão, os curandeiros corpo a corpo ficavam à esquerda, e as classes de longa distância e curandeiros ficavam à direita.
 
-Se o tanque principal fosse atingido pela *Adrenalina Ardente*, ele morreria diante do chefão e o segundo tanque assumiria.
+Se o tanque principal fosse atingido pela Adrenalina Ardente, ele morreria diante do chefão e o segundo tanque assumiria.
 
 Os outros correriam no sentido anti-horário até o espaço aberto e esperariam a morte.
 
@@ -122,7 +122,7 @@ O principal era que, ao explorar esse chefão, qualquer erro de qualquer um podi
 
 Como esse chefão era imune a provocação, os três tanques precisavam manter a ameaça em primeiro, segundo e terceiro lugar.
 
-Depois que o tanque principal fosse atingido pela *Adrenalina Ardente* de morte certa, o segundo tanque tinha de correr rapidamente da faixa corpo a corpo até o chefão e pegar a ameaça.
+Depois que o tanque principal fosse atingido pela Adrenalina Ardente de morte certa, o segundo tanque tinha de correr rapidamente da faixa corpo a corpo até o chefão e pegar a ameaça.
 
 Não soava difícil, mas não se esqueçam do benefício Essência do Dragão Vermelho.
 
@@ -134,7 +134,7 @@ Os jogadores corpo a corpo basicamente estariam acabados, e seriam eliminados an
 
 Se o segundo tanque fosse mais devagar e fosse atingido antes de sair da multidão, ainda seria um wipe da raid.
 
-Além disso, se um jogador corresse devagar demais depois de ativar a *Adrenalina Ardente*, morreria instantaneamente com uma explosão de 10.000 de dano.
+Além disso, se um jogador corresse devagar demais depois de ativar a Adrenalina Ardente, morreria instantaneamente com uma explosão de 10.000 de dano.
 
 Se ela atingisse dois curandeiros seguidos, teriam de começar tudo de novo, pois os curandeiros não seriam capazes de curar o dano em área do chefão.
 
