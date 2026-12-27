@@ -36,9 +36,9 @@ Ele viu duas linhas chamativas de informação.
 
 [(Preciso) 98 pontos] [Dorso de Kresh] (Grande Capacidade)
 
-Yourong Naida venceu [Dorso de Kresh].
+Grande Capacidade venceu [Dorso de Kresh].
 
-[Yourong Naida obteve o item [Dorso de Kresh].]
+[Grande Capacidade obteve o item [Dorso de Kresh].]
 
 Zou Zhuo:
 
