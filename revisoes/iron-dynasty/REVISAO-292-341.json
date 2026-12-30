@@ -1,0 +1,320 @@
+{
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-28T11:13:43.652794+00:00",
+  "range": [
+    292,
+    341
+  ],
+  "portugueseChaptersRead": 50,
+  "method": "Leitura integral da redação portuguesa 292–341; índice inglês dos 50 capítulos localizado e 27 artigos consultados pelo navegador interno para cotejo seletivo das passagens suspeitas. Não equivale a cotejo integral do inglês, leitura dos outros 23 artigos ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    292,
+    294,
+    295,
+    296,
+    297,
+    299,
+    301,
+    302,
+    304,
+    305,
+    309,
+    310,
+    311,
+    312,
+    313,
+    316,
+    317,
+    318,
+    319,
+    321,
+    324,
+    325,
+    330,
+    331,
+    333,
+    338,
+    339
+  ],
+  "rules": 32,
+  "replacements": 43,
+  "changedChapters": [
+    294,
+    295,
+    296,
+    297,
+    302,
+    304,
+    309,
+    311,
+    313,
+    315,
+    316,
+    317,
+    319,
+    321,
+    324,
+    325,
+    330,
+    331,
+    338,
+    339,
+    341
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        292
+      ],
+      "issue": "O perdão de Qian Gui é atribuído à Imperatriz Viúva; não é claro se o título se refere à mesma protetora já citada para Qian Dafu.",
+      "decision": "O inglês também diz Empress Dowager. Não substituir pela consorte nem escolher outro parentesco real sem prova.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-292-gathering-the-craftsmen/"
+    },
+    {
+      "chapters": [
+        292,
+        293,
+        294,
+        299,
+        300,
+        303
+      ],
+      "issue": "Pureza e massa de tungstênio, ligas, ferramentas e componentes mecânicos são descritos com simplificações e oscilação de nomenclatura; em 299 noz passa a designar aparentemente o mecanismo inteiro.",
+      "decision": "O inglês do 299 também usa tumbler para o conjunto. Não corrigir ou aperfeiçoar composição de ligas, fabricação de armas ou processos técnicos por conjectura. Preservado como ficção, sem certificação técnica.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-292-gathering-the-craftsmen/"
+    },
+    {
+      "chapters": [
+        294,
+        309
+      ],
+      "issue": "Uma frase parece dizer que Xiao Ming e Lu Luo se casarão em breve, enquanto o compromisso confirmado é com Fei Yue’er.",
+      "decision": "O inglês também diz they were about to marry. Não redefinir noiva ou vínculo conjugal. A frase pode resumir de modo impreciso o casamento dele e sua contenção com a criada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-294-military-uniforms/"
+    },
+    {
+      "chapters": [
+        301,
+        304
+      ],
+      "issue": "O comércio de canhões teria travado apesar de encomendas de outros príncipes; depois Xiao Ming pressiona por entregar canhões enquanto o contexto sugere retê-los até receber sementes.",
+      "decision": "As duas formulações já estão no inglês. Pode haver diferença entre negócio com Zhao e demais contratos, mas o texto não delimita. Não inverter a decisão comercial sem prova.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-301-barbarian-cannons/"
+    },
+    {
+      "chapters": [
+        302
+      ],
+      "issue": "A figura de aparência estranha sai do acampamento e o pronome seguinte não deixa claro se o convocado é essa figura ou o enviado.",
+      "decision": "A mesma ambiguidade está na página inglesa. Não inventar função, nacionalidade ou movimento para o personagem não identificado.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-302-underlying-currents/"
+    },
+    {
+      "chapters": [
+        303,
+        275,
+        336
+      ],
+      "issue": "Qingzhou volta a ter seiscentos mil habitantes após os seiscentos mil domicílios do censo; a proporção de população diante dos bárbaros também varia.",
+      "decision": "Não trocar habitantes por domicílios, nem aplicar multiplicador familiar ou novo total populacional sem confirmação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-303-the-turning-drilling-machine/"
+    },
+    {
+      "chapters": [
+        304,
+        305
+      ],
+      "issue": "As sementes ocupam três embarcações em 304 e cinco em 305. Trinta canhões são pagos com sementes equivalentes a meio canhão mais pouco acima de cinquenta mil taéis, abaixo dos preços anteriores.",
+      "decision": "O inglês confirma três/cinco e fifty thousand. Não escolher embarcações corretas nem acrescentar zero ao preço. Pode haver desconto ou pagamento incompleto, mas isso não é explicitado.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-304-cannons-for-cotton/"
+    },
+    {
+      "chapters": [
+        308
+      ],
+      "issue": "A cena anuncia o primeiro mosquete e logo entrega um a cada participante, sem informar a produção de outros protótipos.",
+      "decision": "Preservar a sequência; não criar quantidade fabricada ou etapa de montagem para justificar a elipse.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-308-flintlock-test-fire/"
+    },
+    {
+      "chapters": [
+        310
+      ],
+      "issue": "Qingzhou–Jinling é comparada a cem quilômetros, apesar de Jinling ser apresentada anteriormente como distante; fronteiras e unidades oscilam.",
+      "decision": "O inglês traz a mesma distância. Não trocar Jinling por outra cidade ou recalcular a geografia deste mundo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-310-taking-the-initiative/"
+    },
+    {
+      "chapters": [
+        311,
+        312,
+        313
+      ],
+      "issue": "A instalação prevista em dois dias é entregue após um dia; Feng parece ter partido e é depois descrito em passeio no dia anterior; compra de aves e prazos agrícolas não são detalhados.",
+      "decision": "Entrega adiantada é possível, e a sequência pode conter elipses. Não inserir dias adicionais ou reordenar capítulos. Descrições sanitárias e alimentares são falas da ficção, não orientação verificada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-311-the-shock-of-the-flush-toilet/"
+    },
+    {
+      "chapters": [
+        312
+      ],
+      "issue": "Ziyuan leva um copo de enxaguante bucal; não se esclarece se é solução própria ou água para enxaguar a boca.",
+      "decision": "O inglês usa mouthwash. Não trocar o conteúdo do copo por água sem comprovação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-312-signs-of-a-locust-plague/"
+    },
+    {
+      "chapters": [
+        316,
+        298,
+        313,
+        329
+      ],
+      "issue": "O instrutor militar é chamado Zhu Wuliu no TXT; a página inglesa alterna Zhu Siwu e Zhu Wuliu. Wuliu é o irmão que trabalha nas estradas; Sansi é o soldado anteriormente apresentado.",
+      "decision": "Há forte suspeita de confusão com Sansi, mas o nome adicional Siwu impede afirmar identidade sem reserva. Mantido e registrado, sem trocar o nome pessoal por hipótese.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-316-battlefield-simulation/"
+    },
+    {
+      "chapters": [
+        317,
+        318,
+        319
+      ],
+      "issue": "A Academia tem números de salas e alunos sem detalhamento de turmas; três anos sem título de Lin Wentao podem ser histórico nos exames imperiais, não anos no curso novo; o nascimento de Cao é conhecido de imediato.",
+      "decision": "Não converter série escolar brasileira, supor três anos de curso de Física, inventar dossiê ou atribuir título de exame específico.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-317-lu-tongs-masterpiece/"
+    },
+    {
+      "chapters": [
+        318,
+        327
+      ],
+      "issue": "A ausência generalizada de ambição competitiva é descrita após cenas de entusiasmo; o banco estatal ainda não existiria apesar do balcão temporário de 298.",
+      "decision": "Pode haver generalização de comportamento e distinção entre instalação temporária e banco completo. Não apagar a ressalva ou declarar falha factual certa.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-318-motivation/"
+    },
+    {
+      "chapters": [
+        330,
+        325,
+        331
+      ],
+      "issue": "A rebelião que vinha ocorrendo em Jizhou é localizada três vezes em Yongzhou. O feudo de Yong pode ter designação própria, mas a relação geográfica não é explicada.",
+      "decision": "O inglês também usa Yongzhou. Não trocar automaticamente por Jizhou; preservar como dúvida de localização do feudo/cidade.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-330-prelude-to-war/"
+    },
+    {
+      "chapters": [
+        330,
+        331
+      ],
+      "issue": "Fim de julho, dez dias de preparativos e seis dias de marcha terminam em 25 de julho; o objetivo de refugiados é 340.000, que pode ser número exato ou intervalo mal interpretado.",
+      "decision": "As datas e 340,000 são da fonte inglesa. Não converter em 300–400 mil por adivinhação nem mudar dia ou mês para fechar a cronologia.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-330-prelude-to-war/"
+    },
+    {
+      "chapters": [
+        331
+      ],
+      "issue": "Lu Fei diz que cinco mil cavaleiros seriam difíceis, mas dez mil seriam oportunidade melhor.",
+      "decision": "O inglês também usa five thousand e ten thousand. Não acrescentar zero ou inverter as quantidades, pois não se pode determinar a cifra pretendida.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-331-jizhou-developments/"
+    },
+    {
+      "chapters": [
+        333,
+        334
+      ],
+      "issue": "Os efetivos e a dimensão da formação não fecham claramente; mil e três mil couraceiros aparecem na mesma ação; os números de mosqueteiros divergem dos dez mil mobilizados.",
+      "decision": "O inglês do 333 também registra one thousand musket troops. Não reconstruir ou otimizar a formação militar, alterar equipamentos ou escolher novos efetivos sem original inequívoco.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-333-the-sandwich-formation/"
+    },
+    {
+      "chapters": [
+        337
+      ],
+      "issue": "Lin sobe no cavalo de Zhao Long e depois é descrito atrás de Xiao Ming, com os guardas seguindo.",
+      "decision": "Pode apenas seguir atrás em outro cavalo. Não trocar cavaleiro, montaria ou acrescentar transferência entre cavalos.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-337-shortcomings/"
+    },
+    {
+      "chapters": [
+        338,
+        339
+      ],
+      "issue": "Exclusividade custa cinquenta mil por mês; no encerramento já são três meses reservados. Os valores de espaços mais baratos alternam preço por voo e por mês.",
+      "decision": "Aproximação de 600 por espaço/voo é compatível com 50.000 divididos por 90, mas o contrato de três meses e a unidade de 300 carecem de clareza. Não multiplicar a nota bancária nem alterar o preço unilateralmente.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-338-broadly-announced/"
+    },
+    {
+      "chapters": [
+        340,
+        335
+      ],
+      "issue": "Há dois mil sobreviventes depois da descrição de aniquilação da força anterior.",
+      "decision": "335 já distingue fugitivos da cavalaria restante que foi eliminada. Assim, aniquilação não precisa significar morte de todos os dez mil; números preservados sem declarar contradição necessária.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-340-the-eternal-sky/"
+    }
+  ],
+  "sources": {
+    "292": "https://gravitytales.com/story/iron-dynasty/chapter-292-gathering-the-craftsmen/",
+    "293": "https://gravitytales.com/story/iron-dynasty/chapter-293-the-birth-of-tungsten/",
+    "294": "https://gravitytales.com/story/iron-dynasty/chapter-294-military-uniforms/",
+    "295": "https://gravitytales.com/story/iron-dynasty/chapter-295-uniforms-are-also-a-kind-of-combat-power/",
+    "296": "https://gravitytales.com/story/iron-dynasty/chapter-296-to-get-rich-first-build-roads/",
+    "297": "https://gravitytales.com/story/iron-dynasty/chapter-297-ding-wanquans-thoughts/",
+    "298": "https://gravitytales.com/story/iron-dynasty/chapter-298-public-reaction/",
+    "299": "https://gravitytales.com/story/iron-dynasty/chapter-299-the-mechanism-is-cast/",
+    "300": "https://gravitytales.com/story/iron-dynasty/chapter-300-into-production/",
+    "301": "https://gravitytales.com/story/iron-dynasty/chapter-301-barbarian-cannons/",
+    "302": "https://gravitytales.com/story/iron-dynasty/chapter-302-underlying-currents/",
+    "303": "https://gravitytales.com/story/iron-dynasty/chapter-303-the-turning-drilling-machine/",
+    "304": "https://gravitytales.com/story/iron-dynasty/chapter-304-cannons-for-cotton/",
+    "305": "https://gravitytales.com/story/iron-dynasty/chapter-305-the-soldier-who-raises-pigs/",
+    "306": "https://gravitytales.com/story/iron-dynasty/chapter-306-yue-yuns-ordeal/",
+    "307": "https://gravitytales.com/story/iron-dynasty/chapter-307-the-truth-behind-it/",
+    "308": "https://gravitytales.com/story/iron-dynasty/chapter-308-flintlock-test-fire/",
+    "309": "https://gravitytales.com/story/iron-dynasty/chapter-309-strategy/",
+    "310": "https://gravitytales.com/story/iron-dynasty/chapter-310-taking-the-initiative/",
+    "311": "https://gravitytales.com/story/iron-dynasty/chapter-311-the-shock-of-the-flush-toilet/",
+    "312": "https://gravitytales.com/story/iron-dynasty/chapter-312-signs-of-a-locust-plague/",
+    "313": "https://gravitytales.com/story/iron-dynasty/chapter-313-the-locust-eating-prince-of-qingzhou/",
+    "314": "https://gravitytales.com/story/iron-dynasty/chapter-314-arming-the-army-with-flintlocks/",
+    "315": "https://gravitytales.com/story/iron-dynasty/chapter-315-discipline-and-training/",
+    "316": "https://gravitytales.com/story/iron-dynasty/chapter-316-battlefield-simulation/",
+    "317": "https://gravitytales.com/story/iron-dynasty/chapter-317-lu-tongs-masterpiece/",
+    "318": "https://gravitytales.com/story/iron-dynasty/chapter-318-motivation/",
+    "319": "https://gravitytales.com/story/iron-dynasty/chapter-319-natural-disasters-cannot-be-stopped/",
+    "320": "https://gravitytales.com/story/iron-dynasty/chapter-320-selling-the-dream/",
+    "321": "https://gravitytales.com/story/iron-dynasty/chapter-321-exchange-of-interests/",
+    "322": "https://gravitytales.com/story/iron-dynasty/chapter-322-decay/",
+    "323": "https://gravitytales.com/story/iron-dynasty/chapter-323-yue-yun-returns/",
+    "324": "https://gravitytales.com/story/iron-dynasty/chapter-324-potatoes/",
+    "325": "https://gravitytales.com/story/iron-dynasty/chapter-325-the-pig-teammate-prince-yong/",
+    "326": "https://gravitytales.com/story/iron-dynasty/chapter-326-the-man-who-wants-to-fly/",
+    "327": "https://gravitytales.com/story/iron-dynasty/chapter-327-the-hussite-war-chariot/",
+    "328": "https://gravitytales.com/story/iron-dynasty/chapter-328-the-title-system/",
+    "329": "https://gravitytales.com/story/iron-dynasty/chapter-329-a-mad-ambition/",
+    "330": "https://gravitytales.com/story/iron-dynasty/chapter-330-prelude-to-war/",
+    "331": "https://gravitytales.com/story/iron-dynasty/chapter-331-jizhou-developments/",
+    "332": "https://gravitytales.com/story/iron-dynasty/chapter-332-the-two-sides/",
+    "333": "https://gravitytales.com/story/iron-dynasty/chapter-333-the-sandwich-formation/",
+    "334": "https://gravitytales.com/story/iron-dynasty/chapter-334-the-terror-of-domination/",
+    "335": "https://gravitytales.com/story/iron-dynasty/chapter-335-forward-forward/",
+    "336": "https://gravitytales.com/story/iron-dynasty/chapter-336-the-ascending-hot-air-balloon/",
+    "337": "https://gravitytales.com/story/iron-dynasty/chapter-337-shortcomings/",
+    "338": "https://gravitytales.com/story/iron-dynasty/chapter-338-broadly-announced/",
+    "339": "https://gravitytales.com/story/iron-dynasty/chapter-339-the-mountain-battalion/",
+    "340": "https://gravitytales.com/story/iron-dynasty/chapter-340-the-eternal-sky/",
+    "341": "https://gravitytales.com/story/iron-dynasty/chapter-341-rebel-army-surrounds-the-city/"
+  },
+  "nextSequentialChapter": 342,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-292-341-20261228",
+  "readerIntegrated": false,
+  "contextualRepairs": "Notas e lastro monetário em 296; falantes em 297; sujeito bárbaro em 302; título de Urbán em 309; anfitrião em 321; clã Wang em 324; visita repetida em 338. Epíteto Rei Dragão Azul traduzido no lote e jogo linguístico de publicidade adaptado. Números preservados.",
+  "numericReview": "298–299: trinta wen por dia são novecentos em trinta dias, aproximadamente um tael na convenção de mil moedas. 303: duzentas máquinas por trinta dias, divididos por três dias por unidade, são duas mil unidades mensais. 327: dois milhões mais duzentos mil são 2,2 milhões de shi; quinhentos mil taéis correspondem a um quarto de um orçamento implícito de dois milhões, sem outra cifra que o contradiga. 330: dez mil mais dois mil mais três mil mais cinco mil mais dez mil somam trinta mil homens. 341: seis mil mais cinco mil mais três mil somam quatorze mil. Nenhuma alteração numérica.",
+  "sourceRepairAlreadyPresent": "Os dois mil sobreviventes do 340 podem ser os fugitivos já distinguidos do grupo remanescente eliminado em 335. Não há correção numérica aplicada."
+}

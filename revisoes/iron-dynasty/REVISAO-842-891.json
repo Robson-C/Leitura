@@ -1,0 +1,454 @@
+{
+  "missingInRange": [],
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-28T17:40:06.652444+00:00",
+  "range": [
+    842,
+    891
+  ],
+  "portugueseChaptersRead": 50,
+  "method": "Leitura integral da redação portuguesa 842–891, sem lacunas nesta faixa; referências dos 50 capítulos localizadas no índice inglês. Vinte e quatro artigos ingleses consultados pelo navegador interno para cotejo seletivo das passagens suspeitas. Não equivale a cotejo integral do inglês ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    844,
+    845,
+    847,
+    851,
+    852,
+    856,
+    860,
+    861,
+    863,
+    864,
+    865,
+    866,
+    868,
+    871,
+    878,
+    879,
+    881,
+    882,
+    884,
+    885,
+    886,
+    889,
+    890,
+    891
+  ],
+  "rules": 65,
+  "replacements": 78,
+  "changedChapters": [
+    842,
+    843,
+    845,
+    846,
+    847,
+    848,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    858,
+    859,
+    861,
+    862,
+    863,
+    864,
+    865,
+    866,
+    869,
+    870,
+    871,
+    872,
+    873,
+    874,
+    875,
+    878,
+    879,
+    880,
+    881,
+    882,
+    884,
+    885,
+    886,
+    889,
+    891
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        842,
+        843,
+        849,
+        850
+      ],
+      "issue": "Efetivos de Goryeo aparecem como setenta e oitenta mil; reforços, perdas e contingentes destacados não têm inventário completo.",
+      "decision": "Preservar cifras e focos. Não ajustar números para fechar contabilidade presumida.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-842-22/"
+    },
+    {
+      "chapters": [
+        842,
+        856,
+        857,
+        858,
+        865,
+        866,
+        867,
+        870,
+        871,
+        874,
+        875,
+        885,
+        887,
+        888,
+        889,
+        891
+      ],
+      "issue": "Há descrições de armas, munições, explosivos, assassinato, envenenamento e operações militares.",
+      "decision": "Preservadas como ficção recebida; nenhum procedimento, parâmetro, material, desempenho ou tática aperfeiçoado ou certificado. Ajustes estritamente linguísticos não validam técnicas.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-842-22/"
+    },
+    {
+      "chapters": [
+        844
+      ],
+      "issue": "Ye Qingyun não se pronunciou é seguido de uma fala; inglês diz did not commit.",
+      "decision": "Pode indicar resposta sem compromisso ou recusa em endossar avaliação anterior. Não escolher novo posicionamento. A contradição permanece registrada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-844-22/"
+    },
+    {
+      "chapters": [
+        845,
+        846,
+        847,
+        848
+      ],
+      "issue": "Avanço médico e biológico é descrito com explicações resumidas e cronologia acelerada.",
+      "decision": "Não certificar eficácia, segurança, procedimentos ou causalidade científica. Corrigidos apenas sujeito de fala e oração temporal.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-845-23/"
+    },
+    {
+      "chapters": [
+        845,
+        851
+      ],
+      "issue": "Idade de Xiao Ming, idade da criança e três anos de convivência com Cui não se ligam claramente aos intervalos narrados antes.",
+      "decision": "Inglês também apresenta os três anos. Não mudar idade ou criar salto temporal.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-845-23/"
+    },
+    {
+      "chapters": [
+        847
+      ],
+      "issue": "Príncipe Wei é citado como quem desconhecia a adesão do governador de Suzhou ao conselho, no arco da morte do Rei de Chu.",
+      "decision": "Inglês também diz Prince Wei. Possível troca de título ou referência retrospectiva; não substituir por Rei de Chu sem confirmação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-847-22/"
+    },
+    {
+      "chapters": [
+        848,
+        851
+      ],
+      "issue": "Filha do príncipe é apresentada como podendo alcançar igualdade de posição com a imperatriz, embora os títulos já sejam diferentes.",
+      "decision": "Pode tratar de influência e apoio, não de título. Não igualar cargos nem inventar promoção.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-848-22/"
+    },
+    {
+      "chapters": [
+        849,
+        850
+      ],
+      "issue": "Prazos de provisões, reforços e partida de Li Cheng-jae aparecem de modo resumido; katana já erguida volta a ser desembainhada.",
+      "decision": "Não criar reabastecimento, embainhamento intermediário ou novo deslocamento.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-849-22/"
+    },
+    {
+      "chapters": [
+        851
+      ],
+      "issue": "Boca da criança é atribuída tanto à mãe quanto ao pai; convite de brincar toda a manhã ocorre após outra referência ao período do dia.",
+      "decision": "O inglês repete ambas as bocas e all morning today. Não escolher nariz ou novo horário por suposição.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-851-22/"
+    },
+    {
+      "chapters": [
+        852,
+        853,
+        854
+      ],
+      "issue": "Cronologia da recuperação de territórios e alternância entre seis províncias e prefeituras deixa a categoria territorial imprecisa.",
+      "decision": "Não mudar número ou divisão administrativa. Apenas identidade do hóspede e dos príncipes foi explicitada pelo contexto inequívoco.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-852-22/"
+    },
+    {
+      "chapters": [
+        855,
+        856
+      ],
+      "issue": "Quantidade de inimigos é descrita sem cifra em uma comparação; empréstimo anterior aparece mencionado sem exposição completa.",
+      "decision": "Não preencher numeral ou diálogo ausente. A continuidade pode resumir conversas não mostradas.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-855-22/"
+    },
+    {
+      "chapters": [
+        856
+      ],
+      "issue": "Navio comparado a semente caindo em rio no vasto oceano mistura imagens.",
+      "decision": "Inglês mantém seed falling into a river. Não inventar metáfora de gota ou agulha; registrado sem alteração.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-856-22/"
+    },
+    {
+      "chapters": [
+        859,
+        877,
+        879
+      ],
+      "issue": "Nomes da sociedade, membros e instituições alternam entre títulos ou designações locais.",
+      "decision": "Não fundir Cao Kun com Cao Zhengyang, nem tratar toda menção da academia como mudança de instituição.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-859-21/"
+    },
+    {
+      "chapters": [
+        860
+      ],
+      "issue": "Promissor é uma resposta aparentemente irônica ao desempenho de Qian Dafu.",
+      "decision": "Inglês também usa Promising. Não escolher elogio sincero ou nova ironia sem confirmação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-860-21/"
+    },
+    {
+      "chapters": [
+        861
+      ],
+      "issue": "Necessidades físicas incomparáveis é usado para comparar a condição corporal de dois oficiais.",
+      "decision": "Inglês também diz physical needs are incomparable. Provável referência a constituição ou disposição; não escolher uma característica corporal específica.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-861-20/"
+    },
+    {
+      "chapters": [
+        861,
+        871
+      ],
+      "issue": "Salário em taéis e conversão de sessenta milhões de taéis em duzentos milhões de moedas de ouro não compartilham equivalência explícita uniforme.",
+      "decision": "Inglês repete os valores. Pesos, denominações e conversões ficam registrados sem escolher qual cifra estaria errada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-861-20/"
+    },
+    {
+      "chapters": [
+        862
+      ],
+      "issue": "Terminologia de bomba alternativa e gás é pouco específica; instalações civis recebem descrições técnicas resumidas.",
+      "decision": "Não reconstruir projeto, acrescentar mecanismos ou validar segurança da água e das instalações.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-862-20/"
+    },
+    {
+      "chapters": [
+        863
+      ],
+      "issue": "Superávit holandês é afirmado durante conversa sobre compras no Império Da Yu e revenda na Europa.",
+      "decision": "Pode referir-se à revenda ou ao saldo bilateral; inglês também diz surplus. Não converter em déficit sem base contábil explícita. Inversão de credor/devedor corrigida somente onde inequívoca.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-863-20/"
+    },
+    {
+      "chapters": [
+        864
+      ],
+      "issue": "Traçado da rota passa de Ryukyu à Austrália e então da Europa à América do Sul; parágrafo seguinte diz Austrália à América do Sul.",
+      "decision": "Inglês repete a divergência. Preservar trajeto recebido sem reconstruir itinerário de operação naval; registrar para cotejo do original.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-864-20/"
+    },
+    {
+      "chapters": [
+        865,
+        866
+      ],
+      "issue": "Locomotiva é usada tanto para máquina de tração quanto para composição; desempenho e capacidade recebem afirmações específicas.",
+      "decision": "Corrigidos apenas embarque, assentos, janelas e desembarque dos passageiros. Nenhum parâmetro, máquina ou desempenho alterado.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-865-20/"
+    },
+    {
+      "chapters": [
+        866,
+        867
+      ],
+      "issue": "Trinta e seis navios construídos e grupo de vinte aparecem em momentos diferentes.",
+      "decision": "O segundo grupo pode ser apenas parcela do primeiro. Não tratar automaticamente como divergência ou inventar unidades ausentes.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-866-20/"
+    },
+    {
+      "chapters": [
+        868,
+        869,
+        870
+      ],
+      "issue": "Políticas de natalidade, terra e trabalho são justificadas por generalizações de personagens; cronograma de colheitas fica resumido.",
+      "decision": "Preservar posições e contexto ficcional sem endossar como fatos atuais nem alterar calendários agrícolas.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-868-20/"
+    },
+    {
+      "chapters": [
+        871
+      ],
+      "issue": "Chefões de carvão ligados ao comércio de casas podem significar compra, venda ou atividade imobiliária em geral.",
+      "decision": "Não substituir direção da transação pela história real. Operários velhos corrigido apenas como experiência de serviço no contraste com novos.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-871-20/"
+    },
+    {
+      "chapters": [
+        872,
+        873,
+        874,
+        875,
+        876
+      ],
+      "issue": "Contagem de divisões, destacamentos e peças varia entre resumo e cena; ordem de execução e modo de morte diferem.",
+      "decision": "Não reconstruir inventário, meios de ataque ou execução. Imperativo corrigido apenas em concordância.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-872-20/"
+    },
+    {
+      "chapters": [
+        876
+      ],
+      "issue": "Cão de guerra ocidental pode ser calque de instrumento subordinado aos ocidentais.",
+      "decision": "Não escolher cão de guarda ou mercenário, que acrescentariam função específica. Preservar o insulto recebido.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-876-19/"
+    },
+    {
+      "chapters": [
+        877,
+        878
+      ],
+      "issue": "Quantia e denominação de notas e intervalo entre demissão e nova conspiração não estão totalmente claros.",
+      "decision": "Não mudar total de dinheiro nem transformar duração vaga em prazo exato. Make amends corrigido apenas como reparação do erro.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-877-20/"
+    },
+    {
+      "chapters": [
+        879
+      ],
+      "issue": "Wang Chuan e Wang Xuan aparecem muito próximos; desabou pode indicar reação corporal ou apenas abatimento.",
+      "decision": "Não fundir os nomes nem retirar ação corporal sem confirmação; inglês mantém ambos e slumped down.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-879-20/"
+    },
+    {
+      "chapters": [
+        880,
+        881
+      ],
+      "issue": "Totais militares e população histórica usam aproximações e referências ao mundo contemporâneo do protagonista.",
+      "decision": "Não atualizar pela população atual nem harmonizar somas de conjuntos incompletos. Ideias fora de alcance foi corrigido sem criar nova capacidade.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-880-19/"
+    },
+    {
+      "chapters": [
+        882,
+        883,
+        884
+      ],
+      "issue": "Conselho e corte contam deserções, capturas e perdas por fontes de informação diferentes; velocidade de industrialização é simplificada.",
+      "decision": "Não somar os grupos como inventário único ou certificar viabilidade técnica. Versos fornecidos preservados; nenhuma letra ou música adicional buscada ou criada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-882-20/"
+    },
+    {
+      "chapters": [
+        885,
+        886
+      ],
+      "issue": "Título de governador-geral é anunciado como novo apesar de denominações anteriores; tipo de documento enviado de volta é chamado memorial.",
+      "decision": "Não reordenar nomeação nem trocar tipo de documento pela convenção administrativa real.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-885-20/"
+    },
+    {
+      "chapters": [
+        886,
+        887,
+        888,
+        889
+      ],
+      "issue": "Rebelião é prevista, surpreende personagens e depois aparece como parte de plano; dias, deslocamentos e informação são condensados.",
+      "decision": "Preservar diferença de conhecimento entre personagens e leitor. Não adicionar deslocamentos, avisos ou etapas operacionais.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-886-20/"
+    },
+    {
+      "chapters": [
+        890
+      ],
+      "issue": "Goryeo ficará ainda mais imparável contradiz a afirmação de que não conseguirá resistir à chegada rápida de tropas.",
+      "decision": "Inglês também diz unstoppable. Sentido provável seria menor capacidade de resistência, mas a fonte inverte a frase; manter dúvida sem escolher nova formulação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-890-20/"
+    },
+    {
+      "chapters": [
+        890,
+        891
+      ],
+      "issue": "Assimilação, destruição cultural e execução em massa recebem justificativas históricas e generalizações nacionais.",
+      "decision": "Preservar como narrativa e opiniões da ficção, sem endossar ou certificar equivalências históricas. Nenhuma justificativa adicional criada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-890-20/"
+    }
+  ],
+  "sources": {
+    "842": "https://gravitytales.com/story/iron-dynasty/chapter-842-22/",
+    "843": "https://gravitytales.com/story/iron-dynasty/chapter-843-23/",
+    "844": "https://gravitytales.com/story/iron-dynasty/chapter-844-22/",
+    "845": "https://gravitytales.com/story/iron-dynasty/chapter-845-23/",
+    "846": "https://gravitytales.com/story/iron-dynasty/chapter-846-23/",
+    "847": "https://gravitytales.com/story/iron-dynasty/chapter-847-22/",
+    "848": "https://gravitytales.com/story/iron-dynasty/chapter-848-22/",
+    "849": "https://gravitytales.com/story/iron-dynasty/chapter-849-22/",
+    "850": "https://gravitytales.com/story/iron-dynasty/chapter-850-22/",
+    "851": "https://gravitytales.com/story/iron-dynasty/chapter-851-22/",
+    "852": "https://gravitytales.com/story/iron-dynasty/chapter-852-22/",
+    "853": "https://gravitytales.com/story/iron-dynasty/chapter-853-22/",
+    "854": "https://gravitytales.com/story/iron-dynasty/chapter-854-21/",
+    "855": "https://gravitytales.com/story/iron-dynasty/chapter-855-22/",
+    "856": "https://gravitytales.com/story/iron-dynasty/chapter-856-22/",
+    "857": "https://gravitytales.com/story/iron-dynasty/chapter-857-21/",
+    "858": "https://gravitytales.com/story/iron-dynasty/chapter-858-21/",
+    "859": "https://gravitytales.com/story/iron-dynasty/chapter-859-21/",
+    "860": "https://gravitytales.com/story/iron-dynasty/chapter-860-21/",
+    "861": "https://gravitytales.com/story/iron-dynasty/chapter-861-20/",
+    "862": "https://gravitytales.com/story/iron-dynasty/chapter-862-20/",
+    "863": "https://gravitytales.com/story/iron-dynasty/chapter-863-20/",
+    "864": "https://gravitytales.com/story/iron-dynasty/chapter-864-20/",
+    "865": "https://gravitytales.com/story/iron-dynasty/chapter-865-20/",
+    "866": "https://gravitytales.com/story/iron-dynasty/chapter-866-20/",
+    "867": "https://gravitytales.com/story/iron-dynasty/chapter-867-20/",
+    "868": "https://gravitytales.com/story/iron-dynasty/chapter-868-20/",
+    "869": "https://gravitytales.com/story/iron-dynasty/chapter-869-19/",
+    "870": "https://gravitytales.com/story/iron-dynasty/chapter-870-19/",
+    "871": "https://gravitytales.com/story/iron-dynasty/chapter-871-20/",
+    "872": "https://gravitytales.com/story/iron-dynasty/chapter-872-20/",
+    "873": "https://gravitytales.com/story/iron-dynasty/chapter-873-20/",
+    "874": "https://gravitytales.com/story/iron-dynasty/chapter-874-20/",
+    "875": "https://gravitytales.com/story/iron-dynasty/chapter-875-20/",
+    "876": "https://gravitytales.com/story/iron-dynasty/chapter-876-19/",
+    "877": "https://gravitytales.com/story/iron-dynasty/chapter-877-20/",
+    "878": "https://gravitytales.com/story/iron-dynasty/chapter-878-19/",
+    "879": "https://gravitytales.com/story/iron-dynasty/chapter-879-20/",
+    "880": "https://gravitytales.com/story/iron-dynasty/chapter-880-19/",
+    "881": "https://gravitytales.com/story/iron-dynasty/chapter-881-20/",
+    "882": "https://gravitytales.com/story/iron-dynasty/chapter-882-20/",
+    "883": "https://gravitytales.com/story/iron-dynasty/chapter-883-20/",
+    "884": "https://gravitytales.com/story/iron-dynasty/chapter-884-20/",
+    "885": "https://gravitytales.com/story/iron-dynasty/chapter-885-20/",
+    "886": "https://gravitytales.com/story/iron-dynasty/chapter-886-20/",
+    "887": "https://gravitytales.com/story/iron-dynasty/chapter-887-20/",
+    "888": "https://gravitytales.com/story/iron-dynasty/chapter-888-22/",
+    "889": "https://gravitytales.com/story/iron-dynasty/chapter-889-20/",
+    "890": "https://gravitytales.com/story/iron-dynasty/chapter-890-20/",
+    "891": "https://gravitytales.com/story/iron-dynasty/chapter-891-20/"
+  },
+  "nextSequentialChapter": 892,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-842-891-20261228",
+  "readerIntegrated": false,
+  "contextualRepairs": "Sujeitos, referentes e sentidos de expressões corrigidos apenas em ocorrências determinadas pelo contexto. Termo gabinete aplicado às referências espaciais verificadas. Inclui erros também presentes no inglês; não implica conferência do chinês.",
+  "numericReview": "Nenhuma cifra alterada. Contagens militares, distâncias, valores e datas divergentes foram registradas sem harmonização. As proporções aproximadas não foram tratadas como inventários exatos.",
+  "sourceRepairAlreadyPresent": "Não há capítulos ausentes na faixa 842–891 do pacote ou do índice consultado. Lacunas históricas anteriores preservadas. Nenhum capítulo, diálogo ou complemento narrativo criado."
+}

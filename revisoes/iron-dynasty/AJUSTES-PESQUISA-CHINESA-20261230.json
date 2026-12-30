@@ -1,0 +1,285 @@
+{
+  "timestampUtc": "2026-12-30T12:04:15.573316+00:00",
+  "rules": [
+    {
+      "chapter": 387,
+      "before": "senhor Fei Zhongshu",
+      "after": "secretário Fei",
+      "reason": "中書 é cargo; mantém identidade de Fei Ji e tratamento pelo sobrenome.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362754",
+      "count": 1
+    },
+    {
+      "chapter": 387,
+      "before": "Fei Zhongshu,",
+      "after": "Secretário Fei,",
+      "reason": "Mesmo cargo e personagem.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362754",
+      "count": 1
+    },
+    {
+      "chapter": 387,
+      "before": "residência de Fei Zhongshu",
+      "after": "residência do secretário Fei",
+      "reason": "Mesmo cargo e personagem.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362754",
+      "count": 1
+    },
+    {
+      "chapter": 388,
+      "before": "*A ira alheia só teria importância dentro do alcance de seus canhões.*",
+      "after": "Antes, sua indignação sem força de nada adiantava. Agora, para ele, a verdade estava ao alcance de seus canhões.",
+      "reason": "Restaura contraste explícito: indignação sem força e autoridade apoiada no poder militar; não altera decisão de enfrentar os príncipes.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362756",
+      "count": 1
+    },
+    {
+      "chapter": 415,
+      "before": "*Bazhou*",
+      "after": "Bazhou",
+      "reason": "Nome confirmado em três passagens chinesas; remove incerteza.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362814",
+      "count": 1
+    },
+    {
+      "chapter": 423,
+      "before": "Bashan",
+      "after": "Bazhou",
+      "reason": "Mesmo exílio do Segundo Príncipe, confirmado por 巴州 no chinês.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362831",
+      "count": 1
+    },
+    {
+      "chapter": 426,
+      "before": "Bashan",
+      "after": "Bazhou",
+      "reason": "Mesmo exílio; preserva cronologia.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362837",
+      "count": 1
+    },
+    {
+      "chapter": 416,
+      "before": "mas foram derrotados pelos britânicos, que empregavam a formação em linha e *forças três vezes maiores*.",
+      "after": "mas, mesmo dispondo de forças três vezes maiores, foram derrotados pela formação em linha dos britânicos.",
+      "reason": "Chinês atribui superioridade aos holandeses; corrige relação de comparação histórica sem alterar batalha presente.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362816",
+      "count": 1
+    },
+    {
+      "chapter": 417,
+      "before": "*país ocidental de capitalismo liberal*",
+      "after": "país capitalista ocidental",
+      "reason": "Tradução de 自由資本國度 no argumento sobre exigências dos mercadores; evita rótulo doutrinário adicional.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362818",
+      "count": 1
+    },
+    {
+      "chapter": 418,
+      "before": "*aqueles mercadores eram do Portão Lijing*",
+      "after": "os homens do Portão Lijing estavam envolvidos",
+      "reason": "Original diz eles eram homens do Portão; contexto é descoberta da operação pelo serviço imperial. Retira identificação inferida de todos os mercadores como agentes; não inventa função específica.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362820",
+      "count": 1
+    },
+    {
+      "chapter": 418,
+      "before": "“É como diz o ditado: quando dois brigam, um terceiro sai ganhando. *O Rei de Chu se irritava com os nossos combates contra os bárbaros.* Agora podemos rir da desgraça dele”, disse Wang Xuan, rindo.",
+      "after": "Xiao Ming assentiu. “Parece que, desta vez, o Rei de Chu ficou furioso. Como diz o ditado, quando dois brigam, um terceiro sai ganhando. Antes, ele esperava que eu e os bárbaros nos desgastássemos mutuamente. Agora podemos rir da desgraça dele.”",
+      "reason": "Original atribui fala a Xiao Ming e expectativa de desgaste mútuo a Chu; distingue sua irritação atual do oportunismo anterior.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362820",
+      "count": 1
+    },
+    {
+      "chapter": 419,
+      "before": "“Precisamos ter guardas secretos nas terras de Chu. *Às claras*, procuraremos subornar funcionários para que nos sirvam.",
+      "after": "“Precisamos manter guardas secretos atuando clandestinamente nas terras de Chu e conquistar, por meio de subornos, a colaboração de funcionários da administração local.",
+      "reason": "Contraste entre rede clandestina e influência na administração visível; não afirma que suborno seja anunciado publicamente.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362822",
+      "count": 1
+    },
+    {
+      "chapter": 419,
+      "before": "os guardas secretos não podiam dar início às operações.",
+      "after": "os guardas secretos não conseguiriam levar adiante as operações.",
+      "reason": "Trabalho já iniciado precisa de recursos para continuar; original 展開 pode descrever execução, não só início.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362822",
+      "count": 1
+    },
+    {
+      "chapter": 420,
+      "before": "*ministro dos Ritos*",
+      "after": "chefe do Cerimonial Imperial",
+      "reason": "鴻臚寺卿 chefia órgão de cerimonial e recepção de enviados; mantém quarto escalão da ficção, sem impor outra dinastia.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362825",
+      "count": 2
+    },
+    {
+      "chapter": 420,
+      "before": "*magistrado-adjunto de Lin'an*",
+      "after": "auxiliar administrativo de Lin'an",
+      "reason": "別駕 é auxiliar da administração local; fala seguinte descreve função real de registrar assuntos do governador, sem exigir novo posto moderno.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12362825",
+      "count": 1
+    },
+    {
+      "chapter": 658,
+      "before": "Aquele era um modelo de locomotiva a vapor da era moderna, conhecido popularmente como *“carro de cilindro”*.",
+      "after": "Aquele era um modelo de locomotiva a vapor da era moderna.",
+      "reason": "Apelido 筒子車 é descritivo; simplificação editorial retira apelido literal obscuro e preserva identificação explícita, demonstração e funcionamento.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12399979",
+      "count": 1
+    },
+    {
+      "chapter": 659,
+      "before": "um *Guoyi Duwei*, um oficial militar",
+      "after": "um oficial com o título de Guoyi Duwei",
+      "reason": "果毅都尉 confirmado; título histórico mantido com explicação funcional, sem inventar patente moderna.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12400073",
+      "count": 1
+    },
+    {
+      "chapter": 660,
+      "before": "*comandante do estandarte*",
+      "after": "comandante do estandarte",
+      "reason": "旗首 confirmado como chefe da unidade, não porta-bandeira; função já coerente.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12410142",
+      "count": 1
+    },
+    {
+      "chapter": 661,
+      "before": "A batalha se estendera do meio-dia até o anoitecer,",
+      "after": "A batalha durara cerca de seis horas, do meio-dia até o anoitecer,",
+      "reason": "三個時辰 são três períodos de duas horas; resolve duração antes normalizada, mantendo marcos narrativos.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12410150",
+      "count": 1
+    },
+    {
+      "chapter": 662,
+      "before": "*terceiro irmão mais novo*",
+      "after": "terceiro irmão",
+      "reason": "三弟 confirma vínculo fraterno e ordem mencionada; não acrescenta árvore genealógica ou número de irmãos mais novos.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12410690",
+      "count": 1
+    },
+    {
+      "chapter": 664,
+      "before": "*fiscal militar*",
+      "after": "secretário militar encarregado da disciplina",
+      "reason": "長史 é cargo administrativo; contexto explicita controle disciplinar. Não confundir 史 com historiador nem mudar ação atribuída.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12411445",
+      "count": 1
+    },
+    {
+      "chapter": 666,
+      "before": "*“alunos exemplares em três aspectos”*",
+      "after": "“alunos exemplares”",
+      "reason": "三好學生 é distinção escolar conhecida; simplificação idiomática preserva comparação com bons alunos excessivamente obedientes aos ensinamentos.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12411550",
+      "count": 1
+    },
+    {
+      "chapter": 667,
+      "before": "*Grande Secretário Imperial da Esquerda*",
+      "after": "Vice-Chanceler da Esquerda",
+      "reason": "左僕射 é alto cargo administrativo central; equivalência funcional, sem confundir com secretariado imperial. Primeiro escalão narrado preservado.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12411912",
+      "count": 1
+    },
+    {
+      "chapter": 667,
+      "before": "“Grande Secretário Imperial da Esquerda?”",
+      "after": "“Vice-Chanceler da Esquerda?”",
+      "reason": "Sincroniza repetição do mesmo cargo.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12411912",
+      "count": 1
+    },
+    {
+      "chapter": 1157,
+      "before": "*Ele poderia continuar com sua encenação por conta própria.*",
+      "after": "Ele poderia continuar com sua encenação por conta própria.",
+      "reason": "他的表演只能自己欣賞了 confirma Henry e desprezo pela manobra diplomática; interpretação existente correta.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12883546",
+      "count": 1
+    }
+  ],
+  "ruleCount": 25,
+  "replacements": 26,
+  "changedChapters": [
+    387,
+    388,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    423,
+    426,
+    658,
+    659,
+    660,
+    661,
+    662,
+    664,
+    666,
+    667,
+    1157
+  ],
+  "openIssues": [
+    {
+      "chapters": [
+        414
+      ],
+      "problem": "Cinco taéis por shi versus arroz a cinquenta wen, comparação de dez vezes e varejo de cinco wen por jin.",
+      "decision": "Conversões pesquisadas: referência nominal 1 tael=1000 wen; 1 picul=100 jin. Não determinam qual cifra da fonte está errada. Preços secundários já normalizados no leitor; atacado e receita consistentes preservados.",
+      "status": "open",
+      "level": "material-source-contradiction",
+      "readerNormalized": true
+    },
+    {
+      "chapters": [
+        666
+      ],
+      "problem": "Falante não identificado após Fei Ji e Pang Yukun trocarem olhares.",
+      "decision": "Chinês mantém pronome singular sem identificar qual deles fala. Um deles disse permanece sinalizado. Expressão escolar resolvida.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        667
+      ],
+      "problem": "Estimativa de 30–50 mil cavaleiros versus total de 120 mil.",
+      "decision": "Chinês usa 三五萬, estimativa de três a cinco dezenas de milhares. 20 mil+50 mil+50 mil fecha 120 mil, mas não prova qual cifra alterar. Os 200 mil atacantes podem corresponder a 120 mil menos destacamento de 20 mil, mais 100 mil aliados; hipótese coerente, não inventário confirmado.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        667
+      ],
+      "problem": "Precisão das distâncias em li entre Yuanzhou, Chang’an, capital de Liang e Passo Juyong.",
+      "decision": "Distâncias constam do chinês; preservar geografia ficcional sem recalcular a partir do mapa moderno. Título Zuo Pushe resolvido.",
+      "status": "open",
+      "level": "source-ambiguity"
+    }
+  ],
+  "openIssueGroups": 4,
+  "readerIntegrated": true,
+  "aggregateIntegrated": true,
+  "remotePublished": false,
+  "backup": "backups/iron-dynasty-pesquisa-chinesa-20261230",
+  "method": "Cotejo chinês dirigido efetuado no navegador interno na conversa anterior; aplicação autorizada agora. Correspondência por conteúdo, não somente número: locais 658–667 correspondem aos conteúdos chineses 656–665; 1157 ao conteúdo chinês 1164. Não renumerar a base.",
+  "extraConfirmations": [
+    {
+      "chapter": 663,
+      "result": "慶州 é a cidade da campanha de Liang; 青州 é Qingzhou de Xiao Ming. Mantida correção contextual já aplicada.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12410876"
+    },
+    {
+      "chapter": 664,
+      "result": "Chao Jun confirmado como 晁俊; nenhum nome fundido.",
+      "source": "https://tw.hjwzw.com/Book/Read/36205,12411445"
+    }
+  ]
+}

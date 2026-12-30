@@ -1,0 +1,58 @@
+{
+  "chapter": 413,
+  "title": "O projétil explosivo que ainda não deu certo",
+  "timestampUtc": "2026-12-29T17:42:57.881602+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\0eb9862d-f184-4897-a107-dcabc017fa8a\\Texto colado.txt",
+  "sourceSha256": "aa9b25128117128dfe9d6e7580b7a3cd561646ad8f0c2ab2865fd369b671f13b",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0413.txt",
+  "translationSha256": "adb2289e5ae55dc03cfc4383db7940454c40a5e623b1097080dd9025840859d0",
+  "status": "translated-with-explicit-technical-summaries",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "terminology": [
+    {
+      "source": "blossom shell",
+      "translation": "projétil explosivo",
+      "reason": "Sentido do termo na passagem; evita a tradução literal flor/casca."
+    },
+    {
+      "source": "export cannons domestically",
+      "translation": "vendas de canhões a outros territórios de Da Yu",
+      "reason": "O próprio parágrafo delimita comércio interno; não afirmar exportação internacional nessa frase."
+    }
+  ],
+  "doubts": [
+    {
+      "issue": "Mil canhões para doze galés é a estimativa expressa na fonte.",
+      "decision": "Número mantido como afirmação narrativa, sem validar capacidade de embarcações."
+    },
+    {
+      "issue": "Comparações históricas e afirmações técnicas de Xiao Ming.",
+      "decision": "Tratadas como narrativa ficcional, sem certificação ou desenvolvimento técnico."
+    }
+  ],
+  "adaptation": "Passagens com construção, acionamento, ajuste e aperfeiçoamento de munição explosiva, além de instruções de organização da fabricação e aperfeiçoamento de armas, substituídas por resumos explícitos. Não classificar como tradução integral literal.",
+  "backup": "backups/iron-dynasty-recuperado-0413-20261229",
+  "remainingUnprovided": [
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123,
+    1144
+  ]
+}

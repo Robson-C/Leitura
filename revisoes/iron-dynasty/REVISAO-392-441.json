@@ -1,0 +1,296 @@
+{
+  "missingInRange": [
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420
+  ],
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-28T12:41:47.663253+00:00",
+  "range": [
+    392,
+    441
+  ],
+  "portugueseChaptersRead": 40,
+  "method": "Leitura integral da redação portuguesa dos 40 capítulos disponíveis em 392–441; índice inglês localizado para todos eles; 411–420 ausentes na base e no índice. Quinze artigos ingleses consultados pelo navegador interno para cotejo seletivo. Não equivale a cotejo integral do inglês ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    395,
+    396,
+    397,
+    398,
+    400,
+    404,
+    405,
+    407,
+    408,
+    409,
+    410,
+    426,
+    437,
+    439,
+    441
+  ],
+  "rules": 21,
+  "replacements": 29,
+  "changedChapters": [
+    392,
+    393,
+    394,
+    395,
+    396,
+    401,
+    404,
+    405,
+    407,
+    408,
+    409,
+    426,
+    427,
+    437,
+    439,
+    441
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        392
+      ],
+      "issue": "Xiao Qi chama Wei de Terceiro Tio, enquanto a apresentação anterior enfatizava outra posição social.",
+      "decision": "Não deduzir identidade, parentesco oculto ou substituir o vocativo sem confirmação mais firme.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-392-trade-agreement/"
+    },
+    {
+      "chapters": [
+        394,
+        395
+      ],
+      "issue": "Há sete filhos adultos reunidos e depois referência ao Oitavo Príncipe.",
+      "decision": "Adulto não é sinônimo de todo filho existente; sem idade inequívoca, não alterar a contagem nem eliminar personagem.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-394-the-decision/"
+    },
+    {
+      "chapters": [
+        395,
+        396
+      ],
+      "issue": "O território de Wei estaria bloqueado, embora o contexto seja uma negociação de acesso comercial.",
+      "decision": "A fonte inglesa diz locked down. Pode significar acesso encaminhado, mas o acordo ainda será assinado. Mantido até confirmação, sem converter a frase em bloqueio militar ou tratado já concluído.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-395-royal-merchant-privilege/"
+    },
+    {
+      "chapters": [
+        396
+      ],
+      "issue": "Uma carruagem parece anunciar verbalmente a entrada no palácio.",
+      "decision": "O inglês também atribui o anúncio à carruagem de Luo Xin. Não escolher Luo Xin, mensageiro ou eunuco como falante por suposição.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-396-signing-the-agreement/"
+    },
+    {
+      "chapters": [
+        397
+      ],
+      "issue": "Luo Quan descreve mosqueteiros disparando enquanto cavalgam, embora cenas anteriores enfatizem infantaria.",
+      "decision": "A fonte inglesa repete firing while riding. Pode ser fala imprecisa; não converter em avanço a pé sem confirmação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-397-the-test/"
+    },
+    {
+      "chapters": [
+        398
+      ],
+      "issue": "Balão que cai é depois chamado de equipamento que não explode; descrição de amortecimento sugere segurança duvidosa.",
+      "decision": "O inglês mantém fall e explode. Sem substituição segura; alegações de segurança preservadas como ficção, sem validação prática ou otimização.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-398-profitable-hot-air-balloon/"
+    },
+    {
+      "chapters": [
+        399,
+        403,
+        409
+      ],
+      "issue": "Presentes são contados em cinco mil peças de tecido e depois mais de dez mil; a confissão do atentado passa por diferentes intermediários.",
+      "decision": "Pode haver presentes adicionais e etapas da investigação. Não mudar cifras, excluir agentes ou inventar transporte/interrogatório.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-399-the-test/"
+    },
+    {
+      "chapters": [
+        400
+      ],
+      "issue": "A noiva teria oito liteiras, mas depois entra em uma única.",
+      "decision": "Eight red sedan chairs também está no inglês. Possível confusão com liteira de oito carregadores, sem confirmação: não apagar oito nem inventar carregadores.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-400-grand-gifts/"
+    },
+    {
+      "chapters": [
+        401,
+        402
+      ],
+      "issue": "Manto atado, tâmaras, rito nupcial e dez meses de gravidez têm formulações culturais simplificadas.",
+      "decision": "Não converter calendário lunar em duração moderna, reinterpretar ritual ou certificar alegação fisiológica.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-401-wedding-night/"
+    },
+    {
+      "chapters": [
+        401
+      ],
+      "issue": "O ministério é chamado de repartições íntegras em passagem sobre gratificações e propina.",
+      "decision": "Pode ser um termo de baixa receita do posto traduzido literalmente ou comentário irônico. Não reatribuir virtude moral nem apagar a corrupção sem cotejo específico.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-401-wedding-night/"
+    },
+    {
+      "chapters": [
+        407,
+        425,
+        426
+      ],
+      "issue": "Capacidade dos estaleiros alterna sessenta navios no conjunto e vinte de uma classe; mestre e filho discutem anteparas.",
+      "decision": "Pode haver taxa por estaleiro e classes distintas. Não inserir por estaleiro como explicação ausente, nem corrigir engenharia naval por conta própria.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-407-high-yield/"
+    },
+    {
+      "chapters": [
+        408,
+        410
+      ],
+      "issue": "A refeição termina com todos meio satisfeitos e a descrição seguinte fala em satisfação; colheitas caídas coexistem com grão excedente.",
+      "decision": "O inglês confirma half full e harvests declined. Satisfação não exige saciedade total; colheita menor pode ainda gerar excedente. Não fabricar contradição numérica nem corrigir para colheita concluída.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-408-the-taste-of-french-fries/"
+    },
+    {
+      "chapters": [
+        409,
+        421,
+        438,
+        439
+      ],
+      "issue": "Descrições de armas, explosões, metalurgia e vapor contêm simplificações ou ambiguidades técnicas.",
+      "decision": "Não reconstruir, aperfeiçoar ou otimizar armamentos/procedimentos. Preservar texto ficcional e registrar limites, sem certificar exatidão técnica.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-409-the-progress-of-subordinates/"
+    },
+    {
+      "chapters": [
+        421
+      ],
+      "issue": "A máquina a vapor da era moderna é datada neste século sem marco temporal claro.",
+      "decision": "Não escolher século ou cronologia alternativa. Mantida a referência enquanto não houver fonte mais inequívoca.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-421-steam-explosion/"
+    },
+    {
+      "chapters": [
+        422,
+        423
+      ],
+      "issue": "Listas de feudos costeiros omitem um senhor citado antes; Sua Majestade aparece em vocativos.",
+      "decision": "Não tornar a lista exaustiva por suposição nem normalizar globalmente formas de tratamento que também são usadas em referência indireta.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-422-unfair-treaty/"
+    },
+    {
+      "chapters": [
+        424
+      ],
+      "issue": "O valor de vinte milhões inclui navios e artesãos; a frase sobre mensageiro confunde urgência de oitocentos li com distância percorrida.",
+      "decision": "A contrapartida não atribui preço unitário a cada artesão e oitocentos li pode ser categoria de entrega expressa. Sem recálculo, alteração de cifra ou distância nova.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-424-industrial-refinement/"
+    },
+    {
+      "chapters": [
+        429,
+        432,
+        436,
+        439
+      ],
+      "issue": "Datas e posições de colônias/portos, fronteiras e guerras misturam história real e mundo alternativo.",
+      "decision": "Não impor geografia ou cronologia real ao universo ficcional nem trocar Ryukyu por Taiwan por hipótese. Trinta/quarenta anos de ocupação também seguem sem harmonização especulativa.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-429-history/"
+    },
+    {
+      "chapters": [
+        430
+      ],
+      "issue": "Sakai nega fornecer pederneira logo depois de se discutir vazamento de mecha.",
+      "decision": "Sem confirmação da intenção da fala, manter a distinção presente, sem aperfeiçoar conteúdo de armamento ou presumir qual tecnologia seria o segredo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-430-siege-below-the-city/"
+    },
+    {
+      "chapters": [
+        437
+      ],
+      "issue": "Calças da pobreza e minas pobres e não descobertas são formulações pouco claras.",
+      "decision": "Não adivinhar termo histórico chinês nem determinar teor do minério sem confirmação. A narrativa geral continua compreensível.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-437-fei-yueers-handicrafts/"
+    },
+    {
+      "chapters": [
+        441
+      ],
+      "issue": "A lista associa pau-sapão ao preto e sua casca ao vermelho; urgência por 800 li reaparece.",
+      "decision": "O inglês repete sappanwood nos dois itens. Não substituir espécie vegetal, receita de corante ou distância com base em conhecimento externo não cotejado com o original.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-441-pingyangs-astonishment/"
+    },
+    {
+      "chapters": [
+        421
+      ],
+      "issue": "Os capítulos 411–420 estão ausentes; 421 retoma cena cujo início não está disponível.",
+      "decision": "Ausência confirmada no pacote e no índice atual da fonte. Preservada sem ponte narrativa, fusão ou renumeração.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-421-steam-explosion/"
+    }
+  ],
+  "sources": {
+    "392": "https://gravitytales.com/story/iron-dynasty/chapter-392-trade-agreement/",
+    "393": "https://gravitytales.com/story/iron-dynasty/chapter-393-blood-oath/",
+    "394": "https://gravitytales.com/story/iron-dynasty/chapter-394-the-decision/",
+    "395": "https://gravitytales.com/story/iron-dynasty/chapter-395-royal-merchant-privilege/",
+    "396": "https://gravitytales.com/story/iron-dynasty/chapter-396-signing-the-agreement/",
+    "397": "https://gravitytales.com/story/iron-dynasty/chapter-397-the-test/",
+    "398": "https://gravitytales.com/story/iron-dynasty/chapter-398-profitable-hot-air-balloon/",
+    "399": "https://gravitytales.com/story/iron-dynasty/chapter-399-the-test/",
+    "400": "https://gravitytales.com/story/iron-dynasty/chapter-400-grand-gifts/",
+    "401": "https://gravitytales.com/story/iron-dynasty/chapter-401-wedding-night/",
+    "402": "https://gravitytales.com/story/iron-dynasty/chapter-402-married-couple-together/",
+    "403": "https://gravitytales.com/story/iron-dynasty/chapter-403-the-truth-revealed/",
+    "404": "https://gravitytales.com/story/iron-dynasty/chapter-404-exile/",
+    "405": "https://gravitytales.com/story/iron-dynasty/chapter-405-feiyueers-observations/",
+    "406": "https://gravitytales.com/story/iron-dynasty/chapter-406-when-the-potatoes-ripen/",
+    "407": "https://gravitytales.com/story/iron-dynasty/chapter-407-high-yield/",
+    "408": "https://gravitytales.com/story/iron-dynasty/chapter-408-the-taste-of-french-fries/",
+    "409": "https://gravitytales.com/story/iron-dynasty/chapter-409-the-progress-of-subordinates/",
+    "410": "https://gravitytales.com/story/iron-dynasty/chapter-410-the-time-to-brew/",
+    "421": "https://gravitytales.com/story/iron-dynasty/chapter-421-steam-explosion/",
+    "422": "https://gravitytales.com/story/iron-dynasty/chapter-422-unfair-treaty/",
+    "423": "https://gravitytales.com/story/iron-dynasty/chapter-423-support/",
+    "424": "https://gravitytales.com/story/iron-dynasty/chapter-424-industrial-refinement/",
+    "425": "https://gravitytales.com/story/iron-dynasty/chapter-425-craftsmen-arrive/",
+    "426": "https://gravitytales.com/story/iron-dynasty/chapter-426-warship-launch/",
+    "427": "https://gravitytales.com/story/iron-dynasty/chapter-427-the-qi-kings-flag/",
+    "428": "https://gravitytales.com/story/iron-dynasty/chapter-428-sudden-incident/",
+    "429": "https://gravitytales.com/story/iron-dynasty/chapter-429-history/",
+    "430": "https://gravitytales.com/story/iron-dynasty/chapter-430-siege-below-the-city/",
+    "431": "https://gravitytales.com/story/iron-dynasty/chapter-431-intimidation-of-strength/",
+    "432": "https://gravitytales.com/story/iron-dynasty/chapter-432-three-bottom-lines/",
+    "433": "https://gravitytales.com/story/iron-dynasty/chapter-433-fanaticism/",
+    "434": "https://gravitytales.com/story/iron-dynasty/chapter-434-intimidation/",
+    "435": "https://gravitytales.com/story/iron-dynasty/chapter-435-salt-transport-bureau/",
+    "436": "https://gravitytales.com/story/iron-dynasty/chapter-436-salt-fields/",
+    "437": "https://gravitytales.com/story/iron-dynasty/chapter-437-fei-yueers-handicrafts/",
+    "438": "https://gravitytales.com/story/iron-dynasty/chapter-438-upgraded-tiger-cannon/",
+    "439": "https://gravitytales.com/story/iron-dynasty/chapter-439-field-cannons/",
+    "440": "https://gravitytales.com/story/iron-dynasty/chapter-440-claires-decision/",
+    "441": "https://gravitytales.com/story/iron-dynasty/chapter-441-pingyangs-astonishment/"
+  },
+  "nextSequentialChapter": 442,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-392-441-20261228",
+  "readerIntegrated": false,
+  "contextualRepairs": "Gabinete como cômodo; sujeito de reflexão em 405 e 439; referência conjugal em 404; retorno recente em 409; prazo em 426; galeões/administrador no contexto narrativo. Reparos na fonte inglesa explicitados nas regras. Nenhuma cifra alterada.",
+  "numericReview": "399: cinco mil mosquetes a cem taéis totalizam quinhentos mil. 408: rendimento de 32 contra 2 corresponde a dezesseis vezes; cem mu rendem 3.200. 409: 12.000 mais 8.000 totalizam 20.000. 423: um estaleiro grande, quatro médios e sete pequenos totalizam doze; metade de 26.000 é 13.000. 424: mil canhões a vinte mil totalizam vinte milhões; os preços atribuídos aos navios somam onze milhões e os artesãos integram a contrapartida, sem preço unitário declarado. 427: um mais três mais quatro mais quatro são doze novos navios, que com os três antigos totalizam quinze. Nenhuma cifra substituída.",
+  "sourceRepairAlreadyPresent": "411–420 ausentes nos arquivos e no índice consultado. A retomada em 421 pressupõe acontecimentos não disponíveis; nenhum complemento, capítulo ou renumeração criado."
+}

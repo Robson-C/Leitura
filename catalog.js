@@ -28,12 +28,13 @@
     return;
   }
   document.title = 'Leitura · Catálogo de histórias';
-  for (const item of books) {
+  for (const item of books.filter(item => !item.archived)) {
     const card = document.createElement('a');
     card.className = 'book-card';
     card.href = '?obra=' + item.id;
-    const symbol = document.createElement('span'); symbol.className = 'book-symbol';
-    symbol.setAttribute('aria-hidden','true'); symbol.textContent = item.symbol;
+    const symbol = document.createElement('img'); symbol.className = 'book-cover';
+    symbol.src = item.cover; symbol.alt = ''; symbol.width = 400; symbol.height = 600;
+    symbol.decoding = 'async';
     const title = document.createElement('h2'); title.textContent = item.title;
     const description = document.createElement('p'); description.textContent = item.description;
     const count = document.createElement('p'); count.className = 'book-availability';

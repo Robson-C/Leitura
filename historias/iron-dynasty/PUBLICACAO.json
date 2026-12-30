@@ -1,0 +1,25 @@
+{
+  "bookId": "iron-dynasty",
+  "canonicalChapters": 1184,
+  "entriesIncludingNote": 1185,
+  "separateNote": 1177.5,
+  "lastCanonicalNumber": 1184,
+  "numberingVersion": 0,
+  "storageKey": "entrelinhas.reading.iron-dynasty.v1",
+  "readerIntegrated": true,
+  "aggregateIntegrated": true,
+  "pendingChapters": [],
+  "reviewReport": "../../revisoes/iron-dynasty/AJUSTES-PESQUISA-CHINESA-20261230.md",
+  "uncertaintyGroupsFromRecoveredReview": 4,
+  "adaptedChapters": [
+    412,
+    413
+  ],
+  "offlinePublishedUtc": "2026-12-30T12:22:23.573632+00:00",
+  "remotePublished": false,
+  "backup": "backups/iron-dynasty-publicar-correcoes-20261230",
+  "lastEditorialAdjustmentUtc": "2026-12-30T12:04:15.573316+00:00",
+  "latestEditorialAdjustmentReport": "../../revisoes/iron-dynasty/AJUSTES-PESQUISA-CHINESA-20261230.md",
+  "offlinePublicationReport": "../../revisoes/iron-dynasty/PUBLICACAO-CORRECOES-20261230.md",
+  "publicationBlockingIssues": []
+}

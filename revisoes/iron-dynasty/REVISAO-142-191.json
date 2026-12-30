@@ -1,0 +1,261 @@
+{
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-24T12:02:16.222049+00:00",
+  "range": [
+    142,
+    191
+  ],
+  "portugueseChaptersRead": 50,
+  "method": "Leitura integral da redação portuguesa 142–191; os 50 artigos ingleses foram acessados pelo navegador interno antes da interrupção, e as passagens suspeitas foram cotejadas seletivamente na retomada. Não equivale a comparação integral frase a frase dos artigos ingleses nem ao cotejo com o chinês.",
+  "rules": 45,
+  "replacements": 46,
+  "changedChapters": [
+    142,
+    145,
+    146,
+    147,
+    149,
+    150,
+    152,
+    154,
+    155,
+    157,
+    159,
+    160,
+    161,
+    163,
+    165,
+    166,
+    168,
+    170,
+    179,
+    180,
+    183,
+    184,
+    188,
+    189,
+    190,
+    191
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        143,
+        145,
+        147
+      ],
+      "issue": "Cinco anos afastado no 147, seis no 145; o 147 diz ausente de Da Yu apesar da pena nas minas.",
+      "decision": "As expressões também constam do inglês. Não fixar cronologia nem substituir país por exército sem confirmação inequívoca.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-143-a-failed-scheme/"
+    },
+    {
+      "chapters": [
+        149
+      ],
+      "issue": "Dois milhões de domicílios, proporção de regulares/escravos e superioridade de dez para um aparecem sem delimitação clara do contingente comparado.",
+      "decision": "Preservar cifras. Não transformar comparação de forças em comparação populacional ou corrigir a razão por suposição.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-149-news-of-the-barbarians/"
+    },
+    {
+      "chapters": [
+        150,
+        151
+      ],
+      "issue": "Expressão resfriamento por água apertada obscura; cavernas a céu aberto e material do recurso interrompido também não ficam claros.",
+      "decision": "Não adivinhar método ou jazida, nem aperfeiçoar processo de armamentos. Manter como pendência da redação técnica da fonte.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-150-trial-production-of-cannons/"
+    },
+    {
+      "chapters": [
+        151,
+        167,
+        186
+      ],
+      "issue": "Chen Bingcao alterna com Chen Wenlong, e a estrutura de cargos varia.",
+      "decision": "O 186 identifica Wenlong como chefe de assuntos militares, sugerindo mistura de cargo e nome. Ainda sem confirmar cada ocorrência: não renomear globalmente.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-151-unexpected-disaster/"
+    },
+    {
+      "chapters": [
+        152
+      ],
+      "issue": "Viagem de 800 li com nove dias de ida e volta pode descrever distância ou modalidade de correio.",
+      "decision": "O inglês mantém 800-li journey e o mesmo prazo. Sem base para mudar unidade, distância ou duração.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-152-the-problem-of-saltpeper/"
+    },
+    {
+      "chapters": [
+        154
+      ],
+      "issue": "O grupo resiste depois da guerra bárbara, apesar de a invasão atual ainda não ter começado.",
+      "decision": "A frase também está no inglês. Pode aludir a guerra anterior; não substituí-la por revolta sem confirmação. Distinta do erro certo sobre os rebeldes no lago, corrigido no mesmo capítulo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-154-the-cannon-arrives/"
+    },
+    {
+      "chapters": [
+        156,
+        178
+      ],
+      "issue": "Luo Xin aparece diante do canhão; uma bala cai em terreno aberto perto de Lu Fei, que está sobre a muralha.",
+      "decision": "Ambas as posições constam da fonte. Registrar ambiguidade espacial, sem reposicionar pessoas ou trajetória por conjectura.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-156-breaching-the-walls/"
+    },
+    {
+      "chapters": [
+        160
+      ],
+      "issue": "Cinco taéis de peso a vinte wen por jin rendem dez wen; depende da relação local entre tael e jin.",
+      "decision": "O inglês mantém as três cifras. Não aplicar automaticamente a convenção de dezesseis taéis por jin nem alterar preço.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-160-a-nationwide-movement/"
+    },
+    {
+      "chapters": [
+        160,
+        161,
+        174
+      ],
+      "issue": "Horda Dourada e Canato da Tenda Dourada podem nomear a mesma entidade.",
+      "decision": "Não fazer padronização terminológica global sem confirmação adicional; a variação não altera os eventos deste lote.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-160-a-nationwide-movement/"
+    },
+    {
+      "chapters": [
+        164
+      ],
+      "issue": "Descrição de lentes grossas no centro aparece ao lado de lentes côncavas.",
+      "decision": "A fonte mantém essa combinação. Não reescrever óptica ou introduzir solução técnica como se fosse original.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-164-the-barbarians-trick/"
+    },
+    {
+      "chapters": [
+        165
+      ],
+      "issue": "Fire striker é soprado e depois lançado aceso, sem esclarecer o tipo do objeto.",
+      "decision": "Corrigido apenas o falso referente aceiro para acendedor genérico. Não escolher isqueiro moderno, pederneira, mecha ou outro mecanismo por adivinhação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-165-the-burning-fields/"
+    },
+    {
+      "chapters": [
+        166
+      ],
+      "issue": "Os guardas dizem estar treinando durante a noite do incêndio; não fica clara a relação entre treino e vigilância.",
+      "decision": "O inglês usa drilling. Não substituir por patrulhando só porque o contexto sugere uma guarda.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-166-the-loss/"
+    },
+    {
+      "chapters": [
+        169
+      ],
+      "issue": "Um menino pastor chama o pai e um pescador abandona rede e gado; o nome Qin sozinho também deixa o sujeito pouco explícito.",
+      "decision": "O inglês repete fisherman/net/cattle. Não trocar profissão, animais ou parentes por hipótese; o chamado de Qin Mu ao pai permite acompanhar a cena familiar sem inventar relação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-169-capture/"
+    },
+    {
+      "chapters": [
+        175
+      ],
+      "issue": "A distância dos arqueiros passa de cerca de cem para duzentos metros no mesmo confronto.",
+      "decision": "Sem explicitação de reposicionamento, manter a oscilação da fonte como pendência; não alterar distâncias para corrigir desempenho militar.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-175-the-power-of-fire-jars/"
+    },
+    {
+      "chapters": [
+        176,
+        177,
+        184
+      ],
+      "issue": "O príncipe espera o Khan, mas o estandarte é levado por Beishan; no 177 ele ainda repete a informação da chegada do Khan.",
+      "decision": "O 176 revela o engodo ao leitor, não a Xiao Ming. Diferença de conhecimento entre personagens, sem correção; Beishan ter visto artilharia antes também é revelação posterior, não necessariamente falha.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-176-barbarian-army/"
+    },
+    {
+      "chapters": [
+        181,
+        182
+      ],
+      "issue": "Todas as flechas acabam no 181, mas a reserva usa as últimas no 182.",
+      "decision": "Pode distinguir estoque da muralha de estoque da reserva; a fonte não explicita. Preservar e registrar, sem inventar novo carregamento.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-181-out-of-ammunition-out-of-supplies/"
+    },
+    {
+      "chapters": [
+        183,
+        184
+      ],
+      "issue": "Cerca de três mil cavalos permitem uma unidade adicional de mil cavaleiros; totais bárbaros antes e depois são aproximados.",
+      "decision": "Montarias de reserva e perdas aproximadas permitem leituras compatíveis. Não obrigar proporção um cavalo por soldado nem fechar um balanço exato não fornecido.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-183-unease/"
+    },
+    {
+      "chapters": [
+        185,
+        186
+      ],
+      "issue": "O acampamento cheio de soldados é chamado vazio no início do 186; taças e tigelas também oscilam.",
+      "decision": "Pode haver elipse de silêncio/espaço aberto, mas a redação não garante. Não alterar cenário ou recipientes por hipótese. Versos do material recebido preservados, sem buscar música ou completar letra.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-185-the-armys-anthem/"
+    }
+  ],
+  "sources": {
+    "142": "https://gravitytales.com/story/iron-dynasty/chapter-142-a-peerless-beauty/",
+    "143": "https://gravitytales.com/story/iron-dynasty/chapter-143-a-failed-scheme/",
+    "144": "https://gravitytales.com/story/iron-dynasty/chapter-144-the-benefits-of-cement/",
+    "145": "https://gravitytales.com/story/iron-dynasty/chapter-145-the-disgraced-general-niu-ben/",
+    "146": "https://gravitytales.com/story/iron-dynasty/chapter-146-official-appointment/",
+    "147": "https://gravitytales.com/story/iron-dynasty/chapter-147-xiao-mings-hidden-thoughts/",
+    "148": "https://gravitytales.com/story/iron-dynasty/chapter-148-the-iron-mold-is-completed/",
+    "149": "https://gravitytales.com/story/iron-dynasty/chapter-149-news-of-the-barbarians/",
+    "150": "https://gravitytales.com/story/iron-dynasty/chapter-150-trial-production-of-cannons/",
+    "151": "https://gravitytales.com/story/iron-dynasty/chapter-151-unexpected-disaster/",
+    "152": "https://gravitytales.com/story/iron-dynasty/chapter-152-the-problem-of-saltpeper/",
+    "153": "https://gravitytales.com/story/iron-dynasty/chapter-153-misfortunes-never-come-alone/",
+    "154": "https://gravitytales.com/story/iron-dynasty/chapter-154-the-cannon-arrives/",
+    "155": "https://gravitytales.com/story/iron-dynasty/chapter-155-the-world-shaking-cannon/",
+    "156": "https://gravitytales.com/story/iron-dynasty/chapter-156-breaching-the-walls/",
+    "157": "https://gravitytales.com/story/iron-dynasty/chapter-157-capturing-the-bandits/",
+    "158": "https://gravitytales.com/story/iron-dynasty/chapter-158-execution-by-cannon/",
+    "159": "https://gravitytales.com/story/iron-dynasty/chapter-159-searching-for-saltpeter-in-the-latrines/",
+    "160": "https://gravitytales.com/story/iron-dynasty/chapter-160-a-nationwide-movement/",
+    "161": "https://gravitytales.com/story/iron-dynasty/chapter-161-humiliation/",
+    "162": "https://gravitytales.com/story/iron-dynasty/chapter-162-preparations-before-the-war/",
+    "163": "https://gravitytales.com/story/iron-dynasty/chapter-163-the-wheat-is-ripe/",
+    "164": "https://gravitytales.com/story/iron-dynasty/chapter-164-the-barbarians-trick/",
+    "165": "https://gravitytales.com/story/iron-dynasty/chapter-165-the-burning-fields/",
+    "166": "https://gravitytales.com/story/iron-dynasty/chapter-166-the-loss/",
+    "167": "https://gravitytales.com/story/iron-dynasty/chapter-167-trap/",
+    "168": "https://gravitytales.com/story/iron-dynasty/chapter-168-the-militia-decree/",
+    "169": "https://gravitytales.com/story/iron-dynasty/chapter-169-capture/",
+    "170": "https://gravitytales.com/story/iron-dynasty/chapter-170-cangzhou-city/",
+    "171": "https://gravitytales.com/story/iron-dynasty/chapter-171-the-barbarians-arrive/",
+    "172": "https://gravitytales.com/story/iron-dynasty/chapter-172-the-blood-soaked-battlefield/",
+    "173": "https://gravitytales.com/story/iron-dynasty/chapter-173-bloody-battle/",
+    "174": "https://gravitytales.com/story/iron-dynasty/chapter-174-barbarian-archers/",
+    "175": "https://gravitytales.com/story/iron-dynasty/chapter-175-the-power-of-fire-jars/",
+    "176": "https://gravitytales.com/story/iron-dynasty/chapter-176-barbarian-army/",
+    "177": "https://gravitytales.com/story/iron-dynasty/chapter-177-cannons-open-fire/",
+    "178": "https://gravitytales.com/story/iron-dynasty/chapter-178-artillery-fire/",
+    "179": "https://gravitytales.com/story/iron-dynasty/chapter-179-the-delaying-tactic/",
+    "180": "https://gravitytales.com/story/iron-dynasty/chapter-180-night-raid/",
+    "181": "https://gravitytales.com/story/iron-dynasty/chapter-181-out-of-ammunition-out-of-supplies/",
+    "182": "https://gravitytales.com/story/iron-dynasty/chapter-182-retreat/",
+    "183": "https://gravitytales.com/story/iron-dynasty/chapter-183-unease/",
+    "184": "https://gravitytales.com/story/iron-dynasty/chapter-184-victorys-anthem/",
+    "185": "https://gravitytales.com/story/iron-dynasty/chapter-185-the-armys-anthem/",
+    "186": "https://gravitytales.com/story/iron-dynasty/chapter-186-return-in-triumph/",
+    "187": "https://gravitytales.com/story/iron-dynasty/chapter-187-shockwaves-through-the-court/",
+    "188": "https://gravitytales.com/story/iron-dynasty/chapter-188-ripples-in-changan/",
+    "189": "https://gravitytales.com/story/iron-dynasty/chapter-189-mixed-joy-and-sorrow/",
+    "190": "https://gravitytales.com/story/iron-dynasty/chapter-190-the-newspaper-arrives/",
+    "191": "https://gravitytales.com/story/iron-dynasty/chapter-191-the-maiden-yueer/"
+  },
+  "nextSequentialChapter": 192,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-142-191-20261224",
+  "readerIntegrated": false,
+  "contextualRepairs": "Grupo rebelde no lago confirmado pela própria cena e pelos 112–116; ordem dos irmãos no 159; alternância agrícola já descrita nos 50/76; lavoura incendiada nos 165–170; identidade do enviado no 180. Nenhum nome próprio ou cifra alterado.",
+  "discardedSuspicion": "No 143, dois mortos entre quatro antigos companheiros é compatível com Qin Mu e Wei Qing sobreviventes; não atribuir nomes aos mortos sem prova. Zhu Da é explicitamente pai de Wuliu no 169: não confundi-lo com Yier ou Sansi. Essa parte da dúvida familiar do relatório 92–141 fica esclarecida, sem reescrever o relatório histórico.",
+  "numericReview": "No 163, 10.000 mu a três dan rendem 30.000 dan; os 300.000 dan incluem explicitamente outras propriedades, portanto não são soma errada. No 169, 130 dan a cinquenta wen rendem 6.500 wen, compatíveis com mais de seis taéis. No 175, 26 mais quatro canhões perfazem 30. As milícias locais não equivalem por si só a autorização irrestrita de exércitos particulares. Nenhuma cifra alterada."
+}

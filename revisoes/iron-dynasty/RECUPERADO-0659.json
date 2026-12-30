@@ -1,0 +1,36 @@
+{
+  "chapter": 659,
+  "timestampUtc": "2026-12-29T18:14:02.700573+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\4df3d4d2-1155-4983-88b2-e512fe7e38d3\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0659-en.txt",
+  "sourceSha256": "02c74007b02e6b87bbe3828ed1821dfa5ff7ff469ee6468896e89d94bcebf618",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0659.txt",
+  "translationSha256": "c365419ce5f932b95d72b962e7d4470fbbbe6a45d94ef8809fbc1dd06143950d",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "adaptation": null,
+  "repairs": [
+    "Arrived in Qingzhou e mountains on both sides of Qingzhou corrigidos para a cidade/Capital de Liang. A seção se passa em Liang e explicita que ali não é Qingzhou.",
+    "One must eat one’s meal one bite at a time traduzido como comer uma garfada de cada vez, mantendo a ideia de avanço gradual."
+  ],
+  "doubts": [
+    "Guoyi Duwei mantido em itálico com a descrição genérica oficial militar. Não imposto equivalente hierárquico moderno sem confirmação.",
+    "Tenda cercada por um estranho carro de guerra: descrição espacial pouco clara preservada; não inventado modelo de veículo ou disposição.",
+    "Lu Fei ordered the cavalry to dispatch 20,000 musketeers: traduzido como ordem transmitida pelos cavaleiros. Função exata da cavalaria não é esclarecida na fonte; confirmar se necessário.",
+    "Quantidade de tropas e cordas, dimensões e velocidade da concentração preservadas como narrativa; não certificadas viabilidade nem escala.",
+    "Fonte sem título narrativo; removidos apenas Contents e repetição do número."
+  ],
+  "continuity": "658 encerra a avaliação da locomotiva; 659 continua com o apito, avaliação econômica e saída dos funcionários. Depois há mudança explícita para a Capital de Liang. Capítulo 660 ainda não recebido; continuidade posterior pendente.",
+  "remainingUnprovided": [
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667
+  ],
+  "backup": "backups/iron-dynasty-recuperado-0659-20261229"
+}

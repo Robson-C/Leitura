@@ -220,7 +220,7 @@
     if (location.hash === '#capitulo-' + id) render(id,true);
     else location.hash = 'capitulo-' + id;
   }
-  function hashChapter() { const match = location.hash.match(/^#capitulo-(\d+)$/); return match ? Number(match[1]) : null; }
+  function hashChapter() { const match = location.hash.match(/^#capitulo-(\d+(?:\.\d+)?)$/); return match ? Number(match[1]) : null; }
   for (const chapter of chapters) {
     const start = groupStart(chapter.id);
     if (!chapterGroups.has(start)) {

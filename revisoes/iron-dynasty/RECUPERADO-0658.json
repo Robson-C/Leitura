@@ -1,0 +1,38 @@
+{
+  "chapter": 658,
+  "timestampUtc": "2026-12-29T18:12:23.166051+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\a71eda7b-e425-4bb5-84eb-a4f1d7dfa607\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0658-en.txt",
+  "sourceSha256": "24cd752da9554f53963a6bb7cc639c053ca3be517d0724e00698b445e9b0407e",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0658.txt",
+  "translationSha256": "18bc7b93f1d097d983490262520b697838dc64d230c48cd7ccac478d66000f01",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "adaptation": null,
+  "repairs": [
+    "Your Highness padronizado como Vossa Majestade Imperial, tratamento usado no início e no fim do capítulo 657 para o mesmo governante.",
+    "Referência ao século XIX e a Stephenson explicitada como história conhecida por Xiao Ming, sem transportá-la para a cronologia vigente.",
+    "Disheveled appearance traduzido como desconcertados: a cena descreve o susto dos funcionários, não suas roupas ou cabelos."
+  ],
+  "doubts": [
+    "Cylinder car vertido como carro de cilindro em itálico. A fonte não explica essa denominação; não inventado nome técnico definitivo.",
+    "Atribuição da primeira locomotiva a George Stephenson em 1814 preservada como afirmação da fonte, sem certificação histórica ou substituição por outro inventor.",
+    "Descrição mecânica, desempenho comparado a bicicleta/cavalo e relação entre eficiência e velocidade preservados como narrativa; não validados como projeto de engenharia.",
+    "Via de cem metros seguida de descrição de circuito: extensão e forma preservadas sem inferir raio ou comprimento distinto.",
+    "Fonte sem título narrativo; removidos apenas Contents e repetição do número do capítulo."
+  ],
+  "continuity": "Fim do 657 anuncia a locomotiva por Lin Wentao; abertura do 658 mostra a reação da corte e prossegue com a demonstração. Ligação direta conferida. Capítulo 659 ainda não recebido; não declarar continuidade posterior conferida.",
+  "remainingUnprovided": [
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667
+  ],
+  "backup": "backups/iron-dynasty-recuperado-0658-20261229"
+}

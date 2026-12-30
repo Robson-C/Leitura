@@ -1,0 +1,503 @@
+{
+  "missingInRange": [
+    1062
+  ],
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-28T20:11:49.092125+00:00",
+  "range": [
+    1042,
+    1091
+  ],
+  "portugueseChaptersRead": 49,
+  "method": "Leitura integral da redação portuguesa 1042–1091, com a lacuna histórica 1062 preservada; referências dos 49 capítulos disponíveis localizadas no índice inglês. Vinte e cinco artigos ingleses consultados pelo navegador interno para cotejo seletivo das passagens suspeitas. Não equivale a cotejo integral do inglês ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    1043,
+    1046,
+    1047,
+    1048,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    1057,
+    1058,
+    1059,
+    1063,
+    1067,
+    1069,
+    1070,
+    1075,
+    1076,
+    1080,
+    1081,
+    1084,
+    1087,
+    1089,
+    1090,
+    1091
+  ],
+  "rules": 68,
+  "replacements": 72,
+  "changedChapters": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1048,
+    1049,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    1055,
+    1056,
+    1057,
+    1058,
+    1059,
+    1060,
+    1065,
+    1066,
+    1067,
+    1069,
+    1070,
+    1072,
+    1073,
+    1074,
+    1075,
+    1076,
+    1080,
+    1081,
+    1083,
+    1084,
+    1088,
+    1090,
+    1091
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        1042,
+        1043,
+        1044
+      ],
+      "issue": "Textos expõem assassinatos e opressão colonial como decisões de personagens e políticas racistas do império ficcional.",
+      "decision": "Preservados acontecimentos e pontos de vista da obra, sem tratá-los como avaliação do revisor ou aperfeiçoar métodos operacionais.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1042-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1043-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1044-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1045,
+        1046,
+        1047,
+        1048,
+        1049
+      ],
+      "issue": "Fei Tong é chamado bisneto de Fei Ji, embora a sequência identifique Fei Ji como irmão do avô e tio-avô de Fei Yuhe; o 1049 fala neto do irmão. Fei Tong também era adulto com filho no 996.",
+      "decision": "Fonte inglesa consultada repete as inconsistências; não reconstruída genealogia, idade ou identidade por suposição.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1045-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1046-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1047-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter1048/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1049-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1047
+      ],
+      "issue": "Situação da vítima passa de desconhecida a sem risco de vida no mesmo diálogo. Li San passa a receber uma tarefa antes associada a Wang Xuan.",
+      "decision": "Preservadas atualização de notícia e identidades; não assumir morte ou fundir os responsáveis pela inteligência.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1047-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1048
+      ],
+      "issue": "Índice escreve Chapter1048 sem espaço; slug é chapter1048 e não segue o padrão dos demais.",
+      "decision": "Artigo conferido pelo link real do índice e registrado sem alterar número do TXT.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter1048/"
+      ]
+    },
+    {
+      "chapters": [
+        1050
+      ],
+      "issue": "Anúncio de dois métodos é seguido de Primeiro, e avaliações em dois aspectos, sem um segundo item explícito.",
+      "decision": "Fonte inglesa tem a mesma enumeração; não inventado segundo método nem alterado número.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1050-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1051,
+        1052
+      ],
+      "issue": "Filho de Wang Chengye é chamado Xiao Yue no 1051, mas Wang Ze no 1052; Xiao Yue já aparece como filho do Duque Tang.",
+      "decision": "Inglês mantém as duas formas; não substituir nome por hipótese sem original.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1051-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1052-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1053
+      ],
+      "issue": "Última reflexão faz o império querer viver uma vida deslumbrante, embora a cena trate dos trabalhadores. O diálogo de segurança também muda de você para intimidar a mim.",
+      "decision": "Inglês conserva os referentes; registrados sem atribuir novo sujeito por suposição. Public outcry tratado como repercussão, sem inverter a reação favorável explícita.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1053-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1053,
+        1055,
+        1056,
+        1057
+      ],
+      "issue": "Decreto ainda será anunciado amanhã, mas já foi discutido na corte; Ge é afastado, depois pede retorno e continua com influência. Sucessão hereditária passa a competição com funcionários.",
+      "decision": "Preservada sequência política e intenção declarada; não harmonizar a ideologia do protagonista ou remover aparentes contradições.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1053-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1055-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1056-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1057-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1054,
+        1055
+      ],
+      "issue": "Mercadorias privadas parece referir-se a interesses ideológicos inseridos nas aulas; a fonte usa private goods. Restrição imperial é apresentada ao mesmo tempo como necessária e como pergunta.",
+      "decision": "Não transformar a expressão em contrabando ou corrupção material sem evidência; mantida ambiguidade.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1054-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1055-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1057
+      ],
+      "issue": "Lua do Ocidente é redonda parece uma versão incompleta de expressão comparativa.",
+      "decision": "Inglês também omite comparação; não acrescentar mais redonda como certeza do original.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1057-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1058,
+        1059
+      ],
+      "issue": "Li Chengwan é chamado Dalan pelo pai; o pai quer que se torne oficial numa fábrica.",
+      "decision": "Pode ser apelido e função administrativa; não trocar nome nem cargo por suposição.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1058-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1059-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1060,
+        1061
+      ],
+      "issue": "Narrativa alterna Victoria/Vitória, princesa/rainha e alteza real; América do Sul aparece como possessão britânica comparável à Índia.",
+      "decision": "Preservados títulos e geografia próprios da fonte; sem padronização histórica global.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1060-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1061-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1063
+      ],
+      "issue": "Telefone é apresentado como já instalado, mas a base não contém capítulo 1062, também ausente do índice inglês.",
+      "decision": "Lacuna preservada sem inventar capítulo, ligação narrativa ou renumeração.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1063-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1063,
+        1064
+      ],
+      "issue": "Governar sem reger é semanticamente pouco nítido; projeções demográficas e declarações sobre a independência indiana são opiniões e afirmações ficcionais.",
+      "decision": "Não substituir por modalidade administrativa deduzida nem certificar alegações históricas.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1063-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1064-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1065,
+        1066
+      ],
+      "issue": "Combate naval, morteiros, munição e desempenho recebem descrição técnica e contagens; a velocidade narrativa comprime fases do combate.",
+      "decision": "Sem reconstruir procedimentos, validar alcances ou melhorar armas e táticas; correções apenas linguísticas independentes.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1065-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1066-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1067,
+        1068
+      ],
+      "issue": "Cronologia e descrição do combate usam termos técnicos pouco precisos; baixas em Jakarta são depois alteradas para duas mil no 1076, contra 1.300 no 1068.",
+      "decision": "Não harmonizadas contagens de baixas nem reconstruído funcionamento de armas.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1067-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1068-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1068,
+        1069
+      ],
+      "issue": "Narrativa de Daqing reúne profundidades e cronologia tecnológica, além de alegações históricas sobre a busca japonesa por petróleo.",
+      "decision": "Dados preservados como ficção, sem certificar exploração, resistência de materiais ou procedimentos de perfuração.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1068-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1069-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1069
+      ],
+      "issue": "Após o protagonista pegar um projétil, o sujeito de ficou morrendo de medo é ambíguo; a continuação descreve a repreensão a Qian Dafu.",
+      "decision": "Corrigido apenas levou para pegou, confirmado pela cena do 1041; não trocado o sujeito do medo por hipótese.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1069-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1070
+      ],
+      "issue": "O jovem oficial é chamado Klaus numa fala e Philine na apresentação posterior; o inglês consultado mantém ambos.",
+      "decision": "Não fundidos nomes por suposição nem criado novo oficial.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1070-19/"
+      ]
+    },
+    {
+      "chapters": [
+        1071,
+        1072,
+        1073
+      ],
+      "issue": "Primeiro se afirma que os holofotes não foram ligados por costume, depois que foram mantidos desligados como exceção. Combate contém contagens, cadências e procedimentos.",
+      "decision": "Contradição de luz mantida; sem reconstruir desempenho, corrigir táticas, criar instruções ou certificar capacidades navais.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1071-19/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1072-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1073-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1075
+      ],
+      "issue": "Impostos de sessenta e quarenta milhões, remessas de lucros, noventa bilhões de valor nominal e aumento de três bilhões do PIB não permitem fechar o cálculo de um décimo da receita.",
+      "decision": "Inglês confirma todos os números; não confundir estoque monetário, receitas patrimoniais e impostos, nem criar valor-base ausente.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1075-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1076
+      ],
+      "issue": "Vinte mil baixas são chamadas metade do pessoal de combate depois de cinquenta e sete mil combatentes; a fala seguinte explica quarenta mil disponíveis.",
+      "decision": "Preservada distinção entre efetivo total e força disponível. Estimativa anterior de trinta mil e baixas de Jakarta registradas sem recalcular.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1076-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1077,
+        1078
+      ],
+      "issue": "Suleiman III, independência grega, controle do Peloponeso, Crimeia e fronteira otomana misturam cronologia alternativa e afirmações históricas.",
+      "decision": "Não substituir governantes, datas ou território por equivalentes da história real; não certificar as alegações.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1077-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1078-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1079,
+        1080,
+        1081
+      ],
+      "issue": "Pérsia e Império Otomano são situados na Ásia Central; língua árabe e capital Ctesiphon são adotadas pela fonte. Viagem de dez a quinze dias é depois chamada seis meses.",
+      "decision": "Inglês confirma os trechos consultados. Não trocar capital, idioma ou duração sem evidência do original.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1079-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1080-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1081-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1083,
+        1084
+      ],
+      "issue": "Tratado se passa sob cabeçalho Ctesiphon embora a frota chegue a Abbas; viagem de três meses pode abranger trajetos e espera; custos de proteção são negociados após gratuidade do petróleo.",
+      "decision": "Mantidas localidades e durações, sem deslocar a cena. Gratuidade do recurso não foi presumida como gratuidade de todos os serviços.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1083-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1084-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1085,
+        1086
+      ],
+      "issue": "Cao Zheng-tong varia graficamente na obra; Qing narra ter abrigado pirata já capturado e depois planeja fuga com ele. Identificação dos agentes infiltrados permanece deliberadamente limitada.",
+      "decision": "Não inventada soltura do pirata, nova biografia ou identidade completa; preservar plano narrativo.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1085-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1086-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1087,
+        1088
+      ],
+      "issue": "Coalizão de cinco nações passa a três países além dos britânicos; cinquenta mil europeus não é o mesmo que o efetivo total com indianos. Quarenta e um mil rendidos aparecem no 1088.",
+      "decision": "Inglês confirma a contagem de três; não converter categorias ou calcular baixas por subtração de inventários diferentes.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1087-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1088-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1086
+      ],
+      "issue": "Chang Yuzhu se identifica como comandante do 1º Regimento da 1ª Divisão, frente ao Quinto Regimento da Terceira Divisão no 1008.",
+      "decision": "Mantidos identificação e número da fonte; não presumir promoção, transferência ou erro a corrigir sem confirmação.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1086-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1089
+      ],
+      "issue": "Navios de guerra chegam a Qingzhou e prisioneiros seguem a Qingzhou de trem; a fonte inglesa usa Qingzhou nos dois pontos. Vendados impediria a visão deles, mas não necessariamente seu reconhecimento por terceiros.",
+      "decision": "Não trocar cidade de chegada por Dengzhou nem transformar venda em capuz sem confirmação.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1089-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1090
+      ],
+      "issue": "Provérbio da mosca e ovo rachado é traduzido de forma literal; discar número contrasta com telefone de manivela anterior.",
+      "decision": "Preservada metáfora e tecnologia da fonte; não reconstruir sistema telefônico ou inserir explicação causal ausente.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1090-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1091
+      ],
+      "issue": "Ren He menciona mortes de Cao Kun e filho, embora estivessem capturados; mensagem telegráfica diz estar seguro quando planeja avisar a família do perigo.",
+      "decision": "Pode ser antecipação ou código não explicado. Não declarar morte factual nem decifrar ou acrescentar conteúdo à mensagem.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1091-18/"
+      ]
+    }
+  ],
+  "sources": {
+    "1042": "https://gravitytales.com/story/iron-dynasty/chapter-1042-19/",
+    "1043": "https://gravitytales.com/story/iron-dynasty/chapter-1043-19/",
+    "1044": "https://gravitytales.com/story/iron-dynasty/chapter-1044-19/",
+    "1045": "https://gravitytales.com/story/iron-dynasty/chapter-1045-19/",
+    "1046": "https://gravitytales.com/story/iron-dynasty/chapter-1046-19/",
+    "1047": "https://gravitytales.com/story/iron-dynasty/chapter-1047-19/",
+    "1048": "https://gravitytales.com/story/iron-dynasty/chapter1048/",
+    "1049": "https://gravitytales.com/story/iron-dynasty/chapter-1049-19/",
+    "1050": "https://gravitytales.com/story/iron-dynasty/chapter-1050-19/",
+    "1051": "https://gravitytales.com/story/iron-dynasty/chapter-1051-19/",
+    "1052": "https://gravitytales.com/story/iron-dynasty/chapter-1052-19/",
+    "1053": "https://gravitytales.com/story/iron-dynasty/chapter-1053-19/",
+    "1054": "https://gravitytales.com/story/iron-dynasty/chapter-1054-19/",
+    "1055": "https://gravitytales.com/story/iron-dynasty/chapter-1055-19/",
+    "1056": "https://gravitytales.com/story/iron-dynasty/chapter-1056-19/",
+    "1057": "https://gravitytales.com/story/iron-dynasty/chapter-1057-19/",
+    "1058": "https://gravitytales.com/story/iron-dynasty/chapter-1058-18/",
+    "1059": "https://gravitytales.com/story/iron-dynasty/chapter-1059-19/",
+    "1060": "https://gravitytales.com/story/iron-dynasty/chapter-1060-19/",
+    "1061": "https://gravitytales.com/story/iron-dynasty/chapter-1061-19/",
+    "1063": "https://gravitytales.com/story/iron-dynasty/chapter-1063-19/",
+    "1064": "https://gravitytales.com/story/iron-dynasty/chapter-1064-19/",
+    "1065": "https://gravitytales.com/story/iron-dynasty/chapter-1065-19/",
+    "1066": "https://gravitytales.com/story/iron-dynasty/chapter-1066-19/",
+    "1067": "https://gravitytales.com/story/iron-dynasty/chapter-1067-18/",
+    "1068": "https://gravitytales.com/story/iron-dynasty/chapter-1068-19/",
+    "1069": "https://gravitytales.com/story/iron-dynasty/chapter-1069-19/",
+    "1070": "https://gravitytales.com/story/iron-dynasty/chapter-1070-19/",
+    "1071": "https://gravitytales.com/story/iron-dynasty/chapter-1071-19/",
+    "1072": "https://gravitytales.com/story/iron-dynasty/chapter-1072-18/",
+    "1073": "https://gravitytales.com/story/iron-dynasty/chapter-1073-18/",
+    "1074": "https://gravitytales.com/story/iron-dynasty/chapter-1074-18/",
+    "1075": "https://gravitytales.com/story/iron-dynasty/chapter-1075-18/",
+    "1076": "https://gravitytales.com/story/iron-dynasty/chapter-1076-18/",
+    "1077": "https://gravitytales.com/story/iron-dynasty/chapter-1077-18/",
+    "1078": "https://gravitytales.com/story/iron-dynasty/chapter-1078-18/",
+    "1079": "https://gravitytales.com/story/iron-dynasty/chapter-1079-18/",
+    "1080": "https://gravitytales.com/story/iron-dynasty/chapter-1080-18/",
+    "1081": "https://gravitytales.com/story/iron-dynasty/chapter-1081-18/",
+    "1082": "https://gravitytales.com/story/iron-dynasty/chapter-1082-18/",
+    "1083": "https://gravitytales.com/story/iron-dynasty/chapter-1083-18/",
+    "1084": "https://gravitytales.com/story/iron-dynasty/chapter-1084-18/",
+    "1085": "https://gravitytales.com/story/iron-dynasty/chapter-1085-18/",
+    "1086": "https://gravitytales.com/story/iron-dynasty/chapter-1086-18/",
+    "1087": "https://gravitytales.com/story/iron-dynasty/chapter-1087-18/",
+    "1088": "https://gravitytales.com/story/iron-dynasty/chapter-1088-18/",
+    "1089": "https://gravitytales.com/story/iron-dynasty/chapter-1089-18/",
+    "1090": "https://gravitytales.com/story/iron-dynasty/chapter-1090-18/",
+    "1091": "https://gravitytales.com/story/iron-dynasty/chapter-1091-18/"
+  },
+  "nextSequentialChapter": 1092,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-1042-1091-20261228",
+  "readerIntegrated": false,
+  "contextualRepairs": "Sujeitos, referentes e sentidos de expressões corrigidos apenas em ocorrências determinadas pelo contexto. Termo gabinete aplicado às referências espaciais verificadas. Inclui erros também presentes no inglês; não implica conferência do chinês.",
+  "numericReview": "Nenhuma cifra alterada. Contagens militares, distâncias, valores e datas divergentes foram registradas sem harmonização. As proporções aproximadas não foram tratadas como inventários exatos.",
+  "sourceRepairAlreadyPresent": "Há 49 capítulos disponíveis na faixa 1042–1091; o 1062 está ausente do pacote e do índice consultado. Lacunas históricas preservadas. Nenhum capítulo, diálogo ou complemento narrativo criado."
+}

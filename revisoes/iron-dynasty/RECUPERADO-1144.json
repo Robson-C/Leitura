@@ -1,0 +1,39 @@
+{
+  "chapter": 1144,
+  "timestampUtc": "2026-12-29T18:07:20.318623+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\19d433d4-7e2d-46ff-a2d3-2367cb9069be\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-1144-en.txt",
+  "sourceSha256": "2706550ae2629f58f33de7a2719acab80d1934661dc94a3aa074039b0e65d61d",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-1144.txt",
+  "translationSha256": "16377bf6c19f03b7319e5abf913875bb330f5e69ca604aec81ecdf1c433d0fb6",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "adaptation": null,
+  "repairs": [
+    "Removida prévia inicial duplicada, truncada em Ho, seguida imediatamente da mesma abertura completa. Abertura traduzida uma única vez.",
+    "King-class padronizado como classe Rei conforme 1143.",
+    "Lame duck traduzido como alvo indefeso pelo contexto de vulnerabilidade; não como pato literal."
+  ],
+  "doubts": [
+    "Vinte milhões de habitantes, cronologia industrial e colonial e previsões de colapso preservados como afirmações da fonte, sem certificação histórica ou econômica.",
+    "Afirmação inicial de bloqueio total é qualificada posteriormente pelo relatório de Cui Shang’an; preservadas ambas as perspectivas.",
+    "Fonte não fornece título narrativo, apenas repete Chapter 1144; não inventado título."
+  ],
+  "continuity": "Conferidos fim de 1143, capítulo recebido integral e início de 1145. O desfecho naval continua no 1144; a fala final de Pang Yukun é respondida por Zhan Xingchang no 1145. Sem ponte narrativa acrescentada.",
+  "remainingUnprovided": [
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123
+  ],
+  "backup": "backups/iron-dynasty-recuperado-1144-20261229"
+}

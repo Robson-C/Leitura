@@ -24,14 +24,18 @@ jobs:
           node --check books.js
           node --check catalog.js
           node --check historias/almighty-game-designer/chapters.js
+          for part in historias/iron-dynasty/chapters*.js; do node --check "$part"; done
           node tests/reader.test.cjs
       - name: Preparar somente os arquivos públicos
         run: |
           mkdir _site
           cp index.html styles.css app.js chapters.js _site/
           cp books.js catalog.js _site/
+          cp -R assets _site/
           mkdir -p _site/historias/almighty-game-designer
-          cp historias/almighty-game-designer/chapters.js _site/historias/almighty-game-designer/
+          cp historias/almighty-game-designer/chapters*.js _site/historias/almighty-game-designer/
+          mkdir -p _site/historias/iron-dynasty
+          cp historias/iron-dynasty/chapters*.js _site/historias/iron-dynasty/
           touch _site/.nojekyll
       - name: Configurar Pages
         uses: actions/configure-pages@v5

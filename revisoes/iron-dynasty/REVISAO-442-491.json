@@ -1,0 +1,365 @@
+{
+  "missingInRange": [],
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-28T13:03:15.105410+00:00",
+  "range": [
+    442,
+    491
+  ],
+  "portugueseChaptersRead": 50,
+  "method": "Leitura integral da redação portuguesa 442–491, sem lacunas nesta faixa; referências dos 50 capítulos localizadas no índice inglês. Vinte artigos ingleses consultados pelo navegador interno para cotejo seletivo das passagens suspeitas. Não equivale a cotejo integral do inglês ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    442,
+    446,
+    447,
+    448,
+    449,
+    453,
+    463,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    474,
+    483,
+    484,
+    488,
+    489,
+    490,
+    491
+  ],
+  "rules": 31,
+  "replacements": 41,
+  "changedChapters": [
+    442,
+    446,
+    447,
+    448,
+    449,
+    452,
+    453,
+    455,
+    456,
+    459,
+    460,
+    463,
+    465,
+    466,
+    468,
+    469,
+    470,
+    471,
+    478,
+    483,
+    487,
+    489,
+    490
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        442,
+        443
+      ],
+      "issue": "Feng Deshui aparece como ministro; Xiao Wan organiza a trupe; o título da peça varia entre forma curta e longa.",
+      "decision": "Não fundir Xiao Wan e Xiao Huan nem presumir promoção de Feng. Título abreviado pode ser uso informal; versos fornecidos mantidos, sem buscar ou acrescentar música.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-442-impressing-everyone/"
+    },
+    {
+      "chapters": [
+        444,
+        445
+      ],
+      "issue": "O texto fala em roupas de baixo antigas após dizer antes que não existia roupa íntima; mistura suporte imediato com prevenção de flacidez.",
+      "decision": "Pode distinguir faixas antigas de peças modernas. Não apagar as peças anteriores, acrescentar idade a modelos ou certificar alegações fisiológicas.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-444-the-noblewomens-imagination/"
+    },
+    {
+      "chapters": [
+        445,
+        447,
+        458,
+        459,
+        460
+      ],
+      "issue": "Fabricação de fio de aço e terminologia composta da máquina a vapor incluem simplificações; Jenny e tear são tratados juntos.",
+      "decision": "Não reescrever engenharia nem normalizar composta para dupla ação sem original inequívoco. Preservar o texto ficcional, sem atestar os procedimentos como orientação técnica.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-445-great-success/"
+    },
+    {
+      "chapters": [
+        446,
+        448,
+        450,
+        451
+      ],
+      "issue": "Retirada completa de tropas vira limite de autodefesa e depois acordo para dois mil soldados; número de navios vindos de Manila aparece como oito duas vezes.",
+      "decision": "As negociações podem fazer concessões entre visitas. Não tratar concessão posterior como erro, nem somar duas levas de oito quando o contexto pode estar repetindo a mesma transferência.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-446-negotiation-bottom-line/"
+    },
+    {
+      "chapters": [
+        449
+      ],
+      "issue": "Claire parece olhar para Sakai dentro do gabinete, mas Sakai aparece em conversa externa depois.",
+      "decision": "A fonte também menciona o olhar. Não reconstruir a presença na sala ou acrescentar deslocamento do personagem.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-449-the-final-negotiation/"
+    },
+    {
+      "chapters": [
+        452,
+        453,
+        455,
+        456
+      ],
+      "issue": "Beisha, Goryeo e Ilha Chang alternam unidades e denominações; residência temporária é chamada de escritório ou posto de comando.",
+      "decision": "Não converter li em milhas nem impor geografia moderna. Não trocar o tipo da residência sem confirmação, embora a origem como casa confiscada esteja clara.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-452-the-goryeo-navy/"
+    },
+    {
+      "chapters": [
+        454,
+        479,
+        480,
+        484,
+        488,
+        489
+      ],
+      "issue": "A guarnição holandesa aparece como dois mil, depois setecentos; baixas e desembarque de doze mil não têm distribuição detalhada. População total de Ryukyu e trabalhadores também diferem.",
+      "decision": "Não supor que trabalhadores agrícolas sejam toda a população; não reconstruir mortos ou reforços pela diferença. Setecentos perdidos depois não fecha sozinho a guarnição anterior.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-454-captured/"
+    },
+    {
+      "chapters": [
+        455
+      ],
+      "issue": "O raciocínio final alterna não querer imaginar o pior e preparar-se para o pior; citação histórica de Juehua mistura homens e localidades.",
+      "decision": "Preferência emocional e preparação podem coexistir. Não corrigir Baling ou o total histórico sem original mais firme.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-455-chrysanthemum-island/"
+    },
+    {
+      "chapters": [
+        457
+      ],
+      "issue": "Abalone de uma ou quatro cabeças parece designar classificação comercial por tamanho, não anatomia literal.",
+      "decision": "Sem definição de unidade no trecho, não inserir peso ou contagem por massa e não inventar conversão. Termo registrado como pouco transparente.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-457-the-return-of-bei-shan/"
+    },
+    {
+      "chapters": [
+        458,
+        462,
+        477,
+        478,
+        479
+      ],
+      "issue": "Cronologia mistura um mês de pesquisa, mês de agitação e partida em março; treinamento é resumido.",
+      "decision": "Os períodos podem ocorrer em paralelo e os intervalos não são todos datados. Não acrescentar ou retirar meses para fechar uma linha temporal por suposição.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-458-bei-shans-ambition/"
+    },
+    {
+      "chapters": [
+        460,
+        461,
+        462,
+        483,
+        484,
+        486,
+        487
+      ],
+      "issue": "Nomenclatura e desempenho de armas, raiamento, munição, alcance e treino contêm possíveis confusões da fonte.",
+      "decision": "Não reconstruir nem aperfeiçoar fabricação, munição, emprego tático ou capacidade de armamentos. Nenhuma especificação técnica alterada; o cotejo de 483 limita-se ao sentido de uma demonstração entre aliados.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-460-another-surprise/"
+    },
+    {
+      "chapters": [
+        462,
+        469,
+        470
+      ],
+      "issue": "Yong pede pederneira na convocação, mas recebe mecha no depósito; a frase sobre irmãos e herdeiro também é ambígua.",
+      "decision": "Não mudar a arma entregue ou criar venda secreta; 470 confirma a entrega de mecha. Elder brother e Crown Prince também estão no inglês, sem escolha segura entre pai, tio e irmão.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-462-traitorous-merchants/"
+    },
+    {
+      "chapters": [
+        464,
+        465,
+        466
+      ],
+      "issue": "A reforma alterna consenso e dois terços; a família Fei passa de quatro a três gerações de altos oficiais.",
+      "decision": "Consenso pode ser descrição geral de deliberação. Não definir mecanismo constitucional novo nem corrigir número de gerações sem fonte inequívoca.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-464-government-reform/"
+    },
+    {
+      "chapters": [
+        467
+      ],
+      "issue": "A resposta sobre grande honra presume que o médico admitiu que a academia mal se sustenta, o que a saudação anterior não diz.",
+      "decision": "O inglês repete a passagem. Pode haver jogo verbal perdido ou frase corrompida; não inventar admissão do médico ou substituir a resposta por fala nova.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-467-the-chief-noble-clan/"
+    },
+    {
+      "chapters": [
+        468,
+        469
+      ],
+      "issue": "Escola de Direito pode referir-se ao legalismo ou ao ensino jurídico; a classificação filosófica de dois oficiais é intencionalmente ampla.",
+      "decision": "Não confundir legalismo clássico com direito moderno nem uniformizar o nome da instituição por hipótese.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-468-the-true-face-of-pang-yukun/"
+    },
+    {
+      "chapters": [
+        469
+      ],
+      "issue": "Ninguém respeitava Yong, exceto o imperador, parece inverter o sentido esperado: Yong só respeitaria o imperador.",
+      "decision": "A fonte inglesa diz no one paid him much respect. Apesar da suspeita, as duas leituras são narrativamente possíveis; mantido até confirmação mais forte.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-469-prince-yong-arrives/"
+    },
+    {
+      "chapters": [
+        471,
+        472,
+        473,
+        474,
+        475
+      ],
+      "issue": "O médico é condenado, solto e usado na disputa política; a redação apresenta o relatório inicial como envenenamento e depois suicídio.",
+      "decision": "Essas revelações e manobras pertencem ao enredo, não autorizam criar crime, sentença ou testemunho novo. Não modificar alegações jurídicas da ficção como se fossem análise legal real.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-471-the-death-of-doctor-sun/"
+    },
+    {
+      "chapters": [
+        474,
+        475,
+        476
+      ],
+      "issue": "Teimosia pode significar firmeza de caráter; letrados vão à residência e depois encontram Xie numa casa de chá; ferimentos quase fatais são depois descritos como não graves.",
+      "decision": "O inglês consultado distingue stubborn e tough sem resolver o registro exato. Localização pode ser busca seguida de encontro; gravidade segue contraditória, sem inventar recuperação clínica.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-474-divide-and-conquer/"
+    },
+    {
+      "chapters": [
+        477
+      ],
+      "issue": "População de 450 mil e seis mil crianças elegíveis não esclarece se se trata de cidade, prefeitura ou matrícula imediata.",
+      "decision": "Não tratar taxa baixa como prova automática de erro e não mudar o número de alunos ou abrangência territorial.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-477-public-school/"
+    },
+    {
+      "chapters": [
+        478,
+        479,
+        480,
+        488,
+        489,
+        490
+      ],
+      "issue": "Menkse passa a Michira; Zeeland e Ryukyu também são ligados a Taiwan; a fortaleza em estrela é descrita com quatro lados.",
+      "decision": "Denominações e geografia também variam na fonte. Não unificar as fortalezas, substituir Ryukyu por Taiwan ou redesenhar a fortificação por suposição.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-478-japanese-uprising-in-ryukyu/"
+    },
+    {
+      "chapters": [
+        479,
+        481,
+        482,
+        483
+      ],
+      "issue": "Navios custam mais de um milhão, mas só canhões somam 1,2 milhão; navios mercantes têm avaliação distinta da de Chu; mais de dez mil alterna com dez mil.",
+      "decision": "Mais de um milhão comporta valor maior que 1,2 milhão, e preços são negociados por personagens. Não impor preço único ou corrigir aproximações. 120 canhões com trinta por lado fecha quatro lados, mas não esclarece formato do forte.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-479-troops-march-to-dengzhou/"
+    },
+    {
+      "chapters": [
+        484
+      ],
+      "issue": "Claire pensa que o Príncipe Qi enfrenta muitos exércitos iguais ao observado; a intenção poderia ser que ele dispõe desses exércitos.",
+      "decision": "A fonte inglesa diz faced. Pode referir-se a adversários futuros ou ser troca verbal; sem certeza, não substituir por possuía.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-484-the-samurai/"
+    },
+    {
+      "chapters": [
+        485,
+        487,
+        488
+      ],
+      "issue": "Seis barcos de escolta tornam-se barcos de desembarque; duas linhas verticais descrevem exércitos frente a frente; faltam pessoas para carregar navios em fala sobre cana.",
+      "decision": "As expressões podem ser imprecisas, mas a sequência geral é compreensível. O inglês de 488 também diz load ships; não trocar por cultivar ou colher sem comprovação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-485-reinforcements/"
+    },
+    {
+      "chapters": [
+        490,
+        491
+      ],
+      "issue": "Métodos de açúcar e dados econômicos/históricos contêm simplificações; 3.000 toneladas equivalem a sessenta milhões de taéis, mas 60.000 toneladas a 1,6 bilhão.",
+      "decision": "Razões distintas de tonelada por tael estão na fonte inglesa. Não escolher peso histórico de tael, harmonizar números ou alterar química do açúcar sem base inequívoca. Não certifica exatidão científica ou econômica.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-490-white-sugar/"
+    }
+  ],
+  "sources": {
+    "442": "https://gravitytales.com/story/iron-dynasty/chapter-442-impressing-everyone/",
+    "443": "https://gravitytales.com/story/iron-dynasty/chapter-443-guidanc/",
+    "444": "https://gravitytales.com/story/iron-dynasty/chapter-444-the-noblewomens-imagination/",
+    "445": "https://gravitytales.com/story/iron-dynasty/chapter-445-great-success/",
+    "446": "https://gravitytales.com/story/iron-dynasty/chapter-446-negotiation-bottom-line/",
+    "447": "https://gravitytales.com/story/iron-dynasty/chapter-447-the-newcomen-steam-engine/",
+    "448": "https://gravitytales.com/story/iron-dynasty/chapter-448-year-end-account-reconciliation/",
+    "449": "https://gravitytales.com/story/iron-dynasty/chapter-449-the-final-negotiation/",
+    "450": "https://gravitytales.com/story/iron-dynasty/chapter-450-the-argument/",
+    "451": "https://gravitytales.com/story/iron-dynasty/chapter-451-marine-corps/",
+    "452": "https://gravitytales.com/story/iron-dynasty/chapter-452-the-goryeo-navy/",
+    "453": "https://gravitytales.com/story/iron-dynasty/chapter-453-the-trap/",
+    "454": "https://gravitytales.com/story/iron-dynasty/chapter-454-captured/",
+    "455": "https://gravitytales.com/story/iron-dynasty/chapter-455-chrysanthemum-island/",
+    "456": "https://gravitytales.com/story/iron-dynasty/chapter-456-the-fishermens-gratitude/",
+    "457": "https://gravitytales.com/story/iron-dynasty/chapter-457-the-return-of-bei-shan/",
+    "458": "https://gravitytales.com/story/iron-dynasty/chapter-458-bei-shans-ambition/",
+    "459": "https://gravitytales.com/story/iron-dynasty/chapter-459-the-compound-steam-engine/",
+    "460": "https://gravitytales.com/story/iron-dynasty/chapter-460-another-surprise/",
+    "461": "https://gravitytales.com/story/iron-dynasty/chapter-461-steam-engine-workshop/",
+    "462": "https://gravitytales.com/story/iron-dynasty/chapter-462-traitorous-merchants/",
+    "463": "https://gravitytales.com/story/iron-dynasty/chapter-463-proxy-war/",
+    "464": "https://gravitytales.com/story/iron-dynasty/chapter-464-government-reform/",
+    "465": "https://gravitytales.com/story/iron-dynasty/chapter-465-shortage-of-officials/",
+    "466": "https://gravitytales.com/story/iron-dynasty/chapter-466-problems-at-the-medical-academy/",
+    "467": "https://gravitytales.com/story/iron-dynasty/chapter-467-the-chief-noble-clan/",
+    "468": "https://gravitytales.com/story/iron-dynasty/chapter-468-the-true-face-of-pang-yukun/",
+    "469": "https://gravitytales.com/story/iron-dynasty/chapter-469-prince-yong-arrives/",
+    "470": "https://gravitytales.com/story/iron-dynasty/chapter-470-secret-dealings/",
+    "471": "https://gravitytales.com/story/iron-dynasty/chapter-471-the-death-of-doctor-sun/",
+    "472": "https://gravitytales.com/story/iron-dynasty/chapter-472-public-opinion-swells/",
+    "473": "https://gravitytales.com/story/iron-dynasty/chapter-473-intimidation/",
+    "474": "https://gravitytales.com/story/iron-dynasty/chapter-474-divide-and-conquer/",
+    "475": "https://gravitytales.com/story/iron-dynasty/chapter-475-rising-with-the-momentum/",
+    "476": "https://gravitytales.com/story/iron-dynasty/chapter-476-new-system/",
+    "477": "https://gravitytales.com/story/iron-dynasty/chapter-477-public-school/",
+    "478": "https://gravitytales.com/story/iron-dynasty/chapter-478-japanese-uprising-in-ryukyu/",
+    "479": "https://gravitytales.com/story/iron-dynasty/chapter-479-troops-march-to-dengzhou/",
+    "480": "https://gravitytales.com/story/iron-dynasty/chapter-480-heading-to-fort-zeelandia/",
+    "481": "https://gravitytales.com/story/iron-dynasty/chapter-481-tongzhou-dock/",
+    "482": "https://gravitytales.com/story/iron-dynasty/chapter-482-fort-zeelandia/",
+    "483": "https://gravitytales.com/story/iron-dynasty/chapter-483-firearms-competition/",
+    "484": "https://gravitytales.com/story/iron-dynasty/chapter-484-the-samurai/",
+    "485": "https://gravitytales.com/story/iron-dynasty/chapter-485-reinforcements/",
+    "486": "https://gravitytales.com/story/iron-dynasty/chapter-486-lined-up-for-execution/",
+    "487": "https://gravitytales.com/story/iron-dynasty/chapter-487-the-soul-of-a-nation/",
+    "488": "https://gravitytales.com/story/iron-dynasty/chapter-488-contempt/",
+    "489": "https://gravitytales.com/story/iron-dynasty/chapter-489-to-destroy-a-people-first-destroy-their-history/",
+    "490": "https://gravitytales.com/story/iron-dynasty/chapter-490-white-sugar/",
+    "491": "https://gravitytales.com/story/iron-dynasty/chapter-491-success/"
+  },
+  "nextSequentialChapter": 492,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-442-491-20261228",
+  "readerIntegrated": false,
+  "contextualRepairs": "Falante da recompensa em 447; concessões e rota comercial em 448; referência à consorte em 453; imperador em 463/468; Wang Xuan em 468; sujeito do pensamento em 489. Epíteto Azul e mercadores de Shanxi mantidos conforme contexto confirmado. Reparos também presentes no inglês identificados por regra.",
+  "numericReview": "448: oito mil conjuntos a dez taéis correspondem a oitenta mil. 455: quinze navios mais vinte e quatro totalizam trinta e nove. 457: vinte abalones, dez entregues e dez restantes são compatíveis. 463: 500+600+400=1.500 canhões e 15.000+7.000+6.000=28.000 mosquetes. 479: doze mais doze somam os 24 canhões declarados; dez mil são metade dos vinte mil soldados. 481: vinte milhões menos dois milhões de abastecimento e dez milhões em navios deixam oito milhões; a equivalência de ouro usada na narrativa fecha o pagamento, sem certificar taxa histórica. Conversões de prata em 491 divergem entre si e não foram harmonizadas. Nenhuma cifra alterada.",
+  "sourceRepairAlreadyPresent": "Não há capítulos ausentes na faixa 442–491 do pacote ou do índice consultado. Lacunas históricas anteriores preservadas. Nenhum capítulo, diálogo ou complemento narrativo criado."
+}

@@ -1,0 +1,74 @@
+Capítulo 281
+
+Depois de uma noite de bebedeira, Xiao Ming ainda estava com dor de cabeça quando acordou na manhã seguinte.
+
+Era o primeiro dia do Ano Novo. Tradicionalmente, as pessoas saíam para visitar amigos e familiares. Se estivesse em Chang'an, Xiao Ming também estaria fazendo visitas.
+
+Mas, no Império Da Yu, a menos que fosse algo urgente, um príncipe como Xiao Ming não tinha permissão para deixar seu feudo. Especialmente por estar encarregado de guardar a fronteira, ele tinha ainda mais motivos para ficar em sua prefeitura.
+
+Agora que a véspera de Ano Novo passara, a primeira coisa em sua mente era enviar os galeões ao mar.
+
+Depois de pôr em andamento o plano de difundir discretamente a peça teatral entre o povo, ele se dirigiu à Academia Bowen. Os outros podiam descansar pelo Ano Novo, mas não Yue Yun — ele era o líder dos três galeões e precisava de uma última lição importante.
+
+“Vossa Alteza, esta é a lição final antes de sairmos ao mar?” Yue Yun já esperava na sala de aula desde cedo.
+
+Xiao Ming assentiu. Ele adiara a partida deles por dois motivos. Primeiro, os canhões ainda não haviam sido embarcados nos navios. Segundo, Yue Yun e os outros ainda não tinham aprendido a coisa mais importante da navegação — como saber onde estavam no meio do mar.
+
+Havia apenas três alunos na sala: Yue Yun e outros dois marinheiros que haviam se saído bem nas aulas. Xiao Ming os escolhera para serem os navegadores da frota.
+
+Ele se sentou e disse: “Uma lição não será suficiente para isto. As coisas que vocês estão prestes a aprender são complexas. Vocês precisam manter o foco, ou poderão se perder no mar e nunca retornar.”
+
+Yue Yun e os outros dois assentiram seriamente. Nunca tinham visto Xiao Ming tão rigoroso.
+
+Xiao Ming ergueu a mão, e um servo trouxe um objeto redondo — um globo terrestre. Estava montado numa base, com uma haste atravessando o meio.
+
+“Você uma vez perguntou como é o mundo. Agora, ele está bem na sua frente”, disse Xiao Ming, apontando para o globo.
+
+Aquele globo era feito de madeira, polido até ficar liso. Mostrava as longitudes e latitudes da Terra, mapas-múndi, rotas oceânicas e até marcava onde ficavam os recifes. Também tinha rótulos para produtos regionais como milho, algodão, cana-de-açúcar e ouro.
+
+“Isto é o globo terrestre?”, perguntou Yue Yun, de olhos arregalados de choque.
+
+Xiao Ming assentiu. O globo tinha um metro de largura — grande o bastante para mostrar todo o mapa-múndi com clareza. Ele estragara mais de dez globos antes que aquele ficasse certo.
+
+Xiao Ming o tocou, e o globo começou a girar. Oceanos e continentes passaram diante de seus olhos.
+
+“Começaremos pelo básico. Primeiro, vocês precisam aprender os nomes de todos os oceanos e continentes.” Xiao Ming começou a ensinar-lhes sobre os quatro oceanos e os sete continentes.
+
+Era um curso intensivo, em que eles só precisavam memorizar tudo, e Xiao Ming era bom em ensinar assim.
+
+Ele apontou cada região no globo e explicou sua localização e importância. Terminada a parte de geografia, ele passou ao tema real.
+
+“Agora que sabem o tamanho do mundo e que há muitos países, vamos falar sobre como encontrar sua localização no mar”, disse Xiao Ming.
+
+Os três alunos se endireitaram, não mais se sentindo orgulhosos. Nos últimos meses, haviam percebido o quão pouco sabiam.
+
+“Isto é um quadrante”, disse Xiao Ming, erguendo um instrumento usado para navegar.
+
+O que ele tinha era um quadrante de Davis, criado no fim dos anos 1500 por um marinheiro britânico. Era usado para medir a latitude durante viagens oceânicas e era mais preciso que as ferramentas anteriores. Funcionava usando uma sombra numa escala para mostrar a altura do Sol no céu, que então podia ser usada para calcular sua posição na Terra.
+
+Construir o quadrante levara tempo e cuidado. Embora seu desenho fosse simples — duas varetas de madeira curvadas unidas com uma escala —, precisava de marcações muito precisas. Era por isso que aquele tinha cinquenta centímetros de comprimento, para facilitar a marcação e reduzir erros.
+
+“Vossa Alteza, realmente dá para usar isto para calcular a latitude?”, perguntou Yue Yun.
+
+“Sim. Mas esta é só a ferramenta. Vocês também precisam aprender a fórmula”, disse Xiao Ming.
+
+Ele foi até o quadro-negro e escreveu:
+
+1 grau de latitude ≈ 111 quilômetros
+1 minuto de latitude ≈ 1,85 quilômetro
+1 segundo de latitude ≈ 30,9 metros
+Distância entre dois pontos = 111,12 × arccos{sen(φ₁) × sen(φ₂) + cos(φ₁) × cos(φ₂) × cos(λ₂ − λ₁)}
+
+Quando viram a fórmula, Yue Yun segurou a cabeça.
+
+“Vossa Alteza, podemos pular esta parte?”
+
+“Não”, disse Xiao Ming, firme.
+
+As habilidades matemáticas deles eram muito básicas, e não havia tempo para ensinar mais. Xiao Ming só precisava que eles entendessem e usassem aquela única fórmula.
+
+Para facilitar, ele também lhes daria uma tabela de valores pré-calculados. Mesmo que não conseguissem fazer as contas, ainda poderiam usar a tabela para descobrir onde estavam e evitar se perder.
+
+Antes de estudar navegação, Xiao Ming achara que era simples. Mas agora sabia o quão complexa e técnica ela realmente era. No século XVIII, seguir a linha da costa não contava como verdadeira navegação oceânica.
+
+Aquela era a lição final antes de Yue Yun zarpar — pelo comércio, pelos tesouros do mundo e pela construção de riqueza e poder em suas seis prefeituras.

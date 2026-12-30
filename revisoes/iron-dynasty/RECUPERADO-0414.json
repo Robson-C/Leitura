@@ -1,0 +1,54 @@
+{
+  "chapter": 414,
+  "title": "Sucesso de vendas",
+  "timestampUtc": "2026-12-29T17:44:47.133692+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\21bef32f-8be4-4cec-b172-ff2e4392158e\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0414-en.txt",
+  "sourceSha256": "072ae1fb3b43eda19c7b2e12ba94c26db8dfb5b009cf87e67cd9bf7fe68eb41f",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0414.txt",
+  "translationSha256": "e7228219eb39c49c73ec6dd342187e494ef4ff4e058f74d1de501e9a5093b4d9",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "doubts": [
+    {
+      "issue": "Território dito não menor que a Grã-Bretanha, seguido de 150–160 mil contra 240 mil km².",
+      "decision": "Comparação inicial em itálico. Cifras preservadas, sem redefinir fronteiras nem substituir grandezas por suposição."
+    },
+    {
+      "issue": "Cinco taéis por shi são ditos dez vezes cinquenta wen; o varejo de cinco wen por jin também pode conflitar com o atacado, dependendo da conversão.",
+      "decision": "Relação dez vezes em itálico. Preservados cinquenta wen, cinco taéis e cinco wen por jin; não há evidência suficiente neste anexo para escolher qual número ou unidade corrigir."
+    },
+    {
+      "issue": "Meta de dez mil shi neste capítulo, contra dezesseis mil propostos no 411.",
+      "decision": "Mantida como meta relatada neste momento, sem presumir que proposta anterior e meta de vendas tenham de ser idênticas."
+    },
+    {
+      "issue": "Data e números das Guerras Anglo-Holandesas, áreas, unidades acres e rendimento.",
+      "decision": "Preservados como afirmações da fonte; não certificados historicamente nem convertidos por suposição."
+    }
+  ],
+  "adaptation": null,
+  "backup": "backups/iron-dynasty-recuperado-0414-20261229",
+  "remainingUnprovided": [
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123,
+    1144
+  ]
+}

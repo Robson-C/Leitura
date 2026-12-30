@@ -1,0 +1,67 @@
+{
+  "chapter": 418,
+  "title": "O lucro do pescador",
+  "timestampUtc": "2026-12-29T17:52:26.170251+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\f7ebeead-8ec3-4126-a167-acf3d17fe270\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0418-en.txt",
+  "sourceSha256": "5f5f4e20674a9226b89caed708882b64c582c4feac15ff51623297f1e2e6b3bd",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0418.txt",
+  "translationSha256": "6df9d4f64740247c1e8847206a689291b3b6cdf1509f66186adbcf81458bafef",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "repairs": [
+    {
+      "before": "Your Highness said if he could get one thousand cannons",
+      "after": "O Rei de Chu disse que, se conseguir mil canhões",
+      "reason": "Li Wei relata a proposta do mandante, Rei de Chu; não uma fala anterior de Xiao Ming."
+    },
+    {
+      "before": "Your Highness said that it can wait",
+      "after": "O Rei de Chu disse que pode esperar",
+      "reason": "Resposta do emissário sobre a aceitação do prazo pelo comprador."
+    },
+    {
+      "before": "when two clams fight, the fisherman gains",
+      "after": "quando dois brigam, um terceiro sai ganhando",
+      "reason": "Equivalente idiomático que preserva o beneficiário externo da disputa, sem reconstruir imagem ausente da fonte."
+    }
+  ],
+  "doubts": [
+    {
+      "issue": "Those merchants were from the Lijing Gate não esclarece identidade ou função daqueles mercadores.",
+      "decision": "Mantida a atribuição em itálico; não inventada infiltração, disfarce ou filiação de todos os mercadores de Jin."
+    },
+    {
+      "issue": "The Chu King got angry at us and the barbarians fighting each other conflita com a imagem do terceiro beneficiado.",
+      "decision": "Mantida a reação de irritação em itálico. Não substituída por satisfação ou lucro sem evidência."
+    },
+    {
+      "issue": "Relatório de mais de trinta navios perdidos no total, contra dez no início da debandada no capítulo 416.",
+      "decision": "Mantido o total posterior; não são necessariamente contagens do mesmo momento."
+    },
+    {
+      "issue": "Pedido de mil canhões, cerca de trinta disponíveis e previsão narrativa de dez galeões.",
+      "decision": "Preservados quantidades e caráter hipotético da avaliação; nenhuma validação técnica ou projeção de capacidade adicionada."
+    }
+  ],
+  "adaptation": null,
+  "backup": "backups/iron-dynasty-recuperado-0418-20261229",
+  "remainingUnprovided": [
+    419,
+    420,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123,
+    1144
+  ]
+}

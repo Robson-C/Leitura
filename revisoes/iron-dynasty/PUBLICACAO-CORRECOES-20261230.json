@@ -1,0 +1,95 @@
+{
+  "publication": {
+    "bookId": "iron-dynasty",
+    "canonicalChapters": 1184,
+    "entriesIncludingNote": 1185,
+    "separateNote": 1177.5,
+    "lastCanonicalNumber": 1184,
+    "numberingVersion": 0,
+    "storageKey": "entrelinhas.reading.iron-dynasty.v1",
+    "readerIntegrated": true,
+    "aggregateIntegrated": true,
+    "pendingChapters": [],
+    "reviewReport": "../../revisoes/iron-dynasty/AJUSTES-PESQUISA-CHINESA-20261230.md",
+    "uncertaintyGroupsFromRecoveredReview": 4,
+    "adaptedChapters": [
+      412,
+      413
+    ],
+    "offlinePublishedUtc": "2026-12-30T12:22:23.573632+00:00",
+    "remotePublished": false,
+    "backup": "backups/iron-dynasty-publicar-correcoes-20261230",
+    "lastEditorialAdjustmentUtc": "2026-12-30T12:04:15.573316+00:00",
+    "latestEditorialAdjustmentReport": "../../revisoes/iron-dynasty/AJUSTES-PESQUISA-CHINESA-20261230.md",
+    "offlinePublicationReport": "../../revisoes/iron-dynasty/PUBLICACAO-CORRECOES-20261230.md",
+    "publicationBlockingIssues": []
+  },
+  "validation": {
+    "status": "passed",
+    "timestampUtc": "2026-12-30T12:22:23.573632+00:00",
+    "canonicalChapters": 1184,
+    "entriesIncludingNote": 1185,
+    "pendingChapters": [],
+    "missingNumbers": [],
+    "publicationBlockingIssues": [],
+    "aggregateAndPublishedTxtEqualReviewedFiles": 1185,
+    "numberingHashesVerified": 1185,
+    "readerSuitePassed": true,
+    "javascriptSyntaxPassed": true,
+    "offlineAssetsVerified": 31,
+    "registeredIssueGroups": 4,
+    "revisedSha256": "4507f1f538d2d9ae9bb20f48f217578682b08159e1a81bda51ff6f82a41ecb41",
+    "remotePublished": false,
+    "visualBrowserCheck": false,
+    "limitations": "Testes locais e DOM simulado; sem nova inspeção visual ou implantação remota. Esta etapa consolida correções já revistas; não é novo cotejo integral da obra.",
+    "gitDiffCheck": true
+  },
+  "registeredIssues": [
+    {
+      "chapters": [
+        414
+      ],
+      "problem": "Cinco taéis por shi versus arroz a cinquenta wen, comparação de dez vezes e varejo de cinco wen por jin.",
+      "decision": "Usuário aceitou a correção editorial: preços secundários contraditórios descritos sem cifra nova; atacado e receita preservados. Dúvida arquivada sobre valor original, sem pendência de leitura.",
+      "status": "open",
+      "level": "material-source-contradiction",
+      "readerNormalized": true,
+      "publicationDisposition": "accepted-editorial-normalization",
+      "publicationBlocking": false
+    },
+    {
+      "chapters": [
+        666
+      ],
+      "problem": "Falante não identificado após Fei Ji e Pang Yukun trocarem olhares.",
+      "decision": "Chinês mantém pronome singular sem identificar qual deles fala. Um deles disse permanece sinalizado. Expressão escolar resolvida.",
+      "status": "open",
+      "level": "source-ambiguity",
+      "publicationDisposition": "source-speaker-unspecified",
+      "publicationBlocking": false
+    },
+    {
+      "chapters": [
+        667
+      ],
+      "problem": "Estimativa de 30–50 mil cavaleiros versus total de 120 mil.",
+      "decision": "Cavalaria é apenas um componente: 20 mil mosqueteiros + 30–50 mil cavaleiros + 50 mil arqueiros/infantaria. A soma coincide com 120 mil no limite superior da estimativa. Preservada a aproximação chinesa, sem igualar cavalaria ao exército inteiro. Total de ataque pode incluir aliados e excluir destacamentos; sem cifra nova.",
+      "status": "open",
+      "level": "source-ambiguity",
+      "publicationDisposition": "preserved-component-estimate",
+      "publicationBlocking": false
+    },
+    {
+      "chapters": [
+        667
+      ],
+      "problem": "Precisão das distâncias em li entre Yuanzhou, Chang’an, capital de Liang e Passo Juyong.",
+      "decision": "Preservar distâncias em li da fonte e contexto geográfico ficcional. Sem conversão moderna ou contradição narrativa demonstrada que justifique alterar. Usuário aceitou manutenção.",
+      "status": "open",
+      "level": "source-ambiguity",
+      "publicationDisposition": "accepted-fictional-geography",
+      "publicationBlocking": false
+    }
+  ],
+  "editorialDecision": "Quatro grupos mantidos como registro; preços corrigidos editorialmente aceitos, estimativa de cavalaria como componente e distâncias em li preservadas. Nenhum capítulo ou preço inventado nesta publicação."
+}

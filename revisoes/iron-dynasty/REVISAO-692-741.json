@@ -1,0 +1,399 @@
+{
+  "missingInRange": [],
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-28T16:34:14.107389+00:00",
+  "range": [
+    692,
+    741
+  ],
+  "portugueseChaptersRead": 50,
+  "method": "Leitura integral da redação portuguesa 692–741, sem lacunas nesta faixa; referências dos 50 capítulos localizadas no índice inglês. Vinte e sete artigos ingleses consultados pelo navegador interno para cotejo seletivo das passagens suspeitas. Não equivale a cotejo integral do inglês ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    692,
+    693,
+    694,
+    695,
+    696,
+    699,
+    700,
+    702,
+    703,
+    705,
+    706,
+    708,
+    709,
+    710,
+    715,
+    716,
+    717,
+    718,
+    720,
+    723,
+    728,
+    729,
+    730,
+    733,
+    736,
+    737,
+    738
+  ],
+  "rules": 42,
+  "replacements": 47,
+  "changedChapters": [
+    692,
+    693,
+    695,
+    696,
+    697,
+    699,
+    700,
+    702,
+    703,
+    705,
+    706,
+    708,
+    709,
+    710,
+    714,
+    715,
+    716,
+    717,
+    722,
+    723,
+    728,
+    729,
+    732,
+    733,
+    734,
+    735,
+    736,
+    738
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        692,
+        693,
+        694,
+        695
+      ],
+      "issue": "Temporalidade da execução e despesas: seis milhões são destinados primeiro a apoio privado e depois em grande parte a oficinas estatais; situação de parentes imperiais recebe mudanças de regra.",
+      "decision": "Corrigido apenas o anúncio da execução futura. Preservar cifras, repasses e políticas como narrados; não criar dois fundos ou somar despesas não explicitadas.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-692-9/"
+    },
+    {
+      "chapters": [
+        693,
+        696,
+        697,
+        698
+      ],
+      "issue": "Duque de Song é respeitado e insolvente; membros imperiais não podem negociar em nome próprio mas recebem postos; cargos de gabinete mudam de tradução.",
+      "decision": "O texto diferencia negócio privado, emprego estatal e influência política. Não harmonizar essa política ficcional por regras atuais nem normalizar todos os títulos sem confirmar o cargo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-693-9/"
+    },
+    {
+      "chapters": [
+        696,
+        699
+      ],
+      "issue": "Ditado passa de galinha de quatro pernas em 674 a sapo de três em 696; castigo é relatado em etapas retrospectivas.",
+      "decision": "Não trocar o animal ou a quantidade como se houvesse confirmação do chinês, nem tratar retomadas da mesma cena como novos cinquenta golpes.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-696-9/"
+    },
+    {
+      "chapters": [
+        697,
+        698,
+        699
+      ],
+      "issue": "Cristal da Ciência e universos paralelos são descritos como comprovação científica; metáforas sobre antigos costumes e modelos educacionais são generalizantes.",
+      "decision": "Preservar como premissas da ficção e opiniões de personagens, sem certificar física ou revisar história real para ajustar o enredo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-697-9/"
+    },
+    {
+      "chapters": [
+        699
+      ],
+      "issue": "Impossibilidade de caneta com reservatório é atribuída à falta de borracha.",
+      "decision": "Corrigido apenas o nome caneta de imersão no objeto efetivamente descrito; não reconstruir tecnologia ausente nem certificar a impossibilidade técnica alegada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-699-9/"
+    },
+    {
+      "chapters": [
+        700,
+        701,
+        702
+      ],
+      "issue": "Viagem, intervalo de um mês e morte do Rei de Shu antecedem a descrição de obtenção sem derramamento de sangue.",
+      "decision": "Sem derramamento pode ser retórica sobre evitar batalha prolongada, apesar da morte narrada. Não apagar essa morte nem acrescentar batalha; geografia paralela preservada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-700-9/"
+    },
+    {
+      "chapters": [
+        702,
+        703
+      ],
+      "issue": "Fei Ji fala de si como súdito, sua paternidade e a incorporação do neto à linhagem imperial recebem frases cerimoniosas; doença e dor de parto são resumidas.",
+      "decision": "Sem alteração de parentesco nem validação médica de escala de dor ou procedimentos obstétricos. Elogio ritual ao avô não prova troca de quem deu à luz.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-702-9/"
+    },
+    {
+      "chapters": [
+        703,
+        704,
+        713,
+        716
+      ],
+      "issue": "Objetivo em Goryeo oscila entre porto comercial, colônia e futura província; entrada de Cui Xue’er no palácio e intervalos são abreviados.",
+      "decision": "Podem ser etapas de planejamento e passagem de tempo. Não impor uma intenção única nem criar data para fechar a cronologia.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-703-9/"
+    },
+    {
+      "chapters": [
+        705,
+        706
+      ],
+      "issue": "Termômetro é apresentado como diagnóstico suficiente, com exemplos de temperatura, cirurgia e história de instrumentos.",
+      "decision": "Preservar afirmações como ficção, sem certificar diagnóstico, limites clínicos ou tratamento. Ajustes apenas gramaticais e de construção de frase.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-705-9/"
+    },
+    {
+      "chapters": [
+        706,
+        707,
+        708,
+        713,
+        716,
+        725,
+        726,
+        734,
+        738,
+        739,
+        740,
+        741
+      ],
+      "issue": "Passagens apresentam produção de armas, munição, explosivos e agentes irritantes, materiais, dispositivos e seu emprego em combate.",
+      "decision": "Nenhum aperfeiçoamento, validação ou reconstrução de fabricação, parâmetros, alcance, desempenho, receitas ou táticas. Preservada a ficção recebida; correções estritamente linguísticas quando independem do funcionamento.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-706-9/"
+    },
+    {
+      "chapters": [
+        708,
+        709
+      ],
+      "issue": "Terceiro Irmão Si é respondido como Segundo Irmão; Wuliu é chamado irmão mais novo de Sansi em 723; oficina de imitação aparece como exemplo.",
+      "decision": "O inglês mantém Third Brother Si, Second Brother e imitation workshop. Não renumerar irmão nem escolher oficina têxtil por suposição; registrar para conferência com o original.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-708-9/"
+    },
+    {
+      "chapters": [
+        709,
+        710,
+        711
+      ],
+      "issue": "Preços de leilão, vinte e seis máquinas, máquinas reservadas e meta de aço usam bases distintas; dois outros caminhos enumera só oficinas.",
+      "decision": "As cem vendidas e duzentas reservadas fecham trezentas; não reduzir contagens ou inventar a opção de trabalho não enumerada. Metas não equivalem à produção atual.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-709-9/"
+    },
+    {
+      "chapters": [
+        710,
+        711,
+        716
+      ],
+      "issue": "Plano de três anos, implantação piloto nas seis prefeituras e aplicação nacional aparecem com alcances diferentes.",
+      "decision": "Distinguir previsão, financiamento prioritário e permissão de adoção local. Não trocar todo o território por seis prefeituras ou declarar implantação integral.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-710-9/"
+    },
+    {
+      "chapters": [
+        712,
+        713,
+        720,
+        721,
+        722
+      ],
+      "issue": "Declarações sobre sociedades secretas, colonização, países e raças são opiniões ou premissas do narrador e personagens.",
+      "decision": "Não endossar como história comprovada nem introduzir explicações externas para encobrir simplificações da obra.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-712-9/"
+    },
+    {
+      "chapters": [
+        714,
+        715,
+        716
+      ],
+      "issue": "Visita à consorte é seguida de gravidez recente da imperatriz; café da manhã aparece no início e de novo depois da conversa com estudante.",
+      "decision": "Não inventar dia adicional ou remover refeição como duplicação certa. Convocação de estudante ao palácio foi corrigida pela chegada explícita aos aposentos e pela proibição de sair.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-714-9/"
+    },
+    {
+      "chapters": [
+        717,
+        718
+      ],
+      "issue": "Indígenas são chamados ricos em petróleo; Gao Shan é chamado Da Shan; primeiro contato de Li Cheng-jae contradiz ter visto milicianos durante o período.",
+      "decision": "O inglês mantém rich with oil e a menção aos milicianos. Pode haver expressão idiomática ou mudança de ponto de vista. Não inventar riquezas específicas, trocar nome ou inserir negativa sem confirmação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-717-9/"
+    },
+    {
+      "chapters": [
+        718,
+        719,
+        720
+      ],
+      "issue": "Contagem de milicianos oscila entre trinta e mais de trinta; frota reúne quarenta e oito de cinquenta e dois; protocolos de ajoelhar variam.",
+      "decision": "Gao Shan pode estar além do contingente contado e frota é destacamento. Protocolo diplomático não necessariamente se aplica a penitência ou juramento; sem novas contagens.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-718-9/"
+    },
+    {
+      "chapters": [
+        720,
+        721,
+        722
+      ],
+      "issue": "Delegação entra com quatro acompanhantes, depois há treze; Claire é grafado Black em uma passagem do inglês.",
+      "decision": "Preservar a redação portuguesa que já mantém Claire; não criar delegados ausentes ou reduzir comitiva inteira ao grupo que entrou no salão.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-720-9/"
+    },
+    {
+      "chapters": [
+        723,
+        724,
+        727
+      ],
+      "issue": "Japão ocupa o sul mas uma fala teme continuação para o sul; Li Cheng-jae nunca teria visto a mãe e depois visita-a regularmente; Juehua é ligada a Mao Wenlong.",
+      "decision": "Inglês também contém direção sul e a geografia. Não trocar direção, ilha, infância ou cronologia por suposição; contradições registradas sem complementar cenas.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-723-9/"
+    },
+    {
+      "chapters": [
+        724,
+        725,
+        726
+      ],
+      "issue": "Navios e baixas civis/militares são aproximados; vítimas aparecem chamadas soldados após referências a aldeias; cânones políticos mudam a atitude de comandantes.",
+      "decision": "Sem escolher nova contagem, categoria de vítima ou juízo moral para tornar a narrativa uniforme.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-724-9/"
+    },
+    {
+      "chapters": [
+        728,
+        729
+      ],
+      "issue": "Aparência extraordinária do jovem pode referir-se a chegada repentina, físico ou comportamento; receita de dezoito milhões mistura preço inicial e valores finais não integralmente listados.",
+      "decision": "Não selecionar aparência física ou suspeita como tradução definitiva sem chinês; manter valor global do leilão, pois não há lista completa para recomputá-lo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-728-9/"
+    },
+    {
+      "chapters": [
+        730,
+        731
+      ],
+      "issue": "Mensagem condicional parece oferecer ajuda naval ao Japão mesmo após recusa de Goryeo; controle político mistura incorporação e reino fantoche.",
+      "decision": "O inglês mantém a ligação da mensagem. Não reordenar concessões materiais, alterar tratados ou criar etapas de soberania por interpretação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-730-9/"
+    },
+    {
+      "chapters": [
+        732,
+        733
+      ],
+      "issue": "Fim do capítulo anuncia fertilizante orgânico, mas o seguinte distingue e apresenta químico/inorgânico. Geografia usa províncias modernas antes criadas em esquema próprio.",
+      "decision": "Pode haver mudança de plano ou erro na fonte. Não substituir classe de fertilizante, localizar mina por hipótese ou certificar distribuição mineral.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-732-9/"
+    },
+    {
+      "chapters": [
+        735,
+        736,
+        737
+      ],
+      "issue": "Número de príncipes varia entre seis filhos e cinco nomes na reunião; Beishan recebe ordem, depois sua chegada é retomada.",
+      "decision": "Lista parcial não é total e retorno de foco pode repetir o mesmo momento. Não criar príncipe ou viagem adicional. Corrigido somente homem que se tornaria um povo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-735-9/"
+    },
+    {
+      "chapters": [
+        738,
+        739,
+        740,
+        741
+      ],
+      "issue": "Haigucheng aparece cercada pelo mar em três lados e depois por montanhas em dois; portão rompido antes reaparece pronto para novo cerco; baixas e canhões usam destacamentos diferentes.",
+      "decision": "Não inventar reconstrução entre capítulos, redistribuir artilharia nem trocar geografia; preservar dúvidas sem aperfeiçoar defesa ou ataque.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-738-9/"
+    },
+    {
+      "chapters": [
+        738
+      ],
+      "issue": "Início contém saudação isolada e ele sem referente imediato; diálogo anterior também menciona escravos e refugiados de forma variável.",
+      "decision": "Explicitar apenas Yue Yun como falante confirmado pela resposta e explicação seguintes. Não criar saudação completa, transição ou equiparar trabalho voluntário e escravidão.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-738-9/"
+    }
+  ],
+  "sources": {
+    "692": "https://gravitytales.com/story/iron-dynasty/chapter-692-9/",
+    "693": "https://gravitytales.com/story/iron-dynasty/chapter-693-9/",
+    "694": "https://gravitytales.com/story/iron-dynasty/chapter-694-9/",
+    "695": "https://gravitytales.com/story/iron-dynasty/chapter-695-9/",
+    "696": "https://gravitytales.com/story/iron-dynasty/chapter-696-9/",
+    "697": "https://gravitytales.com/story/iron-dynasty/chapter-697-9/",
+    "698": "https://gravitytales.com/story/iron-dynasty/chapter-698-9/",
+    "699": "https://gravitytales.com/story/iron-dynasty/chapter-699-9/",
+    "700": "https://gravitytales.com/story/iron-dynasty/chapter-700-9/",
+    "701": "https://gravitytales.com/story/iron-dynasty/chapter-701-9/",
+    "702": "https://gravitytales.com/story/iron-dynasty/chapter-702-9/",
+    "703": "https://gravitytales.com/story/iron-dynasty/chapter-703-9/",
+    "704": "https://gravitytales.com/story/iron-dynasty/chapter-704-9/",
+    "705": "https://gravitytales.com/story/iron-dynasty/chapter-705-9/",
+    "706": "https://gravitytales.com/story/iron-dynasty/chapter-706-9/",
+    "707": "https://gravitytales.com/story/iron-dynasty/chapter-707-9/",
+    "708": "https://gravitytales.com/story/iron-dynasty/chapter-708-9/",
+    "709": "https://gravitytales.com/story/iron-dynasty/chapter-709-9/",
+    "710": "https://gravitytales.com/story/iron-dynasty/chapter-710-9/",
+    "711": "https://gravitytales.com/story/iron-dynasty/chapter-711-9/",
+    "712": "https://gravitytales.com/story/iron-dynasty/chapter-712-9/",
+    "713": "https://gravitytales.com/story/iron-dynasty/chapter-713-9/",
+    "714": "https://gravitytales.com/story/iron-dynasty/chapter-714-9/",
+    "715": "https://gravitytales.com/story/iron-dynasty/chapter-715-9/",
+    "716": "https://gravitytales.com/story/iron-dynasty/chapter-716-9/",
+    "717": "https://gravitytales.com/story/iron-dynasty/chapter-717-9/",
+    "718": "https://gravitytales.com/story/iron-dynasty/chapter-718-9/",
+    "719": "https://gravitytales.com/story/iron-dynasty/chapter-719-9/",
+    "720": "https://gravitytales.com/story/iron-dynasty/chapter-720-9/",
+    "721": "https://gravitytales.com/story/iron-dynasty/chapter-721-9/",
+    "722": "https://gravitytales.com/story/iron-dynasty/chapter-722-9/",
+    "723": "https://gravitytales.com/story/iron-dynasty/chapter-723-9/",
+    "724": "https://gravitytales.com/story/iron-dynasty/chapter-724-9/",
+    "725": "https://gravitytales.com/story/iron-dynasty/chapter-725-9/",
+    "726": "https://gravitytales.com/story/iron-dynasty/chapter-726-9/",
+    "727": "https://gravitytales.com/story/iron-dynasty/chapter-727-9/",
+    "728": "https://gravitytales.com/story/iron-dynasty/chapter-728-9/",
+    "729": "https://gravitytales.com/story/iron-dynasty/chapter-729-9/",
+    "730": "https://gravitytales.com/story/iron-dynasty/chapter-730-9/",
+    "731": "https://gravitytales.com/story/iron-dynasty/chapter-731-9/",
+    "732": "https://gravitytales.com/story/iron-dynasty/chapter-732-9/",
+    "733": "https://gravitytales.com/story/iron-dynasty/chapter-733-9/",
+    "734": "https://gravitytales.com/story/iron-dynasty/chapter-734-9/",
+    "735": "https://gravitytales.com/story/iron-dynasty/chapter-735-9/",
+    "736": "https://gravitytales.com/story/iron-dynasty/chapter-736-9/",
+    "737": "https://gravitytales.com/story/iron-dynasty/chapter-737-9/",
+    "738": "https://gravitytales.com/story/iron-dynasty/chapter-738-9/",
+    "739": "https://gravitytales.com/story/iron-dynasty/chapter-739-9/",
+    "740": "https://gravitytales.com/story/iron-dynasty/chapter-740-9/",
+    "741": "https://gravitytales.com/story/iron-dynasty/chapter-741-26/"
+  },
+  "nextSequentialChapter": 742,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-692-741-20261228",
+  "readerIntegrated": false,
+  "contextualRepairs": "Sujeitos, anúncio de evento futuro e sentidos de expressões corrigidos apenas em ocorrências determinadas pelo contexto. Termo gabinete aplicado às referências espaciais verificadas. Inclui erros também presentes no inglês; não implica conferência do chinês.",
+  "numericReview": "Nenhuma cifra alterada. Contagens militares, distâncias, valores e datas divergentes foram registradas sem harmonização. As proporções aproximadas não foram tratadas como inventários exatos.",
+  "sourceRepairAlreadyPresent": "Não há capítulos ausentes na faixa 692–741 do pacote ou do índice consultado. Lacunas históricas anteriores preservadas. Nenhum capítulo, diálogo ou complemento narrativo criado."
+}

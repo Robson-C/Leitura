@@ -1,0 +1,30 @@
+{
+  "chapter": 666,
+  "timestampUtc": "2026-12-29T18:26:42.133247+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\3dba7b56-5dfc-4543-a10a-bc25438c1e79\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0666-en.txt",
+  "sourceSha256": "ddd84cff310045b33aae313fffb3cfaafd373b37371ebe8bba30be33ce9e1de9",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0666.txt",
+  "translationSha256": "305f52ce5c8e56c65e313ae5ace3cfb6442b663fcd943818d28fed4dbeb1003a",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "adaptation": null,
+  "repairs": [
+    "Pergunta sobre Niu Ben ter capturado Qingzhou corrigida para Capital de Liang, alvo da campanha narrada em 659–664.",
+    "People he had once recommended to himself esclarecido como recomendação de Fei Ji a Xiao Ming, pelo contexto imediato.",
+    "Courtesans to comfort the troops vertido como cortesãs para se apresentarem aos soldados, conforme ordem de Niu Ben no 663 de não se tratar de serviços de cama.",
+    "Saliva would drown traduzido como afogar em críticas, pelo sentido figurado."
+  ],
+  "doubts": [
+    "Three-good students mantido como alunos exemplares em três aspectos em itálico; não inventados quais aspectos nem certificada equivalência cultural específica.",
+    "He said após Fei Ji e Pang Yukun trocarem olhares não identifica o falante. Mantido um deles disse em itálico, sem escolha arbitrária.",
+    "Xiao Ming imagina o estágio da campanha enquanto a narração mostra Niu Ben em Juyong; preservadas cenas paralelas e atraso de notícias, sem inventar cronologia.",
+    "Fonte sem título narrativo; removidos apenas Contents e repetição do número."
+  ],
+  "continuity": "665 termina com Pang Yukun atingido pela repreensão. 666 prossegue com o silêncio e a reação dos ministros na mesma audiência; final anuncia avanço de Zhao a Juyong. Ligação com 665 conferida; 667 ainda não recebido.",
+  "remainingUnprovided": [
+    667
+  ],
+  "backup": "backups/iron-dynasty-recuperado-0666-20261229"
+}

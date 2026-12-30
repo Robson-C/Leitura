@@ -1,0 +1,256 @@
+{
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-24T11:18:20.329935+00:00",
+  "range": [
+    42,
+    91
+  ],
+  "portugueseChaptersRead": 50,
+  "method": "Leitura integral da redação portuguesa 42–91; 50 artigos ingleses acessados pelo navegador interno e cotejo seletivo das passagens suspeitas. Não representa comparação integral frase a frase dos 50 artigos ingleses.",
+  "rules": 22,
+  "replacements": 22,
+  "changedChapters": [
+    42,
+    49,
+    52,
+    53,
+    54,
+    56,
+    57,
+    58,
+    66,
+    73,
+    74,
+    75,
+    76,
+    78,
+    80,
+    86,
+    89,
+    91
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        42,
+        43,
+        47
+      ],
+      "issue": "Cinco milhões de domicílios no 42 versus quatro a cinco milhões de pessoas e cerca de um milhão de domicílios nos vizinhos.",
+      "decision": "Inconsistência também no inglês do 42. Não converter unidade nem inventar população.",
+      "sourceChapter": 42,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-42-the-slave-trader/"
+    },
+    {
+      "chapters": [
+        45,
+        46
+      ],
+      "issue": "Qin Le e Wang Chengchou no episódio da bebida; referências dos interrogados oscilam.",
+      "decision": "A fonte mantém esses nomes. Não trocar por Xiao Ming nem por Wang Shijie por hipótese.",
+      "sourceChapter": 45,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-45-the-art-of-governing-subordinates/"
+    },
+    {
+      "chapters": [
+        49,
+        54,
+        60,
+        70,
+        91
+      ],
+      "issue": "Guilda WanTong, guilda reguladora/Câmara de Comércio e companhia comercial própria se confundem em certas designações.",
+      "decision": "O inglês também alterna guild/trade guild/merchant group/company. Companhia própria e entidade reguladora são funções distintas; revisão terminológica global aguarda fonte inequívoca. A fala inicial do 49 sobre não vender perfume a mais ninguém não foi reescrita por hipótese.",
+      "sourceChapter": 54,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-54-chamber-of-commerce/"
+    },
+    {
+      "chapters": [
+        51
+      ],
+      "issue": "Gordura chamada não refinada após ser descrita como já depurada.",
+      "decision": "A fonte usa unrefined. Preservado; não corrigir o processo técnico por suposição.",
+      "sourceChapter": 51,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-51-soap/"
+    },
+    {
+      "chapters": [
+        53
+      ],
+      "issue": "Piada alterna pegar emprestado e apenas pegar, sem oposição clara.",
+      "decision": "A fonte também usa borrowed/borrow/took. Não introduzir roubar como se estivesse confirmado.",
+      "sourceChapter": 53,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-53-business-model/"
+    },
+    {
+      "chapters": [
+        55
+      ],
+      "issue": "Fortuna Cao acima de dez milhões e equivalência cem milhões modernos, sem taxa explicada; não se distingue bem da fortuna Ding.",
+      "decision": "Mesmos números no inglês. Não aplicar multiplicador ou acrescentar zero.",
+      "sourceChapter": 55,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-55-a-massive-transaction/"
+    },
+    {
+      "chapters": [
+        60,
+        61,
+        64
+      ],
+      "issue": "Após selecionar 300 de 3.000 vivos, o 60 diz que os demais morreram; liberdade e ausência de partidas no fim do 60 se repetem de modo diferente no 61. O 64 menciona dois mil recém-comprados.",
+      "decision": "A contradição do 60 já está no inglês e não permite determinar os mortos nem qual etapa foi duplicada. Nenhuma supressão, fusão, troca de número ou complemento narrativo.",
+      "sourceChapter": 60,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-60-the-carrot-for-liang-dahai/"
+    },
+    {
+      "chapters": [
+        65,
+        71
+      ],
+      "issue": "O comandante de Cangzhou é Yuan Tao no 65 e Wei Tong no 71.",
+      "decision": "Ambos os nomes constam nas respectivas fontes; confirmar em original melhor antes de padronizar.",
+      "sourceChapter": 65,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-65-hydraulic-forging-press/"
+    },
+    {
+      "chapters": [
+        67,
+        69,
+        77,
+        78
+      ],
+      "issue": "O 67 associa os planos de Wei aos seis príncipes de fora da família imperial; capítulos seguintes o identificam como irmão do imperador.",
+      "decision": "A fonte também contém a tensão. Não reclassificar Wei nem apagar os seis príncipes.",
+      "sourceChapter": 67,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-67-wang-xuan/"
+    },
+    {
+      "chapters": [
+        74,
+        75
+      ],
+      "issue": "País do porrete é tradução literal obscura; comparação do inimigo com a própria dinastia Ming e preocupação com a Europa não mudar significativamente soam truncadas.",
+      "decision": "Stick country, than the Ming dynasty e might not change significantly também aparecem na fonte. Não substituir o sentido político/histórico por interpretação sem confirmação.",
+      "sourceChapter": 75,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-75-neighboring-nations/"
+    },
+    {
+      "chapters": [
+        80
+      ],
+      "issue": "Total de cem mil já chegou antes da menção ao primeiro lote; domínio do chinês vernáculo apresentado como levando naturalmente ao clássico.",
+      "decision": "Mesmas construções no inglês. Não alterar cronologia nem trocar por caracteres simplificados/tradicionais sem original.",
+      "sourceChapter": 80,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-80-a-small-leap-forward/"
+    },
+    {
+      "chapters": [
+        72,
+        73,
+        81,
+        82,
+        86
+      ],
+      "issue": "72 pessoas da família Fang nos vizinhos versus 72 famílias/domicílios no 82.",
+      "decision": "O inglês do 82 diz households. Unidade mantida como dúvida; nenhuma multiplicação de vítimas.",
+      "sourceChapter": 82,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-82-the-newspaper/"
+    },
+    {
+      "chapters": [
+        86
+      ],
+      "issue": "Dote para o rapaz se casar pode ser presente nupcial, não dote no sentido habitual em português.",
+      "decision": "A fonte usa dowry; evitar impor costume específico sem original.",
+      "sourceChapter": 86,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-86-propaganda-campaign/"
+    },
+    {
+      "chapters": [
+        63,
+        87,
+        90
+      ],
+      "issue": "Frango na panela de ferro vira frango na panela de barro nas falas posteriores.",
+      "decision": "O inglês posterior diz clay pot chicken. Não padronizar silenciosamente o prato.",
+      "sourceChapter": 87,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-87-new-developments/"
+    },
+    {
+      "chapters": [
+        59,
+        65,
+        66,
+        74,
+        85,
+        89,
+        90
+      ],
+      "issue": "Afirmações de história da técnica, metalurgia e sequência de recozimento/sopro podem ser simplificações ou inexatidões do texto.",
+      "decision": "Revisão linguística e de continuidade; não é certificação científica nem autorização para reescrever a tecnologia da ficção.",
+      "sourceChapter": 89,
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-89-glass/"
+    }
+  ],
+  "sources": {
+    "42": "https://gravitytales.com/story/iron-dynasty/chapter-42-the-slave-trader/",
+    "43": "https://gravitytales.com/story/iron-dynasty/chapter-43-cooperation/",
+    "44": "https://gravitytales.com/story/iron-dynasty/chapter-44-steel-and-cement/",
+    "45": "https://gravitytales.com/story/iron-dynasty/chapter-45-the-art-of-governing-subordinates/",
+    "46": "https://gravitytales.com/story/iron-dynasty/chapter-46-the-fisherman-gains-benefit/",
+    "47": "https://gravitytales.com/story/iron-dynasty/chapter-47-foundations-of-chemistry/",
+    "48": "https://gravitytales.com/story/iron-dynasty/chapter-48-the-return-of-li-san/",
+    "49": "https://gravitytales.com/story/iron-dynasty/chapter-49-the-merchant-guild/",
+    "50": "https://gravitytales.com/story/iron-dynasty/chapter-50-the-workshop-district/",
+    "51": "https://gravitytales.com/story/iron-dynasty/chapter-51-soap/",
+    "52": "https://gravitytales.com/story/iron-dynasty/chapter-52-the-butterfly-effect/",
+    "53": "https://gravitytales.com/story/iron-dynasty/chapter-53-business-model/",
+    "54": "https://gravitytales.com/story/iron-dynasty/chapter-54-chamber-of-commerce/",
+    "55": "https://gravitytales.com/story/iron-dynasty/chapter-55-a-massive-transaction/",
+    "56": "https://gravitytales.com/story/iron-dynasty/chapter-56-dividing-the-spoils/",
+    "57": "https://gravitytales.com/story/iron-dynasty/chapter-57-the-ox-powered-waterwheel/",
+    "58": "https://gravitytales.com/story/iron-dynasty/chapter-58-the-work-points-system/",
+    "59": "https://gravitytales.com/story/iron-dynasty/chapter-59-the-technology-trap/",
+    "60": "https://gravitytales.com/story/iron-dynasty/chapter-60-the-carrot-for-liang-dahai/",
+    "61": "https://gravitytales.com/story/iron-dynasty/chapter-61-selection/",
+    "62": "https://gravitytales.com/story/iron-dynasty/chapter-62-bowen-academy/",
+    "63": "https://gravitytales.com/story/iron-dynasty/chapter-63-braised-chicken-and-business/",
+    "64": "https://gravitytales.com/story/iron-dynasty/chapter-64-progress-on-all-fronts/",
+    "65": "https://gravitytales.com/story/iron-dynasty/chapter-65-hydraulic-forging-press/",
+    "66": "https://gravitytales.com/story/iron-dynasty/chapter-66-the-age-of-water-power/",
+    "67": "https://gravitytales.com/story/iron-dynasty/chapter-67-wang-xuan/",
+    "68": "https://gravitytales.com/story/iron-dynasty/chapter-68-expanding-influence/",
+    "69": "https://gravitytales.com/story/iron-dynasty/chapter-69-xiao-wenxuans-astonishment/",
+    "70": "https://gravitytales.com/story/iron-dynasty/chapter-70-a-small-harvest/",
+    "71": "https://gravitytales.com/story/iron-dynasty/chapter-71-execution/",
+    "72": "https://gravitytales.com/story/iron-dynasty/chapter-72-bloodshed/",
+    "73": "https://gravitytales.com/story/iron-dynasty/chapter-73-reaction/",
+    "74": "https://gravitytales.com/story/iron-dynasty/chapter-74-assembly-line/",
+    "75": "https://gravitytales.com/story/iron-dynasty/chapter-75-neighboring-nations/",
+    "76": "https://gravitytales.com/story/iron-dynasty/chapter-76-interrogation/",
+    "77": "https://gravitytales.com/story/iron-dynasty/chapter-77-the-secret-letter/",
+    "78": "https://gravitytales.com/story/iron-dynasty/chapter-78-extorting-prince-wei/",
+    "79": "https://gravitytales.com/story/iron-dynasty/chapter-79-the-unknown/",
+    "80": "https://gravitytales.com/story/iron-dynasty/chapter-80-a-small-leap-forward/",
+    "81": "https://gravitytales.com/story/iron-dynasty/chapter-81-the-printing-press/",
+    "82": "https://gravitytales.com/story/iron-dynasty/chapter-82-the-newspaper/",
+    "83": "https://gravitytales.com/story/iron-dynasty/chapter-83-is-lian-po-still-strong-enough-to-eat/",
+    "84": "https://gravitytales.com/story/iron-dynasty/chapter-84-plate-armor/",
+    "85": "https://gravitytales.com/story/iron-dynasty/chapter-85-the-effectiveness-of-plate-armor/",
+    "86": "https://gravitytales.com/story/iron-dynasty/chapter-86-propaganda-campaign/",
+    "87": "https://gravitytales.com/story/iron-dynasty/chapter-87-new-developments/",
+    "88": "https://gravitytales.com/story/iron-dynasty/chapter-88-fan-zengs-windfall/",
+    "89": "https://gravitytales.com/story/iron-dynasty/chapter-89-glass/",
+    "90": "https://gravitytales.com/story/iron-dynasty/chapter-90-how-glass-is-made/",
+    "91": "https://gravitytales.com/story/iron-dynasty/chapter-91-hidden-threats/"
+  },
+  "confirmedNoNumericChange": "Valores 48/49 somam 500 mil; alocação de sete milhões no 56 fecha com o saldo anterior; 30 mil rolamentos a 300 no 70 somam nove milhões. Não se alteraram cifras.",
+  "resolvedDuringReading": "A explicação do Quarto Príncipe no 57 sustenta a referência do 48; a ligação de Wei Tong às famílias Wei e Qin é explicada pelo casamento no 73. Não tratadas como novos erros.",
+  "nextSequentialChapter": 92,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-042-091-20261224",
+  "readerIntegrated": false
+}

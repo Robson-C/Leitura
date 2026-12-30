@@ -1,0 +1,1 @@
+window.IRON_DYNASTY_CHAPTERS = [];

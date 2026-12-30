@@ -1,0 +1,59 @@
+Capítulo 459
+
+“Como você a modificou?”
+
+As mudanças em Dengzhou elevaram o ânimo de Xiao Ming durante toda a viagem. Agora que progresso fora feito com a máquina a vapor composta, ele estava radiante. A revolução industrial estava bem diante dele. Como ele poderia não estar animado? Ele já pensava em aplicar a máquina a vapor a várias indústrias.
+
+Enquanto caminhavam rumo à Academia Bowen, Lin Wentao explicou: “Vossa Alteza, na verdade é simples. Conectei duas portas no cilindro: uma para admissão na frente e uma para exaustão. Quando o pistão se move para o topo, a admissão fecha e a exaustão abre. Fora da exaustão há um condensador esperando o vapor quente. O vapor condensa instantaneamente, é sugado para fora do cilindro, criando quase vácuo dentro, o que puxa o pistão para baixo.”
+
+Ele fez uma pausa, então continuou: “Repetir esse ciclo faz o pistão se mover para cima e para baixo continuamente. Uma vez conectado com a manivela e a biela, torna-se movimento rotativo. Eu testei — a máquina a vapor composta é cinco vezes mais eficiente que a máquina a vapor de Newcomen.”
+
+“Bom, Lin Wentao. Sua Academia de Física prestou um grande serviço. Qingzhou passará por mudanças enormes graças a você. Preciso admitir, desta vez a Academia de Química realmente perdeu para você, hahaha”, Xiao Ming riu.
+
+Lin Wentao então disse: “Mas, Vossa Alteza, o mandrilamento do cilindro é realmente lento. Produzir máquinas a vapor compostas é muito lento. A primeira máquina a vapor poderia ser usada para mandrilamento no torno? Aquilo aumentaria muito a eficiência do torno. O torno da oficina hidráulica depende muito do fluxo de água e é ineficiente.”
+
+“Claro. Agora sua Academia de Física não precisa fazer mais nada. Trabalhe de perto com o Departamento de Engenharia para construir uma linha de produção de máquinas a vapor. Seja dinheiro ou mão de obra, eu até venderia minha residência para fornecer”, Xiao Ming declarou ousadamente.
+
+O que mais faltava ao seu feudo era população. O desenvolvimento da máquina a vapor aliviaria muito aquele problema.
+
+“Obrigado, Vossa Alteza.” Lin Wentao estava tão feliz que mal conseguia se conter.
+
+Os dois chegaram à Academia Bowen. Dentro do laboratório de física havia duas máquinas a vapor: uma máquina a vapor de Newcomen e uma máquina a vapor composta. Artesãos como Zhang Liu observavam seus movimentos. Uma máquina movia pistões para cima e para baixo; a outra tinha movimento de virabrequim.
+
+“Vossa Alteza, Lin Wentao é bastante capaz. Nós acabamos de ajudá-lo a produzir a máquina a vapor de Newcomen, e agora eles querem que montemos outra”, Zhang Liu sorriu. “Estamos pesquisando atualmente como combinar o torno mandrilador com a máquina a vapor.”
+
+Vendo as máquinas a vapor de verdade no laboratório, Xiao Ming sentiu como se tivesse vindo para a Inglaterra da era da revolução industrial.
+
+Lin Wentao disse: “Vossa Alteza, esta máquina a vapor composta não é apenas meu mérito, mas o esforço coletivo de todos os alunos da Academia de Física. Nós pesquisamos, discutimos e resolvemos problemas juntos para criá-la.”
+
+“Parece que todos estão melhorando. Isso é exatamente o que quero ver”, disse Xiao Ming enquanto olhava ao redor para os membros da Academia de Física. “Acho que devo conceder a todos vocês uma medalha de honra coletiva.”
+
+“Obrigado, Vossa Alteza”, disseram os alunos animados.
+
+Enquanto todos riam, Xiao Ming de repente notou um modelo de vidro de uma máquina a vapor na bancada central do laboratório. Abaixo dele havia uma lamparina a álcool.
+
+Ele caminhou até lá e perguntou a Lin Wentao: “Você fez a oficina de vidro fazer esta máquina a vapor de vidro?”
+
+“Sim, Vossa Alteza. O vidro é mais fácil de moldar, então fizemos este modelo depois da máquina a vapor composta”, disse Lin Wentao. “Então o Departamento de Engenharia reproduziu a máquina a vapor com base neste modelo.”
+
+“Boa ideia. No futuro, todos os dispositivos podem começar com um modelo de vidro”, disse Xiao Ming enquanto se virava rumo à máquina a vapor composta de verdade — uma máquina feita puramente de aço e cobre, irradiando uma sensação totalmente metálica característica da era do aço.
+
+Aquela única máquina a vapor já lhe dava a base para alcançar a civilização europeia.
+
+Agora a primeira máquina a vapor do Império Da Yu nascera oficialmente em Qingzhou. O próximo desafio era produção em massa e aplicação em todas as indústrias.
+
+Naquela era, o movimento da máquina a vapor tinha apenas dois tipos: um usando bielas para movimento linear, o outro usando um volante para movimento rotativo.
+
+Para acelerar a aplicação da máquina a vapor a máquinas-ferramenta, Xiao Ming decidiu dar uma aula no local. Ele reuniu todos os alunos e artesãos do Departamento de Engenharia para explicar movimento de biela, movimento de virabrequim e uso de volante.
+
+“A biela consiste em três partes. A parte conectada ao pino do pistão é chamada de extremidade menor; a parte conectada ao virabrequim é a extremidade maior. A haste que conecta as duas é o corpo da biela. A extremidade menor geralmente é um anel circular de parede fina. Para reduzir o desgaste entre ela e o pino do pistão, uma bucha de bronze de parede fina é prensada dentro do furo da extremidade menor. Furos ou ranhuras são perfurados na extremidade menor e na bucha para que o óleo espirrado possa alcançar as superfícies lubrificadas.”
+
+Pausando, Xiao Ming continuou: “O corpo da biela é uma peça longa que suporta uma grande força durante o trabalho. Para evitar flexão, vocês devem fazer a biela com uma seção transversal em forma de I, porque seções em I têm resistência suficiente. Em seguida vem o volante, uma estrutura de disco que permite à máquina a vapor produzir movimento rotativo...”
+
+Enquanto Xiao Ming lecionava, os alunos e artesãos visualizavam a biela, o virabrequim, o volante e a máquina a vapor acionando esses componentes se movendo claramente em suas mentes.
+
+Dada a base industrial atual de Qingzhou, o suprimento de aço para a máquina a vapor não era problema. A qualidade de bielas, virabrequins e volantes naturalmente também não era problema. Então Xiao Ming só precisava instruir Lin Wentao e Zhang Liu sobre como usar aqueles componentes. Como fabricá-los? Eles descobririam.
+
+Depois da explicação, todos ganharam uma compreensão básica do uso da máquina a vapor. Muitos sabiam que a máquina a vapor precisava ser desenvolvida, mas poucos entendiam seu propósito até agora.
+
+“Vossa Alteza, entendemos. Quando voltarmos, começaremos a produzir volantes”, disse Zhang Liu. Xiao Ming explicara claramente — aplicar um certo torque ao volante via biela e virabrequim o faria girar.

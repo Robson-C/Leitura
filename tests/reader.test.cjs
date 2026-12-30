@@ -38,6 +38,8 @@ function boot(saved, failStorage = false, hash = '', width = 1280, options = {})
     vm.runInContext(fs.readFileSync(path.join(root,'historias/almighty-game-designer/chapters.js'),'utf8'),context);
     for(const part of fs.readdirSync(path.join(root,'historias/almighty-game-designer')).filter(name=>/^chapters-\d+\.js$/.test(name)).sort((a,b)=>Number(a.match(/\d+/)[0])-Number(b.match(/\d+/)[0]))) vm.runInContext(fs.readFileSync(path.join(root,'historias/almighty-game-designer',part),'utf8'),context);
     if(options.gameDesignerChapters) browser.GAME_DESIGNER_CHAPTERS=options.gameDesignerChapters;
+    vm.runInContext(fs.readFileSync(path.join(root,'historias/iron-dynasty/chapters.js'),'utf8'),context);
+    for(const part of fs.readdirSync(path.join(root,'historias/iron-dynasty')).filter(name=>/^chapters-\d+\.js$/.test(name)).sort((a,b)=>Number(a.match(/\d+/)[0])-Number(b.match(/\d+/)[0]))) vm.runInContext(fs.readFileSync(path.join(root,'historias/iron-dynasty',part),'utf8'),context);
     vm.runInContext(fs.readFileSync(path.join(root,'books.js'),'utf8'),context);
     vm.runInContext(fs.readFileSync(path.join(root,'catalog.js'),'utf8'),context);
   }
@@ -596,8 +598,8 @@ const catalog=boot(oldState,false,'',1280,{catalog:true});
 assert.equal(catalog.get('catalog').hidden,false);
 assert.equal(catalog.get('reader-shell').hidden,true);
 assert.equal(catalog.get('book-cards').children.length,2);
-assert.equal(catalog.get('book-cards').children[0].href,'?obra=clube-da-longevidade');
-assert.equal(catalog.get('book-cards').children[1].href,'?obra=almighty-game-designer');
+assert.equal(catalog.get('book-cards').children[0].href,'?obra=almighty-game-designer');
+assert.equal(catalog.get('book-cards').children[1].href,'?obra=iron-dynasty');
 assert.equal(catalog.stores['entrelinhas.reading.v1'],oldState,'Catálogo não altera progresso');
 const club=boot(oldState,false,'',1280,{catalog:true,search:'?obra=clube-da-longevidade'});
 assert.equal(club.get('reader-shell').hidden,false);
@@ -631,7 +633,7 @@ const planetResume=boot(null,false,'',1280,{catalog:true,search:'?obra=almighty-
 assert.equal(planetResume.get('chapter-number').textContent,'CAPÍTULO 2');assert.equal(planetResume.saved().settings.fontSize,21);
 const migratedClub=boot(JSON.stringify({chapter:290,positions:{290:.4},settings:{theme:'sepia'}}),false,'',1280,{catalog:true,search:'?obra=clube-da-longevidade'});
 assert.equal(migratedClub.get('chapter-number').textContent,'CAPÍTULO 279');assert.equal(migratedClub.saved().numberingVersion,8);
-console.log('OK: catálogo com duas obras, legado e migrações preservados, obra vazia, armazenamento bloqueado, progresso/preferências isolados e retomada por obra.');
+console.log('OK: catálogo pessoal com duas obras, Clube arquivado, legado e migrações preservados, obra vazia, armazenamento bloqueado, progresso/preferências isolados e retomada por obra.');
 
 // Publicação real da segunda obra: integridade TXT/JS e navegação com progresso isolado.
 const agdBookPath=path.join(root,'historias/almighty-game-designer');
@@ -640,7 +642,7 @@ const agdActual=boot(oldState,false,'',390,{catalog:true,search:'?obra=almighty-
 assert.equal(agdActual.get('reader-shell').hidden,false);
 assert.equal(agdActual.get('empty-book').hidden,true);
 assert.equal(agdActual.get('book-count').textContent,'1180 capítulos disponíveis');
-assert.equal(catalog.get('book-cards').children[1].children[3].textContent,'1180 capítulos disponíveis');
+assert.equal(catalog.get('book-cards').children[0].children[3].textContent,'1180 capítulos disponíveis');
 assert.deepEqual(Array.from(agdActual.browser.GAME_DESIGNER_CHAPTERS,c=>c.id),Array.from({length:1180},(_,i)=>i+1));
 for(const row of agdMap.confirmed.filter(row=>!row.offlinePending)){
  assert(!row.sourceIncomplete || row.editorialCompletion,'Capítulo com corte sem complemento aprovado: '+row.chapter);
@@ -665,5 +667,63 @@ assert.equal(agdActual.stores['entrelinhas.reading.v1'],oldState);
 const agdRestart=boot(null,false,'',1280,{catalog:true,search:'?obra=almighty-game-designer',stores:agdActual.stores});
 assert.equal(agdRestart.get('chapter-number').textContent,'CAPÍTULO 1180');
 const agdCatalogResume=boot(null,false,'',1280,{catalog:true,stores:agdActual.stores});
-assert.equal(agdCatalogResume.get('book-cards').children[1].children[4].textContent,'Continuar no capítulo 1180 →');
+assert.equal(agdCatalogResume.get('book-cards').children[0].children[4].textContent,'Continuar no capítulo 1180 →');
 console.log('OK: Almighty Game Designer 1–1180, com complementos editoriais no 64, no 77 e no 96, catálogo, limites, navegação móvel simulada e retomada isolada.');
+
+// Iron Dynasty: publicação integral dos TXT revisados, incluindo a nota separada.
+const ironPath=path.join(root,'historias/iron-dynasty');
+const ironMap=JSON.parse(fs.readFileSync(path.join(ironPath,'NUMERACAO-CAPITULOS.json'),'utf8'));
+const ironStore={'entrelinhas.reading.v1':oldState,'entrelinhas.reading.almighty-game-designer.v1':JSON.stringify({numberingVersion:0,chapter:1170,positions:{1170:.3}})};
+const otherStores={...ironStore};
+const iron=boot(null,false,'#capitulo-387',390,{catalog:true,search:'?obra=iron-dynasty',stores:ironStore});
+assert.equal(iron.get('book-title').textContent,'Iron Dynasty');
+assert.equal(iron.get('chapter-number').textContent,'CAPÍTULO 387');
+assert.equal(iron.get('chapter-title').textContent,'Pistas');
+const ironEntries=iron.browser.IRON_DYNASTY_CHAPTERS;
+const ironIds=[...Array.from({length:1177},(_,i)=>i+1),1177.5,...Array.from({length:7},(_,i)=>1178+i)];
+assert.deepEqual(Array.from(ironEntries,c=>c.id),ironIds);
+assert.equal(ironMap.confirmed.length,1185);
+for(const row of ironMap.confirmed){
+ const chapter=ironEntries.find(c=>c.id===row.chapter);
+ const raw=fs.readFileSync(path.join(ironPath,row.file));
+ const reviewed=fs.readFileSync(path.join(root,'revisoes/iron-dynasty',row.file));
+ assert.deepEqual(raw,reviewed,'TXT publicado divergiu da revisão: '+row.chapter);
+ const txt=raw.toString('utf8').replace(/\r\n/g,'\n').trim();
+ let body=txt.slice(txt.indexOf('\n\n')+2);
+ if(row.title!=='Capítulo '+row.chapter && !row.editorialNote){assert(body.startsWith(row.title+'\n\n'));body=body.slice(row.title.length+2);}
+ assert.equal(chapter.body,body);
+ assert.equal(chapter.authorNote,false);
+ assert.equal(chapter.title,row.title);
+ assert(!chapter.body.includes('�'));
+ // O capítulo 10 usa um asterisco inicial como chamada da nota sobre Yao/Shun.
+ const inlineBody=chapter.body.replace(/^\*\*\*$/gm,'').replace(/^\* (?=Yao e Shun são governantes lendários)/m,'');
+ assert.equal((inlineBody.match(/\*/g)||[]).length%2,0,'Itálico desequilibrado: '+row.chapter);
+}
+assert(ironEntries.find(c=>c.id===412).body.includes('Nota desta tradução:'));
+assert(ironEntries.find(c=>c.id===413).body.includes('Nota desta tradução:'));
+iron.get('font-increase').click();iron.flush();iron.browser.scrollTo(0,2500);iron.listeners.scroll();iron.context.timer();
+assert.equal(ironStore['entrelinhas.reading.v1'],otherStores['entrelinhas.reading.v1']);
+assert.equal(ironStore['entrelinhas.reading.almighty-game-designer.v1'],otherStores['entrelinhas.reading.almighty-game-designer.v1']);
+const ironSaved=JSON.parse(ironStore['entrelinhas.reading.iron-dynasty.v1']);
+assert.equal(ironSaved.chapter,387);assert.equal(ironSaved.numberingVersion,0);assert.equal(ironSaved.settings.fontSize,21);assert(ironSaved.positions[387]>0);
+for(const [from,to] of [[388,389],[410,411],[420,421],[657,658],[667,668],[1061,1062],[1062,1063],[1122,1123],[1143,1144],[1156,1157],[1177,1177.5],[1177.5,1178]]){
+ iron.changeHash('#capitulo-'+from);iron.get('next').click();assert.equal(iron.location.hash,'capitulo-'+to);iron.changeHash('#capitulo-'+to);assert.equal(iron.get('chapter-number').textContent,'CAPÍTULO '+to);
+}
+const directNote=boot(null,false,'#capitulo-1177.5',1280,{catalog:true,search:'?obra=iron-dynasty'});
+assert.equal(directNote.get('chapter-title').textContent,'Nota do tradutor');
+const ironResume=boot(null,false,'',1280,{catalog:true,search:'?obra=iron-dynasty',stores:ironStore});
+assert.equal(ironResume.get('chapter-number').textContent,'CAPÍTULO 1178');assert.equal(ironResume.saved().settings.fontSize,21);
+iron.changeHash('#capitulo-1184');assert.equal(iron.get('next').disabled,true);
+iron.changeHash('#capitulo-1');assert.equal(iron.get('previous').disabled,true);
+assert.equal(catalog.get('book-cards').children[1].href,'?obra=iron-dynasty');
+assert.equal(catalog.get('book-cards').children[1].children[3].textContent,'1185 capítulos disponíveis');
+const htmlScripts=Array.from(fs.readFileSync(path.join(root,'index.html'),'utf8').matchAll(/<script src="([^"]+)" defer><\/script>/g),m=>m[1]);
+const shipped={window:{}};vm.createContext(shipped);
+for(const script of htmlScripts.filter(name=>!['catalog.js','app.js'].includes(name))){assert(fs.existsSync(path.join(root,script)));vm.runInContext(fs.readFileSync(path.join(root,script),'utf8'),shipped);}
+assert.equal(shipped.window.READING_BOOKS[2].chapters.length,1185,'Ordem real dos scripts não carrega toda a obra');
+console.log('OK: Iron Dynasty 1–1184 e nota 1177,5, igualdade de 1.185 TXT, navegação nas lacunas recuperadas, itálicos, retomada e progresso isolados, scripts reais completos.');
+
+// As duas capas são locais e o Clube não aparece nos cartões; seus links antigos continuam válidos.
+for(const card of catalog.get('book-cards').children){assert.equal(card.children[0].tagName,'img');assert.equal(card.children[0].alt,'');assert(fs.existsSync(path.join(root,card.children[0].src)));}
+assert(catalog.browser.READING_BOOKS.find(b=>b.id==='clube-da-longevidade').archived);
+assert(!catalog.get('book-cards').children.some(c=>c.href.includes('clube-da-longevidade')));

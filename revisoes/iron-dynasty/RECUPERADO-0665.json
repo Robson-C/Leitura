@@ -1,0 +1,32 @@
+{
+  "chapter": 665,
+  "timestampUtc": "2026-12-29T18:25:03.768434+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\147934b4-d3cb-4640-9834-a36fb60d4740\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0665-en.txt",
+  "sourceSha256": "456e47de64d9087d4ff0ebbbcfe3d83581737815d9299f45d8597c8cae17a19e",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0665.txt",
+  "translationSha256": "da88edab9ad3afe74a496f5e0bd547046c7a9e656308400eb97b818ace8c5f33",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "adaptation": null,
+  "repairs": [
+    "Imperializing the army traduzido como subordinar o exército diretamente à autoridade imperial, pela distinção entre comando imperial e forças particulares dos generais.",
+    "He said após troca de olhares atribuído a Fei Ji: o próprio Xiao Ming responde que o Ancião Fei Ji mencionou as quatro classes.",
+    "Commoners vertido como plebeus, mantendo o termo no debate já disponível em 674. Não significa cidadania democrática nem manutenção explícita das quatro classes.",
+    "Referência histórica a Qing e Japão apresentada como história moderna conhecida pelo protagonista, sem inseri-la no passado da cronologia ficcional.",
+    "Gentry class traduzido pelo contexto dos clãs letrados privilegiados, não por agricultores em geral."
+  ],
+  "doubts": [
+    "The north was unified no parágrafo final contrasta com a pendência do Rei de Zhao afirmada antes. Mantido em itálico; não inventada conquista nem alterado tempo verbal para simular certeza.",
+    "Declaração de igualdade refere-se à condição social dos súditos conforme a proposta do personagem; não ampliada para constituição ou igualdade jurídica ausente.",
+    "Avaliações de modelos ocidentais e de motivos das reformas são raciocínios do personagem, sem certificação histórica.",
+    "Fonte sem título narrativo; removidos apenas Contents e repetição do número."
+  ],
+  "continuity": "664 termina com a pergunta de Xiao Ming sobre a pressão dos ministros. 665 começa pela resposta de Fei Ji e continua o mesmo debate. Conferida ligação direta. 666 ainda não recebido.",
+  "remainingUnprovided": [
+    666,
+    667
+  ],
+  "backup": "backups/iron-dynasty-recuperado-0665-20261229"
+}

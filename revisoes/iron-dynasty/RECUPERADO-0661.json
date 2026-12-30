@@ -1,0 +1,35 @@
+{
+  "chapter": 661,
+  "timestampUtc": "2026-12-29T18:17:38.845217+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\f2d87600-906d-4937-836d-e696e59a08b7\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0661-en.txt",
+  "sourceSha256": "37a09bbabd3ab4a3547d08cc69e6a6aa4366478d2ca033af1a963376544aab4d",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0661.txt",
+  "translationSha256": "d21ec7afed8ace9cbbb50e35494387968a7a9fe62977837bf39a254d0ec971d6",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "adaptation": null,
+  "repairs": [
+    "Qingzhou City corrigido para Capital de Liang nas referências ao alvo da campanha. A própria fonte inclui a indicação Liang capital e identifica o rei e a guarnição locais.",
+    "Lower the city gate vertido como baixar a ponte do portão: objetivo explicitado antes e ponte de madeira mencionada imediatamente depois.",
+    "Prince Liang’s Imperial Guards traduzido como guarda pessoal do Rei de Liang; pertencem ao senhor de Liang e não ao imperador Xiao Ming.",
+    "Headless flies traduzido como bando que corre sem rumo, pelo sentido idiomático."
+  ],
+  "doubts": [
+    "Three hours, from noon until evening preservado em itálico; não escolhido novo número de horas nem inferida unidade chinesa ausente.",
+    "Tenggel primeiro perde a consciência e em seguida é declarado morto pelo narrador e tropas; preservada sequência, sem inventar exame ou sobrevivência.",
+    "Soldados bárbaros não se rendem apesar dos gritos; preservado, sem converter derrota em rendição.",
+    "Fonte sem título narrativo; removidos apenas Contents e repetição do número."
+  ],
+  "continuity": "660 termina com o bombardeio e o pânico no vale. 661 continua pela reação de Tenggel, depois alterna para o combate na Capital de Liang e reúne os grupos ao final. 662 ainda não recebido; continuidade posterior pendente.",
+  "remainingUnprovided": [
+    662,
+    663,
+    664,
+    665,
+    666,
+    667
+  ],
+  "backup": "backups/iron-dynasty-recuperado-0661-20261229"
+}

@@ -1,0 +1,381 @@
+{
+  "missingInRange": [],
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-28T14:52:40.666641+00:00",
+  "range": [
+    592,
+    641
+  ],
+  "portugueseChaptersRead": 50,
+  "method": "Leitura integral da redação portuguesa 592–641, sem lacunas nesta faixa; referências dos 50 capítulos localizadas no índice inglês. Vinte e quatro artigos ingleses consultados pelo navegador interno para cotejo seletivo das passagens suspeitas. Não equivale a cotejo integral do inglês ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    593,
+    598,
+    599,
+    600,
+    601,
+    603,
+    604,
+    606,
+    608,
+    609,
+    611,
+    614,
+    620,
+    622,
+    623,
+    626,
+    628,
+    629,
+    630,
+    632,
+    636,
+    637,
+    638,
+    640
+  ],
+  "rules": 44,
+  "replacements": 47,
+  "changedChapters": [
+    593,
+    594,
+    595,
+    596,
+    597,
+    598,
+    599,
+    600,
+    601,
+    602,
+    603,
+    604,
+    609,
+    611,
+    614,
+    618,
+    619,
+    620,
+    622,
+    623,
+    625,
+    626,
+    628,
+    629,
+    630,
+    632,
+    636,
+    637,
+    638,
+    639,
+    640
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        592,
+        593
+      ],
+      "issue": "Passagem de três meses seguida de referência a cinco ou seis meses; oficiais pedem nomeações, negam e depois aparecem como interessados.",
+      "decision": "Os intervalos podem ter marcos diferentes e as falas podem ser políticas. Não mudar tempo nem intenção por inferência.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-592-11/"
+    },
+    {
+      "chapters": [
+        592
+      ],
+      "issue": "Piada de que oficial tem duas bocas perde a referência gráfica na tradução.",
+      "decision": "Não inventar uma explicação etimológica sem confirmação do original chinês.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-592-11/"
+    },
+    {
+      "chapters": [
+        593,
+        594,
+        596,
+        598
+      ],
+      "issue": "Oitocentos mil shi contrastam com seiscentos mil anteriores; somas e remanescentes das forças de Wei oscilam entre cenas.",
+      "decision": "Manter os valores: pode haver suprimentos, subconjuntos e aproximações não explicitados. Não criar reforços ou corrigir inventários.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-593-11/"
+    },
+    {
+      "chapters": [
+        595
+      ],
+      "issue": "Não dá trabalho nenhum pode soar elogioso em comentário que também permite censura.",
+      "decision": "Contexto admite leituras diferentes; não inverter a polaridade sem confirmação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-595-11/"
+    },
+    {
+      "chapters": [
+        598,
+        630
+      ],
+      "issue": "Pai Imperial também aparece para outros príncipes em disputas de sucessão, com condições políticas diferentes das de Xiao Han.",
+      "decision": "Não estender automaticamente a normalização dos tratamentos de Xiao Han a todas as casas reais.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-598-11/"
+    },
+    {
+      "chapters": [
+        599,
+        600
+      ],
+      "issue": "Colapso dos portões aparece antes da ordem; direção do avanço e alcance territorial não são inteiramente claros.",
+      "decision": "Pode haver antecipação e retrospecto. Não rearranjar cenas nem trocar direção sem certeza.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-599-11/"
+    },
+    {
+      "chapters": [
+        600,
+        601,
+        602,
+        603
+      ],
+      "issue": "Mortos, rendidos, abastecimento e duração da expedição têm referências aproximadas; vencer sem lutar sucede a bombardeio.",
+      "decision": "Preservar estimativas e retórica das personagens; não inventar cronologia ou equivalência entre rendição e ausência de combate.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-600-11/"
+    },
+    {
+      "chapters": [
+        604
+      ],
+      "issue": "População de Wei é dita três vezes a original, mas totais anteriores não permitem essa proporção com segurança.",
+      "decision": "Não escolher total ou multiplicador sem base inequívoca.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-604-10/"
+    },
+    {
+      "chapters": [
+        605,
+        607
+      ],
+      "issue": "Conceitos de mecanização e planos de capital alternam cenários e hipóteses.",
+      "decision": "Preservar a ficção e a diferença entre planejamento e realização; não converter planos em acontecimentos.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-605-10/"
+    },
+    {
+      "chapters": [
+        606,
+        607
+      ],
+      "issue": "Shouzhou é dada como conquistada em março e reaparece como última cidade em abril; a sequência de sete cidades não fecha sem repetição.",
+      "decision": "O inglês também mantém a divergência. Não escolher cidade ou data substituta nem suprimir conquista.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-606-10/"
+    },
+    {
+      "chapters": [
+        608
+      ],
+      "issue": "Oito milhões de taéis são equiparados a oitocentas toneladas, divergindo de conversões usadas em outros pontos.",
+      "decision": "Não impor peso histórico único ao tael da ficção nem trocar cifras; unidade permanece pendente.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-608-10/"
+    },
+    {
+      "chapters": [
+        609,
+        610,
+        611
+      ],
+      "issue": "Viagens, tempo de construção e referências médicas ou testes de veneno são simplificados.",
+      "decision": "Não certificar alegações médicas nem corrigir técnicas ficcionais. Correção de Sanzan limitada à localização explícita da cena.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-609-10/"
+    },
+    {
+      "chapters": [
+        612
+      ],
+      "issue": "Pronomes sobre apoio a Hu Hai admitem mais de um referente.",
+      "decision": "Não atribuir novo agente político sem confirmação suficiente.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-612-10/"
+    },
+    {
+      "chapters": [
+        613,
+        614
+      ],
+      "issue": "Totais de navios e classes variam; saídas e afundamentos não fecham inventário único.",
+      "decision": "Preservar contagens e destacamentos como narrados; não reconstruir uma frota por suposição.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-613-10/"
+    },
+    {
+      "chapters": [
+        615
+      ],
+      "issue": "Afirmação sobre ausência de faca antecede uma lâmina escondida; intenções sobre a identidade da princesa não são conclusivas.",
+      "decision": "Pode expressar percepção limitada ou revelação posterior. Não retirar objeto ou confirmar identidade ainda conjectural.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-615-10/"
+    },
+    {
+      "chapters": [
+        616,
+        617,
+        618
+      ],
+      "issue": "Rotas comerciais, graus administrativos e parentescos da corte aparecem simplificados.",
+      "decision": "Não normalizar geografia, cargos e relações familiares por história externa ou comparação incompleta.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-616-10/"
+    },
+    {
+      "chapters": [
+        619
+      ],
+      "issue": "Suzhou aparece em regiões distintas; provocações políticas podem parecer desconhecimento do retorno de Xiao Ming.",
+      "decision": "Pode haver topônimos homófonos e fala deliberada. Não renomear cidade ou intenção.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-619-10/"
+    },
+    {
+      "chapters": [
+        620
+      ],
+      "issue": "Rei de Shu é dito irmão de pai e mãe do Décimo Terceiro Príncipe, ainda criança; o inglês mantém Thirteenth Prince.",
+      "decision": "Pode haver troca com o Terceiro Príncipe, mas isso não está confirmado. Registrar sem aplicar hipótese genealógica.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-620-10/"
+    },
+    {
+      "chapters": [
+        621,
+        622,
+        623
+      ],
+      "issue": "Uma passagem sobre obstáculo político usa ele sem nome e a cadeia de ameaças depende de diferentes interlocutores.",
+      "decision": "Corrigidos apenas os dois aliados inequívocos na proposta matrimonial; demais referentes ambíguos preservados.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-621-10/"
+    },
+    {
+      "chapters": [
+        624,
+        625,
+        635
+      ],
+      "issue": "Passagens descrevem propelentes, explosivos, materiais e equipamentos associados a armamentos.",
+      "decision": "Não corrigir, aperfeiçoar ou certificar fabricação, parâmetros, estabilidade, desempenho ou uso. Ajuste em 625 apenas distingue caixa e conteúdo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-624-10/"
+    },
+    {
+      "chapters": [
+        626,
+        627
+      ],
+      "issue": "Chegada do outono parece rápida depois de abril; rotas francesas são comprimidas.",
+      "decision": "Tempo transcorrido e percurso não foram explicitados o bastante para mudança de estação ou geografia.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-626-10/"
+    },
+    {
+      "chapters": [
+        628,
+        629
+      ],
+      "issue": "Moderação política sucede ameaças mais duras; título de Grã-Imperatriz Viúva permanece discutível para a mãe do novo imperador.",
+      "decision": "Mudança de política pode ser deliberada. Não normalizar a hierarquia dinástica sem confirmação, preservando a dúvida anterior.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-628-10/"
+    },
+    {
+      "chapters": [
+        630,
+        631
+      ],
+      "issue": "Nome Ocaso e totais de tropas transferidas variam; algumas unidades podem não ter sido enumeradas.",
+      "decision": "Não criar nome, recruta ou total para fechar as somas.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-630-10/"
+    },
+    {
+      "chapters": [
+        632,
+        633,
+        634
+      ],
+      "issue": "Bingzhou e Kaizhou aparecem como locais de operações diferentes, sem mapa ou itinerário suficiente.",
+      "decision": "Não relocalizar cidades ou alterar movimentos militares por inferência.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-632-10/"
+    },
+    {
+      "chapters": [
+        635,
+        636,
+        637
+      ],
+      "issue": "Percentual de baixas não coincide claramente com sobreviventes posteriores; tropas de Yong passam de cerca de setenta e cinco mil a cem mil.",
+      "decision": "Podem existir perdas adicionais, aproximação ou unidades não listadas. Não inventar reforço nem alterar números.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-635-10/"
+    },
+    {
+      "chapters": [
+        638,
+        639
+      ],
+      "issue": "Curvar-se na cerimônia ancestral contrasta com protocolo geral da corte; pratos são ditos fornecidos pessoalmente à cozinha.",
+      "decision": "Cerimônia ancestral pode ter exceção; pratos pode designar receitas por metonímia. Sem alteração material.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-638-10/"
+    },
+    {
+      "chapters": [
+        640,
+        641
+      ],
+      "issue": "Niu Ben veste armadura em passagens próximas; condutores não têm função completamente detalhada; contagens são aproximadas.",
+      "decision": "Não retirar cena como duplicação certa, inventar função militar ou exigir igualdade de totais aproximados.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-640-10/"
+    }
+  ],
+  "sources": {
+    "592": "https://gravitytales.com/story/iron-dynasty/chapter-592-11/",
+    "593": "https://gravitytales.com/story/iron-dynasty/chapter-593-11/",
+    "594": "https://gravitytales.com/story/iron-dynasty/chapter-594-11/",
+    "595": "https://gravitytales.com/story/iron-dynasty/chapter-595-11/",
+    "596": "https://gravitytales.com/story/iron-dynasty/chapter-596-11/",
+    "597": "https://gravitytales.com/story/iron-dynasty/chapter-597-11/",
+    "598": "https://gravitytales.com/story/iron-dynasty/chapter-598-11/",
+    "599": "https://gravitytales.com/story/iron-dynasty/chapter-599-11/",
+    "600": "https://gravitytales.com/story/iron-dynasty/chapter-600-11/",
+    "601": "https://gravitytales.com/story/iron-dynasty/chapter-601-10/",
+    "602": "https://gravitytales.com/story/iron-dynasty/chapter-602-10/",
+    "603": "https://gravitytales.com/story/iron-dynasty/chapter-603-10/",
+    "604": "https://gravitytales.com/story/iron-dynasty/chapter-604-10/",
+    "605": "https://gravitytales.com/story/iron-dynasty/chapter-605-10/",
+    "606": "https://gravitytales.com/story/iron-dynasty/chapter-606-10/",
+    "607": "https://gravitytales.com/story/iron-dynasty/chapter-607-10/",
+    "608": "https://gravitytales.com/story/iron-dynasty/chapter-608-10/",
+    "609": "https://gravitytales.com/story/iron-dynasty/chapter-609-10/",
+    "610": "https://gravitytales.com/story/iron-dynasty/chapter-610-10/",
+    "611": "https://gravitytales.com/story/iron-dynasty/chapter-611-10/",
+    "612": "https://gravitytales.com/story/iron-dynasty/chapter-612-10/",
+    "613": "https://gravitytales.com/story/iron-dynasty/chapter-613-10/",
+    "614": "https://gravitytales.com/story/iron-dynasty/chapter-614-10/",
+    "615": "https://gravitytales.com/story/iron-dynasty/chapter-615-10/",
+    "616": "https://gravitytales.com/story/iron-dynasty/chapter-616-10/",
+    "617": "https://gravitytales.com/story/iron-dynasty/chapter-617-10/",
+    "618": "https://gravitytales.com/story/iron-dynasty/chapter-618-10/",
+    "619": "https://gravitytales.com/story/iron-dynasty/chapter-619-10/",
+    "620": "https://gravitytales.com/story/iron-dynasty/chapter-620-10/",
+    "621": "https://gravitytales.com/story/iron-dynasty/chapter-621-10/",
+    "622": "https://gravitytales.com/story/iron-dynasty/chapter-622-10/",
+    "623": "https://gravitytales.com/story/iron-dynasty/chapter-623-10/",
+    "624": "https://gravitytales.com/story/iron-dynasty/chapter-624-10/",
+    "625": "https://gravitytales.com/story/iron-dynasty/chapter-625-10/",
+    "626": "https://gravitytales.com/story/iron-dynasty/chapter-626-10/",
+    "627": "https://gravitytales.com/story/iron-dynasty/chapter-627-10/",
+    "628": "https://gravitytales.com/story/iron-dynasty/chapter-628-10/",
+    "629": "https://gravitytales.com/story/iron-dynasty/chapter-629-10/",
+    "630": "https://gravitytales.com/story/iron-dynasty/chapter-630-10/",
+    "631": "https://gravitytales.com/story/iron-dynasty/chapter-631-10/",
+    "632": "https://gravitytales.com/story/iron-dynasty/chapter-632-10/",
+    "633": "https://gravitytales.com/story/iron-dynasty/chapter-633-10/",
+    "634": "https://gravitytales.com/story/iron-dynasty/chapter-634-10/",
+    "635": "https://gravitytales.com/story/iron-dynasty/chapter-635-10/",
+    "636": "https://gravitytales.com/story/iron-dynasty/chapter-636-10/",
+    "637": "https://gravitytales.com/story/iron-dynasty/chapter-637-10/",
+    "638": "https://gravitytales.com/story/iron-dynasty/chapter-638-10/",
+    "639": "https://gravitytales.com/story/iron-dynasty/chapter-639-10/",
+    "640": "https://gravitytales.com/story/iron-dynasty/chapter-640-10/",
+    "641": "https://gravitytales.com/story/iron-dynasty/chapter-641-10/"
+  },
+  "nextSequentialChapter": 642,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-592-641-20261228",
+  "readerIntegrated": false,
+  "contextualRepairs": "Sujeitos, destinatários, aliados e formas de tratamento corrigidos apenas em ocorrências determinadas pelo contexto. Inclui erros também presentes no inglês; não implica conferência do chinês.",
+  "numericReview": "Nenhuma cifra alterada. Contagens militares, distâncias, valores e datas divergentes foram registradas sem harmonização. As proporções aproximadas não foram tratadas como inventários exatos.",
+  "sourceRepairAlreadyPresent": "Não há capítulos ausentes na faixa 592–641 do pacote ou do índice consultado. Lacunas históricas anteriores preservadas. Nenhum capítulo, diálogo ou complemento narrativo criado."
+}

@@ -1,0 +1,35 @@
+{
+  "chapter": 662,
+  "timestampUtc": "2026-12-29T18:19:31.564970+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\8b936906-9a7f-44ac-83e1-f5c65c5d4f45\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0662-en.txt",
+  "sourceSha256": "bfd6062807f3eed9f59ded678fb7da46070224a9eb4a08a81bad50b3557070e1",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0662.txt",
+  "translationSha256": "adb76ef6d80fae9196d40e78b5e23576a2893a83a8cf1f4fe03af3ab13c512d3",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "adaptation": null,
+  "repairs": [
+    "Qingzhou City corrigido para Capital de Liang nas referências ao combate, queda e distância até Juyong. Qingzhou preservada como destino correto do relatório e origem do exército.",
+    "Imperial Guards do Rei de Liang vertido como guardas pessoais, conforme 661.",
+    "Wuzhu Gutaiji padronizado para Wuzhu Gu Taiji conforme 668/672 já disponíveis.",
+    "Generalização sobre crueldade dos bárbaros mantida expressamente na perspectiva dos generais, sem endosso do registro editorial."
+  ],
+  "doubts": [
+    "Third younger brother mantido como terceiro irmão mais novo em itálico. Ordem exata de nascimento não determinada; não trocar por terceiro irmão de todos os filhos sem fonte.",
+    "Two states vertido como dois territórios sem lhes atribuir nomes que a passagem não fornece.",
+    "Fala sobre inocência, interpretação de Lu Fei e ação dos guardas preservadas como narração e pontos de vista da cena, sem concluir inocência ou culpa adicional.",
+    "Relação adotiva do Rei de Liang com o Segundo Príncipe preservada sem transformar parentesco afetivo em filiação biológica.",
+    "Fonte sem título narrativo; removidos apenas Contents e repetição do número."
+  ],
+  "continuity": "661 encerra o cerco do Rei de Liang pelos cavaleiros. 662 prossegue com o desfecho e a preparação da missão a Juyong. Conferida continuidade direta; 663 ainda não recebido.",
+  "remainingUnprovided": [
+    663,
+    664,
+    665,
+    666,
+    667
+  ],
+  "backup": "backups/iron-dynasty-recuperado-0662-20261229"
+}

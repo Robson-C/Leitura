@@ -1,0 +1,36 @@
+{
+  "chapter": 660,
+  "timestampUtc": "2026-12-29T18:16:00.167502+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\22d8cf9c-e33e-4a32-8662-a27978ffe26c\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0660-en.txt",
+  "sourceSha256": "54d3bb82c9b6d9b750454521dfae1fe18fd4d02b105a1d7329285c8a410e91e4",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0660.txt",
+  "translationSha256": "c61ec67d104e1022c164de1a6751ae7322b2713e88c0a6aae5ff4f1514ce4432",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "adaptation": null,
+  "repairs": [
+    "Neat steps aplicado à cavalaria traduzido por formação ordenada, sem atribuir marcha a pé aos cavaleiros.",
+    "Duas ocorrências finais de Hiss traduzidas como relinchos pelo contexto explícito dos cavalos assustados.",
+    "Prince Qi’s army vertido como tropas de Xiao Ming para evitar alternância desnecessária de título no trecho de relato."
+  ],
+  "doubts": [
+    "Flag bearer designa Tenggel como comandante que recebe ordens do Khan, não apenas homem que carrega uma bandeira. Comandante do estandarte em itálico; hierarquia exata não certificada.",
+    "Vinte mil infantes na cidade, mais de vinte mil cavaleiros com Qi Guangyi e vinte mil com Bai Mu preservados como grupos distintos; não fundidos ou corrigidos por suposição.",
+    "Alternância entre avanço e recuo de Qingzhou preservada; a fonte não atribui explicitamente essa sequência ao exército de Liang.",
+    "Dimensões do vale e descrições de combate preservadas como narrativa ficcional, sem acrescentar aperfeiçoamentos ou validar viabilidade militar.",
+    "Fonte sem título narrativo; removidos apenas Contents e repetição do número."
+  ],
+  "continuity": "659 termina com a ordem para os mosqueteiros descerem pelas cordas. 660 retoma a descida e identifica os contingentes de Qingzhou/Dengzhou, antes de alternar para o ataque bárbaro ao acampamento. 661 ainda não recebido; continuidade posterior pendente.",
+  "remainingUnprovided": [
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667
+  ],
+  "backup": "backups/iron-dynasty-recuperado-0660-20261229"
+}

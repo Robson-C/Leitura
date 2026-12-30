@@ -1,0 +1,66 @@
+{
+  "chapter": 415,
+  "title": "Os holandeses",
+  "timestampUtc": "2026-12-29T17:46:38.012032+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\6bae7051-474d-44f5-9964-e3a37460afb4\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0415-en.txt",
+  "sourceSha256": "6d1584ce669aeafae2239c1e07e937e3712590ea981915d9f64f415dc1e66beb",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0415.txt",
+  "translationSha256": "63535b59421b131d49a3e4ae750fb4de487b2c2d0b8dbe767d22291af3a860c5",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "repairs": [
+    {
+      "before": "Rhode",
+      "after": "Rhodes",
+      "reason": "Grafia usada nos capítulos 429–434 já revisados para o mesmo emissário."
+    },
+    {
+      "before": "newly appointed Earl Blake",
+      "after": "recém-nomeado conde Claire",
+      "reason": "O restante da mesma conversa identifica repetidamente o novo conde como Claire; capítulos 429 e seguintes conservam esse nome. Menção isolada corrigida, sem criar outro conde."
+    },
+    {
+      "before": "by imitating craftsmen from Lin’an",
+      "after": "os artesãos de Lin’an já conseguiam copiar as armas de mecha",
+      "reason": "Referente contextual: os artesãos copiam armas, e não pessoas; nenhuma instrução de fabricação acrescentada."
+    }
+  ],
+  "doubts": [
+    {
+      "issue": "Bazhou neste anexo, Bashan nos capítulos 423 e 426 para o exílio do Segundo Príncipe.",
+      "decision": "Mantido Bazhou em itálico; não escolher um lugar definitivo sem conferência adicional."
+    },
+    {
+      "issue": "Rei de Chu afirma que as armas usadas pelo Rei de Qi eram de mecha.",
+      "decision": "Mantida como fala interessada do personagem, sem substituição automática por pederneira."
+    },
+    {
+      "issue": "Contingentes, navios e confiança do Rei de Chu em suas forças.",
+      "decision": "Preservadas as afirmações narrativas sem certificação histórica ou militar."
+    }
+  ],
+  "adaptation": null,
+  "backup": "backups/iron-dynasty-recuperado-0415-20261229",
+  "remainingUnprovided": [
+    416,
+    417,
+    418,
+    419,
+    420,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123,
+    1144
+  ]
+}

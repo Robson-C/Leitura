@@ -1,0 +1,656 @@
+{
+  "timestampUtc": "2026-12-29T18:35:15.369600+00:00",
+  "chapters": [
+    387,
+    388,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123,
+    1144,
+    1157
+  ],
+  "method": "Revisão contextual conjunta dos 26 capítulos recuperados a partir das traduções e fontes inglesas já lidas nesta conversa, com releitura dirigida de passagens suspeitas, inícios/finais e 14 capítulos vizinhos. Cotejo local das fontes enviadas; sem nova consulta online, sem cotejo chinês e sem uma segunda revisão integral dos 1.158 capítulos antigos. A revisão não certifica inexistência de todos os erros.",
+  "rules": [
+    {
+      "chapter": 387,
+      "before": "As ruas pareciam profundas e sombrias à noite.",
+      "after": "As ruas estavam mergulhadas na escuridão da noite.",
+      "reason": "Elimina o decalque deep streets; preserva a descrição noturna.",
+      "kind": "idiom",
+      "occurrences": 1
+    },
+    {
+      "chapter": 387,
+      "before": "Um homem saiu, ainda vestindo as roupas.",
+      "after": "Um homem saiu enquanto terminava de se vestir.",
+      "reason": "While putting on his clothes descreve a ação de se vestir, não apenas portar roupas.",
+      "kind": "fluency",
+      "occurrences": 1
+    },
+    {
+      "chapter": 387,
+      "before": "Ela e Xiao Huan saíram dos quartos. Ao verem Fei Ji, perguntaram:",
+      "after": "Ela e Xiao Huan saíram dos quartos. Ao ver Fei Ji, Fei Yue'er perguntou:",
+      "reason": "A pergunta Pai pertence à filha de Fei Ji; Xiao Huan é sua criada no bloco 412. Preserva a presença das duas sem criar filiação para a criada.",
+      "kind": "referent",
+      "occurrences": 1
+    },
+    {
+      "chapter": 388,
+      "before": "os assassinos eram oriundos dos bárbaros",
+      "after": "os assassinos eram de origem bárbara",
+      "reason": "Expressão portuguesa natural para a origem dos assassinos, sem alterar a atribuição.",
+      "kind": "fluency",
+      "occurrences": 1
+    },
+    {
+      "chapter": 388,
+      "before": "Um calafrio percorreu o coração do Terceiro Príncipe.",
+      "after": "O Terceiro Príncipe sentiu um calafrio.",
+      "reason": "Sentido idiomático de heart chilled; sem descrição anatômica literal.",
+      "kind": "idiom",
+      "occurrences": 1
+    },
+    {
+      "chapter": 388,
+      "before": "Poderíamos adiá-lo por alguns anos.",
+      "after": "Poderíamos adiar a revelação por alguns anos.",
+      "reason": "O referente é a revelação do segredo dos holandeses, e não adiar o próprio segredo.",
+      "kind": "referent",
+      "occurrences": 1
+    },
+    {
+      "chapter": 415,
+      "before": "produzir modelos quase tão bons quanto os holandeses.",
+      "after": "produzir modelos quase tão bons quanto os produzidos pelos holandeses.",
+      "reason": "Completa o termo de comparação: armas comparadas com armas, não com pessoas.",
+      "kind": "referent",
+      "occurrences": 1
+    },
+    {
+      "chapter": 416,
+      "before": "No navio capitânia holandês Freedom,",
+      "after": "No navio-capitânia holandês Freedom,",
+      "reason": "Grafia do substantivo composto, mantendo o nome do navio.",
+      "kind": "orthography",
+      "occurrences": 1
+    },
+    {
+      "chapter": 659,
+      "before": "Olhou para a tenda e para o estranho carro de guerra que a cercava,",
+      "after": "Olhou para a tenda, cercada por uma estranha formação de carros de guerra,",
+      "reason": "A formação de carros protegendo o acampamento é explicitada no 660. Corrige a descrição de um único carro cercando a tenda, sem inventar novo tipo de veículo.",
+      "kind": "context",
+      "occurrences": 1
+    },
+    {
+      "chapter": 659,
+      "before": "Lu Fei mandou os cavaleiros transmitirem a ordem para que vinte mil mosqueteiros subissem a montanha.",
+      "after": "Lu Fei ordenou que vinte mil mosqueteiros fossem enviados para o alto da montanha.",
+      "reason": "Retira a função de mensageiros antes inferida para os cavaleiros: a fonte não esclarece sua função. Preserva quem ordena, tropa, quantidade e destino.",
+      "kind": "referent",
+      "occurrences": 1
+    },
+    {
+      "chapter": 1157,
+      "before": "Somado às armas avançadas fornecidas pelo Império, isso obrigava o exército austríaco a recuar.",
+      "after": "Com as armas avançadas fornecidas pelo Império, as forças francesas obrigavam o exército austríaco a recuar.",
+      "reason": "Resolve o referente solto isso e a concordância, preservando a relação causal já narrada.",
+      "kind": "referent",
+      "occurrences": 1
+    },
+    {
+      "chapter": 1157,
+      "before": "E de que essa organização serviria à Áustria?",
+      "after": "E qual seria a utilidade dessa organização para a Áustria?",
+      "reason": "Formulação natural para a pergunta sobre a utilidade da organização.",
+      "kind": "fluency",
+      "occurrences": 1
+    },
+    {
+      "chapter": 412,
+      "before": "retirou sete livros:",
+      "after": "retirou *sete livros*:",
+      "reason": "Sinaliza a divergência já registrada: anúncio de sete, enumeração de seis títulos. Nenhum título acrescentado.",
+      "kind": "uncertainty-mark",
+      "occurrences": 1
+    },
+    {
+      "chapter": 412,
+      "before": "folheava os sete volumes,",
+      "after": "folheava os *sete volumes*,",
+      "reason": "Mantém a indicação de incerteza na segunda menção à mesma contagem.",
+      "kind": "uncertainty-mark",
+      "occurrences": 1
+    },
+    {
+      "chapter": 414,
+      "before": "custava apenas cinquenta wen,",
+      "after": "custava apenas *cinquenta wen*,",
+      "reason": "Preço de arroz que não fecha inequivocamente com a comparação seguinte. Mantém cifra e unidade.",
+      "kind": "uncertainty-mark",
+      "occurrences": 1
+    },
+    {
+      "chapter": 414,
+      "before": "São cinco wen por jin.",
+      "after": "São *cinco wen por jin*.",
+      "reason": "Preço varejista que pode conflitar com o atacado: marca a dúvida sem escolher taxa ou número novo.",
+      "kind": "uncertainty-mark",
+      "occurrences": 1
+    },
+    {
+      "chapter": 414,
+      "before": "Cinco wen por jin não era caro.",
+      "after": "*Cinco wen por jin* não era caro.",
+      "reason": "Repete a indicação no segundo uso do mesmo preço.",
+      "kind": "uncertainty-mark",
+      "occurrences": 1
+    }
+  ],
+  "ruleCount": 17,
+  "replacements": 17,
+  "changedChapters": [
+    387,
+    388,
+    412,
+    414,
+    415,
+    416,
+    659,
+    1157
+  ],
+  "continuityChecks": [
+    {
+      "chapters": [
+        387,
+        388
+      ],
+      "result": "A busca após o atentado prossegue na audiência imperial; a proposta que fecha 388 recebe resposta na abertura de 389."
+    },
+    {
+      "chapters": [
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420
+      ],
+      "result": "410 prepara botas e administração; 411 continua a reunião; 412 retoma a notícia das batatas; 413/414 continuam visitas à oficina e vendas; 415/416 ataque e batalha naval; 417/418 levam a notícia a Qingzhou; 419/420 mantêm refeição e negociação; explosão final retomada em 421."
+    },
+    {
+      "chapters": [
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667
+      ],
+      "result": "657 anuncia locomotiva; 658/659 demonstração e custos; 659/660/661/662 campanha de Liang; 663/664 Juyong e bem-estar das tropas; 664/665/666 debate da corte; 666/667 mensagem e avanço de Zhao; 668 retoma aproximação dos bárbaros. Diferenças materiais da fonte permanecem registradas."
+    },
+    {
+      "chapters": [
+        1062
+      ],
+      "result": "1061 encerra cena distinta; 1062 muda explicitamente para Qingzhou; 1063 continua reunião noturna e telefone."
+    },
+    {
+      "chapters": [
+        1123
+      ],
+      "result": "1122 informa compra da Louisiana; 1123 reage ao valor e formula política colonial; 1124 prossegue com identidade cultural."
+    },
+    {
+      "chapters": [
+        1144
+      ],
+      "result": "1143 batalha naval; 1144 desfecho e bloqueio; 1145 responde à proposta final de Pang Yukun."
+    },
+    {
+      "chapters": [
+        1157
+      ],
+      "result": "1156 prepara mudança diplomática de França/Prússia; 1157 narra seus efeitos e proposta de convenção; 1158 responde à oferta."
+    }
+  ],
+  "neighbourChapters": [
+    386,
+    389,
+    410,
+    421,
+    657,
+    668,
+    1061,
+    1063,
+    1122,
+    1124,
+    1143,
+    1145,
+    1156,
+    1158
+  ],
+  "openIssues": [
+    {
+      "chapters": [
+        387
+      ],
+      "problem": "Prognóstico negativo de Zhao Hu seguido de reação positiva de Xiao Ming.",
+      "decision": "A fonte inglesa também contém a oposição; mantido prognóstico em itálico, sem inventar cura, morte ou negação.",
+      "status": "open",
+      "level": "material-source-contradiction"
+    },
+    {
+      "chapters": [
+        387
+      ],
+      "problem": "Fei Zhongshu combina sobrenome e título enquanto o personagem é Fei Ji.",
+      "decision": "Identidade contextual preservada; não transformar Zhongshu em novo personagem nem impor cargo moderno.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        388
+      ],
+      "problem": "Metáfora sobre ira e alcance dos canhões é pouco clara.",
+      "decision": "Interpretação anterior mantida em itálico; sem nova máxima atribuída ao autor.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        411
+      ],
+      "problem": "Pang Yukun diz que a região não conseguiria consumir tudo e mesmo assim se opõe à venda.",
+      "decision": "Mantido sentido da fonte em itálico, sem inverter para insuficiência por hipótese.",
+      "status": "open",
+      "level": "material-source-contradiction"
+    },
+    {
+      "chapters": [
+        411,
+        414
+      ],
+      "problem": "Acres na fonte desta faixa, enquanto outras passagens usam mu.",
+      "decision": "Unidade recebida preservada. Não converter área, produtividade ou renda presumindo unidade original.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        412
+      ],
+      "problem": "Sete livros anunciados, seis títulos enumerados.",
+      "decision": "Contagem preservada e marcada nas duas menções; nenhum livro inventado.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        414
+      ],
+      "problem": "Comparação de área diz não menor, mas apresenta 150–160 mil contra 240 mil km².",
+      "decision": "Mantidas as cifras e a comparação em itálico. Não corrigida geografia por hipótese.",
+      "status": "open",
+      "level": "material-source-contradiction"
+    },
+    {
+      "chapters": [
+        414
+      ],
+      "problem": "Cinco taéis por shi versus arroz a cinquenta wen, comparação de dez vezes e varejo de cinco wen por jin.",
+      "decision": "Mantidos números e unidades; indicação em itálico ampliada aos preços envolvidos. Falta fonte que determine qual unidade ou cifra está errada.",
+      "status": "open",
+      "level": "material-source-contradiction"
+    },
+    {
+      "chapters": [
+        415
+      ],
+      "problem": "Bazhou no anexo versus Bashan em 423/426 como local de exílio.",
+      "decision": "Bazhou preservado em itálico, sem unificar topônimos por suposição.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        416
+      ],
+      "problem": "Comparação histórica com forças britânicas três vezes maiores.",
+      "decision": "Preservada em itálico sem certificação histórica ou inversão arbitrária da proporção.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        417
+      ],
+      "problem": "Western free capital country é economicamente impreciso.",
+      "decision": "Interpretação capitalismo liberal mantida em itálico; não declarada equivalência doutrinária definitiva.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        418
+      ],
+      "problem": "Mercadores ditos do Portão Lijing sem esclarecimento da ligação.",
+      "decision": "Mantida atribuição em itálico; não inventada infiltração de todos os mercadores de Jin.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        418
+      ],
+      "problem": "Rei de Chu irritado com a guerra de Qi/bárbaros não combina claramente com o ditado de benefício de terceiro.",
+      "decision": "Mantida reação recebida em itálico; não substituída por contentamento ou lucro não demonstrado.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        419
+      ],
+      "problem": "Publicly sobre suborno contrasta com sigilo; trabalho já iniciado versus necessidade de verba.",
+      "decision": "Às claras permanece em itálico; não inventadas fase piloto ou verba anterior.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        420
+      ],
+      "problem": "Ministro dos Ritos de quarto escalão e magistrado-adjunto descrito como escrivão.",
+      "decision": "Títulos recebidos preservados em itálico, sem escolher vice-ministro ou cargo chinês por suposição.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        658
+      ],
+      "problem": "Cylinder car não tem explicação clara no anexo.",
+      "decision": "Carro de cilindro mantido em itálico, sem novo nome técnico definitivo.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        659,
+        660
+      ],
+      "problem": "Guoyi Duwei e flag bearer têm equivalências hierárquicas incertas.",
+      "decision": "Títulos e interpretações já sinalizados; não impostos postos modernos.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        661
+      ],
+      "problem": "Três horas, do meio-dia até o anoitecer.",
+      "decision": "Mantida a frase em itálico; não inferida hora dupla chinesa nem alterada duração.",
+      "status": "open",
+      "level": "material-source-contradiction"
+    },
+    {
+      "chapters": [
+        662
+      ],
+      "problem": "Third younger brother não esclarece a ordem exata entre todos os irmãos.",
+      "decision": "Terceiro irmão mais novo mantido em itálico, sem árvore genealógica inventada.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        663
+      ],
+      "problem": "Rei de Liang dito capturado após morte explícita no 662.",
+      "decision": "Duas ocorrências em itálico. Atraso de informação é possível, mas não adotado como explicação certa.",
+      "status": "open",
+      "level": "material-source-contradiction"
+    },
+    {
+      "chapters": [
+        663
+      ],
+      "problem": "Chegada de Niu Ben a Qingzhou no anexo foi interpretada como Capital de Liang na tradução.",
+      "decision": "Correção contextual anterior preservada pela rota da campanha; referente da chegada continua registrado para eventual cotejo do original.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        664
+      ],
+      "problem": "Military historian exerce fiscalização disciplinar; Chao Jun não tem identidade ampliada.",
+      "decision": "Fiscal militar em itálico; nome Chao Jun preservado sem fusão com outro Chao.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        665
+      ],
+      "problem": "Norte já unificado no parágrafo final apesar de Zhao ainda resistir.",
+      "decision": "Afirmação recebida mantida em itálico, sem inventar vitória ou alterar a cronologia.",
+      "status": "open",
+      "level": "material-source-contradiction"
+    },
+    {
+      "chapters": [
+        666
+      ],
+      "problem": "Expressão three-good students e falante após troca de olhares entre dois ministros.",
+      "decision": "Expressão escolar e um deles disse mantidos em itálico; não inventadas virtudes ou atribuição nominal.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        667
+      ],
+      "problem": "Intervalo de 30–50 mil cavaleiros, total de 120 mil e estimativas de forças de 200 mil.",
+      "decision": "Intervalo em itálico. Não escolhidas novas cifras; parte da divergência pode ser escopo de destacamentos, sem certificá-lo.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        667
+      ],
+      "problem": "Título Left Grand Imperial Secretary e distâncias em torno de Yuanzhou.",
+      "decision": "Título em itálico; geografia recebida preservada, sem recalcular pelo mapa moderno.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        1062
+      ],
+      "problem": "Telegrama recebido pelo telefone.",
+      "decision": "Mensagem telegráfica em itálico; não acrescentada retransmissão nem removida referência ao telégrafo.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        1157
+      ],
+      "problem": "He could only appreciate his own performance tem sujeito e sentido figurado incertos.",
+      "decision": "Interpretação da encenação de Henry permanece em itálico.",
+      "status": "open",
+      "level": "source-ambiguity"
+    }
+  ],
+  "contextualChecksNotRequiringCorrection": [
+    {
+      "chapters": [
+        411,
+        414
+      ],
+      "question": "96 mil shi estimados e cerca de 90 mil colhidos; 16 mil propostos para venda e meta posterior de 10 mil.",
+      "result": "Estimativa, colheita e metas são categorias/momentos diferentes; não há prova suficiente para igualá-las."
+    },
+    {
+      "chapters": [
+        414
+      ],
+      "question": "Dez mil shi vendidos a cinco taéis.",
+      "result": "Resultado de cinquenta mil taéis é aritmeticamente consistente."
+    },
+    {
+      "chapters": [
+        416,
+        418
+      ],
+      "question": "Sete navios afundando, dez perdidos ao início da debandada e mais de trinta no relatório posterior.",
+      "result": "Momentos diferentes da batalha. Não corrigidos para uma única contagem."
+    },
+    {
+      "chapters": [
+        417,
+        420
+      ],
+      "question": "Treze estaleiros e trinta estaleiros.",
+      "result": "Os treze são da família Cao; os trinta, do Rei de Chu. Sem conflito do mesmo inventário."
+    },
+    {
+      "chapters": [
+        419,
+        420
+      ],
+      "question": "Emissário confiável mas frustrado com cargo.",
+      "result": "Confiabilidade pessoal não implica promoção. Suspeitas iniciais dos personagens preservadas como tais."
+    },
+    {
+      "chapters": [
+        663
+      ],
+      "question": "Trinta mil cavaleiros e setenta mil soldados escravos.",
+      "result": "Soma cem mil, consistente com o total informado."
+    },
+    {
+      "chapters": [
+        667
+      ],
+      "question": "Trinta mil defensores e setenta mil defensores.",
+      "result": "Trinta mil são também os mosqueteiros; setenta mil incluem cavalaria. Fala do inimigo não foi elevada a inventário onisciente."
+    },
+    {
+      "chapters": [
+        1123
+      ],
+      "question": "Governadores hereditários.",
+      "result": "Possibilidade futura condicionada, não concessão hereditária já realizada."
+    },
+    {
+      "chapters": [
+        1144
+      ],
+      "question": "Bloqueio inicialmente absoluto, depois descrito como difícil de tornar completo.",
+      "result": "Afirmação geral qualificada por relatório posterior; não inventada ausência de qualquer navio sobrevivente."
+    }
+  ],
+  "adaptedChapters": [
+    412,
+    413
+  ],
+  "readerIntegrated": false,
+  "aggregateIntegrated": false,
+  "backup": "backups/iron-dynasty-revisao-final-recuperados-20261229",
+  "historicalReports": "Relatórios de recuperação individuais e seus hashes são históricos anteriores a esta revisão; hashes atuais abaixo e em CONFERENCIA.json.",
+  "currentTranslationHashes": {
+    "387": "ac6cac5a1b7936da7df29ec05b60b1faef9075a1edebde92eb5fa64b6d88a995",
+    "388": "c90fb904922b7869bb3a0e37896647658698dc84125f5bc35472178d111633ff",
+    "411": "446480ab60ce53b806c0748a090d4754c12eab47d95e794ce7cf63ccb92dbba8",
+    "412": "6500d03ea1b074dc7b61773ec8bccb1863523a425dd08382152a5e18fc79f5e0",
+    "413": "adb2289e5ae55dc03cfc4383db7940454c40a5e623b1097080dd9025840859d0",
+    "414": "85563c9056b2aef9303d43673bc76207c0d818e7847c268073fa7d8a82ae5f6e",
+    "415": "06cf830336bc8d6c1c26c7e919fff8916a8888d4e7f2138d29d6578b9d4d2c53",
+    "416": "1bede92301bd679942bc28a73bdcd0d54878d36187ea7f4590b388236dbb2b71",
+    "417": "aaaf1510ff6a2239bc43426725a2b44bbefe8a539c165d851086a02e095899e5",
+    "418": "6df9d4f64740247c1e8847206a689291b3b6cdf1509f66186adbcf81458bafef",
+    "419": "3811b102c6d770f122e94f4eb245be979edbb01ba7e1352bdb4502a67e90461e",
+    "420": "2cce767709496d6bff57ddc7b298acedd50006a8993fcbc255ccc11839c4c2c1",
+    "658": "18bc7b93f1d097d983490262520b697838dc64d230c48cd7ccac478d66000f01",
+    "659": "ad8dd08375a605047126344d8c17ebf667e690ab5302dbe39e570ab180743d89",
+    "660": "c61ec67d104e1022c164de1a6751ae7322b2713e88c0a6aae5ff4f1514ce4432",
+    "661": "d21ec7afed8ace9cbbb50e35494387968a7a9fe62977837bf39a254d0ec971d6",
+    "662": "adb76ef6d80fae9196d40e78b5e23576a2893a83a8cf1f4fe03af3ab13c512d3",
+    "663": "d82fb4f5e6c43876b1b0f1273b1111c8cbc81163aed81ddf31782c9a7b79a54b",
+    "664": "9015ba962bd4e7d7482bfbe5aff3cc9daa6feddd0bc5141ab6cd294565b7addd",
+    "665": "da88edab9ad3afe74a496f5e0bd547046c7a9e656308400eb97b818ace8c5f33",
+    "666": "305f52ce5c8e56c65e313ae5ace3cfb6442b663fcd943818d28fed4dbeb1003a",
+    "667": "2414156fd8b5aca2290d59c59b956a4c453bb28069dfeab6242fce08663069bd",
+    "1062": "a2920ded68a690535353f8bd8719307e0f9e48f2a0ede3d601ea44aa1947b7df",
+    "1123": "1ed7f9caeb9c7e18946db6aa3efa9e847f08423819e61b1b3b217f7c1455829f",
+    "1144": "16377bf6c19f03b7319e5abf913875bb330f5e69ca604aec81ecdf1c433d0fb6",
+    "1157": "e72672933a2085ce8f559f167032803545278ff76455e2b6538910aeae4ba8a4"
+  },
+  "sourceHashes": {
+    "387": "903b57a60f8a9a0f98eba2972affb07e42dc8b997adcbe126d9b67f615d52a2e",
+    "388": "be51af0f8ab62d3de8551701e56ee5e3a22ff2c97a08277405de90ab168289fc",
+    "411": "89c3c22f5cf5ed645c4337a3d67f8b7486bd68274b59fe752a9c00ca1882e91b",
+    "1157": "42ae558212c49f64653398d02e36cf471ed3ed727cbac82b13a6e17b527b6ae4",
+    "412": "7be26f9804dba5ec99a71d18e7ff4725ceec8a9e0e4613b5fd7f31ef0fc63e58",
+    "413": "aa9b25128117128dfe9d6e7580b7a3cd561646ad8f0c2ab2865fd369b671f13b",
+    "414": "072ae1fb3b43eda19c7b2e12ba94c26db8dfb5b009cf87e67cd9bf7fe68eb41f",
+    "415": "6d1584ce669aeafae2239c1e07e937e3712590ea981915d9f64f415dc1e66beb",
+    "416": "f01f783be1da89d7b574a6fbe045607674990a52fa8abcbe621de4452df224e1",
+    "417": "b7fd8e12dd7af3f9d409bc0b3ceff3605cf0901ca16ea4bd9d871f923c5dcbee",
+    "418": "5f5f4e20674a9226b89caed708882b64c582c4feac15ff51623297f1e2e6b3bd",
+    "419": "539720636bf44d7d49bba7fec6b849a33b4b82987bdde705cb523778099698d6",
+    "420": "318b696dd30afa6ad777758eb120ba2671e6cae98b973056d38e57bf173c4e1a",
+    "658": "24cd752da9554f53963a6bb7cc639c053ca3be517d0724e00698b445e9b0407e",
+    "659": "02c74007b02e6b87bbe3828ed1821dfa5ff7ff469ee6468896e89d94bcebf618",
+    "660": "54d3bb82c9b6d9b750454521dfae1fe18fd4d02b105a1d7329285c8a410e91e4",
+    "661": "37a09bbabd3ab4a3547d08cc69e6a6aa4366478d2ca033af1a963376544aab4d",
+    "662": "bfd6062807f3eed9f59ded678fb7da46070224a9eb4a08a81bad50b3557070e1",
+    "663": "b3e8aa9671fb1dc974a2e85d6e1b513e77d2ebd6fe71a3122634116fae632de8",
+    "664": "915c0f8d364bea253d8837f404ceda0403ded03f6537341a25af13e0b9b8ef21",
+    "665": "456e47de64d9087d4ff0ebbbcfe3d83581737815d9299f45d8597c8cae17a19e",
+    "666": "ddd84cff310045b33aae313fffb3cfaafd373b37371ebe8bba30be33ce9e1de9",
+    "667": "61c6acc3e3bda1115ac8f0185a4291ac1a08ea94ac91ed2357045bbec78ca0bb",
+    "1062": "506c3c9e8f1cde58f06e0534dca97db2226d80dd2611835fa5e79f01c281b6aa",
+    "1123": "13418867a495286782f854f29e92b9cdf8ef27a1c4f5e300f8f489e3891597b9",
+    "1144": "2706550ae2629f58f33de7a2719acab80d1934661dc94a3aa074039b0e65d61d"
+  },
+  "canonicalCoverage": [
+    1,
+    1184
+  ],
+  "missingNumbers": [],
+  "publicationStatus": "final-review-completed-with-recorded-uncertainties; not-published"
+}

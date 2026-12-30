@@ -1,0 +1,332 @@
+{
+  "missingInRange": [
+    387,
+    388
+  ],
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-28T12:30:51.736278+00:00",
+  "range": [
+    342,
+    391
+  ],
+  "portugueseChaptersRead": 48,
+  "method": "Leitura integral da redação portuguesa 342–391; índice inglês dos 48 capítulos disponíveis localizado; 387–388 ausentes na base e no índice e 24 artigos consultados pelo navegador interno para cotejo seletivo das passagens suspeitas. Não equivale a cotejo integral do inglês, leitura dos outros 24 artigos ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    342,
+    344,
+    345,
+    347,
+    348,
+    353,
+    354,
+    356,
+    358,
+    362,
+    371,
+    372,
+    373,
+    375,
+    376,
+    377,
+    378,
+    379,
+    381,
+    382,
+    384,
+    385,
+    389,
+    390
+  ],
+  "rules": 28,
+  "replacements": 100,
+  "changedChapters": [
+    342,
+    343,
+    344,
+    345,
+    346,
+    348,
+    349,
+    351,
+    353,
+    360,
+    361,
+    362,
+    368,
+    371,
+    372,
+    373,
+    376,
+    377,
+    382,
+    384,
+    385,
+    389
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        342,
+        343,
+        344
+      ],
+      "issue": "A expectativa de confronto fora das muralhas é seguida por defesa do cerco; o grito de descer contrasta com a recusa de descer logo depois.",
+      "decision": "O inglês de 344 também diz Let’s go down e I won’t go down. Não trocar arbitrariamente ordem e resposta nem reorganizar a batalha. Podem ser pessoas reagindo de formas diferentes.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-342-the-tension-builds/"
+    },
+    {
+      "chapters": [
+        344
+      ],
+      "issue": "A milícia teria treinado ao longo dos anos, mas a reforma é chamada recente na mesma passagem.",
+      "decision": "Não transformar anos em meses ou inventar fase anterior de treinamento. Cronologia mantida e assinalada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-344-the-poisoned-wine-of-power/"
+    },
+    {
+      "chapters": [
+        345,
+        346
+      ],
+      "issue": "O relatório fala em sobreviventes, embora se conte população capturada/rendida e outra parte tenha fugido.",
+      "decision": "A página inglesa também usa survivors. Não tratar as 150 mil pessoas como total de todos os sobreviventes, nem calcular mortos pela diferença; contexto preservado.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-345-winning-the-peoples-hearts/"
+    },
+    {
+      "chapters": [
+        347,
+        349,
+        350
+      ],
+      "issue": "Luo Quan primeiro oferece levar sessenta mil cavaleiros e depois deixa dez mil com o filho; cinquenta mil reaparecem no 349. O número das formações de infantaria e cavaleiros restantes varia.",
+      "decision": "A força de cinquenta mil é compatível com sessenta mil menos dez mil deixados. Não corrigir outras cifras por extrapolação nem reconstruir a distribuição tática.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-347-reinforcements/"
+    },
+    {
+      "chapters": [
+        348,
+        351,
+        355
+      ],
+      "issue": "Setembro, outono chegando e cronologia do início da campanha não estão perfeitamente delimitados; Luo Hong aparece após trecho centrado em Luo Quan.",
+      "decision": "Não trocar o mês, comandante ou localização do acampamento apenas pela alternância de foco narrativo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-348-secret-weapon/"
+    },
+    {
+      "chapters": [
+        354,
+        347
+      ],
+      "issue": "São citados quinhentos mil guardas imperiais na campanha, embora o contingente discriminado antes some cento e cinquenta mil.",
+      "decision": "500,000 também está no inglês; pode referir-se a total imperial mais amplo, mas não é explicado. Sem cifra substituta segura.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-354-the-joining-of-forces/"
+    },
+    {
+      "chapters": [
+        356,
+        357
+      ],
+      "issue": "Luo Hong oferece cinco mil mosqueteiros apesar de a Guarda Jinwu não estar apresentada com esses mosquetes; a continuação usa lanceiros.",
+      "decision": "O inglês do 356 também usa musketeers. Não trocar o tipo de tropa por hipótese ou aperfeiçoar a descrição militar.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-356-communication-across-eras/"
+    },
+    {
+      "chapters": [
+        358
+      ],
+      "issue": "O oficial é chamado Shi Zhan; a página inglesa usa Stone Zhan. Não há identificação inequívoca no trecho com um oficial já confirmado.",
+      "decision": "Não converter o nome em Shi Zhan como prova de fidelidade nem substituir por Zhan Xingchang; identidade e romanização seguem pendentes.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-358-cannonballs-in-the-air/"
+    },
+    {
+      "chapters": [
+        359,
+        360
+      ],
+      "issue": "Beishan seria atingido por um corpo arremessado na cena anterior e depois por bala de canhão; 250 canhões capturados coexistem com peças previamente inutilizadas.",
+      "decision": "Não inventar trajetória, novo ferimento ou conserto das peças para fechar o relato. A causa geral da retirada continua compreensível.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-359-the-great-rout/"
+    },
+    {
+      "chapters": [
+        361,
+        362,
+        365
+      ],
+      "issue": "Shanhaiguan já é tratado como sob controle antes da expedição que o captura; príncipes de Uma Palavra/Duas Palavras misturam palavras e caracteres.",
+      "decision": "Não antecipar a conquista na cronologia nem converter a classificação nobiliárquica sem confirmação da convenção do original.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-361-population-deal/"
+    },
+    {
+      "chapters": [
+        363,
+        364,
+        365,
+        366
+      ],
+      "issue": "Efetivos e totais rendidos variam entre aproximações; o tempo entre campanhas e viagens é resumido.",
+      "decision": "Trinta mil ou mais e cerca de 35 mil podem ser compatíveis como arredondamento. Não criar lacuna artificial nem ajustar baixas ou números de defensores sem comprovação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-363-a-strategic-fortress/"
+    },
+    {
+      "chapters": [
+        364,
+        372,
+        373,
+        384,
+        386
+      ],
+      "issue": "Descrições de química, segurança, armas, balões, explosivos e primeiros socorros incluem simplificações e afirmações problemáticas.",
+      "decision": "Preservadas como texto ficcional, sem reconstruir, corrigir tecnicamente ou otimizar fabricação, emprego de armas ou dano químico. Não se certificam essas afirmações como orientação prática.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-364-the-power-of-the-lime-bomb/"
+    },
+    {
+      "chapters": [
+        367,
+        369
+      ],
+      "issue": "Lei Ming teria partido aos treze e agora mais de trinta, embora a ocupação seja resumida em dez ou doze anos; população e domicílios também alternam.",
+      "decision": "Sem saber o marco de cada contagem, não alterar idade ou duração. Duzentas mil pessoas do registro local não equivalem automaticamente à população histórica de todo o feudo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-367-youzhou-city/"
+    },
+    {
+      "chapters": [
+        368
+      ],
+      "issue": "Grão aparece em dan, onde outros capítulos usam shi; o relato menciona filhas nascidas de violência onde referências anteriores falavam do primeiro filho.",
+      "decision": "Não converter unidade, presumir massa por dan ou trocar sexo/parente na descrição da violência sem base textual.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-368-open-the-granary-and-share-the-food/"
+    },
+    {
+      "chapters": [
+        371
+      ],
+      "issue": "Habitantes de Youzhou são chamados deslocados na pergunta seguinte; soldados deslocados parecem retomar civis que seguiram o exército rebelde.",
+      "decision": "O inglês também usa displaced people e displaced soldiers. Sem definir se são combatentes capturados ou moradores, não normalizar globalmente as categorias.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-371-the-ambition-of-youzhou/"
+    },
+    {
+      "chapters": [
+        373,
+        374,
+        327
+      ],
+      "issue": "A contribuição Cao é de cem mil, após promessa anterior de quinhentos mil; os gastos da campanha também passam a quinhentos mil. Área de pradarias e preço adicional não têm critério de cálculo explicitado.",
+      "decision": "As cifras de 373 também constam do inglês. Não inserir zero ou refazer a avaliação da terra por proporcionalidade linear suposta.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-373-the-use-of-hydrogen/"
+    },
+    {
+      "chapters": [
+        375
+      ],
+      "issue": "Um oficial chama Shanhaiguan difícil de defender contra bárbaros e fácil de atacar por dentro, formulação pouco clara diante da descrição estratégica anterior.",
+      "decision": "O inglês repete hard to defend against. Pode ser fala imprecisa do personagem; não inverter a tese estratégica por conta própria.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-375-news-shocks-changan/"
+    },
+    {
+      "chapters": [
+        378,
+        379,
+        328
+      ],
+      "issue": "Conde Regional não aparece na lista inicial de sete títulos; recompensas de barão com cem mu divergem dos trezentos mu antes anunciados.",
+      "decision": "Regional Earl e cem/duzentos acres aparecem na fonte inglesa. Não substituir conde por marquês nem multiplicar terras. Unidade acres/mu e sistema nobiliárquico exigem original mais confiável.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-378-titles-and-honors/"
+    },
+    {
+      "chapters": [
+        379,
+        299
+      ],
+      "issue": "Dai Zixing é chamado mercador de outra região, embora tenha sido apresentado como local de Qingzhou.",
+      "decision": "O inglês também o inclui entre merchants from other regions. Pode haver história de migração omitida; manter dúvida de origem sem inventá-la.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-379-military-expansion/"
+    },
+    {
+      "chapters": [
+        381,
+        382,
+        389
+      ],
+      "issue": "Feng alterna cargos de atendente/ministro; Li Zhong passa de Vice-Ministro dos Ritos a Ministro da Receita; Imperatriz Viúva é novamente ligada à facção Chu.",
+      "decision": "Variantes também presentes no inglês. Não fundir pessoas, presumir promoção ministerial ou trocar título da imperatriz sem confirmação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-381-returning-to-changan/"
+    },
+    {
+      "chapters": [
+        385,
+        386
+      ],
+      "issue": "Zhao Long sai em carga e depois parece estar junto à carruagem onde Zhao Hu ficara; a couraça é descrita protegendo também a cabeça.",
+      "decision": "A página inglesa mantém a alternância dos guardas. Não escolher nome correto, adicionar elmo ou modificar a proteção do equipamento por suposição.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-385-assassination/"
+    },
+    {
+      "chapters": [
+        389
+      ],
+      "issue": "A retomada após 386 começa no meio de conversa; 387–388 estão ausentes na base e no índice atual da fonte.",
+      "decision": "Lacuna preservada expressamente. Nenhum capítulo, diálogo, ponte narrativa ou numeração foi criado para preenchê-la.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-389-trouble-at-the-eastern-palace/"
+    }
+  ],
+  "sources": {
+    "342": "https://gravitytales.com/story/iron-dynasty/chapter-342-the-tension-builds/",
+    "343": "https://gravitytales.com/story/iron-dynasty/chapter-343-slaughter/",
+    "344": "https://gravitytales.com/story/iron-dynasty/chapter-344-the-poisoned-wine-of-power/",
+    "345": "https://gravitytales.com/story/iron-dynasty/chapter-345-winning-the-peoples-hearts/",
+    "346": "https://gravitytales.com/story/iron-dynasty/chapter-346-the-meat-grinder-begins/",
+    "347": "https://gravitytales.com/story/iron-dynasty/chapter-347-reinforcements/",
+    "348": "https://gravitytales.com/story/iron-dynasty/chapter-348-secret-weapon/",
+    "349": "https://gravitytales.com/story/iron-dynasty/chapter-349-stalemate/",
+    "350": "https://gravitytales.com/story/iron-dynasty/chapter-350-reversal/",
+    "351": "https://gravitytales.com/story/iron-dynasty/chapter-351-takeoff/",
+    "352": "https://gravitytales.com/story/iron-dynasty/chapter-352-airdropped-intel/",
+    "353": "https://gravitytales.com/story/iron-dynasty/chapter-353-the-man-chasing-the-balloon/",
+    "354": "https://gravitytales.com/story/iron-dynasty/chapter-354-the-joining-of-forces/",
+    "355": "https://gravitytales.com/story/iron-dynasty/chapter-355-the-battlefield-use-of-hot-air-balloons/",
+    "356": "https://gravitytales.com/story/iron-dynasty/chapter-356-communication-across-eras/",
+    "357": "https://gravitytales.com/story/iron-dynasty/chapter-357-the-decisive-battle/",
+    "358": "https://gravitytales.com/story/iron-dynasty/chapter-358-cannonballs-in-the-air/",
+    "359": "https://gravitytales.com/story/iron-dynasty/chapter-359-the-great-rout/",
+    "360": "https://gravitytales.com/story/iron-dynasty/chapter-360-northern-advance/",
+    "361": "https://gravitytales.com/story/iron-dynasty/chapter-361-population-deal/",
+    "362": "https://gravitytales.com/story/iron-dynasty/chapter-362-suppressing-the-rebellion/",
+    "363": "https://gravitytales.com/story/iron-dynasty/chapter-363-a-strategic-fortress/",
+    "364": "https://gravitytales.com/story/iron-dynasty/chapter-364-the-power-of-the-lime-bomb/",
+    "365": "https://gravitytales.com/story/iron-dynasty/chapter-365-breaching-the-fortress/",
+    "366": "https://gravitytales.com/story/iron-dynasty/chapter-366-slave-soldiers/",
+    "367": "https://gravitytales.com/story/iron-dynasty/chapter-367-youzhou-city/",
+    "368": "https://gravitytales.com/story/iron-dynasty/chapter-368-open-the-granary-and-share-the-food/",
+    "369": "https://gravitytales.com/story/iron-dynasty/chapter-369-restoring-peace/",
+    "370": "https://gravitytales.com/story/iron-dynasty/chapter-370-merchants-gather/",
+    "371": "https://gravitytales.com/story/iron-dynasty/chapter-371-the-ambition-of-youzhou/",
+    "372": "https://gravitytales.com/story/iron-dynasty/chapter-372-hydrogen-balloon/",
+    "373": "https://gravitytales.com/story/iron-dynasty/chapter-373-the-use-of-hydrogen/",
+    "374": "https://gravitytales.com/story/iron-dynasty/chapter-374-dividing-the-cake/",
+    "375": "https://gravitytales.com/story/iron-dynasty/chapter-375-news-shocks-changan/",
+    "376": "https://gravitytales.com/story/iron-dynasty/chapter-376-modern-style-inn/",
+    "377": "https://gravitytales.com/story/iron-dynasty/chapter-377-warm-waters-of-spring-blossom-pool/",
+    "378": "https://gravitytales.com/story/iron-dynasty/chapter-378-titles-and-honors/",
+    "379": "https://gravitytales.com/story/iron-dynasty/chapter-379-military-expansion/",
+    "380": "https://gravitytales.com/story/iron-dynasty/chapter-380-slave-trade/",
+    "381": "https://gravitytales.com/story/iron-dynasty/chapter-381-returning-to-changan/",
+    "382": "https://gravitytales.com/story/iron-dynasty/chapter-382-sudden-rise-in-status/",
+    "383": "https://gravitytales.com/story/iron-dynasty/chapter-383-family-feast/",
+    "384": "https://gravitytales.com/story/iron-dynasty/chapter-384-fireworks-and-killing-intent/",
+    "385": "https://gravitytales.com/story/iron-dynasty/chapter-385-assassination/",
+    "386": "https://gravitytales.com/story/iron-dynasty/chapter-386-escape-from-desperate-situation/",
+    "389": "https://gravitytales.com/story/iron-dynasty/chapter-389-trouble-at-the-eastern-palace/",
+    "390": "https://gravitytales.com/story/iron-dynasty/chapter-390-using-a-borrowed-knife-to-kill/",
+    "391": "https://gravitytales.com/story/iron-dynasty/chapter-391-pressuring-prince-wei/"
+  },
+  "nextSequentialChapter": 392,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-342-391-20261228",
+  "readerIntegrated": false,
+  "contextualRepairs": "Vocativo a Luo Quan em 362; distinção mecha/pederneira e sujeitos políticos em 372; banheira em 376; antigo ocupante do corpo em 377; pai falando ao filho em 384; retorno à residência em 385. Epíteto Azul mantido no lote. Números e lacunas preservados.",
+  "numericReview": "347: sessenta mil cavaleiros, trinta mil lanceiros, quarenta mil espadachins e vinte mil arqueiros somam cento e cinquenta mil. 349: cinquenta mil cavaleiros menos dez mil enviados à escolta deixam quarenta mil, como 350 descreve. 360: cem mais cinquenta canhões somam 150. 362: mais de duzentos mil e mais de trezentos mil rendidos explicam quase quinhentos mil como aproximação; não se fechou cifra exata. 374: valores de terra carecem de base de avaliação, sem recálculo especulativo. Nenhuma cifra alterada.",
+  "sourceRepairAlreadyPresent": "387 e 388 ausentes tanto nos arquivos quanto no índice consultado. Continuidade entre 386 e 389 registrada como lacuna; sem complementação narrativa ou renumeração."
+}

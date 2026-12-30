@@ -1,0 +1,51 @@
+{
+  "chapter": 412,
+  "title": "Formando uma consorte erudita",
+  "timestampUtc": "2026-12-29T17:41:21.035625+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\21b6e61f-35d3-4100-9c2f-3494e11beef7\\Texto colado.txt",
+  "sourceSha256": "7be26f9804dba5ec99a71d18e7ff4725ceec8a9e0e4613b5fd7f31ef0fc63e58",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0412.txt",
+  "translationSha256": "188163fdaec10fe34e45acad7a9f96c1aebd7b25cd0d84edc1b57773be6ed2a7",
+  "status": "translated-with-explicit-technical-summary",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "doubts": [
+    {
+      "issue": "A fonte anuncia sete livros mas enumera seis títulos.",
+      "decision": "Contagem e títulos preservados, sem inventar sétimo título."
+    },
+    {
+      "issue": "Queen consort e princess usados para esposa do Rei de Qi.",
+      "decision": "Consorte na tradução para manter posição narrativa sem promovê-la a rainha ou imperatriz."
+    },
+    {
+      "issue": "Frase negativa sobre saídas das criadas pouco clara no inglês.",
+      "decision": "Pergunta traduzida pelo contexto imediato: surpresa com as saídas frequentes em Qingzhou, em contraste com Chang’an."
+    }
+  ],
+  "adaptation": "Do parágrafo de apresentação do protótipo até a discussão de modificações, especificações e orientações de alteração do armamento substituídas por resumo narrativo explícito. Última resposta de Chen Qi traduzida. Não classificar como tradução integral literal nem como capítulo ausente.",
+  "backup": "backups/iron-dynasty-recuperado-0412-20261229",
+  "remainingUnprovided": [
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123,
+    1144
+  ]
+}

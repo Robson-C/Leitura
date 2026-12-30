@@ -1,0 +1,39 @@
+{
+  "chapter": 1123,
+  "timestampUtc": "2026-12-29T18:08:58.731560+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\93f73d77-568f-47d9-91de-b59ff87a2081\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-1123-en.txt",
+  "sourceSha256": "13418867a495286782f854f29e92b9cdf8ef27a1c4f5e300f8f489e3891597b9",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-1123.txt",
+  "translationSha256": "1ed7f9caeb9c7e18946db6aa3efa9e847f08423819e61b1b3b217f7c1455829f",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "adaptation": null,
+  "repairs": [
+    "Removida prévia inicial duplicada, truncada em It was absolut, seguida da abertura completa. Conteúdo completo traduzido uma vez.",
+    "America traduzido como Estados Unidos quando designa o país comprador da Louisiana e ex-colônia britânica; América do Norte preservada para o continente.",
+    "Cultural gene traduzido como tradição cultural enraizada, pelo contexto de memória e culto aos antepassados; sem introduzir afirmação genética literal."
+  ],
+  "doubts": [
+    "Valores e cronologia da compra da Louisiana, extensão das conquistas e duração da campanha preservados como afirmações da fonte, sem certificação histórica.",
+    "Generalização sobre independência das colônias preservada como raciocínio do protagonista, não como fato comprovado pelo relatório.",
+    "Governadores hereditários são possibilidade futura condicionada à capacidade dos filhos; não convertida em nomeação hereditária já efetiva.",
+    "Fonte não fornece título narrativo, apenas repete Chapter 1123; não inventado título."
+  ],
+  "continuity": "Fim de 1122 informa a venda da Louisiana por sessenta milhões de francos; abertura de 1123 reage a esse valor. Fim de 1123 propõe os príncipes como governadores coloniais; 1124 prossegue com identidade cultural e vínculos imperiais. Ligação conferida sem complemento narrativo.",
+  "remainingUnprovided": [
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062
+  ],
+  "backup": "backups/iron-dynasty-recuperado-1123-20261229"
+}

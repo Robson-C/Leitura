@@ -1,0 +1,132 @@
+{
+  "timestampUtc": "2026-12-29T17:38:56.118676+00:00",
+  "kind": "user-provided-gap-recovery",
+  "chapters": [
+    387,
+    388,
+    411,
+    1157
+  ],
+  "entries": [
+    {
+      "chapter": 387,
+      "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\0298c52b-0123-41c2-a65b-580787f98028\\Texto colado.txt",
+      "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0387-en.txt",
+      "sourceSha256": "903b57a60f8a9a0f98eba2972affb07e42dc8b997adcbe126d9b67f615d52a2e",
+      "translation": "revisoes/iron-dynasty/capitulos/capitulo-0387.txt",
+      "translationSha256": "de6ed46637e4da3b69b6e1b00520ecb7433a37061808cdb0ba5165f612099e10",
+      "aggregatePending": true,
+      "readerIntegrated": false
+    },
+    {
+      "chapter": 388,
+      "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\a5c16058-b925-43e6-8c29-ace565826956\\Texto colado.txt",
+      "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0388-en.txt",
+      "sourceSha256": "be51af0f8ab62d3de8551701e56ee5e3a22ff2c97a08277405de90ab168289fc",
+      "translation": "revisoes/iron-dynasty/capitulos/capitulo-0388.txt",
+      "translationSha256": "8242c3db40f7d84a7a9397968254dbe90e4e0526f76f987069547f8a7438a947",
+      "aggregatePending": true,
+      "readerIntegrated": false
+    },
+    {
+      "chapter": 411,
+      "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\391cac29-3456-43bd-b2ef-55f19b2ee23b\\Texto colado.txt",
+      "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0411-en.txt",
+      "sourceSha256": "89c3c22f5cf5ed645c4337a3d67f8b7486bd68274b59fe752a9c00ca1882e91b",
+      "translation": "revisoes/iron-dynasty/capitulos/capitulo-0411.txt",
+      "translationSha256": "446480ab60ce53b806c0748a090d4754c12eab47d95e794ce7cf63ccb92dbba8",
+      "aggregatePending": true,
+      "readerIntegrated": false
+    },
+    {
+      "chapter": 1157,
+      "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\04593f49-3e8a-4620-b060-4b717fbfd72c\\Texto colado.txt",
+      "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-1157-en.txt",
+      "sourceSha256": "42ae558212c49f64653398d02e36cf471ed3ed727cbac82b13a6e17b527b6ae4",
+      "translation": "revisoes/iron-dynasty/capitulos/capitulo-1157.txt",
+      "translationSha256": "23f890e031da36073b7eca0ab40c0e9de4d9678306f9c999ec8ac3c5af46f295",
+      "aggregatePending": true,
+      "readerIntegrated": false
+    }
+  ],
+  "repairs": [
+    {
+      "chapter": 387,
+      "before": "In his previous life, Doctor Wu always treated him",
+      "after": "Nas lembranças do antigo dono daquele corpo",
+      "reason": "Continuidade da transmigração: o médico é do mundo de Da Yu, não da vida moderna do protagonista."
+    },
+    {
+      "chapter": 388,
+      "before": "Having been in Great Yu for so long, he clearly understood",
+      "after": "Depois de tanto tempo em Da Yu, Xiao Ming entendia",
+      "reason": "Referente explícito pelo contexto da transmigração, seguido da recordação das humilhações."
+    },
+    {
+      "chapter": 411,
+      "before": "Next, Xiao Wenxuan reported on the government office itself.",
+      "after": "Em seguida, Pang Yukun apresentou um relatório sobre o próprio Gabinete do Governador.",
+      "reason": "Relatório administrativo de Pang Yukun na reunião em Qingzhou; o imperador Xiao Wenxuan não participa dela. Conferido o fim do 410."
+    },
+    {
+      "chapter": 1157,
+      "before": "On the tenth day of Austria's attack",
+      "after": "No décimo dia da ofensiva contra a Áustria",
+      "reason": "A própria passagem identifica França e Prússia como atacantes."
+    }
+  ],
+  "doubts": [
+    {
+      "chapter": 387,
+      "issue": "Cannot survive sobre Zhao Hu é seguido de That is good duas vezes. A fonte enviada é contraditória.",
+      "decision": "Prognóstico negativo mantido em itálico. Não acrescentada negação nem inventada sobrevivência; conferir outra fonte ou original."
+    },
+    {
+      "chapter": 388,
+      "issue": "Frase sobre a ira e o alcance dos canhões tem referente pouco claro no inglês.",
+      "decision": "Interpretação contextual em itálico, sem acréscimo de ação ou equipamento."
+    },
+    {
+      "chapter": 411,
+      "issue": "O território não conseguir consumir a quantidade contradiz a objeção à venda.",
+      "decision": "Mantido o sentido literal da fonte em itálico; não invertido para insuficiência por suposição."
+    },
+    {
+      "chapter": 411,
+      "issue": "Acres na área cultivada; outras passagens da obra usam mu. 96.000 shi é estimativa inicial, cerca de 90.000 é a colheita posterior.",
+      "decision": "Preservadas unidade e cifras fornecidas, sem converter ou harmonizar estimativa com colheita."
+    },
+    {
+      "chapter": 1157,
+      "issue": "He could only appreciate his own performance tem sujeito e sentido idiomático pouco claros.",
+      "decision": "Interpretação da encenação de Henry mantida em itálico."
+    }
+  ],
+  "remainingUnprovided": [
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123,
+    1144
+  ],
+  "aggregateChanged": false,
+  "readerIntegrated": false,
+  "backup": "backups/iron-dynasty-recuperados-20261229"
+}

@@ -1,0 +1,65 @@
+{
+  "chapter": 416,
+  "title": "A batalha de Qiantang",
+  "timestampUtc": "2026-12-29T17:48:32.845630+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\5fa2fc21-47f5-4c35-b846-ae534e6094f2\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0416-en.txt",
+  "sourceSha256": "f01f783be1da89d7b574a6fbe045607674990a52fa8abcbe621de4452df224e1",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0416.txt",
+  "translationSha256": "d125bbd357d612c0cde65d83a4c355da27bdf5f954e3433e626f6c6da8b7eaf1",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "repairs": [
+    {
+      "before": "Rhode",
+      "after": "Rhodes",
+      "reason": "Continuidade da grafia do mesmo emissário."
+    },
+    {
+      "before": "Black put away his telescope",
+      "after": "Claire guardou a luneta",
+      "reason": "O homem é apresentado explicitamente como conde Claire imediatamente antes e volta a ser chamado Claire depois."
+    },
+    {
+      "before": "hundreds of warships charged",
+      "after": "os navios de guerra avançaram",
+      "reason": "A fonte fixa cem navios antes e depois. Forma neutra nesta ocorrência preserva a ação sem multiplicar a frota por erro de redação."
+    }
+  ],
+  "doubts": [
+    {
+      "issue": "Referência histórica a britânicos usando formação em linha e forças três vezes maiores.",
+      "decision": "Mantida a comparação em itálico, sem definir uma proporção diferente nem certificar sua exatidão histórica."
+    },
+    {
+      "issue": "Afundamento inicial de sete navios, perda de dez ao começar a debandada.",
+      "decision": "Mantida sequência: a contagem pode aumentar com o combate; não tratar como inventários simultâneos contraditórios."
+    },
+    {
+      "issue": "Nome Freedom do navio capitânia.",
+      "decision": "Nome próprio preservado, sem substituí-lo por um nome português novo."
+    }
+  ],
+  "adaptation": null,
+  "backup": "backups/iron-dynasty-recuperado-0416-20261229",
+  "remainingUnprovided": [
+    417,
+    418,
+    419,
+    420,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123,
+    1144
+  ]
+}

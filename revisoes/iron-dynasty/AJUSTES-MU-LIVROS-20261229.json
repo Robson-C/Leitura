@@ -1,0 +1,45 @@
+{
+  "timestampUtc": "2026-12-29T19:27:48.305740+00:00",
+  "rules": [
+    {
+      "chapter": 411,
+      "before": "três mil acres e trinta e dois shi por acre",
+      "after": "três mil mu e trinta e dois shi por mu"
+    },
+    {
+      "chapter": 411,
+      "before": "Os três mil acres renderam",
+      "after": "Os três mil mu renderam"
+    },
+    {
+      "chapter": 412,
+      "before": "*sete livros*",
+      "after": "seis livros"
+    },
+    {
+      "chapter": 412,
+      "before": "*sete volumes*",
+      "after": "seis volumes"
+    },
+    {
+      "chapter": 414,
+      "before": "cem taéis por acre",
+      "after": "cem taéis por mu"
+    },
+    {
+      "chapter": 414,
+      "before": "um acre de batatas",
+      "after": "um mu de batatas"
+    }
+  ],
+  "evidence": [
+    "407: este mu de batatas rendeu trinta e dois shi",
+    "408: trinta e dois shi; dois shi de grãos por mu; dezesseis mu de arroz",
+    "412: seis títulos enumerados; mudança de contagem autorizada pelo usuário"
+  ],
+  "scope": "Correções contextuais locais; nenhuma troca global de acre nem conversão numérica.",
+  "openRecoveredIssueGroups": 26,
+  "readerIntegrated": true,
+  "remotePublished": false,
+  "backup": "backups/iron-dynasty-mu-livros-20261229"
+}

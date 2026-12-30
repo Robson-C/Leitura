@@ -1,0 +1,272 @@
+{
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-28T10:54:35.477322+00:00",
+  "range": [
+    242,
+    291
+  ],
+  "portugueseChaptersRead": 50,
+  "method": "Leitura integral da redação portuguesa 242–291; índice inglês dos 50 capítulos localizado e 22 artigos consultados pelo navegador interno para cotejo seletivo das passagens suspeitas. Não equivale a cotejo integral do inglês, leitura dos outros 28 artigos ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    242,
+    244,
+    250,
+    254,
+    255,
+    256,
+    258,
+    262,
+    263,
+    264,
+    266,
+    267,
+    269,
+    279,
+    280,
+    283,
+    284,
+    287,
+    288,
+    289,
+    290,
+    291
+  ],
+  "rules": 19,
+  "replacements": 19,
+  "changedChapters": [
+    242,
+    244,
+    250,
+    254,
+    255,
+    256,
+    258,
+    262,
+    263,
+    269,
+    279,
+    283,
+    284,
+    288,
+    290,
+    291
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        242,
+        240
+      ],
+      "issue": "Um dos três arruaceiros é descrito como tendo desertado para os Guardas Secretos; o episódio anterior o apresentava recrutado antes da abordagem adversária.",
+      "decision": "O inglês também usa defected. Pode ser resumo impreciso da dupla atuação; não mudar sua lealdade ou a ordem dos acontecimentos.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-242-overcorrection/"
+    },
+    {
+      "chapters": [
+        243,
+        244
+      ],
+      "issue": "Fiação e tecelagem oscilam na descrição das ferramentas; espelho de mercúrio e prata é mencionado após a escolha de estanho e mercúrio.",
+      "decision": "Não trocar componentes ou máquinas por suposição. Prata pode ser descrição da aparência ou mistura terminológica. Processos e alegações de segurança química não foram certificados nem aperfeiçoados.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-243-cotton/"
+    },
+    {
+      "chapters": [
+        247
+      ],
+      "issue": "O despacho expresso percorre oitocentos li sem pausa; pode tratar-se de categoria do serviço urgente, não de distância efetivamente percorrida.",
+      "decision": "Preservar a unidade e a formulação até confirmação da convenção, sem calcular velocidade ou prazo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-247-empress-zhao-loses-her-composure/"
+    },
+    {
+      "chapters": [
+        258,
+        261,
+        262
+      ],
+      "issue": "A expectativa de cavalaria de lança é seguida pela apresentação de cavalaria de besta; a ideia de nunca ter enfrentado bárbaros pode referir-se à batalha campal, apesar da defesa anterior.",
+      "decision": "Não trocar armamentos ou apagar a batalha anterior. O alcance das afirmações não está explicitado com segurança.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-258-retreat-when-the-enemy-advances/"
+    },
+    {
+      "chapters": [
+        264
+      ],
+      "issue": "Uma moeda compra dois liang, cerca de 100 g; noventa moedas são depois equiparadas a seis jin, 3 kg. A conta de massa não fecha com a equivalência dada.",
+      "decision": "O inglês confirma todos os números. Não escolher entre preço, quantidade ou conversão errados. Mantidos os valores e registrada a discrepância.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-264-the-envoy-from-prince-wei/"
+    },
+    {
+      "chapters": [
+        264,
+        169
+      ],
+      "issue": "Doze taéis anuais são equiparados a uma colheita, enquanto outra estimativa anterior sugeria cerca de seis taéis por colheita.",
+      "decision": "Famílias, área cultivada e condições podem diferir. Não alterar renda ou número de colheitas sem base explícita.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-264-the-envoy-from-prince-wei/"
+    },
+    {
+      "chapters": [
+        266,
+        267
+      ],
+      "issue": "O refugiado menciona a neta candidata à fábrica, mas a narrativa fala de filha e, no capítulo seguinte, apenas três familiares, filho e filha. Antes também se menciona família de cinco.",
+      "decision": "Granddaughter aparece no inglês, e 267 confirma son and daughter. A composição familiar pode ter sido resumida ou conter erro da fonte; não excluir parentes nem escolher qual parentesco substituir.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-266-refugees/"
+    },
+    {
+      "chapters": [
+        275,
+        174,
+        196
+      ],
+      "issue": "O Príncipe Yong é descrito vivo em Jizhou, apesar de referência anterior a um Príncipe Yong falecido.",
+      "decision": "Pode haver reutilização do título ou confusão genealógica. Não mudar título, identidade ou condição de vida sem comprovação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-275-household-registry-audit/"
+    },
+    {
+      "chapters": [
+        276,
+        230
+      ],
+      "issue": "Os três galeões agora ficam concluídos, embora o capítulo 230 já os chamasse de prontos.",
+      "decision": "Não criar uma etapa de acabamento para reconciliar a fonte. Preservar a passagem como continuação da dúvida cronológica anterior.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-276-the-galleon-ships-are-complete/"
+    },
+    {
+      "chapters": [
+        277,
+        279,
+        280,
+        288
+      ],
+      "issue": "A proximidade do século XVIII passa a já ser século XVIII após o Ano Novo, sem esclarecer a equivalência exata do calendário deste mundo.",
+      "decision": "Não atribuir ano gregoriano específico nem recalcular datas de um mundo alternativo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-277-cobalt-and-the-18th-century/"
+    },
+    {
+      "chapters": [
+        278,
+        163
+      ],
+      "issue": "A alimentação/cultivo é descrita de forma restrita a arroz e algodão, apesar da presença anterior de trigo.",
+      "decision": "Pode ser generalização local ou erro de abrangência; não acrescentar culturas ao parágrafo sem comprovação do escopo pretendido.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-278-fried-eggs-on-new-years-eve/"
+    },
+    {
+      "chapters": [
+        280,
+        289
+      ],
+      "issue": "Lu Fei quer espancar Yang Bailao e o ator desse papel se assusta, embora o mesmo drama apresente Huang Shiren como vilão no 289.",
+      "decision": "O inglês do 280 também nomeia Yang Bailao duas vezes. A peça é declaradamente adaptada, e a motivação da reação não é explicitada. Não substituir os dois nomes por conjectura; registrar para cotejo com original mais confiável.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-280-a-new-kind-of-drama/"
+    },
+    {
+      "chapters": [
+        282,
+        281
+      ],
+      "issue": "Logo após o primeiro dia do Ano Novo, o texto parece anunciar outro Ano Novo e depois situa os eventos no quinto dia do primeiro mês; o período de estudos de navegação não se encaixa claramente.",
+      "decision": "Não inventar intervalo ou alterar datas para fechar a cronologia.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-282-the-voyage/"
+    },
+    {
+      "chapters": [
+        282,
+        283
+      ],
+      "issue": "A variação de latitude de quatro graus é associada a 97 milhas náuticas; a distância e o tempo de chegada a Dengzhou não se conciliam claramente.",
+      "decision": "Não escolher novas coordenadas, distância ou velocidade. Medidas geográficas preservadas, sem reconstruir ou certificar cálculos de navegação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-282-the-voyage/"
+    },
+    {
+      "chapters": [
+        287,
+        240
+      ],
+      "issue": "O nervosismo anterior é atribuído a Zhang Liu para demonstrar sua importância, embora o sequestro anterior tenha preocupado sobretudo Xiao Ming.",
+      "decision": "O inglês também atribui o nervosismo a Zhang Liu. Ele também podia estar nervoso; não transferir a emoção ao protagonista sem comprovação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-287-the-tungsten-mine/"
+    },
+    {
+      "chapters": [
+        288,
+        291
+      ],
+      "issue": "Afirmações amplas sobre ausência de armas em Da Yu e cronologia mundial coexistem com peças já conhecidas na narrativa; descrições técnicas têm simplificações.",
+      "decision": "Preservar o alcance da reflexão do personagem. Sem pesquisa histórica independente, certificação científica ou alteração de desempenho, componentes ou fabricação de armamentos.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-288-precision-manufacturing/"
+    },
+    {
+      "chapters": [
+        289
+      ],
+      "issue": "Três taéis por dia são projetados como mais de cem taéis por mês, embora trinta dias totalizem noventa.",
+      "decision": "O inglês contém a mesma projeção. Pode ser entusiasmo ou expectativa de aumento da renda; não substituir automaticamente por noventa nem apresentar a conta como comprovada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-289-the-performers/"
+    }
+  ],
+  "sources": {
+    "242": "https://gravitytales.com/story/iron-dynasty/chapter-242-overcorrection/",
+    "243": "https://gravitytales.com/story/iron-dynasty/chapter-243-cotton/",
+    "244": "https://gravitytales.com/story/iron-dynasty/chapter-244-the-birth-of-the-glass-mirror/",
+    "245": "https://gravitytales.com/story/iron-dynasty/chapter-245-a-stunning-impact/",
+    "246": "https://gravitytales.com/story/iron-dynasty/chapter-246-your-majesty-an-assassin/",
+    "247": "https://gravitytales.com/story/iron-dynasty/chapter-247-empress-zhao-loses-her-composure/",
+    "248": "https://gravitytales.com/story/iron-dynasty/chapter-248-a-beautys-smile/",
+    "249": "https://gravitytales.com/story/iron-dynasty/chapter-249-the-fiery-auction/",
+    "250": "https://gravitytales.com/story/iron-dynasty/chapter-250-return-to-cangzhou/",
+    "251": "https://gravitytales.com/story/iron-dynasty/chapter-251-guerrilla-tactics/",
+    "252": "https://gravitytales.com/story/iron-dynasty/chapter-252-deep-strike-behind-enemy-lines/",
+    "253": "https://gravitytales.com/story/iron-dynasty/chapter-253-surprise-attack/",
+    "254": "https://gravitytales.com/story/iron-dynasty/chapter-254-battle-results/",
+    "255": "https://gravitytales.com/story/iron-dynasty/chapter-255-retreat-when-the-enemy-advances/",
+    "256": "https://gravitytales.com/story/iron-dynasty/chapter-256-the-hidden-plan/",
+    "257": "https://gravitytales.com/story/iron-dynasty/chapter-257-the-return/",
+    "258": "https://gravitytales.com/story/iron-dynasty/chapter-258-retreat-when-the-enemy-advances/",
+    "259": "https://gravitytales.com/story/iron-dynasty/chapter-259-the-army-arrives/",
+    "260": "https://gravitytales.com/story/iron-dynasty/chapter-260-standoff/",
+    "261": "https://gravitytales.com/story/iron-dynasty/chapter-261-crossbow-cavalry/",
+    "262": "https://gravitytales.com/story/iron-dynasty/chapter-262-warmth/",
+    "263": "https://gravitytales.com/story/iron-dynasty/chapter-263-cotton-padded-jacket/",
+    "264": "https://gravitytales.com/story/iron-dynasty/chapter-264-the-envoy-from-prince-wei/",
+    "265": "https://gravitytales.com/story/iron-dynasty/chapter-265-thoughts/",
+    "266": "https://gravitytales.com/story/iron-dynasty/chapter-266-refugees/",
+    "267": "https://gravitytales.com/story/iron-dynasty/chapter-267-export-cannons/",
+    "268": "https://gravitytales.com/story/iron-dynasty/chapter-268-special-reward-for-special-service/",
+    "269": "https://gravitytales.com/story/iron-dynasty/chapter-269-cannons-enter-changan/",
+    "270": "https://gravitytales.com/story/iron-dynasty/chapter-270-the-crown-prince-wet-himself/",
+    "271": "https://gravitytales.com/story/iron-dynasty/chapter-271-imitation/",
+    "272": "https://gravitytales.com/story/iron-dynasty/chapter-272-conspiracy/",
+    "273": "https://gravitytales.com/story/iron-dynasty/chapter-273-a-failed-imitation/",
+    "274": "https://gravitytales.com/story/iron-dynasty/chapter-274-a-cold-sweat/",
+    "275": "https://gravitytales.com/story/iron-dynasty/chapter-275-household-registry-audit/",
+    "276": "https://gravitytales.com/story/iron-dynasty/chapter-276-the-galleon-ships-are-complete/",
+    "277": "https://gravitytales.com/story/iron-dynasty/chapter-277-cobalt-and-the-18th-century/",
+    "278": "https://gravitytales.com/story/iron-dynasty/chapter-278-fried-eggs-on-new-years-eve/",
+    "279": "https://gravitytales.com/story/iron-dynasty/chapter-279-looking-ahead/",
+    "280": "https://gravitytales.com/story/iron-dynasty/chapter-280-a-new-kind-of-drama/",
+    "281": "https://gravitytales.com/story/iron-dynasty/chapter-281-the-globe/",
+    "282": "https://gravitytales.com/story/iron-dynasty/chapter-282-the-voyage/",
+    "283": "https://gravitytales.com/story/iron-dynasty/chapter-283-wokou-japanese-pirates/",
+    "284": "https://gravitytales.com/story/iron-dynasty/chapter-284-skirmish/",
+    "285": "https://gravitytales.com/story/iron-dynasty/chapter-285-secret-intelligence/",
+    "286": "https://gravitytales.com/story/iron-dynasty/chapter-286-greater-cause/",
+    "287": "https://gravitytales.com/story/iron-dynasty/chapter-287-the-tungsten-mine/",
+    "288": "https://gravitytales.com/story/iron-dynasty/chapter-288-precision-manufacturing/",
+    "289": "https://gravitytales.com/story/iron-dynasty/chapter-289-the-performers/",
+    "290": "https://gravitytales.com/story/iron-dynasty/chapter-290-let-me-tell-you-a-story/",
+    "291": "https://gravitytales.com/story/iron-dynasty/chapter-291-the-glass-scam/"
+  },
+  "nextSequentialChapter": 292,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-242-291-20261224",
+  "readerIntegrated": false,
+  "contextualRepairs": "244: avidez comercial em vez de conotação sexual; 256: antiga ocupação de Xu Changgui, sem sugerir reencarnação. Cifras e nomes preservados.",
+  "numericReview": "249–250: 500 espelhos por 7,2 milhões de taéis dão média de 14.400, compatível com lances de 10.000 a 20.000. 264: 30 jaquetas/dia, margem de um tael, em 30 dias, dão 900 taéis. 265: três milhões são a primeira parcela, não o total de 300 unidades a 19.500; ouro, prata e mercadorias explicam a parcela. 271: 16 por 20 são 320, mais de 300; 300 por 20 são 6.000. 282: três navios de 300 mil mais 150 unidades de cinco mil somam 1,65 milhão, compatível com mais de um milhão. Sem alterações numéricas.",
+  "sourceRepairAlreadyPresent": "A cavalaria expandida para dois mil em 250 permite que a menção anterior a mil corresponda à fase inicial; não demonstra erro a corrigir retroativamente. Nenhuma regra anterior desfeita."
+}

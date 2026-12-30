@@ -1,0 +1,33 @@
+{
+  "chapter": 664,
+  "timestampUtc": "2026-12-29T18:23:16.747149+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\5568c8e6-4955-466c-8c3a-02f75faebf87\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0664-en.txt",
+  "sourceSha256": "915c0f8d364bea253d8837f404ceda0403ded03f6537341a25af13e0b9b8ef21",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0664.txt",
+  "translationSha256": "9015ba962bd4e7d7482bfbe5aff3cc9daa6feddd0bc5141ab6cd294565b7addd",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "adaptation": null,
+  "repairs": [
+    "Niu Ben’s heart warmed corrigido para Lu Fei: ele ouve a fala de Niu Ben e o parágrafo seguinte explicita a reação de Lu Fei.",
+    "Niu Ben chuckled and immediately ran off corrigido para Lu Fei: quem recebe e sai para cumprir a ordem é o subordinado; Niu Ben continua conversando com os generais.",
+    "Fiji padronizado como Fei Ji, ministro já identificado na obra.",
+    "Comforting the troops traduzido como ações de apoio e reconhecimento/bem-estar das tropas, conforme explicação do próprio capítulo."
+  ],
+  "doubts": [
+    "Military historian desempenha fiscalização disciplinar. Fiscal militar mantido em itálico, sem declarar equivalência institucional definitiva.",
+    "Chao Jun preservado como nome fornecido; sem substituição por outro Chao de capítulos posteriores sem evidência.",
+    "Vantagens de apoio moral e visão inicial permissiva de Niu Ben preservadas como perspectivas narrativas; não suprimidos abusos relatados nem acrescentada punição inexistente.",
+    "Três dias de entusiasmo e quarto dia de audiência preservados; as cenas da campanha e da corte podem ser paralelas e não receberam datas inventadas.",
+    "Fonte sem título narrativo; removidos apenas Contents e repetição do número."
+  ],
+  "continuity": "663 encerra a reprimenda de Niu Ben à brincadeira de Lu Fei. 664 explica o propósito da visita e retoma essa conversa antes de mudar explicitamente para Qingzhou. Continuidade direta conferida; 665 ainda não recebido.",
+  "remainingUnprovided": [
+    665,
+    666,
+    667
+  ],
+  "backup": "backups/iron-dynasty-recuperado-0664-20261229"
+}

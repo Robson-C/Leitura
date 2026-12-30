@@ -1,0 +1,371 @@
+{
+  "missingInRange": [
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667
+  ],
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-28T15:01:04.960841+00:00",
+  "range": [
+    642,
+    691
+  ],
+  "portugueseChaptersRead": 40,
+  "method": "Leitura integral dos 40 capítulos portugueses disponíveis na faixa 642–691; ausências 658–667 confirmadas no pacote e no índice inglês. Referências dos 40 capítulos disponíveis localizadas no índice. Vinte e sete artigos ingleses consultados pelo navegador interno para cotejo seletivo das passagens suspeitas. Não equivale a cotejo integral do inglês ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    644,
+    645,
+    646,
+    647,
+    648,
+    649,
+    651,
+    652,
+    653,
+    654,
+    655,
+    656,
+    657,
+    668,
+    669,
+    670,
+    671,
+    672,
+    673,
+    675,
+    679,
+    682,
+    684,
+    688,
+    689,
+    690,
+    691
+  ],
+  "rules": 33,
+  "replacements": 36,
+  "changedChapters": [
+    642,
+    643,
+    644,
+    646,
+    647,
+    648,
+    651,
+    654,
+    655,
+    656,
+    657,
+    670,
+    672,
+    674,
+    675,
+    676,
+    677,
+    681,
+    682,
+    684,
+    687,
+    688,
+    689,
+    690
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        642,
+        643,
+        644
+      ],
+      "issue": "Contagens de cavalaria e infantaria oscilam; trezentos e cinquenta mil aniquilados inclui prisioneiros e forças de Liang ainda em retirada; total de Yan varia.",
+      "decision": "Não tratar aniquilação retórica como ausência de sobreviventes nem ajustar inventários aproximados. Nenhuma cifra alterada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-642-10/"
+    },
+    {
+      "chapters": [
+        644,
+        645
+      ],
+      "issue": "Pai Imperial aparece para filhos de príncipes não entronizados; Ge Yiren é promovido não porque ele confiasse em Zhao; Chu e Zhao são ditos os únicos a reivindicar o título de rei.",
+      "decision": "O inglês mantém as três formulações. Não estender normalização de tratamentos a todas as casas reais nem inverter confiança ou trocar rei por imperador sem resolver quem reivindica qual posição.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-644-10/"
+    },
+    {
+      "chapters": [
+        645,
+        646
+      ],
+      "issue": "A duração das notícias, viagens e idade do protagonista alterna referências abreviadas; geografia e recursos de Puyang recebem descrição contemporânea simplificada.",
+      "decision": "Preservar os marcos da ficção e não corrigir a geografia real, os recursos minerais ou a cronologia por suposição.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-645-10/"
+    },
+    {
+      "chapters": [
+        647
+      ],
+      "issue": "A conclusão propõe reprimir historiadores militares para nacionalizar o exército; crack down on military historians também consta no inglês.",
+      "decision": "Possível corrupção de cargo ou verbo, já pendente em lotes anteriores. Não substituir por comissários ou inverter reprimir para fortalecer sem confirmação do original.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-647-10/"
+    },
+    {
+      "chapters": [
+        647,
+        648,
+        649
+      ],
+      "issue": "Conquistar os príncipes submissos pode significar obter apoio; o Quarto Príncipe é chamado de assassino de um atentado anterior.",
+      "decision": "Não transformar aproximação política em conquista militar nem escolher executor ou mandante sem reconstituir a cena original. Mantida a dúvida em vez de inferir participação física.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-647-10/"
+    },
+    {
+      "chapters": [
+        650,
+        654
+      ],
+      "issue": "Títulos e hierarquias feudais variam; cinquenta canhões passam por treinamento em cinco dias, e muralhas sul, leste e oeste aparecem na mesma descrição do portão.",
+      "decision": "Não corrigir duração de treino, materiais, alcance, desempenho de armas ou geometria do cerco. Títulos políticos não foram normalizados globalmente.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-650-10/"
+    },
+    {
+      "chapters": [
+        651,
+        652
+      ],
+      "issue": "A substituição do Rei de Shu por seu irmão é exposta como apaziguamento do próprio rei deposto; oficiais poderiam manipular uma isenção de morte.",
+      "decision": "O inglês mantém os referentes. O arranjo pode preservar a posição da família e a manipulação pode ocorrer por terceiros; não trocar o favorecido nem a autoridade da punição por hipótese.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-651-9/"
+    },
+    {
+      "chapters": [
+        653,
+        657
+      ],
+      "issue": "A fiscalização do jornal é chamada de cima para baixo enquanto a informação também sobe da população; há censura e supervisão previstas na própria narrativa.",
+      "decision": "Preservar o modelo político ficcional sem reescrevê-lo como garantia de independência editorial ou corrigir a concepção institucional da personagem.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-653-9/"
+    },
+    {
+      "chapters": [
+        653,
+        656
+      ],
+      "issue": "Vagrants vira vagabundos em referência a pessoas atendidas por distribuição de alimento; morte de Yan já noticiada em 655 seria desconhecida dos soldados em 656.",
+      "decision": "Deslocados de guerra é plausível, mas a condição exata não está confirmada. Difusão parcial da notícia pode explicar a segunda passagem; não acrescentar migração ou evento para fechar a lacuna.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-653-9/"
+    },
+    {
+      "chapters": [
+        654,
+        655,
+        656
+      ],
+      "issue": "O resultado do primeiro assalto é revertido no capítulo seguinte; massacre de famílias rebeldes e morte de Cui Hao só são revelados retrospectivamente.",
+      "decision": "Preservar a mudança da situação e o relato retrospectivo. Não cortar eventos por parecerem vitória já concluída ou narrar transições ausentes.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-654-9/"
+    },
+    {
+      "chapters": [
+        657
+      ],
+      "issue": "Trecho final anuncia locomotiva; capítulos 658–667 não constam do pacote nem do índice da fonte consultada.",
+      "decision": "Lacuna explícita preservada. Não completar o anúncio com conteúdo inventado nem renumerar 668 para encobrir a ausência.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-657-9/"
+    },
+    {
+      "chapters": [
+        668,
+        669
+      ],
+      "issue": "Niu Ben prevê a vanguarda sem ataque mas é surpreendido; a cavalaria é repreendida por aparecer num campo de batalha; divisões e batalhões de armas de fogo alternam.",
+      "decision": "Há erro possível na oposição entre cavalaria e muralha, mas battlefield também está no inglês. Não trocar campo de batalha por outra localização ou reconstruir unidades sem confirmação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-668-9/"
+    },
+    {
+      "chapters": [
+        669,
+        670,
+        671,
+        679,
+        690
+      ],
+      "issue": "Qingzhou também designa a capital de Liang, enquanto outras cenas permanecem na capital imperial de Xiao Ming.",
+      "decision": "A fonte explicita Qingzhou (Liang Capital) em 679. Acrescentado apenas o aposto em 670 para esclarecer a cena. Não inventar romanização Qinzhou nem substituir globalmente o topônimo.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-669-9/"
+    },
+    {
+      "chapters": [
+        670,
+        671
+      ],
+      "issue": "No futuro, vinte mil homens poderiam derrotá-los soa deslocado na luta atual; cavaleiros de Huainan nunca teriam combatido apesar da campanha anterior; uma ordem oscila entre Wei Shaojie e Wang Chuan.",
+      "decision": "O inglês mantém as formulações. Não escolher se o futuro é previsão ou ameaça presente, negar a experiência anterior de toda a força ou redistribuir a ordem de perseguição.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-670-9/"
+    },
+    {
+      "chapters": [
+        672,
+        673
+      ],
+      "issue": "Soma de oitenta, setenta e quarenta mil dá cento e noventa mil antes de tropas da guarnição; cavalaria dos dois aliados passa a outros totais; o passo pequeno é dito suficiente enquanto tropas ficam fora.",
+      "decision": "Pode haver soldados da guarnição e contingentes parciais não recontados. Não impor novos totais nem inverter suficiente sem saber quais unidades ficam dentro.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-672-9/"
+    },
+    {
+      "chapters": [
+        672
+      ],
+      "issue": "A citação de arte da guerra conclui que uma força pequena e firme captura um inimigo grande, destoando da defesa da retirada.",
+      "decision": "A redação também consta no inglês. Registrar a suspeita sem reconstruir a citação ou aperfeiçoar instrução militar.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-672-9/"
+    },
+    {
+      "chapters": [
+        674,
+        675,
+        676,
+        691
+      ],
+      "issue": "Yu Ming protesta contra a abolição das classes e Pang Yukun depois também confessa oposição; cargos e facções mantêm ambivalências.",
+      "decision": "Confissão ou discordância não explicitada antes não autorizam alterar o falante para Yu Ming. Não harmonizar opiniões políticas das personagens por pressupor coerência absoluta.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-674-9/"
+    },
+    {
+      "chapters": [
+        675,
+        676,
+        677
+      ],
+      "issue": "Nível industrial ocidental é dito muito superior mas sem vantagem em técnicas específicas; Guiren seria o posto mais baixo; Zhen é chamada Grã-Imperatriz Viúva.",
+      "decision": "Preservar a distinção entre nível geral e técnica específica, a hierarquia da ficção e a dúvida dinástica anterior. Não aplicar regras históricas de outra dinastia.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-675-9/"
+    },
+    {
+      "chapters": [
+        678,
+        679,
+        680,
+        681,
+        683,
+        687,
+        688
+      ],
+      "issue": "Passagens tratam de explosivos iniciadores, fabricação e evolução de armas, munição, propriedades de metais e emprego em combate.",
+      "decision": "Nenhum aperfeiçoamento, reconstrução, validação ou ajuste técnico de receitas, materiais, parâmetros, desempenho ou táticas. Correções deste lote limitadas à língua e aos referentes narrativos.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-678-9/"
+    },
+    {
+      "chapters": [
+        680,
+        681,
+        682,
+        683
+      ],
+      "issue": "Planos de ocultar notícias e deslocamentos são compactos; o filho do Rei de Zhao é dito comandante sem ter ido ao campo; mais de dez mil entram na cidade antes de quarenta mil avançarem.",
+      "decision": "Não confundir comando nominal com presença em combate nem limite inferior com total exato. Sem inserir viagens ou expandir um plano operacional.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-680-9/"
+    },
+    {
+      "chapters": [
+        682
+      ],
+      "issue": "Rei de Zhao conta menos de trinta mil soldados confiáveis; informante fala de sessenta mil mais cinquenta mil guardas, e os aliados acumulam vinte e cinco mil homens.",
+      "decision": "Confiabilidade, guarnição total e acréscimos de aliados são bases diferentes; não reduzir todos a uma contagem única. Corrigida somente a unidade de oito mil exércitos para homens.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-682-9/"
+    },
+    {
+      "chapters": [
+        684,
+        685
+      ],
+      "issue": "Luo Hong recebe missão em Zhao mas a reação menciona preferir Chang’an; decreto de retorno começa por além de Niu Ben.",
+      "decision": "Preferência pela região natal não prova missão em outra cidade; depois se confirma a volta de Niu Ben. Não inverter a comparação ou excluir seu retorno.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-684-9/"
+    },
+    {
+      "chapters": [
+        686,
+        687
+      ],
+      "issue": "Sete províncias são propostas mas a implementação inicial fica nas seis prefeituras de Qingzhou; descrições da reforma e de história mundial são simplificadas.",
+      "decision": "Não transformar projeto nacional em implantação imediata nem corrigir opiniões históricas do narrador como se fossem erros de tradução. As sete províncias enumeradas fecham a conta.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-686-9/"
+    },
+    {
+      "chapters": [
+        688,
+        689
+      ],
+      "issue": "Navio sofre impactos de madeira mas o capitão relata nenhum ferido; tempos de retorno e informação são abreviados; 689 aparece duas vezes no índice.",
+      "decision": "O relato pode desconsiderar contusões leves. Os dois endereços de 689 foram abertos e têm o mesmo início; não foi certificado que todo o texto seja idêntico nem acrescentada uma segunda cópia local. URL adicional: https://gravitytales.com/story/iron-dynasty/chapter-689-10/.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-688-9/"
+    },
+    {
+      "chapters": [
+        689,
+        690,
+        691
+      ],
+      "issue": "Juízos sobre países, raças, história e modelos políticos são opiniões do narrador/personagens; referência à Cixi tem formulação estranha mesmo no inglês.",
+      "decision": "Preservar como texto ficcional, sem certificar as afirmações, substituir citações históricas ou acrescentar fontes e explicações externas. Versos fornecidos permanecem, sem buscar ou criar música/letra adicional.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-689-9/"
+    }
+  ],
+  "sources": {
+    "642": "https://gravitytales.com/story/iron-dynasty/chapter-642-10/",
+    "643": "https://gravitytales.com/story/iron-dynasty/chapter-643-10/",
+    "644": "https://gravitytales.com/story/iron-dynasty/chapter-644-10/",
+    "645": "https://gravitytales.com/story/iron-dynasty/chapter-645-10/",
+    "646": "https://gravitytales.com/story/iron-dynasty/chapter-646-10/",
+    "647": "https://gravitytales.com/story/iron-dynasty/chapter-647-10/",
+    "648": "https://gravitytales.com/story/iron-dynasty/chapter-648-10/",
+    "649": "https://gravitytales.com/story/iron-dynasty/chapter-649-10/",
+    "650": "https://gravitytales.com/story/iron-dynasty/chapter-650-10/",
+    "651": "https://gravitytales.com/story/iron-dynasty/chapter-651-9/",
+    "652": "https://gravitytales.com/story/iron-dynasty/chapter-652-9/",
+    "653": "https://gravitytales.com/story/iron-dynasty/chapter-653-9/",
+    "654": "https://gravitytales.com/story/iron-dynasty/chapter-654-9/",
+    "655": "https://gravitytales.com/story/iron-dynasty/chapter-655-9/",
+    "656": "https://gravitytales.com/story/iron-dynasty/chapter-656-9/",
+    "657": "https://gravitytales.com/story/iron-dynasty/chapter-657-9/",
+    "668": "https://gravitytales.com/story/iron-dynasty/chapter-668-9/",
+    "669": "https://gravitytales.com/story/iron-dynasty/chapter-669-9/",
+    "670": "https://gravitytales.com/story/iron-dynasty/chapter-670-9/",
+    "671": "https://gravitytales.com/story/iron-dynasty/chapter-671-9/",
+    "672": "https://gravitytales.com/story/iron-dynasty/chapter-672-9/",
+    "673": "https://gravitytales.com/story/iron-dynasty/chapter-673-9/",
+    "674": "https://gravitytales.com/story/iron-dynasty/chapter-674-9/",
+    "675": "https://gravitytales.com/story/iron-dynasty/chapter-675-9/",
+    "676": "https://gravitytales.com/story/iron-dynasty/chapter-676-9/",
+    "677": "https://gravitytales.com/story/iron-dynasty/chapter-677-9/",
+    "678": "https://gravitytales.com/story/iron-dynasty/chapter-678-9/",
+    "679": "https://gravitytales.com/story/iron-dynasty/chapter-679-9/",
+    "680": "https://gravitytales.com/story/iron-dynasty/chapter-680-9/",
+    "681": "https://gravitytales.com/story/iron-dynasty/chapter-681-9/",
+    "682": "https://gravitytales.com/story/iron-dynasty/chapter-682-9/",
+    "683": "https://gravitytales.com/story/iron-dynasty/chapter-683-9/",
+    "684": "https://gravitytales.com/story/iron-dynasty/chapter-684-9/",
+    "685": "https://gravitytales.com/story/iron-dynasty/chapter-685-9/",
+    "686": "https://gravitytales.com/story/iron-dynasty/chapter-686-9/",
+    "687": "https://gravitytales.com/story/iron-dynasty/chapter-687-9/",
+    "688": "https://gravitytales.com/story/iron-dynasty/chapter-688-9/",
+    "689": "https://gravitytales.com/story/iron-dynasty/chapter-689-9/",
+    "690": "https://gravitytales.com/story/iron-dynasty/chapter-690-9/",
+    "691": "https://gravitytales.com/story/iron-dynasty/chapter-691-9/"
+  },
+  "nextSequentialChapter": 692,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-642-691-20261228",
+  "readerIntegrated": false,
+  "contextualRepairs": "Sujeitos, destinatários, aliados e formas de tratamento corrigidos apenas em ocorrências determinadas pelo contexto. Inclui erros também presentes no inglês; não implica conferência do chinês. O índice possui duas entradas 689; apenas a correspondência da versão local foi revisada, sem acrescentar capítulo.",
+  "numericReview": "Nenhuma cifra alterada. Contagens militares, distâncias, valores e datas divergentes foram registradas sem harmonização. As proporções aproximadas não foram tratadas como inventários exatos.",
+  "sourceRepairAlreadyPresent": "Capítulos 658–667 ausentes tanto no pacote quanto no índice consultado. Foram lidos os 40 capítulos disponíveis, sem preencher a lacuna. A entrada 689 aparece duas vezes no índice, com o mesmo início, e foi cotejada nos dois endereços; não foi criada duplicação local. Nenhum capítulo, diálogo ou complemento narrativo criado."
+}

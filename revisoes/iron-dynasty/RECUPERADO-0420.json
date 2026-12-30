@@ -1,0 +1,71 @@
+{
+  "chapter": 420,
+  "title": "Valeu a pena",
+  "timestampUtc": "2026-12-29T17:58:26.568157+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\96eb4a60-e43d-4e0c-8cad-40f888daa7c8\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0420-en.txt",
+  "sourceSha256": "318b696dd30afa6ad777758eb120ba2671e6cae98b973056d38e57bf173c4e1a",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0420.txt",
+  "translationSha256": "2cce767709496d6bff57ddc7b298acedd50006a8993fcbc255ccc11839c4c2c1",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "repairs": [
+    {
+      "before": "A deputy to the Wei King",
+      "after": "Um auxiliar do Rei de Chu",
+      "reason": "Li Wei é emissário e funcionário do Rei de Chu em toda a cena; ele próprio confirma isso depois."
+    },
+    {
+      "before": "Zi Wan",
+      "after": "Ziyuan",
+      "reason": "Continuidade da criada que preparou a refeição no capítulo 419."
+    },
+    {
+      "before": "Years ago, Britain’s huge trade deficit with Qing Dynasty",
+      "after": "Na história que Xiao Ming conhecia, o enorme déficit comercial britânico com a dinastia Qing",
+      "reason": "Referência histórica do protagonista transmigrado; evita apresentar o evento como passado comprovado da cronologia ficcional."
+    },
+    {
+      "before": "Chu King’s army now has 15,000 musketeers and over 3,000 large merchant ships",
+      "after": "O Rei de Chu tem quinze mil mosqueteiros em seu exército e mais de três mil grandes navios mercantes",
+      "reason": "Distingue efetivo do exército e patrimônio naval sem mudar nenhuma quantidade."
+    }
+  ],
+  "doubts": [
+    {
+      "issue": "Minister of the Ministry of Rites descrito como cargo de quarto escalão.",
+      "decision": "Ministro dos Ritos mantido em itálico nas duas menções explícitas. Não substituir por vice-ministro sem confirmação do original."
+    },
+    {
+      "issue": "Deputy magistrate de Lin’an descrito como mero escrivão.",
+      "decision": "Magistrado-adjunto de Lin’an em itálico; atribuições e título preservados sem inventar cargo administrativo definitivo."
+    },
+    {
+      "issue": "Hospedaria da família Wei.",
+      "decision": "Nome preservado como veio na fonte, sem presumir ligação com Li Wei ou trocar para Cao."
+    },
+    {
+      "issue": "Treze estaleiros da família Cao no 417 e trinta do Rei de Chu neste capítulo.",
+      "decision": "Proprietários diferentes; números preservados, sem tratar como divergência do mesmo inventário."
+    }
+  ],
+  "adaptation": null,
+  "continuity421": "Fim do 420 traz a explosão na Academia Bowen; início do 421 retoma a reação de Xiao Ming à explosão. Ligação direta confirmada nos textos locais, sem complemento.",
+  "backup": "backups/iron-dynasty-recuperado-0420-20261229",
+  "remainingUnprovided": [
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123,
+    1144
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "missingInRange": [
+    1144,
+    1157
+  ],
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-29T11:17:35.361683+00:00",
+  "range": [
+    1142,
+    1184
+  ],
+  "portugueseChaptersRead": 41,
+  "method": "Leitura integral da redação portuguesa 1142–1184, com as lacunas históricas 1144 e 1157 preservadas; referências dos 41 capítulos disponíveis localizadas nos índices ingleses. Vinte e cinco artigos ingleses consultados pelo navegador interno (18 no Gravity Tales e sete no Nightjar Reads) para cotejo seletivo das passagens suspeitas. Não equivale a cotejo integral do inglês ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    1143,
+    1149,
+    1150,
+    1151,
+    1155,
+    1158,
+    1161,
+    1164,
+    1167,
+    1168,
+    1169,
+    1170,
+    1171,
+    1172,
+    1174,
+    1175,
+    1176,
+    1177,
+    1178,
+    1179,
+    1180,
+    1181,
+    1182,
+    1183,
+    1184
+  ],
+  "rules": 42,
+  "replacements": 44,
+  "changedChapters": [
+    1142,
+    1143,
+    1147,
+    1148,
+    1149,
+    1151,
+    1153,
+    1154,
+    1155,
+    1156,
+    1158,
+    1161,
+    1163,
+    1164,
+    1165,
+    1166,
+    1168,
+    1170,
+    1174,
+    1175,
+    1176,
+    1177,
+    1178,
+    1181,
+    1184
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        1142,
+        1143
+      ],
+      "issue": "Frota antes tem 88 navios, mas o 1143 menciona 68. Cerco começa ao sul, norte e leste e depois combate ao norte e oeste.",
+      "decision": "Fonte inglesa repete 68 e os pontos cardeais. Preservadas cifras e direções, sem reconstruir manobras ou harmonizar contagens.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1142-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1143-17/"
+      ]
+    },
+    {
+      "chapters": [
+        1143,
+        1145
+      ],
+      "issue": "1144 está ausente da base e do índice inglês; o 1145 abre com uma continuação do debate político.",
+      "decision": "Lacuna mantida sem criar capítulo, diálogo, ligação editorial ou renumeração. Índice Nightjar Reads agora lista o 1144; corpo não recuperado nesta revisão da base recebida.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1143-17/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1145-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1146,
+        1147,
+        1148
+      ],
+      "issue": "Texto mistura Canato Dourado, Canato Cossaco, localidades e distâncias. Descrição de reconhecimento e combate contém simplificações técnicas.",
+      "decision": "Preservados topônimos, distâncias, efetivos e descrição ficcional; sem validar ou aperfeiçoar armas, procedimentos ou táticas.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1146-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1147-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1148-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1149
+      ],
+      "issue": "Ciência da computação e energia atômica são anunciadas junto ao primeiro voo; regressam em carruagem apesar de comitiva de carros anterior. Fazer tempestade em copo d’água responde ao espanto.",
+      "decision": "Inglês confirma cursos, carruagem e making a fuss over nothing. Não trocar veículo nem reformular a reação como outra fala do autor.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1149-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1150
+      ],
+      "issue": "Taxas demográficas de 2,5% e 5%, previsão de cem anos e limites de benefícios aparecem em categorias distintas. Minério excedente vai para abertura de terras.",
+      "decision": "Fonte inglesa confirma cifras e land reclamation. Não recalcular projeções ou supor que a terra significa um estoque de minério.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1150-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1151
+      ],
+      "issue": "Três fortalezas são ditas em Yelets, embora antes fossem três locais diferentes. Nome Hank difere de Hawk e Han.",
+      "decision": "Inglês conserva a localização e os nomes de modelos. Não unificar armamento nem trocar topônimos por hipótese.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1151-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1152,
+        1153
+      ],
+      "issue": "Três especialistas alteram o andamento da guerra; intervenção e distâncias apresentam simplificações e exageros.",
+      "decision": "Preservada a narrativa sem melhorar instruções, precisão de tiro, procedimentos ou desempenho de armamento.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1152-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1153-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1154,
+        1155,
+        1156
+      ],
+      "issue": "Território controlado chega a cinquenta por cento do mundo; Portugal aparece na costa mediterrânea; conexão de Suez é atribuída alternadamente aos dois mares.",
+      "decision": "Não corrigir geografia, percentuais ou procedimentos de demolição como se fossem falhas de tradução já comprovadas. Registrar para cotejo, mantendo o texto recebido.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1154-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1155-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1156-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1156,
+        1158
+      ],
+      "issue": "Capítulo 1157 não existe no pacote nem no índice consultado. No 1158 tratado e mudança de alianças já estão em discussão.",
+      "decision": "Preservada lacuna sem reconstrução de acordo ou acontecimentos omitidos. Índice Nightjar Reads agora lista o 1157; corpo não recuperado nesta revisão da base recebida.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1156-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1158-18/"
+      ]
+    },
+    {
+      "chapters": [
+        1158,
+        1162,
+        1163
+      ],
+      "issue": "Alianças mudam rapidamente; Henry diz combater Prússia que em seguida é aliada. Hungria e Áustria são tratadas ora separadas, ora juntas.",
+      "decision": "Fonte do 1158 repete a fala. Não reescrever alianças, cronologia ou soberania por suposição; contagem de seis membros europeus mais Império preservada.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1158-18/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1162-17/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1163-17/"
+      ]
+    },
+    {
+      "chapters": [
+        1164
+      ],
+      "issue": "Contagens de estaleiros e navios não são inventários simultâneos; uso comercial e uso civil aparecem como categorias separadas. Alegações de engenharia e história militar são simplificadas.",
+      "decision": "Inglês repete a categorização e cifras. Não trocar civil por militar nem certificar desempenho, estrutura ou capacidade fabril.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1164-17/"
+      ]
+    },
+    {
+      "chapters": [
+        1166,
+        1167
+      ],
+      "issue": "Irlanda é chamada país independente antes do anúncio; alternância Irlanda e Irlanda do Norte permanece. Falkland é dita maior cidade costeira escocesa.",
+      "decision": "Fonte conserva as formas consultadas. Não impor geografia externa nem alterar soberania ou território por hipótese.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1166-17/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1167-17/"
+      ]
+    },
+    {
+      "chapters": [
+        1168
+      ],
+      "issue": "Zhu Sansi é promovido depois de tomar Austrália, embora sua campanha seja na América do Norte. Costa leste contrasta com costa oeste anterior. Inglês diz organizar americanos venderem suprimentos, mas TXT diz impedir.",
+      "decision": "Mantidas referências geográficas da fonte e a tradução contextual já existente impedir, consistente com a ordem de bloquear ajuda aos adversários. Não extrapolar para novas operações.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1168-17/"
+      ]
+    },
+    {
+      "chapters": [
+        1169
+      ],
+      "issue": "Guerra contra Áustria contradiz a cooperação anterior; gerúndio após olhar o relógio parece fazer dos navios o sujeito.",
+      "decision": "Fonte repete as formas. Não alterar lado da guerra nem inserir ordem, comandante ou procedimento ausente para corrigir o gerúndio.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1169-17/"
+      ]
+    },
+    {
+      "chapters": [
+        1171,
+        1172
+      ],
+      "issue": "Fonte do 1171 diz 15.000 espanhóis e portugueses, mas TXT traz 150.000. No 1172 há mais de 30.000 baixas, que a fonte também confirma. Tanques passam de 86 a mais de cem.",
+      "decision": "Divergência material de contagem registrada; não substituir automaticamente por 15.000, pois isso conflitua com as baixas seguintes, nem inventar reforços. Nenhuma cifra alterada.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1171-17/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1172-17/"
+      ]
+    },
+    {
+      "chapters": [
+        1171
+      ],
+      "issue": "Áustria aparece fazendo fronteira com Espanha; Santiya atribui a Lei Ming a vitória anterior obtida por outros comandantes.",
+      "decision": "Inglês confirma fronteira e fala. Não corrigir mapa, atribuir novo nome ou reescrever a saudação como certeza do original.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1171-17/"
+      ]
+    },
+    {
+      "chapters": [
+        1173,
+        1176,
+        1177
+      ],
+      "issue": "Descrições de armas, aeronaves, efeitos militares e números variam conforme cenas e expectativas dos personagens. Trinta anos de chegada não acompanham claramente o calendário anterior.",
+      "decision": "Preservados dados e cronologia, sem validação ou aperfeiçoamento técnico; metáforas linguísticas reparadas em regras isoladas.",
+      "sources": [
+        "https://gravitytales.com/story/iron-dynasty/chapter-1173-17/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1176-17/",
+        "https://gravitytales.com/story/iron-dynasty/chapter-1177-17/"
+      ]
+    },
+    {
+      "chapters": [
+        1178,
+        1179,
+        1180
+      ],
+      "issue": "Cenas de rendição e expectativas de observação na Europa têm referentes nem sempre explícitos; fala de abertura do 1180 não identifica o interlocutor.",
+      "decision": "Fonte Nightjar confirma a atribuição ausente. Não inventar fala anterior ou atribuir a Igor/Ivanov sem certeza.",
+      "sources": [
+        "https://nightjarreads.com/novel/iron-dynasty/1178",
+        "https://nightjarreads.com/novel/iron-dynasty/1179",
+        "https://nightjarreads.com/novel/iron-dynasty/1180"
+      ]
+    },
+    {
+      "chapters": [
+        1181,
+        1182
+      ],
+      "issue": "Notícia chega quarenta dias após fim da guerra; plano de viagem prevê aeronaves de apoio e paraquedas sem explicar como ocorreria transferência.",
+      "decision": "Inglês confirma a cronologia e a descrição. Não reconstruir operação de resgate ou alterar data por suposição.",
+      "sources": [
+        "https://nightjarreads.com/novel/iron-dynasty/1181",
+        "https://nightjarreads.com/novel/iron-dynasty/1182"
+      ]
+    },
+    {
+      "chapters": [
+        1183
+      ],
+      "issue": "Ressarcimento de 9,6 bilhões aparece repartido por cinco países, embora o grupo derrotado tenha seis. Conversões de 1,5 g por moeda, 100 milhões para 150 toneladas e total superior a dez mil toneladas são compatíveis.",
+      "decision": "Fonte Nightjar confirma cifras e cinco países. Preservadas quantidades; não ajustar para seis sem saber eventuais exclusões ou distribuição.",
+      "sources": [
+        "https://nightjarreads.com/novel/iron-dynasty/1183"
+      ]
+    },
+    {
+      "chapters": [
+        1184
+      ],
+      "issue": "Calendário, idade e saltos tecnológicos não delimitam todas as passagens de tempo. Trens subterrâneos constam no inglês. Biotecnologia de rejuvenescimento é apresentada como êxito ficcional.",
+      "decision": "Não alterar idade ou cronologia, trocar subterrâneos por terrestres, nem tratar a biotecnologia como fato médico ou procedimento viável.",
+      "sources": [
+        "https://nightjarreads.com/novel/iron-dynasty/1184"
+      ]
+    },
+    {
+      "chapters": [
+        1184
+      ],
+      "issue": "Índice Gravity Tales termina em 1177 mais nota 1177,5; Nightjar Reads anuncia obra completa e lista até 1184. Também lista capítulos 1144 e 1157 que faltam na base local.",
+      "decision": "Sete capítulos finais cotejados seletivamente no site Nightjar. Nota editorial 1177,5 lida e preservada separadamente; lacunas do pacote mantidas, sem recuperar novo texto ou renumerar.",
+      "sources": [
+        "https://nightjarreads.com/novel/iron-dynasty/1184"
+      ]
+    }
+  ],
+  "sources": {
+    "1142": "https://gravitytales.com/story/iron-dynasty/chapter-1142-18/",
+    "1143": "https://gravitytales.com/story/iron-dynasty/chapter-1143-17/",
+    "1145": "https://gravitytales.com/story/iron-dynasty/chapter-1145-18/",
+    "1146": "https://gravitytales.com/story/iron-dynasty/chapter-1146-18/",
+    "1147": "https://gravitytales.com/story/iron-dynasty/chapter-1147-18/",
+    "1148": "https://gravitytales.com/story/iron-dynasty/chapter-1148-18/",
+    "1149": "https://gravitytales.com/story/iron-dynasty/chapter-1149-18/",
+    "1150": "https://gravitytales.com/story/iron-dynasty/chapter-1150-18/",
+    "1151": "https://gravitytales.com/story/iron-dynasty/chapter-1151-18/",
+    "1152": "https://gravitytales.com/story/iron-dynasty/chapter-1152-18/",
+    "1153": "https://gravitytales.com/story/iron-dynasty/chapter-1153-18/",
+    "1154": "https://gravitytales.com/story/iron-dynasty/chapter-1154-18/",
+    "1155": "https://gravitytales.com/story/iron-dynasty/chapter-1155-18/",
+    "1156": "https://gravitytales.com/story/iron-dynasty/chapter-1156-18/",
+    "1158": "https://gravitytales.com/story/iron-dynasty/chapter-1158-18/",
+    "1159": "https://gravitytales.com/story/iron-dynasty/chapter-1159-18/",
+    "1160": "https://gravitytales.com/story/iron-dynasty/chapter-1160-18/",
+    "1161": "https://gravitytales.com/story/iron-dynasty/chapter-1161-17/",
+    "1162": "https://gravitytales.com/story/iron-dynasty/chapter-1162-17/",
+    "1163": "https://gravitytales.com/story/iron-dynasty/chapter-1163-17/",
+    "1164": "https://gravitytales.com/story/iron-dynasty/chapter-1164-17/",
+    "1165": "https://gravitytales.com/story/iron-dynasty/chapter-1165-17/",
+    "1166": "https://gravitytales.com/story/iron-dynasty/chapter-1166-17/",
+    "1167": "https://gravitytales.com/story/iron-dynasty/chapter-1167-17/",
+    "1168": "https://gravitytales.com/story/iron-dynasty/chapter-1168-17/",
+    "1169": "https://gravitytales.com/story/iron-dynasty/chapter-1169-17/",
+    "1170": "https://gravitytales.com/story/iron-dynasty/chapter-1170-17/",
+    "1171": "https://gravitytales.com/story/iron-dynasty/chapter-1171-17/",
+    "1172": "https://gravitytales.com/story/iron-dynasty/chapter-1172-17/",
+    "1173": "https://gravitytales.com/story/iron-dynasty/chapter-1173-17/",
+    "1174": "https://gravitytales.com/story/iron-dynasty/chapter-1174-17/",
+    "1175": "https://gravitytales.com/story/iron-dynasty/chapter-1175-17/",
+    "1176": "https://gravitytales.com/story/iron-dynasty/chapter-1176-17/",
+    "1177": "https://gravitytales.com/story/iron-dynasty/chapter-1177-17/",
+    "1178": "https://nightjarreads.com/novel/iron-dynasty/1178",
+    "1179": "https://nightjarreads.com/novel/iron-dynasty/1179",
+    "1180": "https://nightjarreads.com/novel/iron-dynasty/1180",
+    "1181": "https://nightjarreads.com/novel/iron-dynasty/1181",
+    "1182": "https://nightjarreads.com/novel/iron-dynasty/1182",
+    "1183": "https://nightjarreads.com/novel/iron-dynasty/1183",
+    "1184": "https://nightjarreads.com/novel/iron-dynasty/1184"
+  },
+  "nextSequentialChapter": 1,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-1142-1184-20261229",
+  "readerIntegrated": false,
+  "contextualRepairs": "Sujeitos, referentes e sentidos de expressões corrigidos apenas em ocorrências determinadas pelo contexto. Termo gabinete aplicado às referências espaciais verificadas. Inclui erros também presentes no inglês; não implica conferência do chinês.",
+  "numericReview": "Nenhuma cifra alterada. Contagens militares, distâncias, valores e datas divergentes foram registradas sem harmonização. As proporções aproximadas não foram tratadas como inventários exatos.",
+  "sourceRepairAlreadyPresent": "Há 41 capítulos disponíveis na faixa 1142–1184, além da nota 1177,5. Os 1144 e 1157 estão ausentes do pacote e do índice Gravity Tales, mas constam no índice Nightjar Reads. Conteúdo ausente não recuperado; nenhum capítulo, diálogo ou complemento narrativo criado.",
+  "editorialNoteRead": "1177,5",
+  "sourceProviderCounts": {
+    "gravitytales": 18,
+    "nightjarreads": 7
+  },
+  "missingBaseChaptersListedInFinalSource": [
+    1144,
+    1157
+  ],
+  "nextReviewKind": "delta-new-base-1-41",
+  "sequentialReviewCompletedThrough": 1184
+}

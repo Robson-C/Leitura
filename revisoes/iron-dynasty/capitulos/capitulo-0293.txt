@@ -1,0 +1,93 @@
+Capítulo 293
+
+Dentro do Departamento de Engenharia, Song Changping estava sentado com sua equipe de produção de artilharia. Depois de reorganizar as equipes, Song Changping mantivera apenas sua equipe original de artilharia.
+
+Em pé diante do quadro-negro, Xiao Ming começou a desenhar a estrutura do mosquete de pederneira.
+
+Tanto os mosquetes de mecha quanto os mosquetes de pederneira eram armas de fogo de alma lisa — a única diferença era como a pólvora era inflamada. Os mosquetes de mecha eram simples, funcionando de forma semelhante aos canhões. Uma vez que se tinha um cano, não era difícil para Song Changping e os outros replicarem o projeto.
+
+Mas, para Xiao Ming, produzir mosquetes de mecha era inútil. Em campo, os mosquetes de mecha não eram confiáveis contra cavalaria. Com uma cadência de tiro de dois tiros a cada três minutos, exatamente como as “armas-pássaro de três canos” do fim da Ming, os soldados mal atirariam duas vezes antes de serem forçados ao combate corpo a corpo. Pior, se o cordão de mecha apagasse, um mosquete de mecha não era melhor que um pau.
+
+Os mosquetes de pederneira, porém, evitavam o problema das mechas apagadas. Eram muito mais estáveis. Foi por isso que os mosquetes de pederneira rapidamente substituíram os mosquetes de mecha historicamente.
+
+“Em geral, a estrutura externa de um mecanismo de pederneira inclui o cão, a mola principal, a mola da bateria e a caçoleta”, explicou Xiao Ming.
+
+“O cão segura a pederneira. A mola principal impulsiona o cão. A mola da bateria sustenta a bateria de aço que a pederneira atinge. A caçoleta guarda uma pequena quantidade de pólvora de escorva.”
+
+“Internamente, vocês têm o gatilho, o fiador, a noz, a brida e a mola do fiador. O gatilho ativa o mecanismo. A noz controla a energia da mola principal. O fiador trava e libera a noz. A brida fixa as peças no lugar, e a mola do fiador mantém o fiador pressionado na posição.”
+
+“Basicamente, quando vocês puxam o gatilho, o fiador libera a noz, permitindo que o cão atinja a bateria e produza faíscas, inflamando a pólvora.”
+
+Apontando para o diagrama detalhado, Xiao Ming explicou a estrutura peça por peça. Song Changping e os artesãos ouviram atentamente, memorizando tudo. Também anotaram cuidadosamente as dimensões de cada componente no quadro-negro.
+
+Do ponto de vista de Song Changping, forjar as peças minúsculas — cão, molas, noz e gatilho — seria trabalhoso.
+
+Depois de explicar toda a estrutura, Xiao Ming disse:
+
+“Agora, levantem os problemas que vocês preveem.”
+
+“Vossa Alteza, ainda é a questão das molas”, disse Song Changping imediatamente. “Como fazemos o aço flexível o bastante?”
+
+Sem molas, construir um mosquete de pederneira era impossível.
+
+Xiao Ming sorriu.
+
+“Antes, não era possível. Agora, é.”
+
+“Oh? Por que isso?”, perguntou Song Changping.
+
+“Vocês sabem por que insisti em encontrar tungstênio antes de avançar com a produção do mosquete?”, perguntou Xiao Ming.
+
+Os artesãos balançaram a cabeça.
+
+Xiao Ming explicou:
+
+“O cano da arma era só um problema. Vocês poderiam forjar canos à mão — mas isso só permitiria fazer mosquetes de mecha, não mosquetes de pederneira. As molas exigem aço de mola, e o aço de mola exige elementos como carbono e manganês. Sem manganês, não se podem fazer molas confiáveis. Então, mesmo se tivéssemos canos, produzir mosquetes de pederneira teria sido impossível.”
+
+Ele fez uma pausa, depois disse:
+
+“Agora vocês entendem por que fiquei obcecado em encontrar tungstênio. Não é só para fazer ferramentas de corte. É também porque o minério de tungstênio preto vem com manganês.”
+
+Song Changping assentiu lentamente. Como artesãos, eles sabiam que ferro laminado podia fazer canos. Mas canos feitos à mão variariam em qualidade e consumiriam quantidades enormes de trabalho.
+
+Depois de cobrir o projeto do mosquete, Xiao Ming atribuiu tarefas à equipe de Song Changping. Agora que tinham tornos e medidas de precisão, era hora da produção em linha de montagem. Peças padronizadas feitas por artesãos diferentes seriam montadas depois, melhorando drasticamente a velocidade de produção.
+
+Se Xiao Ming se prendesse aos métodos tradicionais, jamais poderia competir com as potências ocidentais — ou mesmo com o Japão. Seu território tinha apenas 600.000 domicílios, e a maior parte de sua mão de obra vinha de um número limitado de escravos. Sem mecanização, seria impossível competir.
+
+“Eu assumirei a produção do aço de mola”, voluntariou-se Song Changping.
+
+Xiao Ming olhou para ele com aprovação.
+
+“Bom. Vamos encontrar Zhang Liu.”
+
+Depois, com Zhang Liu
+
+Cada membro do projeto do mosquete de pederneira foi designado para sua parte. Xiao Ming e Song Changping encontraram Zhang Liu.
+
+A essa altura, os moldes para as ferramentas de corte da mandriladora, da fresadora e da furadeira de bancada haviam sido concluídos — restava apenas a extração do tungstênio.
+
+“Preparem carvão vegetal. Misturem o pó de tungstênio com carvão vegetal e fundam a temperaturas de fusão do ferro”, instruiu Xiao Ming a Zhang Liu no pátio.
+
+Seguindo as ordens, Zhang Liu e seus artesãos imediatamente se puseram a trabalhar. Eles esperavam ansiosamente por esse momento.
+
+Dada a tecnologia atual, Xiao Ming só podia usar redução com carbono para extrair tungstênio.
+
+Historicamente, em 1783, o espanhol de Elhuyar descobrira o minério de tungstênio preto e usara redução com carbono para obter pó de tungstênio pela primeira vez, nomeando o elemento.
+
+Assim, o método de Xiao Ming era viável. Embora a pureza não fosse muito alta, seria mais que suficiente para as necessidades deles. Na verdade, poderia permitir que a indústria de tornos de Qingzhou rivalizasse — ou até superasse — o Ocidente por um tempo.
+
+Eles misturaram o pó de tungstênio com carvão vegetal e despejaram a mistura num alto-forno pré-aquecido pela câmara de armazenamento de calor. Depois esperaram.
+
+Uma hora depois, assim que o forno esfriou, Zhang Liu extraiu o material da saída. Em meio ao pó preto, alguns grânulos branco-prateados apareceram.
+
+Embora não fossem muitos, isso confirmou que a redução com carbono extraíra tungstênio com sucesso.
+
+“Vossa Alteza, esses grânulos prateados são tungstênio?”, perguntou Zhang Liu, animado. Ele nunca vira nada parecido antes.
+
+Xiao Ming assentiu, com os olhos brilhando de alegria. Esse era outro avanço tecnológico para Qingzhou.
+
+“Sim. Isso é tungstênio. Agora podemos produzir aço de tungstênio.”
+
+Os rostos dos artesãos se iluminaram com sorrisos largos. Zhang Liu ordenou imediatamente:
+
+“Rápido, tragam uma peneira. Extraiam as partículas de tungstênio! E preparem mais carvão vegetal — refinaremos ainda mais tungstênio!”

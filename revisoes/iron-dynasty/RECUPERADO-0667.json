@@ -1,0 +1,32 @@
+{
+  "chapter": 667,
+  "timestampUtc": "2026-12-29T18:28:43.861645+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\b5187757-5032-4a1f-b3e9-a0f0e83e2edb\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0667-en.txt",
+  "sourceSha256": "61c6acc3e3bda1115ac8f0185a4291ac1a08ea94ac91ed2357045bbec78ca0bb",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0667.txt",
+  "translationSha256": "2414156fd8b5aca2290d59c59b956a4c453bb28069dfeab6242fce08663069bd",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "adaptation": null,
+  "repairs": [
+    "Pergunta sobre Ge Yiren atribuída a Lu Fei: Niu Ben é quem explica sua identidade imediatamente depois e Lu Fei reage ao cargo.",
+    "Fiji padronizado como Fei Ji.",
+    "Qingzhou nas referências à cidade recém-tomada e à proximidade de Chang’an corrigido para Capital de Liang; a própria fonte inclui Liang Capital numa ocorrência.",
+    "Deng Fei padronizado como Deng Yuan, nome do mesmo comandante antes e depois.",
+    "Expressões mais graves que as de Xiao Ming corrigidas para Niu Ben, presente na cena; Xiao Ming está em Qingzhou.",
+    "Ataque por dentro e fora explicitado como lados do território, não como tropas aliadas já dentro da fortaleza."
+  ],
+  "doubts": [
+    "Trinta a cinquenta mil cavaleiros em itálico. Vinte mil mosqueteiros mais cinquenta mil arqueiros/escudeiros mais esse intervalo somam cem a cento e vinte mil; não escolhido número definitivo por suposição.",
+    "Trinta mil defensores segundo general de Zhao versus setenta mil no narrador: mantidas perspectivas distintas, pois trinta mil são também o contingente de mosqueteiros mencionado ao fim.",
+    "Duzentos mil atacantes na fala versus cem mil emprestados e cento e vinte mil reunidos: mantidas as falas e divisões de tropas; não tratado automaticamente como efetivo simultâneo idêntico.",
+    "Grande Secretário Imperial da Esquerda em itálico; equivalente exato do título não confirmado.",
+    "Distâncias e direções em torno de Yuanzhou preservadas como fonte; não refeita geografia ficcional por mapa moderno.",
+    "Fonte sem título narrativo; removidos apenas Contents e repetição do número."
+  ],
+  "continuity": "666 termina com a mensagem sobre Zhao avançando a Juyong. 667 identifica a carta e narra preparação/chegada; 668 continua com a aparição dos bárbaros no outro lado. Ligação 666→667→668 conferida sem ponte inventada.",
+  "remainingUnprovided": [],
+  "backup": "backups/iron-dynasty-recuperado-0667-20261229"
+}

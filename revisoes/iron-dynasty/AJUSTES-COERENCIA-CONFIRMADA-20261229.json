@@ -1,0 +1,307 @@
+{
+  "timestampUtc": "2026-12-30T10:51:37.219631+00:00",
+  "rules": [
+    {
+      "chapter": 387,
+      "before": "*Zhao Hu não resistirá*",
+      "after": "Zhao Hu sobreviverá",
+      "kind": "context-confirmed",
+      "reason": "Restaura o prognóstico positivo: Zhao Hu é aliado ferido, Xiao Ming tenta salvá-lo e se alegra com a notícia; sua sobrevivência é confirmada adiante. Não cria cura instantânea nem altera os ferimentos.",
+      "evidence": "385: guarda Xiao Ming; 386: levado ao Hospital Imperial; 387: reação positiva; 489: acompanha Xiao Ming vivo."
+    },
+    {
+      "chapter": 411,
+      "before": "*O próprio território nem conseguiria consumir tudo isso.*",
+      "after": "Essas batatas nem sequer bastariam para abastecer nosso próprio território.",
+      "kind": "chinese-checked",
+      "reason": "A preocupação é insuficiência para o território, não excesso de consumo. Xiao Ming responde com conservação limitada e venda parcial, reservando sementes e abastecimento. A objeção e a resposta passam a concordar.",
+      "evidence": "407/408: alta produtividade e objetivo de combater fome; 411: 96 mil shi estimados, venda de 16 mil, reserva de sementes e abastecimento. Chinês consultado confirma insuficiência: https://tw.hjwzw.com/Book/Read/36205,12362807"
+    },
+    {
+      "chapter": 414,
+      "before": "com um território que *não era menor que a ilha principal da Grã-Bretanha* naquela época.",
+      "after": "com um território de grande extensão.",
+      "kind": "editorial-normalization",
+      "reason": "Remove só a comparação incompatível com as áreas do parágrafo seguinte. Mantém 240 mil versus 150–160 mil km² como cifras da narrativa e o argumento de desenvolver o território antes de expandir; não certifica a geografia histórica.",
+      "evidence": "414: áreas no parágrafo imediatamente seguinte; a comparação contraditória também aparece no chinês consultado: https://tw.hjwzw.com/Book/Read/36205,12362812"
+    },
+    {
+      "chapter": 414,
+      "before": "Naquele momento, um shi de arroz custava apenas *cinquenta wen*, pequenas moedas. Assim, aquele preço já seria *dez vezes o do arroz* — um valor muito elevado.",
+      "after": "Naquele momento, o arroz era muito mais barato. Mesmo com a redução, as batatas continuariam sendo uma mercadoria cara.",
+      "kind": "editorial-normalization-source-value-open",
+      "reason": "Preserva o contraste econômico e a negociação de 30 para 5 taéis por shi, sem impor taxa cambial ou preço novo de arroz. Fonte chinesa mantém as mesmas cifras incompatíveis. A receita prevista depende do atacado e permanece intacta.",
+      "evidence": "411: proposta inicial de 30 taéis; 414: negociação de 5 taéis e 10 mil shi = 50 mil taéis. 299: 30 wen/dia durante um mês quase chegam a um tael, incompatível com supor 100 wen/tael só para fechar esta conta. Chinês: https://tw.hjwzw.com/Book/Read/36205,12362812"
+    },
+    {
+      "chapter": 414,
+      "before": "São *cinco wen por jin*.",
+      "after": "Meu preço inclui uma margem de lucro.",
+      "kind": "editorial-normalization-source-value-open",
+      "reason": "Retira a cifra varejista que contradiz a compra no atacado e preserva a intenção expressa de revenda lucrativa. Não inventa preço, cotação ou margem numérica.",
+      "evidence": "414: compra na guilda, declaração de lucro e intenção de recomprar para revender. A mesma cifra de cinco wen consta do chinês consultado."
+    },
+    {
+      "chapter": 414,
+      "before": "*Cinco wen por jin* não era caro.",
+      "after": "Comprar uma pequena porção não pesaria no orçamento.",
+      "kind": "editorial-normalization-source-value-open",
+      "reason": "Mantém a avaliação de acessibilidade feita pelo aldeão e a compra de dois jin para provar, sem repetir o preço inconsistente. Não transforma a compra em consumo habitual nem modifica a renda anual de 15–16 taéis.",
+      "evidence": "414: renda familiar, pequena compra de dois jin e intenção de plantar um mu no ano seguinte."
+    },
+    {
+      "chapter": 661,
+      "before": "A batalha durara *três horas, do meio-dia até o anoitecer*,",
+      "after": "A batalha se estendera do meio-dia até o anoitecer,",
+      "kind": "editorial-normalization-source-value-open",
+      "reason": "Preserva os marcos narrativos do confronto e retira a duração numérica conflitante. Não converte por hipótese horas chinesas nem determina quantas horas exatas transcorreram.",
+      "evidence": "660/661/662: confronto, encerramento dos disparos e avanço para a cidade. Consulta chinesa pelo número 661 retornou conteúdo equivalente ao 663 local; não usada como confirmação desta duração."
+    },
+    {
+      "chapter": 663,
+      "before": "com o Rei de Liang agora *capturado*",
+      "after": "com o Rei de Liang agora morto",
+      "kind": "context-confirmed",
+      "reason": "Corrige retrospecto para corresponder à morte explícita, sem alterar o episódio anterior ou inventar ressurreição. A sobrevivência necessária para manter capturado não ocorre nos capítulos posteriores.",
+      "evidence": "662: execução, morte e consequências explicitamente narradas; 667, 671 e 674: morte reiterada."
+    },
+    {
+      "chapter": 663,
+      "before": "da *captura* do Rei de Liang",
+      "after": "da morte do Rei de Liang",
+      "kind": "context-confirmed",
+      "reason": "Sincroniza a segunda referência retrospectiva ao mesmo desfecho; não acrescenta um atraso de informação não demonstrado.",
+      "evidence": "662: morte; 663: notícia da campanha; 667/671/674: rei morto."
+    },
+    {
+      "chapter": 665,
+      "before": "e *o norte estava unificado*,",
+      "after": "e a unificação do norte parecia próxima,",
+      "kind": "context-confirmed",
+      "reason": "Preserva a confiança decorrente do avanço militar, mas não antecipa a conquista de Zhao. Evita contradizer a resistência restante e a afirmação posterior de norte ainda não unificado.",
+      "evidence": "662: unificação condicionada à derrota de Zhao; 665: Zhao ainda resta; 674: resistência; 676: norte ainda não unificado."
+    },
+    {
+      "chapter": 1062,
+      "before": "receber imediatamente uma *mensagem telegráfica* da fronteira",
+      "after": "receber imediatamente notícias da fronteira",
+      "kind": "context-confirmed",
+      "reason": "Conserva a vantagem de comunicação e comando descrita na cena do telefone. Não acrescenta infraestrutura, retransmissão ou novo acontecimento.",
+      "evidence": "1062: instalação e demonstração do telefone; 1063: continuidade da reunião e da comunicação."
+    }
+  ],
+  "ruleCount": 11,
+  "changedChapters": [
+    387,
+    411,
+    414,
+    661,
+    663,
+    665,
+    1062
+  ],
+  "openIssues": [
+    {
+      "chapters": [
+        387
+      ],
+      "problem": "Fei Zhongshu combina sobrenome e título enquanto o personagem é Fei Ji.",
+      "decision": "Identidade contextual preservada; não transformar Zhongshu em novo personagem nem impor cargo moderno.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        388
+      ],
+      "problem": "Metáfora sobre ira e alcance dos canhões é pouco clara.",
+      "decision": "Interpretação anterior mantida em itálico; sem nova máxima atribuída ao autor.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        414
+      ],
+      "problem": "Cinco taéis por shi versus arroz a cinquenta wen, comparação de dez vezes e varejo de cinco wen por jin.",
+      "decision": "Leitor normalizado editorialmente: atacado de 5 taéis/shi e receita de 50 mil taéis mantidos; preços secundários conflitantes descritos sem cifra nova. Valores exatos do arroz e varejo continuam indeterminados; chinês consultado repete a contradição.",
+      "status": "open",
+      "level": "material-source-contradiction",
+      "readerNormalized": true
+    },
+    {
+      "chapters": [
+        415
+      ],
+      "problem": "Bazhou no anexo versus Bashan em 423/426 como local de exílio.",
+      "decision": "Bazhou preservado em itálico, sem unificar topônimos por suposição.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        416
+      ],
+      "problem": "Comparação histórica com forças britânicas três vezes maiores.",
+      "decision": "Preservada em itálico sem certificação histórica ou inversão arbitrária da proporção.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        417
+      ],
+      "problem": "Western free capital country é economicamente impreciso.",
+      "decision": "Interpretação capitalismo liberal mantida em itálico; não declarada equivalência doutrinária definitiva.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        418
+      ],
+      "problem": "Mercadores ditos do Portão Lijing sem esclarecimento da ligação.",
+      "decision": "Mantida atribuição em itálico; não inventada infiltração de todos os mercadores de Jin.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        418
+      ],
+      "problem": "Rei de Chu irritado com a guerra de Qi/bárbaros não combina claramente com o ditado de benefício de terceiro.",
+      "decision": "Mantida reação recebida em itálico; não substituída por contentamento ou lucro não demonstrado.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        419
+      ],
+      "problem": "Publicly sobre suborno contrasta com sigilo; trabalho já iniciado versus necessidade de verba.",
+      "decision": "Às claras permanece em itálico; não inventadas fase piloto ou verba anterior.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        420
+      ],
+      "problem": "Ministro dos Ritos de quarto escalão e magistrado-adjunto descrito como escrivão.",
+      "decision": "Títulos recebidos preservados em itálico, sem escolher vice-ministro ou cargo chinês por suposição.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        658
+      ],
+      "problem": "Cylinder car não tem explicação clara no anexo.",
+      "decision": "Carro de cilindro mantido em itálico, sem novo nome técnico definitivo.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        659,
+        660
+      ],
+      "problem": "Guoyi Duwei e flag bearer têm equivalências hierárquicas incertas.",
+      "decision": "Títulos e interpretações já sinalizados; não impostos postos modernos.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        661
+      ],
+      "problem": "Três horas, do meio-dia até o anoitecer.",
+      "decision": "Leitor normalizado editorialmente para do meio-dia até o anoitecer. Duração exata continua não determinada; não inferida hora dupla chinesa.",
+      "status": "open",
+      "level": "material-source-contradiction",
+      "readerNormalized": true
+    },
+    {
+      "chapters": [
+        662
+      ],
+      "problem": "Third younger brother não esclarece a ordem exata entre todos os irmãos.",
+      "decision": "Terceiro irmão mais novo mantido em itálico, sem árvore genealógica inventada.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        663
+      ],
+      "problem": "Chegada de Niu Ben a Qingzhou no anexo foi interpretada como Capital de Liang na tradução.",
+      "decision": "Correção contextual anterior preservada pela rota da campanha; referente da chegada continua registrado para eventual cotejo do original.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        664
+      ],
+      "problem": "Military historian exerce fiscalização disciplinar; Chao Jun não tem identidade ampliada.",
+      "decision": "Fiscal militar em itálico; nome Chao Jun preservado sem fusão com outro Chao.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        666
+      ],
+      "problem": "Expressão three-good students e falante após troca de olhares entre dois ministros.",
+      "decision": "Expressão escolar e um deles disse mantidos em itálico; não inventadas virtudes ou atribuição nominal.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        667
+      ],
+      "problem": "Intervalo de 30–50 mil cavaleiros, total de 120 mil e estimativas de forças de 200 mil.",
+      "decision": "Intervalo em itálico. Não escolhidas novas cifras; parte da divergência pode ser escopo de destacamentos, sem certificá-lo.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        667
+      ],
+      "problem": "Título Left Grand Imperial Secretary e distâncias em torno de Yuanzhou.",
+      "decision": "Título em itálico; geografia recebida preservada, sem recalcular pelo mapa moderno.",
+      "status": "open",
+      "level": "source-ambiguity"
+    },
+    {
+      "chapters": [
+        1157
+      ],
+      "problem": "He could only appreciate his own performance tem sujeito e sentido figurado incertos.",
+      "decision": "Interpretação da encenação de Henry permanece em itálico.",
+      "status": "open",
+      "level": "source-ambiguity"
+    }
+  ],
+  "openIssueGroups": 20,
+  "sourceValueQuestionsWithReaderNormalized": 2,
+  "readerIntegrated": true,
+  "aggregateIntegrated": true,
+  "remotePublished": false,
+  "backup": "backups/iron-dynasty-coerencia-confirmada-20261229",
+  "scope": "11 ajustes em sete capítulos. Cotejo chinês dirigido de 411/414; continuidade local dos demais. Não equivale a revisão integral de toda a obra ou certificação histórica.",
+  "sources": [
+    {
+      "url": "https://tw.hjwzw.com/Book/Read/36205,12362807",
+      "chapter": 411,
+      "finding": "Preocupação com insuficiência; 3 mil mu, rendimento 32 shi/mu, reserva de sementes e venda parcial."
+    },
+    {
+      "url": "https://tw.hjwzw.com/Book/Read/36205,12362812",
+      "chapter": 414,
+      "finding": "Mesmas contradições de área e preços: nenhuma cifra alternativa confiável encontrada nesta consulta."
+    }
+  ]
+}

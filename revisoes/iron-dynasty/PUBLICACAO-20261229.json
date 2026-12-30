@@ -1,0 +1,51 @@
+{
+  "bookId": "iron-dynasty",
+  "canonicalChapters": 1184,
+  "entriesIncludingNote": 1185,
+  "separateNote": 1177.5,
+  "lastCanonicalNumber": 1184,
+  "numberingVersion": 0,
+  "storageKey": "entrelinhas.reading.iron-dynasty.v1",
+  "readerIntegrated": true,
+  "aggregateIntegrated": true,
+  "pendingChapters": [],
+  "reviewReport": "../../revisoes/iron-dynasty/REVISAO-FINAL-RECUPERADOS-20261229.md",
+  "uncertaintyGroupsFromRecoveredReview": 28,
+  "adaptedChapters": [
+    412,
+    413
+  ],
+  "offlinePublishedUtc": "2026-12-29T19:01:33.254132+00:00",
+  "remotePublished": false,
+  "backup": "backups/iron-dynasty-publicar-20261229",
+  "validation": {
+    "status": "passed",
+    "timestampUtc": "2026-12-29T19:01:33.254132+00:00",
+    "canonicalChapters": 1184,
+    "entriesIncludingNote": 1185,
+    "missingNumbers": [],
+    "pendingChapters": [],
+    "aggregateAndPublishedTxtEqualReviewedFiles": 1185,
+    "reviewChapterHashesVerified": 1185,
+    "sourceReviewPreserved": true,
+    "protectedTrackedFilesVerified": 1723,
+    "backupFilesVerified": 10,
+    "readerSuitePassed": true,
+    "javascriptSyntaxPassed": true,
+    "scriptParts": 12,
+    "offlineAssetsVerified": 30,
+    "noteDirectLinkTested": true,
+    "otherBooksProgressIsolationTested": true,
+    "adaptationNoticesPreserved": [
+      412,
+      413
+    ],
+    "uncertaintiesPreserved": true,
+    "revisedSha256": "dbe07527809bc3aa2837dd131f9b14d6195eca3d05d33e93b22908f10ecc7add",
+    "readerIntegrated": true,
+    "aggregateIntegrated": true,
+    "remotePublished": false,
+    "visualBrowserCheck": false,
+    "limitations": "Testes locais e DOM simulado; sem inspeção visual real ou implantação remota. Dúvidas editoriais preservadas."
+  }
+}

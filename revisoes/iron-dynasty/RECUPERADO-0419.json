@@ -1,0 +1,61 @@
+{
+  "chapter": 419,
+  "title": "Comprando influência",
+  "timestampUtc": "2026-12-29T17:54:15.919886+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\56b50b77-23d3-4bd6-8182-b69d4e6c34ec\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0419-en.txt",
+  "sourceSha256": "539720636bf44d7d49bba7fec6b849a33b4b82987bdde705cb523778099698d6",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0419.txt",
+  "translationSha256": "3811b102c6d770f122e94f4eb245be979edbb01ba7e1352bdb4502a67e90461e",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "repairs": [
+    {
+      "before": "Zi Wan arranged the meal",
+      "after": "Ziyuan arrumou a mesa",
+      "reason": "A mesma criada é chamada Ziyuan nas ocorrências imediatamente anteriores e posteriores."
+    },
+    {
+      "before": "These officials included imperial and non-imperial lords, even barbarians.",
+      "after": "Os alvos estavam nas administrações dos senhores de feudos, fossem ou não da família imperial, e até entre os bárbaros.",
+      "reason": "Contexto de infiltração entre funcionários dos territórios, sem promover todos os funcionários à posição de senhores."
+    }
+  ],
+  "doubts": [
+    {
+      "issue": "Publicly, we try to bribe officials contrasta com o plano altamente secreto.",
+      "decision": "Às claras em itálico. Mantido o advérbio sem substituí-lo por às escondidas por suposição."
+    },
+    {
+      "issue": "Li Wei não era malvisto no início; Wang Xuan supõe que não é favorecido; depois aparece a estagnação profissional.",
+      "decision": "Mantidas narrativa, hipótese de Wang Xuan e frustração com a carreira. Ser considerado confiável não implica promoção."
+    },
+    {
+      "issue": "Trabalho já começou, mas a falta de aprovação financeira é dita impedir início das operações.",
+      "decision": "Mantidas ambas as afirmações, sem inventar fase piloto ou verba adicional que a fonte não explicita."
+    },
+    {
+      "issue": "Talvez Li Wei permaneça anos em Qingzhou para supervisionar o contrato.",
+      "decision": "Preservada a conjectura de Xiao Ming, sem apresentá-la como designação já confirmada."
+    }
+  ],
+  "adaptation": null,
+  "backup": "backups/iron-dynasty-recuperado-0419-20261229",
+  "remainingUnprovided": [
+    420,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123,
+    1144
+  ]
+}

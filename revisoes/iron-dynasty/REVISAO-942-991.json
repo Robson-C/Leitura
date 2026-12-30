@@ -1,0 +1,524 @@
+{
+  "missingInRange": [],
+  "baseId": "muse-gravitytales-nightjar-1158",
+  "timestampUtc": "2026-12-28T19:33:04.362820+00:00",
+  "range": [
+    942,
+    991
+  ],
+  "portugueseChaptersRead": 50,
+  "method": "Leitura integral da redação portuguesa 942–991, sem lacunas nesta faixa; referências dos 50 capítulos localizadas no índice inglês. Vinte e cinco artigos ingleses consultados pelo navegador interno para cotejo seletivo das passagens suspeitas. Não equivale a cotejo integral do inglês ou conferência com o chinês.",
+  "sourceArticlesChecked": [
+    943,
+    945,
+    947,
+    949,
+    950,
+    951,
+    952,
+    954,
+    958,
+    959,
+    962,
+    963,
+    967,
+    970,
+    972,
+    973,
+    974,
+    978,
+    979,
+    982,
+    983,
+    984,
+    987,
+    989,
+    991
+  ],
+  "rules": 60,
+  "replacements": 61,
+  "changedChapters": [
+    942,
+    943,
+    944,
+    945,
+    946,
+    947,
+    950,
+    951,
+    952,
+    954,
+    956,
+    958,
+    959,
+    961,
+    962,
+    964,
+    966,
+    967,
+    968,
+    972,
+    973,
+    975,
+    978,
+    979,
+    981,
+    982,
+    983,
+    984,
+    985,
+    988,
+    989,
+    991
+  ],
+  "doubts": [
+    {
+      "chapters": [
+        942,
+        943,
+        944,
+        945,
+        946,
+        948,
+        949,
+        950,
+        953,
+        954,
+        955,
+        956,
+        957,
+        958,
+        964,
+        965,
+        970,
+        971,
+        972,
+        973,
+        974,
+        975,
+        976,
+        981,
+        982,
+        983,
+        984,
+        985,
+        986,
+        987,
+        988,
+        989,
+        990,
+        991
+      ],
+      "issue": "A sequência contém descrições técnicas de armas, munição, explosivos, proteção, fabricação, desempenho e operações militares.",
+      "decision": "Nenhum material, procedimento, parâmetro, alcance, tática ou desempenho reconstruído, aperfeiçoado ou certificado. Correções independentes de linguagem não validam as técnicas da ficção.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-942-20/"
+    },
+    {
+      "chapters": [
+        942,
+        970,
+        973,
+        975
+      ],
+      "issue": "Congelamento do rio, capacidade de marcha e abastecimento são descritos de modo condensado.",
+      "decision": "Não certificar segurança de gelo ou logística e não acrescentar testes ou procedimentos para tornar o plano viável.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-942-20/"
+    },
+    {
+      "chapters": [
+        943,
+        946,
+        947
+      ],
+      "issue": "Zeeland, Michira, Ryukyu e Yizhou alternam entre ilha, fortificação e cidade; antigo domínio japonês e holandês é resumido.",
+      "decision": "Preservar distinção entre lugares e a renomeação explicitamente narrada. Não fundir castelos ou alterar história de ocupação por equivalência presumida.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-943-20/"
+    },
+    {
+      "chapters": [
+        944,
+        945,
+        946
+      ],
+      "issue": "Fuzil recebe nome formal depois de já ser citado por esse nome; padrão de calibres é proposto e posteriormente aparece outra medida.",
+      "decision": "Podem ser antecipação narrativa e decisões posteriores. Não mudar parâmetros ou harmonizar desenvolvimento de armamentos.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-944-20/"
+    },
+    {
+      "chapters": [
+        945
+      ],
+      "issue": "Bicicletas foram concedidas aos dois generais, mas a frase seguinte diz ele foi o primeiro a receber.",
+      "decision": "Não escolher qual dos dois foi o primeiro. Pontuação do alvo e admissão da própria derrota corrigidas apenas linguisticamente.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-945-20/"
+    },
+    {
+      "chapters": [
+        946,
+        947
+      ],
+      "issue": "Zhang Xian é descrito como governador provincial e depois chamado governador; linha após sua pergunta usa ele para a resposta.",
+      "decision": "Cargo preservado. Corrigido apenas o falante da resposta, Yue Yun, que traz as informações de Qingzhou e se dirige ao governador local.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-946-20/"
+    },
+    {
+      "chapters": [
+        947,
+        948,
+        949,
+        950,
+        951,
+        952
+      ],
+      "issue": "Bohol, Luzon e cidade real espanhola alternam; Miguel e Joseph afirmam números de mortos e riqueza sem inventário completo.",
+      "decision": "Não substituir topônimo ou inferir capital colonial real. Preservar cifras e etapas narradas, sem criar transporte ou cidade ausente.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-947-20/"
+    },
+    {
+      "chapters": [
+        949
+      ],
+      "issue": "Comandante recorda que o barco em que estavam foi atingido e todos morreram, embora ele e outros estejam em outro barco na cena.",
+      "decision": "Possível referência aos companheiros de outra embarcação; não escolher novo barco ou inventar salvamento. Ambiguidade mantida.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-949-20/"
+    },
+    {
+      "chapters": [
+        950,
+        951
+      ],
+      "issue": "Liu Chen alterna patentes; comentário sobre espanhóis vermelhos e amarelos não esclarece se trata de roupa ou aparência.",
+      "decision": "Não redefinir hierarquia nem acrescentar referente visual ausente. Directing corrigido apenas como dar ordens.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-950-20/"
+    },
+    {
+      "chapters": [
+        951
+      ],
+      "issue": "Eric diz segundo encontro com Miguel, mas ambos relatam contatos anteriores e rivalidade recorrente.",
+      "decision": "Segundo pode ser literal ou fórmula de reencontro; não alterar contagem ou criar visitas anteriores.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-951-20/"
+    },
+    {
+      "chapters": [
+        952
+      ],
+      "issue": "Desvio pelo Estreito de Bering é apresentado como alternativa a Malaca; mil homens são seguidos por ordens a dois regimentos e uma brigada.",
+      "decision": "Inglês mantém Bering e os comandos. Não reconstruir rota naval ou efetivos; registrar sem alterar operação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-952-20/"
+    },
+    {
+      "chapters": [
+        952,
+        953,
+        954
+      ],
+      "issue": "Aliança holandesa é descrita como obrigação ampla e depois como compromisso limitado contra a Espanha; inteligência varia entre fontes.",
+      "decision": "Preservar negociação e interesses dos personagens. Não inserir cláusula de tratado nem tratar divergência diplomática como falha automática da tradução.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-952-20/"
+    },
+    {
+      "chapters": [
+        953,
+        954,
+        955,
+        956,
+        957,
+        958
+      ],
+      "issue": "Frota é dita ter setenta e depois setenta e seis navios; grupos de oito, doze e vinte e quatro não fecham contabilidade única; perdas mudam entre cenas.",
+      "decision": "Não alterar total, baixas ou distribuição de combate para forçar uma soma. Registrar as bases e informações sucessivas sem inventar reforços.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-953-20/"
+    },
+    {
+      "chapters": [
+        954
+      ],
+      "issue": "A última frase termina em superiores em combate, sem complemento adicional.",
+      "decision": "Inglês também termina no mesmo ponto. Frase já tem núcleo de sentido completo; nenhum complemento narrativo criado nesta revisão.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-954-20/"
+    },
+    {
+      "chapters": [
+        957,
+        958
+      ],
+      "issue": "Novo encouraçado é chamado de aço e ferro e aparece como pronto para combate antes da entrega; soldado caído pode designar náufrago ou ferido capturado.",
+      "decision": "Não trocar materiais ou certificar proteção e prontidão. Não escolher nova condição dos prisioneiros, pois o inglês também usa fallen.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-957-20/"
+    },
+    {
+      "chapters": [
+        959,
+        960,
+        961
+      ],
+      "issue": "Narrador e políticos fazem classificações raciais e generalizações históricas, econômicas e científicas.",
+      "decision": "Preservar como posições da ficção, sem endossar como descrição comprovada de povos ou fatos atuais. Nenhuma justificativa adicional criada.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-959-20/"
+    },
+    {
+      "chapters": [
+        961,
+        962,
+        963
+      ],
+      "issue": "Nome da América, guerra de independência e sociedade secreta misturam o mundo paralelo com referências da vida anterior.",
+      "decision": "Não substituir nomes ou causalidades pela história real. Não certificar as alegações sobre sociedade secreta nem inventar infiltração ausente.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-961-20/"
+    },
+    {
+      "chapters": [
+        962
+      ],
+      "issue": "Depois que o imperador chegar aos cem anos pode ser referência literal à idade ou eufemismo para morte.",
+      "decision": "Inglês também diz reached one hundred years old. Não substituir por falecimento ou mudar idade sem confirmação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-962-20/"
+    },
+    {
+      "chapters": [
+        962,
+        963,
+        967
+      ],
+      "issue": "Condição de príncipe herdeiro é antecipada em capítulos anteriores e agora proposta formalmente; Xiao Yi passa a sete anos.",
+      "decision": "Distinguir expectativa de nomeação formal; não renomear o título globalmente ou mudar a idade para fechar cronologia.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-962-20/"
+    },
+    {
+      "chapters": [
+        963
+      ],
+      "issue": "Minas ainda não esgotadas são destinadas à recuperação de terras do mar, sem explicar como ou qual material seria aproveitado.",
+      "decision": "Inglês mantém a frase. Pode faltar referência a resíduos ou escavações, mas não acrescentá-la por hipótese.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-963-20/"
+    },
+    {
+      "chapters": [
+        964,
+        965,
+        966
+      ],
+      "issue": "Margem sul de Johor e avanço para o norte até o Estreito de Singapura parecem inverter direções; Cidade do Norte e do Sul funcionam como distritos.",
+      "decision": "Não corrigir itinerário operacional por mapa atual ou fundir distritos com cidades diferentes. Registros da fonte mantidos.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-964-20/"
+    },
+    {
+      "chapters": [
+        966
+      ],
+      "issue": "Comentário de que colonizadores não faziam massacres contrasta com o arco anterior e com avaliações do próprio narrador.",
+      "decision": "Preservar a contradição como afirmação da fonte; não inventar distinção entre governo regular e exceção para justificá-la.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-966-20/"
+    },
+    {
+      "chapters": [
+        967
+      ],
+      "issue": "Onze anos transcorridos ligam dezesseis a vinte e seis anos; sistema escolar mistura rótulos de médio e médio superior.",
+      "decision": "Inglês mantém as idades. Não escolher vinte e sete ou dez anos. Níveis escolares ficam preservados sem adaptar duração ao sistema brasileiro.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-967-20/"
+    },
+    {
+      "chapters": [
+        968,
+        969
+      ],
+      "issue": "Branden e Brandon variam; embaixadas e cargos seguem organização própria do império; eletrificação é dita geral e depois parcial.",
+      "decision": "Não fundir nomes por nova hipótese global. Iluminação pública e fornecimento doméstico podem ter coberturas distintas; não ampliar o alcance da rede.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-968-20/"
+    },
+    {
+      "chapters": [
+        970,
+        973,
+        974,
+        975,
+        976,
+        977
+      ],
+      "issue": "Cidade ocupada muda de Albazin para Yakutsk sem mostrar nova conquista; Barov antes capturado é dito morto; Kunesk aparece como base de reforços.",
+      "decision": "Inglês repete Yakutsk e a morte. Não trocar todos os topônimos, inventar batalha intermediária ou desfecho para o prisioneiro.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-970-20/"
+    },
+    {
+      "chapters": [
+        971
+      ],
+      "issue": "Descrição do telégrafo e válvulas usa termos de sinal, grade e materiais de modo simplificado e possivelmente defeituoso.",
+      "decision": "Não reconstruir circuito ou protocolo, nem certificar funcionamento. Comunicação telegráfica aqui não foi tratada como sistema criptográfico a ser atacado.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-971-20/"
+    },
+    {
+      "chapters": [
+        972
+      ],
+      "issue": "Lu Quan aparece na lista de jovens, enquanto Luo Quan é o próprio interlocutor idoso e lista posterior cita Luo Xin.",
+      "decision": "Inglês mantém Lu Quan. Provável troca de nome, mas não escolher substituto apenas pela lista posterior ou criar novo personagem.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-972-20/"
+    },
+    {
+      "chapters": [
+        973,
+        974,
+        975
+      ],
+      "issue": "Suprimentos se esgotam há um mês, mas ainda há reserva; reforços chegam após quatro meses e o transporte tem durações diferentes.",
+      "decision": "Reserva oculta é explicitada, mas cronologia permanece condensada. Não alterar quantidades ou datas nem reconstruir cadeia logística.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-973-20/"
+    },
+    {
+      "chapters": [
+        973,
+        974,
+        975,
+        976,
+        977
+      ],
+      "issue": "Traços faciais são descritos em cores por sujeira e clima; estatuto de escravos e políticas de povoamento recebem justificativas narrativas.",
+      "decision": "Não reinterpretar automaticamente cor do rosto como identidade étnica ou certificar políticas e previsões econômicas. Preservar posições da obra.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-973-20/"
+    },
+    {
+      "chapters": [
+        978,
+        979,
+        980
+      ],
+      "issue": "Paston e Paxton variam; laços de parentesco de Vitória e Rogert são repetidos de forma confusa; monarquia e poder parlamentar recebem explicações divergentes.",
+      "decision": "Não fundir nobres ou redesenhar genealogia pela monarquia real. Parentesco e estrutura política ficcionais preservados.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-978-20/"
+    },
+    {
+      "chapters": [
+        981,
+        982,
+        983,
+        984
+      ],
+      "issue": "Efeito dos óculos, rações e formação militar recebe generalizações; memorial no singular descreve uma pilha.",
+      "decision": "Não certificar alegações médicas ou conservação de alimentos. Não mudar quantidade de documentos ou inventar avaliação técnica.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-981-20/"
+    },
+    {
+      "chapters": [
+        983,
+        984
+      ],
+      "issue": "Reforma do velho pode significar sistema antigo ou pessoa idosa; imperador forte contrasta com dinastia fraca; apoio de Pang também é alvo das reformas.",
+      "decision": "Inglês mantém old e emperor. Não escolher novo sujeito político ou substituir governante por império; corrigido apenas falou minha mente.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-983-20/"
+    },
+    {
+      "chapters": [
+        983,
+        984,
+        986,
+        987,
+        988,
+        989,
+        990,
+        991
+      ],
+      "issue": "Império Chinês passa a ser o nome oficial, mas Da Yu continua nas falas dos inimigos e do narrador.",
+      "decision": "Renomeação é explícita e preservada; não aplicar substituição global que apagaria referências históricas, informação atrasada ou variação da fonte.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-983-20/"
+    },
+    {
+      "chapters": [
+        987,
+        988
+      ],
+      "issue": "Homem careca é descrito como centurião em carga e também observador ao lado de Zak; Taru é centurião, irmão de comandante de mil, e Tamu aparece depois.",
+      "decision": "Inglês repete a contradição. Não trocar patentes ou nomes para unificar personagens sem confirmação.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-987-20/"
+    },
+    {
+      "chapters": [
+        988
+      ],
+      "issue": "Deixar alavanca aos oficiais civis parece indicar pretexto para críticas que facilitaria a aposentadoria.",
+      "decision": "Não converter por certeza em acusação, crime ou perda de patente. Preservar ambiguidade política e não criar motivo novo para as ações.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-988-20/"
+    },
+    {
+      "chapters": [
+        989
+      ],
+      "issue": "Chang Hantian recebe glosa tristeza eterna apesar de ser invocado como divindade protetora.",
+      "decision": "Inglês também diz eternal sorrow. Pode ser corrupção do nome de uma divindade do céu, mas não substituir por outro nome sem confirmação do original.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-989-20/"
+    },
+    {
+      "chapters": [
+        990,
+        991
+      ],
+      "issue": "Consumo de munição, duração do combate, número de corpos e modelos de fuzil não se articulam como inventário exato.",
+      "decision": "Nenhuma cifra, arma ou capacidade alterada. Não validar ou reconstruir desempenho bélico para resolver inconsistências técnicas.",
+      "sourceUrl": "https://gravitytales.com/story/iron-dynasty/chapter-990-20/"
+    }
+  ],
+  "sources": {
+    "942": "https://gravitytales.com/story/iron-dynasty/chapter-942-20/",
+    "943": "https://gravitytales.com/story/iron-dynasty/chapter-943-20/",
+    "944": "https://gravitytales.com/story/iron-dynasty/chapter-944-20/",
+    "945": "https://gravitytales.com/story/iron-dynasty/chapter-945-20/",
+    "946": "https://gravitytales.com/story/iron-dynasty/chapter-946-20/",
+    "947": "https://gravitytales.com/story/iron-dynasty/chapter-947-20/",
+    "948": "https://gravitytales.com/story/iron-dynasty/chapter-948-20/",
+    "949": "https://gravitytales.com/story/iron-dynasty/chapter-949-20/",
+    "950": "https://gravitytales.com/story/iron-dynasty/chapter-950-20/",
+    "951": "https://gravitytales.com/story/iron-dynasty/chapter-951-20/",
+    "952": "https://gravitytales.com/story/iron-dynasty/chapter-952-20/",
+    "953": "https://gravitytales.com/story/iron-dynasty/chapter-953-20/",
+    "954": "https://gravitytales.com/story/iron-dynasty/chapter-954-20/",
+    "955": "https://gravitytales.com/story/iron-dynasty/chapter-955-20/",
+    "956": "https://gravitytales.com/story/iron-dynasty/chapter-956-20/",
+    "957": "https://gravitytales.com/story/iron-dynasty/chapter-957-20/",
+    "958": "https://gravitytales.com/story/iron-dynasty/chapter-958-20/",
+    "959": "https://gravitytales.com/story/iron-dynasty/chapter-959-20/",
+    "960": "https://gravitytales.com/story/iron-dynasty/chapter-960-20/",
+    "961": "https://gravitytales.com/story/iron-dynasty/chapter-961-20/",
+    "962": "https://gravitytales.com/story/iron-dynasty/chapter-962-20/",
+    "963": "https://gravitytales.com/story/iron-dynasty/chapter-963-20/",
+    "964": "https://gravitytales.com/story/iron-dynasty/chapter-964-20/",
+    "965": "https://gravitytales.com/story/iron-dynasty/chapter-965-20/",
+    "966": "https://gravitytales.com/story/iron-dynasty/chapter-966-20/",
+    "967": "https://gravitytales.com/story/iron-dynasty/chapter-967-20/",
+    "968": "https://gravitytales.com/story/iron-dynasty/chapter-968-20/",
+    "969": "https://gravitytales.com/story/iron-dynasty/chapter-969-20/",
+    "970": "https://gravitytales.com/story/iron-dynasty/chapter-970-20/",
+    "971": "https://gravitytales.com/story/iron-dynasty/chapter-971-20/",
+    "972": "https://gravitytales.com/story/iron-dynasty/chapter-972-20/",
+    "973": "https://gravitytales.com/story/iron-dynasty/chapter-973-20/",
+    "974": "https://gravitytales.com/story/iron-dynasty/chapter-974-20/",
+    "975": "https://gravitytales.com/story/iron-dynasty/chapter-975-20/",
+    "976": "https://gravitytales.com/story/iron-dynasty/chapter-976-20/",
+    "977": "https://gravitytales.com/story/iron-dynasty/chapter-977-20/",
+    "978": "https://gravitytales.com/story/iron-dynasty/chapter-978-20/",
+    "979": "https://gravitytales.com/story/iron-dynasty/chapter-979-20/",
+    "980": "https://gravitytales.com/story/iron-dynasty/chapter-980-20/",
+    "981": "https://gravitytales.com/story/iron-dynasty/chapter-981-20/",
+    "982": "https://gravitytales.com/story/iron-dynasty/chapter-982-20/",
+    "983": "https://gravitytales.com/story/iron-dynasty/chapter-983-20/",
+    "984": "https://gravitytales.com/story/iron-dynasty/chapter-984-20/",
+    "985": "https://gravitytales.com/story/iron-dynasty/chapter-985-20/",
+    "986": "https://gravitytales.com/story/iron-dynasty/chapter-986-20/",
+    "987": "https://gravitytales.com/story/iron-dynasty/chapter-987-20/",
+    "988": "https://gravitytales.com/story/iron-dynasty/chapter-988-20/",
+    "989": "https://gravitytales.com/story/iron-dynasty/chapter-989-20/",
+    "990": "https://gravitytales.com/story/iron-dynasty/chapter-990-20/",
+    "991": "https://gravitytales.com/story/iron-dynasty/chapter-991-20/"
+  },
+  "nextSequentialChapter": 992,
+  "pendingDeltaReviewRange": [
+    1,
+    41
+  ],
+  "backup": "backups/iron-dynasty-revisao-942-991-20261228",
+  "readerIntegrated": false,
+  "contextualRepairs": "Sujeitos, referentes e sentidos de expressões corrigidos apenas em ocorrências determinadas pelo contexto. Termo gabinete aplicado às referências espaciais verificadas. Inclui erros também presentes no inglês; não implica conferência do chinês.",
+  "numericReview": "Nenhuma cifra alterada. Contagens militares, distâncias, valores e datas divergentes foram registradas sem harmonização. As proporções aproximadas não foram tratadas como inventários exatos.",
+  "sourceRepairAlreadyPresent": "Não há capítulos ausentes na faixa 942–991 do pacote ou do índice consultado. Lacunas históricas anteriores preservadas. Nenhum capítulo, diálogo ou complemento narrativo criado."
+}

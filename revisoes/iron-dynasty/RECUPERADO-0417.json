@@ -1,0 +1,64 @@
+{
+  "chapter": 417,
+  "title": "Pressionando a família Cao",
+  "timestampUtc": "2026-12-29T17:50:31.576115+00:00",
+  "sourceAttachment": "C:\\Users\\robson.colaco\\.codex\\attachments\\1c87720d-62fd-45b3-adfa-56f585d9f382\\Texto colado.txt",
+  "savedSource": "revisoes/iron-dynasty/fontes-recebidas/20261229/capitulo-0417-en.txt",
+  "sourceSha256": "b7fd8e12dd7af3f9d409bc0b3ceff3605cf0901ca16ea4bd9d871f923c5dcbee",
+  "translation": "revisoes/iron-dynasty/capitulos/capitulo-0417.txt",
+  "translationSha256": "aaaf1510ff6a2239bc43426725a2b44bbefe8a539c165d851086a02e095899e5",
+  "status": "translated",
+  "aggregatePending": true,
+  "readerIntegrated": false,
+  "repairs": [
+    {
+      "before": "a new Dutch Earl named Blake",
+      "after": "um novo conde holandês, chamado Claire",
+      "reason": "Continuidade do novo governador de Ryukyu identificado como Claire nos capítulos 415/416; variante Blake/Black já encontrada nessas cenas."
+    },
+    {
+      "before": "Cao family heirs Cao Zhengtong and Cao Zhengyang",
+      "after": "os jovens senhores Cao Zhengtong e Cao Zhengyang, da família Cao",
+      "reason": "O próprio capítulo distingue Cao Zhengtong como herdeiro legítimo de posição superior. Evita tornar ambos sucessores equivalentes."
+    },
+    {
+      "before": "Azure Dragon King",
+      "after": "Rei Dragão Azul",
+      "reason": "Epíteto já empregado na base revisada, por exemplo em 330/331."
+    }
+  ],
+  "doubts": [
+    {
+      "issue": "Western free capital country é expressão econômica imprecisa na fonte.",
+      "decision": "País ocidental de capitalismo liberal em itálico; não acrescentado país, doutrina específica ou explicação política."
+    },
+    {
+      "issue": "Viagem por estrada seguida de recepção no cais.",
+      "decision": "Mantidas as duas referências da fonte, sem inventar embarque ou trecho fluvial."
+    },
+    {
+      "issue": "Treze estaleiros, seis em Chu e sete fora; bancos das seis prefeituras e participação em pastagens.",
+      "decision": "Soma seis mais sete conferida. Preservadas afirmações patrimoniais sem inventar exclusividade ou comprovação adicional."
+    }
+  ],
+  "adaptation": null,
+  "backup": "backups/iron-dynasty-recuperado-0417-20261229",
+  "remainingUnprovided": [
+    418,
+    419,
+    420,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    1062,
+    1123,
+    1144
+  ]
+}

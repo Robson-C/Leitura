@@ -1,0 +1,7452 @@
+# Auditoria comparativa — log de correções
+
+Iniciada em 2026-12-22. Cada correção: capítulo, tipo (coerência/frase/gíria/valor/termo), antes → depois em trecho curto. Citação do original só em frase curta, quando indispensável. Sem resumo de enredo.
+
+## Capítulos 1–20
+
+- Cap. 1 [frase] terra de isolamento de informações → terra isolada, sem notícias do mundo lá fora
+- Cap. 1 [gíria] monge nerd da engenharia → nerd celibatário da engenharia
+- Cap. 2 [frase] serva de status humilde → serva de condição humilde
+- Cap. 2 [gíria] um pato cozido não pode voar para longe → agora já estava feito: elas estavam ali e não iam a lugar nenhum
+- Cap. 2 [gíria] relatórios suficientes para limpar os traseiros de todo o palácio → relatórios suficientes para dar papel higiênico ao palácio inteiro
+- Cap. 2 [frase] precisava se misturar → precisava se adaptar aos costumes dali
+- Cap. 2 [frase] feudos reais, guardar a nação de cima e proteger o povo de baixo → feudos da família imperial, proteger a nação e amparar o povo
+- Cap. 2 [frase] aquele era seu novo eu → aquele era seu novo corpo
+- Cap. 3 [frase] grade de blocos de tofu → quadriculado de blocos de tofu
+- Cap. 3 [frase] intimidadas por seu eu anterior → intimidadas por ele no passado
+- Cap. 3 [termo] bazar → mercado
+- Cap. 3 [frase] feiras modernas de agricultores → feiras livres modernas
+- Cap. 3 [frase] escassez severa de materiais → escassez grave de praticamente tudo
+- Cap. 3 [gíria] escravo assalariado moderno → trabalhador assalariado moderno
+- Cap. 3 [gíria] nem a casa de um senhor de terras tinha grãos sobrando → ali nem casa de rico tinha grão sobrando
+- Cap. 3 [frase] cavando vegetais silvestres para afastar a fome → colhendo verduras silvestres para enganar a fome
+- Cap. 3 [frase] em uma noite, ele havia chegado a Da Yu → de uma noite para outra, ele fora parar em Da Yu
+- Cap. 3 [gíria] feudo estava em ruínas → feudo estava aos pedaços
+- Cap. 3 [frase] se reunir em torno dele → se alinhar a ele
+- Cap. 4 [gíria] os ideais são fartos, mas a realidade é ossuda → o ideal é farto; a realidade, magra
+- Cap. 4 [frase] alarme de farol → sinal de alerta, como os de fogueira de vigia
+- Cap. 4 [frase] saqueando e pilhando → saqueando tudo pelo caminho
+- Cap. 4 [frase] mortalmente habilidosa com arco e cavalo → exímia no arco e na montaria
+- Cap. 4 [gíria] não há renascimento → não tem respawn
+- Cap. 4 [frase] pressionado entusiasticamente para que → fizera questão de empurrar para que
+- Cap. 4 [frase] suspirou internamente → suspirou por dentro
+- Cap. 4 [frase] quem sabe se eu sequer voltarei disso → vai saber se volto vivo dessa
+- Cap. 5 [frase] Cidade do Norte de Qingzhou → Portão Norte de Qingzhou (original ambíguo; contexto é a muralha/portão norte)
+- Cap. 5 [coerência] bárbaros das estepes → Bárbaros das Pradarias
+- Cap. 5 [valor] sete pés de altura → mais de dois metros
+- Cap. 5 [gíria] rosto ficou verde / de verde a vermelho → rosto ficou lívido / de lívido a vermelho
+- Cap. 5 [frase] príncipe errático → príncipe imprevisível
+- Cap. 5 [termo] propriedade real → residência do príncipe
+- Cap. 5 [frase] engenhocas de ferro com pontas → peças de ferro com pontas
+- Cap. 6 [frase] portão leste central → portão leste
+- Cap. 6 [frase] nariz bulboso → nariz de batata
+- Cap. 6 [termo] Pigsy (Zhu Bajie) / Rei Macaco (Sun Wukong) → Zhu Bajie / Sun Wukong, o Rei Macaco
+- Cap. 6 [coerência] bárbaros das estepes do norte → Bárbaros das Pradarias do norte
+- Cap. 6 [valor] curta distância de dez milhas → só dez li (cidade de 20 li do cap. 3; milhas não fecha)
+- Cap. 6 [gíria] sempre me ressentiu → sempre teve bronca de mim
+- Cap. 6 [frase] voltarei e o cortarei antes de virar bandido → volto, acabo com ele e viro bandido
+- Cap. 6 [frase] batalha encharcada de sangue → batalha sangrenta
+- Cap. 7 [frase] bem versado em lidar → experiente em lidar
+- Cap. 7 [gíria] roubar o crédito → ficar com o crédito
+- Cap. 7 [frase] defenderia o lado errado por despeito → defenderia quem estava errado só por pirraça
+- Cap. 7 [coerência] oficial encarregado dos suprimentos militares Chen → Oficial do Arsenal Chen
+- Cap. 7 [termo] cozinheiros/açougueiros do palácio → cozinheiros/açougueiros da residência
+- Cap. 7 [frase] orquestrado a captura → comandado a captura
+- Cap. 7 [frase] se encolher no palácio com medo → se esconder na residência, com medo
+- Cap. 7 [frase] banco de dados de tecnologia → banco de dados tecnológico do cristal
+- Cap. 7 [termo] residência real → residência do príncipe
+- Cap. 8 [frase] riu de coração → riu com vontade
+- Cap. 8 [frase] severa monopolização de terras → concentração severa de terras
+- Cap. 8 [frase] nem dinheiro pode comprar sal → nem com dinheiro se compra sal
+- Cap. 8 [frase] instituições necessárias completamente subdesenvolvidas → órgãos necessários sequer haviam sido criados
+- Cap. 8 [termo] propriedade real/palácio/equipe do palácio/propriedade → residência do príncipe/residência/pessoal da residência
+- Cap. 8 [frase] plumas de fumaça → colunas de fumaça
+- Cap. 8 [frase] um fiapo de conforto → um mínimo de conforto
+- Cap. 8 [coerência] Sua Alteza (Consorte Zhen) → Sua Senhoria
+- Cap. 8 [gíria] estar sentado sobre uma biblioteca de tecnologia → ter uma biblioteca tecnológica inteira na cabeça
+- Cap. 9 [frase] lenço de cabeça preto e quadrado → gorro quadrado preto
+- Cap. 9 [frase] mobiliado de forma esparsa → mobiliário esparso
+- Cap. 9 [termo] recuperação de terras → desbravamento de terras novas
+- Cap. 9 [gíria] pensamentos estavam em desordem → cabeça estava a mil
+- Cap. 9 [gíria] simplesmente para ser difícil → só por pirraça
+- Cap. 9 [frase] irromperam em discussão → começaram a discutir, alvoroçados
+- Cap. 9 [termo] não voltou ao palácio → não voltou à residência
+- Cap. 9 [frase] instalação administrada pelo Estado → repartição oficial
+- Cap. 9 [frase] o Arsenal se reporta diretamente a mim → o Arsenal responde diretamente a mim
+- Cap. 9 [frase] puni-me → puna-me
+- Cap. 9 [frase] categorize-os por especialidade → classifique-os por especialidade
+- Cap. 10 [termo] propriedade do Príncipe Qi/propriedade real/despesas da propriedade → residência do príncipe/despesas da residência
+- Cap. 10 [frase] comportamento errático → comportamento imprevisível
+- Cap. 10 [frase] indulgências extravagantes → luxos extravagantes
+- Cap. 10 [frase] apesar de estar familiarizado com a economia de Qingzhou, sua propriedade estava à beira da falência → sua residência estava à beira da falência (cláusula sem sentido no original)
+- Cap. 10 [frase] mesada anual da Consorte Zhen → quantia anual enviada pela Consorte Zhen
+- Cap. 10 [gíria] anestesiado diante do comportamento bizarro → acostumado ao comportamento bizarro
+- Cap. 10 [frase] obra-prima sobre dificuldades financeiras → obra-prima de lamúria financeira
+- Cap. 10 [gíria] arrancava penas de cada ganso que passava / tosquiar esses alvos lanudos → não perde chance de lucrar em cima de quem passa / como não tosquiá-las
+- Cap. 10 [frase] instalação antes dormente → Arsenal, antes parado
+- Cap. 10 [frase] palestrava apaixonadamente → dava uma aula empolgado
+- Cap. 10 [termo] biblioteca de tecnologia → biblioteca tecnológica do cristal (2×)
+- Cap. 10 [gíria] um artesão é tão bom quanto suas ferramentas → o artesão vale pelas ferramentas que tem
+- Cap. 10 [frase] além das linhas do tempo históricas → além do ritmo histórico conhecido
+- Cap. 11 [coerência] aspas retas nos diálogos → aspas curvas, padrão dos demais capítulos
+- Cap. 11 [gíria] andava curto de fundos → estava sem dinheiro
+- Cap. 11 [termo] manto de seda azul → túnica de seda azul
+- Cap. 11 [frase] juntando as mãos a distância → de mãos juntas, à distância
+- Cap. 11 [frase] adotar uma postura populista era inadequado → romper com todos de uma vez não convinha (original ambíguo; contexto é não antagonizar as famílias)
+- Cap. 11 [frase] bárbaros entraram tropeçando por acidente → bárbaros apareceram por acaso
+- Cap. 11 [gíria] pequenos artefatos → umas engenhocas
+- Cap. 11 [gíria] bala revestida de açúcar → isca açucarada
+- Cap. 11 [gíria] quem come da mão de outro fica preso à vontade dele → quem aceita favor fica devendo
+- Cap. 11 [coerência] Sua Majestade, a Consorte / Sua Majestade → Sua Senhoria, a Consorte Zhen / Sua Senhoria
+- Cap. 11 [gíria] batera numa parede → dera com a cara na parede
+- Cap. 11 [frase] produtos tangíveis → produtos de verdade
+- Cap. 12 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 12 [frase] torno de aço puro já estava em prática → torno todo de aço já estava sendo posto em prática
+- Cap. 12 [frase] máquinas careciam da força motriz para serem promovidas → faltava impulso para as máquinas se difundirem
+- Cap. 12 [frase] arrombando as portas do poder imperial → abrindo à força as portas do poder imperial
+- Cap. 12 [frase] pensamentos aleatórios → pensamentos soltos
+- Cap. 12 [frase] banquete poderia causar doença → poderia pegar alguma doença
+- Cap. 12 [frase] fundado sobre a proeza marcial → fundado sobre o poder militar
+- Cap. 12 [frase] possuírem armas privadamente → terem armas em particular
+- Cap. 12 [coerência] Comandante Lu → Capitão Lu
+- Cap. 12 [frase] sangue fluindo livremente → sangue escorrendo
+- Cap. 12 [gíria] sentiu vontade de vomitar sangue → quase cuspiu sangue de frustração
+- Cap. 13 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 13 [frase] conluio interno e externo → conluio de gente de dentro com gente de fora
+- Cap. 13 [frase] rigoroso na administração militar → controle rigoroso sobre os militares
+- Cap. 13 [termo] propriedade da família Wang → residência da família Wang (2×)
+- Cap. 13 [gíria] agitar as águas → mexer no vespeiro
+- Cap. 13 [coerência] Comandante Lu → Capitão Lu
+- Cap. 13 [frase] ignorante e sem habilidade → ignorante e inútil
+- Cap. 13 [termo] longos mantos → longas túnicas
+- Cap. 13 [frase] títulos eruditos → títulos de erudito
+- Cap. 13 [frase] jovens mestres → jovens senhores
+- Cap. 13 [frase] tanto erudito quanto marcial → letrado e guerreiro
+- Cap. 13 [gíria] tom pingando sarcasmo → tom transbordando sarcasmo
+- Cap. 13 [gíria] irmãos à mesa de jantar, facas desembainhadas por baixo dela → irmãos à mesa, faca escondida embaixo dela
+- Cap. 14 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 14 [coerência] Comandante Lu → Capitão Lu (2×)
+- Cap. 14 [gíria] companheiros de ocasião → companheiros de farra
+- Cap. 14 [termo] barco pintado → barco de passeio pintado (2×)
+- Cap. 14 [frase] simplicidade e antiguidade estavam por toda parte → tudo era simples e rústico
+- Cap. 14 [frase] estava fracassando na vida → vivia mal demais para um príncipe
+- Cap. 14 [frase] para seu deleite → para o próprio prazer
+- Cap. 14 [frase] comida simples → comida sem graça
+- Cap. 14 [gíria] glutão → comilão
+- Cap. 14 [frase] ferramentas/instalações de irrigação → equipamentos/sistema de irrigação
+- Cap. 14 [frase] herdeiros de famílias proeminentes → filhos de famílias proeminentes
+- Cap. 14 [frase] estabelecimento de sua própria economia estatal → criação de uma economia própria do feudo
+- Cap. 14 [frase] apertou as roupas → ajeitou as roupas no corpo
+- Cap. 14 [frase] chapa de ferro em rede → grade de ferro
+- Cap. 15 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 15 [frase] bola de carvão feita moendo e refundindo briquetes, efeito milagroso → briquete feito moendo o carvão e prensando-o de novo, efeito impressionante
+- Cap. 15 [gíria] assumiu o comando pessoalmente → pôs a mão na massa pessoalmente
+- Cap. 15 [termo] segundo carvão → segundo briquete
+- Cap. 15 [frase] os olhos de Qin Mu se moveram → Qin Mu lançou um olhar de lado
+- Cap. 15 [frase] tão investido nisso → tão empenhado nisso
+- Cap. 15 [frase] a fortuna favorece a nobreza → a sorte acompanha os nobres
+- Cap. 15 [frase] fez uma exigência absurda → pediu um preço absurdo
+- Cap. 15 [gíria] não torne isso difícil para mim → não me ponha nessa saia justa
+- Cap. 15 [gíria] primeira rodada de enganação → primeira tentativa de passar a perna neles
+- Cap. 15 [gíria] reduzida a viver de ar → vai ter de viver de vento
+- Cap. 15 [gíria] segurava sua prata com força → segurava a prata com unhas e dentes
+- Cap. 15 [frase] comerciantes sob ele → comerciantes sob sua proteção
+- Cap. 16 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 16 [frase] expressão solene e justa → ar solene de retidão
+- Cap. 16 [termo] caravana de cavalos → caravana terrestre (2×)
+- Cap. 16 [frase] secretamente/interiormente encantado → satisfeito por dentro (2×)
+- Cap. 16 [frase] competir de forma justa → disputar em igualdade de condições
+- Cap. 16 [frase] demonstrem-na aos seus familiares → mostrem-na em casa
+- Cap. 16 [frase] postura calma e composta → ar calmo e controlado
+- Cap. 16 [frase] agiam em uníssono → agiam juntas
+- Cap. 16 [termo] Mestre Wang → Senhor Wang (3×)
+- Cap. 16 [frase] homens de rosto vermelho → de rosto avermelhado
+- Cap. 16 [termo] direitos de administração do fogão → direitos de comercialização do fogão
+- Cap. 16 [gíria] tão rica quanto uma nação → rica a ponto de rivalizar com um reino
+- Cap. 16 [frase] triturando o carvão e depois ligando-o → triturando o carvão e depois aglutinando-o
+- Cap. 17 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 17 [termo] fogões de briquete de carvão → fogões a briquetes de carvão
+- Cap. 17 [frase] a Departamento de Engenharia → o Departamento de Engenharia
+- Cap. 17 [frase] reputação notória o precedia → má fama chegara antes dele
+- Cap. 17 [frase] nível surpreendente de amizade → cordialidade surpreendente
+- Cap. 17 [gíria] colher os benefícios → ficar com a vantagem
+- Cap. 17 [frase] olhos se moveram brincalhões / exerceu pressão → olhos brilharam de malícia / apertou de repente
+- Cap. 17 [gíria] tirar uma pequena vantagem → tirar uma casquinha
+- Cap. 17 [frase] sorriso perverso → sorriso malicioso
+- Cap. 17 [gíria] fizesse uma jogada dessas → uma dessas
+- Cap. 17 [frase] equipe limitada → pessoal reduzido
+- Cap. 17 [gíria] pregar peças no Príncipe Qi → passar a perna no Príncipe Qi
+- Cap. 17 [frase] punição sob as leis da casa → punição pelas regras da casa
+- Cap. 17 [coerência] oficina de torno movido a água / tornos movidos a água → oficina de tornos hidráulicos / tornos hidráulicos
+- Cap. 17 [frase] ferragens básicas de ferro → peças simples de ferro
+- Cap. 17 [frase] progredir em conjunto → avançar ao mesmo tempo
+- Cap. 17 [frase] Xiao Ming chamou (sem objeto) → Xiao Ming chamou por ela
+- Cap. 18 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 18 [frase] exalando uma estranheza indescritível → com um ar sinistro indescritível
+- Cap. 18 [gíria] mente disparar com todo tipo de pensamento → cabeça a mil, imaginando de tudo
+- Cap. 18 [gíria] não serei educado → não vou pegar leve
+- Cap. 18 [frase] tais emoções eram apenas naturais → era natural sentir isso
+- Cap. 18 [frase] olhou para ele estranhamente → olhou para ele com estranheza
+- Cap. 18 [frase] dar paz de espírito → dar sossego
+- Cap. 18 [coerência] Pang relatar a Vossa Alteza → Pang relatar ao Imperador (destinatário coerente; original traz o príncipe)
+- Cap. 18 [frase] considere os desejos sinceros dela → considere os sentimentos dela
+- Cap. 18 [coerência] repreensão de Xiao Wenxuan → repreensão do Imperador Xiao Wenxuan
+- Cap. 18 [frase] use sua inteligência com sabedoria → use a esperteza com juízo
+- Cap. 18 [frase] status de seu filho → posição do filho
+- Cap. 18 [gíria] pode mudar as coisas → pode virar o jogo
+- Cap. 18 [frase] árvore estéril → árvore seca
+- Cap. 18 [frase] tão devotado → tão dedicado
+- Cap. 18 [frase] medo profundamente arraigado → medo bem no fundo
+- Cap. 18 [frase] apenas condenados à servidão → só condenados à servidão
+- Cap. 18 [frase] a expressão foi tomada pela emoção enquanto se ajoelhava → tomado pela emoção, se ajoelhou
+- Cap. 19 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 19 [gíria] horário nobre do lazer → melhor hora do lazer
+- Cap. 19 [frase] ato superficial / tomando medidas reais → só discurso / agindo de verdade
+- Cap. 19 [frase] descrições vívidas → descrições detalhadas
+- Cap. 19 [frase] colocemos o projeto em ação → ponhamos o projeto em prática
+- Cap. 19 [frase] sorriu maliciosamente → sorriu com malícia
+- Cap. 19 [frase] sendo deliberadamente vago → fazendo-se de vago
+- Cap. 19 [frase] juntou as mãos em reverência → juntou as mãos em saudação
+- Cap. 19 [gíria] oferta de teste → oferta para testar o terreno
+- Cap. 19 [frase] pequeno projeto paralelo → negócio secundário
+- Cap. 19 [frase] fazer um escândalo real → armar um escândalo como príncipe
+- Cap. 19 [termo] patentes de tecnologia / política governamental → patentes tecnológicas / política do governo
+- Cap. 19 [frase] uma série de anúncios veio → uma série de avisos veio
+- Cap. 20 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 20 [frase] evitando contato visual → desviando o olhar
+- Cap. 20 [frase] olhos esquivos → olhar fugidio
+- Cap. 20 [gíria] sorriu interiormente / bajulando-o → sorriu por dentro / puxando o saco dele
+- Cap. 20 [frase] juntou as mãos em reverência → juntou as mãos em saudação
+- Cap. 20 [coerência] comércio dos canais → transporte fluvial
+- Cap. 20 [frase] finalizaremos os arranjos → vamos fechar os detalhes
+- Cap. 20 [termo] monopólios de tecnologia → monopólios tecnológicos (2×)
+- Cap. 20 [frase] sentar-se e coletar riqueza → sentar e só recolher a riqueza
+- Cap. 20 [frase] rosto quase perdido em seu amplo sorriso → rosto quase sumia no sorriso largo
+- Cap. 20 [frase] balançou a cabeça, impotente → balançou a cabeça, sem jeito
+- Cap. 20 [frase] serviram ambas sob Sua Senhoria → serviram Sua Senhoria
+- Cap. 20 [frase] afiada e de vontade forte → esperta e de vontade firme
+- Cap. 20 [gíria] tal fé de seu senhor / caminharia através do fogo e da água → tamanha confiança do senhor / atravessaria fogo e água
+- Cap. 20 [coerência] oficina do torno movido a água → oficina de tornos hidráulicos
+- Cap. 20 [frase] trecho mais rápido do Rio Mi → trecho de correnteza mais forte do Rio Mi
+- Cap. 20 [frase] oficina operacional até a primavera → oficina funcionando até a primavera
+- Cap. 20 [frase] nova instalação → novo galpão
+- Cap. 20 [frase] caminhava penosamente pela neve → avançava com dificuldade pela neve
+- Cap. 20 [frase] frio tão amargo → frio tão cortante
+- Cap. 20 [gíria] agarrar-se ao fogão e nunca sair → grudar no fogão e nunca mais sair
+
+
+## Capítulos 21–40
+- Cap. 21 [frase] a Departamento de Engenharia → o Departamento de Engenharia
+- Cap. 21 [frase] rir, impotente → rir, sem jeito
+- Cap. 21 [gíria] verdadeiro ganha-pão → o que realmente dava dinheiro
+- Cap. 21 [gíria] testando o terreno → sondando-o
+- Cap. 21 [frase] não tinha condições de comprar uma → não podia pagar por uma
+- Cap. 21 [frase] trabalhava por seu feudo → se desdobrava pelo próprio feudo
+- Cap. 21 [frase] é um salva-vidas → salva vidas
+- Cap. 21 [frase] povo comum ficou radiante → povo ficou radiante
+- Cap. 22 [coerência] Gabinete do Grande Governador → Gabinete do Governador (3×)
+- Cap. 22 [frase] “Vossa Alteza, fui iluminado. → “Vossa Alteza, agora entendi.
+- Cap. 22 [frase] o povo comum perderia ainda mais → o povo sairia ainda mais prejudicado
+- Cap. 22 [frase] tomar emprestadas práticas agrícolas modernas → copiar práticas agrícolas modernas
+- Cap. 22 [frase] a ideia tocara um ponto sensível nele → a ideia mexera fundo com ele
+- Cap. 22 [frase] Homens assim eram raros: faziam as coisas acontecerem. → Homens assim eram raros: resolviam as coisas.
+- Cap. 22 [frase] isso por si só era um testemunho de sua capacidade → isso por si só já provava sua capacidade
+- Cap. 22 [frase] “Vou verificar o progresso das ferramentas agrícolas” → “Vou ver como andam as ferramentas agrícolas”
+- Cap. 22 [frase] expedição de mineração → expedição de prospecção mineral
+- Cap. 22 [frase] fora alocada de duas formas: parte foi para estabelecer a no → tivera dois destinos: parte foi para montar a nova oficina, 
+- Cap. 22 [frase] formar uma cadeia de manufatura adequada → formar uma cadeia produtiva de verdade
+- Cap. 22 [frase] apertou o manto de pele de tigre ao redor de si → ajustou o manto de pele de tigre ao corpo
+- Cap. 23 [frase] a inovação de Xiao Ming virava completamente sua compreensão de c → a inovação de Xiao Ming revirava tudo o que eles entendiam do ofí
+- Cap. 23 [frase] essas sessões de compartilhamento de conhecimento haviam se torna → essas sessões de ensino já viraram rotina
+- Cap. 23 [frase] eles sentiam uma espécie de iluminação, compreendendo rapidamente → era como se uma luz se acendesse, e eles compreendiam rapidamente
+- Cap. 23 [frase] você tem uma mente afiada → você tem cabeça boa
+- Cap. 23 [frase] ele finalmente se sentia justificado → ele finalmente se sentia reconhecido
+- Cap. 23 [frase] Mesmo que algo seja desperdiçado, não é grande coisa. → Mesmo que se perca um pouco, não tem problema.
+- Cap. 23 [frase] Com o processo de fabricação de ferro em alto-forno atribuído → Com a tarefa do alto-forno passada adiante
+- Cap. 23 [frase] suficientes para processar componentes grosseiros → suficientes para peças mais rústicas
+- Cap. 23 [frase] Xiao Ming sentiu uma sensação de realização → Xiao Ming sentiu orgulho
+- Cap. 23 [frase] sua prioridade era construir seu território → sua prioridade era desenvolver o feudo
+- Cap. 23 [frase] fortalecer os militares também era necessário → fortalecer o exército também era necessário
+- Cap. 23 [frase] era sempre a estação em que os bandidos grassavam → era sempre a estação em que os bandidos faziam a festa
+- Cap. 24 [coerência] Convoquem o Capitão Lu. Façam-no trazer alguns soldados conosco. → Chamem o Comandante Lu. Mandem ele trazer alguns soldados conosco
+- Cap. 24 [frase] o Departamento de Engenharia ainda tem artesãos de menos → o Departamento de Engenharia ainda tem poucos artesãos
+- Cap. 24 [frase] como sementes de dente-de-leão à deriva → como sementes de dente-de-leão sopradas pelo vento
+- Cap. 24 [gíria] Que um assassinato pudesse acontecer sob sua vigilância era uma g → Um atentado debaixo do nariz dele era uma humilhação enorme.
+- Cap. 24 [frase] Queria simplesmente construir riqueza em silêncio → Queria simplesmente enriquecer quieto no seu canto
+- Cap. 24 [frase] orquestrada por seus irmãos reais → orquestrada por seus irmãos
+- Cap. 24 [frase] A vida na residência real era monótona. → A vida na residência do príncipe era monótona.
+- Cap. 24 [frase] e, como rei feudal, ele não era exceção → e ele, como príncipe enfeudado, não era exceção
+- Cap. 24 [frase] segundo o padrão para príncipes vassalos → pela cota dos príncipes enfeudados
+- Cap. 24 [frase] a alocação padrão de terras agrícolas para um príncipe vassalo → a cota padrão de terras de um príncipe enfeudado
+- Cap. 24 [frase] na primavera poderia plantar culturas em sua propriedade → na primavera poderia plantar nelas
+- Cap. 24 [frase] aliviar os fardos financeiros de Qingzhou → aliviar o aperto financeiro de Qingzhou
+- Cap. 24 [frase] porque não tinham condições de comer → porque não tinham o que comer
+- Cap. 24 [frase] as repressões governamentais eram notoriamente difíceis → reprimi-los era sabidamente difícil para o governo
+- Cap. 24 [frase] olhou para a extensão nevada → olhou para a imensidão nevada
+- Cap. 25 [gíria] “Por favor, ilumine-me, Vossa Alteza.” → “Explique, por favor, Vossa Alteza.”
+- Cap. 25 [gíria] A palavra de um cavalheiro é tão veloz quanto o galope de um cava → Palavra de cavalheiro, uma vez dada, não volta atrás
+- Cap. 25 [frase] escovando a neve dos ombros → sacudindo a neve dos ombros
+- Cap. 25 [frase] cultivarão durante as estações movimentadas e treinarão durante a → vão plantar e colher na época certa e treinar na entressafra
+- Cap. 25 [frase] aliviará o fardo financeiro → aliviará o peso nas contas
+- Cap. 25 [frase] podem cultivar terras de propriedade do governo → podem cultivar terras do governo
+- Cap. 25 [frase] Acontece que é só por sua própria propriedade. → No fim, é só pela sua propriedade.
+- Cap. 25 [coerência] A família real e os clãs nobres → A família imperial e os clãs nobres
+- Cap. 25 [frase] dera um passo crucial adiante → dera um passo decisivo
+- Cap. 25 [frase] mal equipados e mal supridos → mal equipados e mal abastecidos
+- Cap. 25 [gíria] reduzindo o dreno do exército sobre o tesouro → reduzindo a sangria do exército nos cofres
+- Cap. 25 [frase] explicando a lógica por trás do corpo militar baseado na produção → explicando a Lu Fei a ideia dos corpos militares de produção
+- Cap. 25 [frase] de repente viu o quadro maior → de repente enxergou o conjunto
+- Cap. 25 [frase] “Eu negligenciei isso” → “Não tinha pensado nisso”
+- Cap. 25 [frase] O escritório de recrutamento ficará lotado de candidatos ansiosos → O posto de recrutamento vai lotar de candidatos!
+- Cap. 25 [frase] ser um príncipe vassalo não era tarefa fácil → ser príncipe enfeudado não era tarefa fácil
+- Cap. 25 [frase] estava verdadeiramente trabalhando em plena capacidade → estava trabalhando no limite
+- Cap. 26 [coerência] o oficial médico do governador → o oficial médico do Gabinete do Governador
+- Cap. 26 [coerência] Então o que o Senhor Pang propõe? → Então o que propõe, Pang Changshi?
+- Cap. 26 [coerência] Seguiremos a estratégia do Senhor Pang. → Seguiremos a estratégia de Pang Changshi.
+- Cap. 26 [frase] pedirá ao Pai Imperador fundos adicionais → pedirá a meu pai, o Imperador, fundos adicionais
+- Cap. 26 [coerência] o tesouro do governador está ficando baixo → os cofres do Gabinete do Governador estão baixos
+- Cap. 26 [frase] senhores de fronteira recebiam ajuda financeira → príncipes de fronteira recebiam ajuda financeira
+- Cap. 26 [frase] era obcecada por fragrâncias — quase a um grau obsessivo → era obcecada por fragrâncias, a ponto de perder o juízo por elas
+- Cap. 26 [gíria] Funcionários frequentemente tentavam ganhar seu favor presenteand → Funcionários viviam bajulando-a com incensos e perfumes raros de 
+- Cap. 26 [frase] Ele prepararia um lote como presente → Ele produziria um lote de presente
+- Cap. 26 [gíria] só gostam de me ver lutando → só gostam de me ver me virando sozinho
+- Cap. 26 [frase] abandonará seus caminhos criminosos e se reintegrará à sociedade → largará o crime e voltará à vida normal
+- Cap. 26 [frase] usar tanto força quanto diplomacia → combinar força e negociação
+- Cap. 26 [frase] aspas retas nos diálogos → aspas curvas (padrão dos demais capítulos)
+- Cap. 27 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 27 [coerência] trazer um fogareiro a carvão → trazer um fogão a carvão
+- Cap. 27 [frase] Obrigado por seus esforços, Doutor Sun. → Obrigado pelo trabalho, Doutor Sun.
+- Cap. 27 [frase] como alguém com sensibilidade moderna → com a cabeça de um homem moderno
+- Cap. 27 [frase] sejam executados e expostos como aviso → sejam executados e expostos como exemplo
+- Cap. 27 [frase] Qian Dafu elaborou: → Qian Dafu explicou:
+- Cap. 27 [gíria] seu estaleiro foi queimado até o chão → seu estaleiro foi reduzido a cinzas
+- Cap. 27 [frase] ele pode nem ter percebido que eu estava com o governo → ele pode nem ter percebido que eu era gente do governo
+- Cap. 27 [frase] realmente deseja revitalizar esta terra → realmente quer levantar esta terra
+- Cap. 27 [frase] O cansaço de seus ferimentos e da longa jornada cobrara seu preço → O ferimento e a longa jornada pesaram de uma vez.
+- Cap. 27 [frase] Os olhos de Ziyuan brilharam com uma luz estranha → Nos olhos de Ziyuan passou um brilho estranho
+- Cap. 27 [coerência] o comandante cabeça-quente poderia matar Zhang Liang → o Comandante Lu, de cabeça quente, poderia matar Zhang Liang
+- Cap. 27 [gíria] Sua Alteza virou uma nova página → Sua Alteza se endireitou
+- Cap. 27 [gíria] Sua Alteza sempre fica muito apalpador. → Sua Alteza é muito mão boba.
+- Cap. 27 [gíria] Já devisei um plano. → Já bolei um plano.
+- Cap. 28 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 28 [valor] quatro carroças, cada uma conduzida por um cocheiro e guardada po → quatro carroças, cada uma com um cocheiro, guardadas por quatro e
+- Cap. 28 [frase] um grupo de indivíduos em trapos se amontoava → um grupo de gente esfarrapada se amontoava
+- Cap. 28 [frase] sinais claros de fome e exposição prolongadas → sinais claros de fome e frio prolongados
+- Cap. 28 [frase] A neve estava tão grossa → A neve estava tão espessa
+- Cap. 28 [frase] Pode ir em frente, bata em mim! → Pode bater!
+- Cap. 28 [frase] baixando o cajado em derrota → baixando o cajado, resignado
+- Cap. 28 [coerência] decretou direitos de desmatamento e cultivo de terras para o povo → decretou o desbravamento de terras baldias para o povo cultivar
+- Cap. 28 [frase] ainda estaremos sob autoridade real → ainda estaremos sob a autoridade do príncipe
+- Cap. 28 [frase] “Pai, vamos fazer isso! → “Pai, vamos atacar!
+- Cap. 28 [frase] grandes cestos de bambu estavam empilhados alto → grandes cestos de bambu estavam empilhados bem alto
+- Cap. 28 [frase] Se eles tomassem aquela carga, poderiam durar meses! → Com aquela carga, aguentariam meses!
+- Cap. 28 [gíria] Escória bandida! → Escória de bandidos!
+- Cap. 28 [frase] Lu Fei prestou continência. → Lu Fei fez a saudação militar.
+- Cap. 28 [frase] Aguardando seu julgamento. → Aguardam seu julgamento.
+- Cap. 28 [frase] a sentença mais leve para seus crimes é a escravidão → a pena mais leve para esses crimes é a escravidão
+- Cap. 29 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 29 [gíria] conquistar os corações das pessoas não devia ser apressado → ganhar o povo não se faz às pressas
+- Cap. 29 [frase] depois suspender seu status de escravos com base em suas contribu → depois levantar a condição de escravos conforme merecessem
+- Cap. 29 [gíria] encenando uma clássica rotina de policial bom, policial mau → fazendo o clássico número do bonzinho e do durão
+- Cap. 29 [frase] fez uma reverência profunda e disse → bateu a testa no chão e disse
+- Cap. 29 [frase] “Escravos são vis, equivalentes ao gado.” → “Escravo é gente baixa, igual a gado.”
+- Cap. 29 [frase] Pang Yukun deu um sorriso rígido. → Pang Yukun deu um sorriso forçado.
+- Cap. 29 [frase] e então saiu graciosamente → e saiu sem pressa
+- Cap. 29 [frase] disse Xiao Ming, impotente → disse Xiao Ming, sem jeito
+- Cap. 29 [frase] para fazer Chen Qi forjar um item muito prático → para mandar Chen Qi fabricar um aparelho muito prático
+- Cap. 29 [frase] desenhando um diagrama do destilador num quadro-negro → desenhando o destilador numa lousa de pedra
+- Cap. 29 [coerência] aqueceu as mãos sobre o fogareiro a carvão → aqueceu as mãos no fogão a carvão
+- Cap. 29 [frase] “Isso está correto. Você tem algum pensamento sobre o assunto?” → “É verdade. Quer dizer alguma coisa sobre isso?”
+- Cap. 29 [frase] não é que eu tenha algum pensamento, mas → não é bem isso, mas
+- Cap. 29 [gíria] então não alimente ideias sobre isso → então nem pense nisso
+- Cap. 29 [gíria] para despachar o assunto de forma superficial → só para se livrar do assunto empurrando qualquer coisa
+- Cap. 29 [gíria] Eu não ousaria passar mercadorias inferiores. → Eu não ousaria empurrar mercadoria inferior.
+- Cap. 29 [frase] com um sorriso significativo → com um sorriso cheio de segundas intenções
+- Cap. 30 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 30 [frase] Sou um pouco familiarizada com especiarias de meu tempo no paláci → Conheço um pouco de especiarias do meu tempo no palácio
+- Cap. 30 [frase] ele não está apenas dando a ela especiarias cruas → ele não vai dar só especiarias puras para ela
+- Cap. 30 [coerência] usando um fogareiro a carvão embaixo dele → com um fogão a carvão embaixo
+- Cap. 30 [gíria] Esse projeto colocou toda a casa numa agitação de atividade. → O projeto deixou a casa inteira em polvorosa.
+- Cap. 30 [gíria] haviam recebido um curso intensivo de Xiao Ming → haviam recebido um treinamento relâmpago de Xiao Ming
+- Cap. 30 [frase] Xiao Ming era bem versado nas proporções precisas necessárias. → Xiao Ming dominava as proporções exatas.
+- Cap. 30 [gíria] preferindo se manter ativo no tempo congelante a ficar parado → preferindo se mexer naquele frio de rachar a ficar parado
+- Cap. 30 [frase] Se o perfume estiver distribuído uniformemente, então está pronto → Se o cheiro estiver por igual, está pronto.
+- Cap. 30 [frase] Ela congelou de surpresa. → Ela ficou paralisada de surpresa.
+- Cap. 30 [frase] isto cheira incrível! → que cheiro maravilhoso!
+- Cap. 30 [frase] Bolos de incenso tinham que ser esfregados na pele e facilmente s → Os bolos de incenso precisavam ser esfregados na pele e saíam fác
+- Cap. 30 [frase] mas tomara nota de Li San → mas reparara em Li San
+- Cap. 30 [frase] tecnologia proprietária precisava ser mantida em segredo → tecnologia própria tinha de ficar em segredo
+- Cap. 30 [gíria] ele recentemente dera trabalho à família Qin → ele apertara a família Qin havia pouco
+- Cap. 30 [gíria] A estratégia de equilibrar porrete e cenoura tinha que ser aplica → Cenoura e porrete: era preciso dosar bem os dois.
+- Cap. 31 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 31 [frase] a cidade de Qingzhou estava agora fervilhando de atividade → a cidade de Qingzhou agora fervilhava
+- Cap. 31 [frase] Vossa Alteza ordenou que ninguém seja admitido, e nenhum estranho → Sua Alteza ordenou: ninguém entra, nenhum estranho passa daqui!
+- Cap. 31 [frase] teria rido, pedido desculpas e levado seu tempo admirando Ziyuan → teria rido, pedido desculpas e ficado admirando Ziyuan sem pressa
+- Cap. 31 [frase] estava produzindo um vinho fino que seria vendido pela família Qi → estava fazendo um vinho de qualidade para a família Qin vender
+- Cap. 31 [frase] ofuscando consistentemente a família Qin → sempre à frente da família Qin
+- Cap. 31 [frase] “Você, garotinha, até Vossa Alteza me trata com algum respeito. → “Menina, até Sua Alteza me trata com respeito.
+- Cap. 31 [frase] tinha crenças profundamente enraizadas na autoridade imperial → tinha um respeito enraizado pela autoridade imperial
+- Cap. 31 [frase] é um lugar onde qualquer um pode agir de forma imprudente? → é lugar onde qualquer um faz o que quer?
+- Cap. 31 [gíria] isso não significa que todos aqui possam ser intimidados! → não quer dizer que qualquer um aqui possa ser pisado!
+- Cap. 31 [gíria] ele era apenas um companheiro de bebida de Xiao Ming → ele era só um parceiro de copo de Xiao Ming
+- Cap. 31 [gíria] pelo menos você sabe qual é o seu lugar! → pelo menos você sabe se pôr no seu lugar!
+- Cap. 31 [frase] seguiu para o salão lateral → seguiu para a ala lateral
+- Cap. 31 [frase] comprar algumas coisinhas de menina → comprar umas coisinhas para vocês
+- Cap. 31 [frase] sorriu até os olhos se curvarem como luas crescentes → sorriu até os olhos virarem duas luas crescentes
+- Cap. 31 [frase] acostumado à personalidade fogosa de Ziyuan → acostumado ao jeito esquentado de Ziyuan
+- Cap. 31 [frase] em vez de ser conduzido por elas → em vez de ser manobrado por elas
+- Cap. 31 [frase] Esta versão do Príncipe Qi era algo que nenhum dos outros príncip → Esse Príncipe Qi era alguém que nenhum dos outros príncipes e pri
+- Cap. 31 [frase] um esquema de uma linha de produção de aço surgiu → o projeto de uma linha de produção de aço surgiu
+- Cap. 31 [frase] Qian Dafu havia levado os servos do Departamento de Engenharia pa → Qian Dafu saíra havia algum tempo com os servos do Departamento d
+- Cap. 31 [coerência] Embora a produção de aço em cadinho não pudesse igualar a produçã → Embora o aço de cadinho não igualasse a produção do aço de conver
+- Cap. 32 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 32 [coerência] salão lateral → ala lateral (2×)
+- Cap. 32 [frase] Num dia tão amargamente frio → Num frio tão cortante
+- Cap. 32 [frase] um vinho fino para vender → um vinho de qualidade para vender
+- Cap. 32 [frase] com este vinho fino e a neve → com este vinho e esta neve
+- Cap. 32 [gíria] não pôde deixar de derramar elogios → rasgou-se em elogios
+- Cap. 32 [frase] A bajulação era tão desajeitada e sem gosto. → A bajulação era forçada e sem graça.
+- Cap. 32 [frase] Li San colocou um aquecedor de cobre sobre o fogão → Li San pôs um recipiente de cobre sobre o fogão
+- Cap. 32 [frase] Depois de uma leve embriaguez, deitar-se na cama faria → Com o leve torpor da bebida, deitar na cama fazia
+- Cap. 32 [gíria] uma pequena bebida era a maneira perfeita de passar o tempo → um trago era o jeito perfeito de passar o tempo
+- Cap. 32 [frase] soltou um gemido, estimulado pelo destilado forte → soltou um gemido, atingido pelo destilado forte
+- Cap. 32 [frase] aproveitou a oportunidade para trazer o assunto à tona → aproveitou para puxar o assunto
+- Cap. 32 [frase] a família Wang tenha uma caravana de cavalos → a família Wang tenha comboios a cavalo
+- Cap. 32 [frase] desviou Xiao Ming, sem vontade de elaborar → desconversou Xiao Ming, sem querer entrar em detalhes
+- Cap. 32 [gíria] Não nos incomodemos com assuntos triviais. → Nada de conversa fiada hoje.
+- Cap. 32 [gíria] você tem bastante capacidade → você aguenta bem a bebida
+- Cap. 32 [gíria] se destacava como um grou entre galinhas → se destacava como um grou no meio das galinhas
+- Cap. 32 [gíria] tão instável quanto um pato tonto → balançando feito pato bêbado
+- Cap. 32 [frase] hoje comporei um poema para entretê-lo → hoje vou compor um poema para o senhor
+- Cap. 32 [coerência] preciso tomar algumas taças → preciso tomar umas tigelas
+- Cap. 32 [coerência] aqueça uma taça de vinho para o irmão Wang → aqueça uma tigela de vinho para o irmão Wang
+- Cap. 32 [coerência] antes de servir uma taça para Wang Shijie → antes de servir uma tigela a Wang Shijie
+- Cap. 32 [coerência] uma taça de vinho quente era mais eficaz → uma tigela de vinho quente esquentava mais
+- Cap. 32 [coerência] Algumas taças podiam fazê-lo suar. → Umas tigelas e ele já suava.
+- Cap. 32 [coerência] levantou sua taça e lambeu → levantou a tigela e lambeu
+- Cap. 32 [coerência] também levantou sua taça, e os dois beberam → também levantou a tigela, e os dois beberam
+- Cap. 32 [coerência] encher novamente a taça de Wang Shijie → encher de novo a tigela de Wang Shijie
+- Cap. 32 [coerência] As taças da residência do príncipe eram de boca larga → As tigelas da residência do príncipe eram de boca larga
+- Cap. 32 [coerência] acabara de virar sua taça de uma vez → acabara de virar a tigela de uma vez
+- Cap. 32 [coerência] Levantou sua taça e disse → Levantou a tigela e disse
+- Cap. 32 [coerência] virou mais duas taças → virou mais duas tigelas
+- Cap. 33 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 33 [gíria] têm sido as aflições comuns dos eruditos → sempre foram a mania dos eruditos
+- Cap. 33 [gíria] sua cara era grossa o bastante para fazer tal sugestão → ele tinha cara de pau para fazer tal sugestão
+- Cap. 33 [frase] nunca aceitou o título vazio → nunca aceitou o título oco
+- Cap. 33 [frase] se envolviam em competições poéticas → faziam disputas de poesia
+- Cap. 33 [frase] ofereço humildemente minha tentativa desajeitada. Hoje, comporei  → ofereço minha humilde tentativa. Hoje vou compor um poema
+- Cap. 33 [coerência] O destilado do salão lateral → O destilado da ala lateral
+- Cap. 33 [coerência] jovem mestre Wang → Jovem Senhor Wang (2×)
+- Cap. 33 [frase] não resistiu a arrastar Xiao Ming para baixo para fazer a si mesm → não resistiu a rebaixar Xiao Ming para se engrandecer
+- Cap. 33 [gíria] era bem versado em política de escritório → conhecia bem as politicagens de escritório
+- Cap. 33 [coerência] de pé sobre os ombros de incontáveis gigantes literários da bibli → apoiado nos ombros de incontáveis gigantes literários do Cristal 
+- Cap. 33 [gíria] Seria um desperdício de células cerebrais. → Seria gastar neurônio à toa.
+- Cap. 33 [coerência] servindo a Wang Shijie outra taça de vinho → servindo outra tigela a Wang Shijie
+- Cap. 33 [frase] nem mesmo os principais eruditos talvez conseguissem → nem os maiores eruditos talvez conseguissem
+- Cap. 33 [frase] Bebendo o vinho fino de Qingzhou e tendo vivido aqui por cinco an → Bebendo o vinho de Qingzhou depois de cinco anos aqui, é natural 
+- Cap. 33 [gíria] Não nos detenhamos nisso. Vamos beber. → Deixa isso pra lá. Vamos beber.
+- Cap. 33 [frase] Lu Luo reconheceu a ordem e desceu. → Lu Luo assentiu e desceu.
+- Cap. 33 [frase] a vista aqui é bastante agradável → a vista aqui é bem bonita
+- Cap. 33 [gíria] Foi verdadeiramente de tirar o fôlego. → Foi de arrepiar.
+- Cap. 33 [frase] “Não seja ridícula. Vossa Alteza sabe compor poesia?” → “Para com isso. Sua Alteza compor poesia?”
+- Cap. 33 [frase] Ziyuan sentiu uma onda de impotência. → Ziyuan ficou sem jeito.
+- Cap. 33 [frase] Talvez a prata venha rolando. → Talvez a prata comece a entrar.
+- Cap. 34 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 34 [coerência] o papel mais renomado do Reino de Da Yu → o papel mais renomado do Império Da Yu
+- Cap. 34 [gíria] Você sempre é tão boa em fugir do trabalho. → Você sempre dá um jeito de fugir da raia.
+- Cap. 34 [gíria] Vossa Alteza é realmente algo. → Sua Alteza não tem jeito mesmo.
+- Cap. 34 [frase] Provavelmente é só um disparate dele. → Deve ser só mais uma maluquice dele.
+- Cap. 34 [frase] O atual Vossa Alteza certamente tem muitas ideias. → Sua Alteza de agora tem ideia que não acaba mais.
+- Cap. 34 [coerência] nos Mercados Leste e Oeste de Qingzhou → no Mercado Leste e no Mercado Oeste de Qingzhou
+- Cap. 34 [termo] ensopado de repolho e porco com macarrão de vidro → ensopado de repolho e porco com macarrão de batata-doce
+- Cap. 34 [termo] ingrediente principal do macarrão de vidro → ingrediente principal desse macarrão
+- Cap. 34 [frase] “Que lugar de escassez” → “Que terra de falta de tudo”
+- Cap. 34 [gíria] era como uma rã presa num poço, complacente e ignorante do mundo  → era como o sapo no fundo do poço, acomodado e sem saber do mundo 
+- Cap. 34 [coerência] Era das Explorações → Era das Grandes Navegações (2×)
+- Cap. 34 [frase] os escalões superiores do Império Da Yu → a cúpula do Império Da Yu
+- Cap. 34 [frase] Esse navio de três mastros teve uma vida útil de quase um século → Esse navio de três mastros reinou por quase um século
+- Cap. 34 [frase] Xiao Ming também era familiarizado com as estruturas dos navios d → Xiao Ming também conhecia bem a estrutura dos navios do tesouro e
+- Cap. 34 [termo] deixou espaço para canhoneiras em ambos os lados do navio → deixou espaço para portinholas de canhão nos dois lados do navio
+- Cap. 34 [frase] completara outra porção → avançara mais um tanto
+- Cap. 34 [frase] Li San veio prestar suas homenagens e discutir a viagem → Li San veio se apresentar e falar da viagem
+- Cap. 34 [frase] Xiao Ming o lembrou severamente → advertiu Xiao Ming, severo
+- Cap. 34 [gíria] Qin Chuanyun era um pouco uma velha raposa astuta → Qin Chuanyun era uma velha raposa
+- Cap. 35 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 35 [gíria] O tempo voa quando se está ocioso. → O tempo voa quando se está à toa.
+- Cap. 35 [frase] estava ainda menos inclinado a se aventurar fora de casa → tinha ainda menos vontade de sair de casa
+- Cap. 35 [frase] completara os diagramas estruturais, as representações gerais e o → terminara os desenhos estruturais, as vistas gerais e os detalhes
+- Cap. 35 [frase] disse Xiao Ming, presunçoso → disse Xiao Ming, todo orgulhoso
+- Cap. 35 [termo] dois pães achatados e uma tigela de sopa de pingos de massa → dois pães chatos e uma tigela de sopa de massa
+- Cap. 35 [frase] pegando o pão achatado e deixando → pegando o pão e deixando
+- Cap. 35 [frase] entre mordidas em seu pão achatado → entre mordidas no pão
+- Cap. 35 [frase] acostumada à natureza brincalhona de Xiao Ming → acostumada ao jeito brincalhão de Xiao Ming
+- Cap. 35 [frase] o que faltava era pensamento inovador e técnicas avançadas → o que faltava eram ideias novas e técnicas avançadas
+- Cap. 35 [frase] Xiao Ming riu maliciosamente enquanto observava → Xiao Ming riu com malícia vendo
+- Cap. 35 [frase] para estabelecer algumas oficinas simples → para montar algumas oficinas simples
+- Cap. 35 [frase] o Departamento de Engenharia fervilhava de atividade → o Departamento de Engenharia fervilhava
+- Cap. 35 [frase] pilhas de objetos pretos e discretos → montes pretos, sem nada de especial
+- Cap. 35 [frase] As técnicas maduras que Xiao Ming ensinara → As técnicas já prontas que Xiao Ming ensinara
+- Cap. 35 [frase] selamos o carbono mais firmemente, o que finalmente rendeu coque  → vedamos melhor a câmara, e aí saiu coque de qualidade
+- Cap. 35 [frase] produzir ferro forjado qualificado que atendesse aos padrões nece → produzir ferro forjado de qualidade, bom para forjar
+- Cap. 35 [frase] refinado em aço qualificado → refinado em aço de qualidade
+- Cap. 35 [frase] Chen Qi ficou imediatamente ansioso. → Chen Qi ficou todo animado na hora.
+- Cap. 35 [frase] Zhang Liang ainda tinha alguma especialização → Zhang Liang ainda tinha olho de especialista
+- Cap. 35 [frase] passar meus dias cercado por minério e escória de carvão → passar os dias no meio de minério e escória de carvão
+- Cap. 35 [frase] ele será de propriedade do Estado e não terá nenhuma ligação com  → ele será do governo e não terá ligação nenhuma com você
+- Cap. 34 [coerência] Era das Grandes Navegações → Era das Explorações (2×)
+- Cap. 34 [coerência] deixou espaço para portinholas de canhão nos dois lados do navio → deixou espaço para canhoneiras nos dois lados do navio
+- Cap. 36 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 36 [frase] vai prestar suas homenagens à Consorte Zhen primeiro → vai se apresentar à Consorte Zhen primeiro
+- Cap. 36 [frase] não vou incomodá-lo, Mestre Qin → não vou incomodá-lo, Senhor Qin
+- Cap. 36 [frase] precisava invocar o nome da Consorte Zhen para proteção → precisava usar o nome da Consorte Zhen como proteção
+- Cap. 36 [gíria] você tem a língua afiada → você tem lábia
+- Cap. 36 [gíria] fazendo-o sentir que poderia perder o controle da bexiga → a ponto de quase se mijar de medo
+- Cap. 36 [frase] Liu Li não pôde deixar de sorrir maliciosamente → Liu Li não conteve um sorriso travesso
+- Cap. 36 [frase] puxar a cortina para espiar os sons movimentados da cidade → puxar a cortina para espiar lá fora, atraído pelo barulho da cida
+- Cap. 36 [frase] Olhando para suas próprias roupas azuis grosseiras → Olhando para a própria roupa azul de pano grosso
+- Cap. 36 [frase] sentiu uma pontada de inferioridade → sentiu um aperto de inferioridade
+- Cap. 36 [frase] pensamentos de romance nunca estavam longe → os pensamentos amorosos andavam sempre por perto
+- Cap. 36 [frase] o esplêndido Palácio Brilhante era a joia da coroa de Chang'an → o esplêndido Palácio Brilhante era o ponto alto de Chang'an
+- Cap. 36 [frase] grandes lagoas de lótus → grandes lagos de lótus
+- Cap. 36 [frase] ficava a lagoa de lótus que haviam visto antes → ficava o lago de lótus que tinham visto antes
+- Cap. 36 [frase] o corredor se torcia e virava → o corredor fazia curvas e mais curvas
+- Cap. 37 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 37 [frase] presta suas homenagens à Consorte Zhen → apresenta-se à Consorte Zhen
+- Cap. 37 [frase] vestido com roupas grosseiras e surradas → vestido com roupa de pano grosso, surrada
+- Cap. 37 [gíria] não fosse uma beleza capaz de derrubar reinos → não fosse uma beleza de derrubar um reino
+- Cap. 37 [frase] no mundo sempre mutável do harém imperial, onde rostos novos subs → no harém imperial, onde rostos novos viviam substituindo os antig
+- Cap. 37 [frase] o Príncipe Qi é verdadeiramente filial → o Príncipe Qi é um filho e tanto
+- Cap. 37 [gíria] aquele pequeno eunucho Xiao Guizi soltando a língua de novo → aquele eunuchozinho Xiao Guizi com a língua solta de novo
+- Cap. 37 [frase] conhecida por sua natureza fofoqueira → conhecida pela fama de fofoqueira
+- Cap. 37 [frase] o perfume pessoalmente elaborado por Sua Alteza → o perfume feito pelas próprias mãos de Sua Alteza
+- Cap. 37 [frase] eram as formadoras de tendências de sua época → eram as lançadoras de moda da época
+- Cap. 37 [frase] A Consorte De, bem versada nesses assuntos → A Consorte De, entendida nesses assuntos
+- Cap. 37 [frase] Cheira incrível, e é tão fácil de usar → Que cheiro maravilhoso, e é tão fácil de usar
+- Cap. 37 [frase] entendendo o significado subjacente das palavras da Consorte De → entendendo as segundas intenções da Consorte De
+- Cap. 37 [frase] ela prontamente se moveu para selecionar algumas garrafas → ela foi logo escolher algumas garrafas
+- Cap. 37 [frase] Ela sorriu bajuladoramente e disse → Ela sorriu, bajuladora, e disse
+- Cap. 37 [frase] agradeceu profusamente antes de sair → agradeceu mil vezes antes de sair
+- Cap. 37 [frase] Uma vez que a Consorte De estava fora do alcance da voz → Quando a Consorte De já estava longe o bastante para não ouvir
+- Cap. 37 [valor] por que você deu duas garrafas a ela? → por que deu mais duas garrafas a ela?
+- Cap. 37 [gíria] Assim que ela começar a ostentar o perfume → Assim que ela começar a desfilar com o perfume
+- Cap. 37 [coerência] jarras de vinho → jarros de vinho (2×)
+- Cap. 37 [coerência] uma das jarros de vinho → um dos jarros de vinho
+- Cap. 37 [coerência] pegou uma jarra e disse → pegou um jarro e disse
+- Cap. 37 [frase] das terras estéreis de Qingzhou → das terras áridas de Qingzhou
+- Cap. 38 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 38 [frase] desta vez a senhora está verdadeiramente enganada → desta vez a senhora se enganou mesmo
+- Cap. 38 [frase] está bastante contente em Qingzhou → está bem contente em Qingzhou
+- Cap. 38 [frase] Ele deseja revitalizar seu feudo, mas carece de fundos para fazê- → Ele quer levantar o feudo, mas faltam fundos.
+- Cap. 38 [frase] Agora está correndo atrás de soluções. → Agora está correndo atrás de uma saída.
+- Cap. 38 [gíria] sussurrarei algumas palavras em seu ouvido, e talvez o Imperador  → dou uma palavrinha no ouvido dela, e talvez o Imperador se lembre
+- Cap. 38 [frase] instruindo-o a não sair vagando → mandando-o não ficar perambulando
+- Cap. 38 [gíria] sua previsão é notável. A Consorte De ostentou o perfume → sua previsão foi certeira. A Consorte De desfilou com o perfume
+- Cap. 38 [frase] vestida com um grandioso vestido palaciano verde bordado → vestida com um vestido palaciano verde todo bordado
+- Cap. 38 [frase] apressando-se para prestar suas homenagens → apressando-se a fazer reverência
+- Cap. 38 [frase] a senhora fala com muita gentileza → a senhora é muito gentil
+- Cap. 38 [frase] enquanto as outras concubinas se sentaram abaixo → e as outras concubinas, nos lugares abaixo
+- Cap. 38 [frase] Este perfume foi elaborado pelo Príncipe Qi → Este perfume foi feito pelo Príncipe Qi
+- Cap. 38 [frase] ele pode elaborar especialmente um perfume para a senhora → ele pode fazer um sob medida para a senhora
+- Cap. 38 [frase] a Consorte De alegara ter esgotado seu estoque → a Consorte De dissera que o dela tinha acabado
+- Cap. 38 [frase] experimentando a fragrância em primeira mão → sentindo a fragrância pessoalmente
+- Cap. 38 [frase] Vendo o deleite da Imperatriz Zhao → Vendo o encantamento da Imperatriz Zhao
+- Cap. 38 [frase] ter uma fragrância personalizada a deixou ainda mais animada → ter uma fragrância exclusiva a deixou ainda mais animada
+- Cap. 38 [frase] disse a Imperatriz Zhao, inalando o aroma delicioso → disse a Imperatriz Zhao, aspirando o aroma delicioso
+- Cap. 38 [frase] era bem versada em literatura e poesia → era culta, versada em literatura e poesia
+- Cap. 38 [frase] seu presente de perfume claramente tinha um motivo oculto → o presente de perfume tinha segundas intenções, era óbvio
+- Cap. 38 [gíria] o perfume tocara um ponto sensível na Imperatriz Zhao, apelando a → o perfume mexera fundo com a Imperatriz Zhao, bem no seu ponto fr
+- Cap. 39 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 39 [frase] o Príncipe Qi é verdadeiramente filial com Vossa Majestade → o Príncipe Qi é um filho tão dedicado a Vossa Majestade
+- Cap. 39 [frase] um perfume tão requintado permanece fora de nosso alcance → um perfume tão requintado fica longe do nosso alcance
+- Cap. 39 [frase] o ciúme subjacente era inconfundível → o ciúme por trás das palavras era inconfundível
+- Cap. 39 [frase] Sua capacidade de manter a harmonia no harém derivava de sua cons → Ela mantinha a harmonia no harém porque levava em conta os sentim
+- Cap. 39 [frase] O Príncipe Qi se tornou bastante atencioso. → O Príncipe Qi ficou bem atencioso.
+- Cap. 39 [frase] conseguira navegar pelo harém em segurança graças à sua inteligên → conseguira sobreviver no harém graças à inteligência e ao jeito a
+- Cap. 39 [frase] As de status inferior não teriam presumido incomodar. → As de escalão mais baixo nem ousariam incomodar.
+- Cap. 39 [gíria] quase disputando para reivindicar suas garrafas → quase se acotovelando pelas garrafas
+- Cap. 39 [frase] ele carece de fundos para manter seu exército → faltam fundos para manter o exército
+- Cap. 39 [frase] Muitos cidadãos desesperados se voltaram para o banditismo. → Muita gente desesperada virou bandida.
+- Cap. 39 [frase] o tesouro está secando → os cofres estão secando
+- Cap. 39 [frase] possa dizer uma boa palavra por ele ao Imperador → possa interceder por ele junto ao Imperador
+- Cap. 39 [frase] o retorno não autorizado do Príncipe Qi a Chang'an → a volta do Príncipe Qi a Chang'an sem permissão
+- Cap. 39 [termo] criar fragrâncias personalizadas para mim → criar fragrâncias exclusivas para mim
+- Cap. 39 [frase] poderia elaborar qualquer fragrância que a senhora desejar → pode fazer qualquer fragrância que a senhora desejar
+- Cap. 39 [termo] criar perfumes personalizados seria caro → criar perfumes exclusivos sairia caro
+- Cap. 39 [frase] o Príncipe Qi também enviou um vinho fino. Vossa Majestade poderi → o Príncipe Qi também enviou um vinho de qualidade. Vossa Majestad
+- Cap. 39 [coerência] ele estava cativado por uma jarra de vinho fino → ele estava cativado por um jarro desse vinho
+- Cap. 39 [frase] Fui leniente demais com ele três anos atrás. → Fui brando demais com ele três anos atrás.
+- Cap. 40 [frase] aspas retas nos diálogos → aspas curvas
+- Cap. 40 [frase] Não tenho filho tão indisciplinado → Não tenho filho tão desregrado
+- Cap. 40 [frase] bateu sua taça de jade na mesa e tossiu pesadamente → bateu a taça de jade na mesa e tossiu forte
+- Cap. 40 [frase] cada um nutrindo seus próprios esquemas → cada um com seus próprios planos
+- Cap. 40 [frase] garantir um aliado adicional para o Príncipe Herdeiro → arranjar mais um aliado para o Príncipe Herdeiro
+- Cap. 40 [frase] um homem altamente inteligente → um homem inteligentíssimo
+- Cap. 40 [coerência] o apoio da maioria dos senhores feudais → o apoio da maioria dos príncipes enfeudados
+- Cap. 40 [coerência] derrotando o mais forte dos senhores feudais, o Príncipe de Ming → derrotando o mais forte dos príncipes enfeudados, o Príncipe de M
+- Cap. 40 [coerência] assim como fez com os outros senhores feudais → como fez com os outros príncipes enfeudados
+- Cap. 40 [gíria] Nenhum dos príncipes me dá paz de espírito. Mais cedo ou mais tar → Nenhum dos príncipes me dá sossego. Mais cedo ou mais tarde, aind
+- Cap. 40 [gíria] passa os dias entregando-se ao prazer → passa os dias só querendo saber de prazer
+- Cap. 40 [frase] embora Yi'er possa carecer de talento, ele é bondoso → embora Yi'er não tenha talento, ele é bondoso
+- Cap. 40 [frase] ministros me peticionam para depô-lo → ministros pedem em petição que eu o deponha
+- Cap. 40 [frase] Se isso escalar, pode levar a um conflito generalizado. → Se sair do controle, pode virar um conflito generalizado.
+- Cap. 40 [coerência] “Assassinato!” exclamou a Imperatriz Zhao. → “Tentativa de assassinato!” exclamou a Imperatriz Zhao.
+- Cap. 40 [frase] usar o Príncipe Qi para contrabalançar os outros príncipes → usar o Príncipe Qi como contrapeso aos outros príncipes
+- Cap. 40 [gíria] Ele pode estar apenas fazendo um espetáculo. → Ele pode estar só encenando.
+- Cap. 40 [gíria] Ele estará além de qualquer salvação. → Não terá mais jeito.
+- Cap. 40 [frase] Graças ao vinho fino, Xiao Wenxuan passou a noite → Graças ao bom vinho, Xiao Wenxuan passou a noite
+- Cap. 40 [frase] partiu ansiosamente de volta para Qingzhou → partiu animado de volta para Qingzhou
+
+## Capítulos 41–60
+
+- Cap. 41 [frase] como senhor feudal deles e pai das seis prefeituras → como senhor feudal deles, responsável pelas seis prefeituras
+- Cap. 41 [valor] cinco milhões de domicílios do feudo → quatro a cinco milhões de pessoas do feudo (original diverge da frase seguinte e do cap. 42: 1 milhão de domicílios)
+- Cap. 41 [frase] homem de olhar furtivo → homem de olhar esquivo
+- Cap. 41 [gíria] ninguém no comércio de escravos era limpo → ninguém no comércio de escravos tinha as mãos limpas
+- Cap. 42 [gíria] batendo a cabeça como um pilão → batendo a testa no chão sem parar
+- Cap. 42 [gíria] regra inquebrável → regra de ferro
+- Cap. 42 [frase] não esperava tropeçar na verdade → não esperava descobrir a verdade sem querer
+- Cap. 42 [frase] você é bem versado no comércio de escravos → você entende bem do comércio de escravos
+- Cap. 42 [frase] contanto que você consiga colocá-los nas mãos → contanto que consiga trazê-los
+- Cap. 42 [frase] esfregando-a sinceramente → esfregando-a com carinho
+- Cap. 42 [gíria] Ahem, Vossa Alteza! → Hm-hm, Vossa Alteza!
+- Cap. 42 [frase] não podia dispensar mais mãos → não podia ceder mais ninguém
+- Cap. 43 [frase] gritou Xiao Ming, saindo de seus pensamentos → gritou Xiao Ming, voltando a si
+- Cap. 43 [frase] Com um mestre e um servo, os dois deixaram → Mestre e servo deixaram
+- Cap. 43 [frase] Embora a tecnologia estivesse no lugar → Embora a tecnologia já estivesse dominada
+- Cap. 43 [termo] Ferro fundido vermelho fluía... o ferro forjado fluía para cadinhos → O ferro derretido, vermelho, fluía... o ferro líquido escorria para cadinhos
+- Cap. 43 [gíria] a anos-luz da eficiência moderna → muito longe da eficiência moderna
+- Cap. 43 [frase] não se tornariam impenetráveis a armas? → não ficariam à prova de armas?
+- Cap. 43 [frase] Estruturas feitas de concreto são verdadeiramente impenetráveis a armas → Estruturas de concreto, essas sim, são à prova de armas
+- Cap. 43 [frase] Chen Qi de repente se sentiu murcho → Chen Qi de repente desanimou
+- Cap. 43 [frase] impossível sem mais mãos → impossível sem mais gente
+- Cap. 43 [frase] Xiao Ming suspirou, impotente → Xiao Ming suspirou, sem ter o que fazer
+- Cap. 43 [coerência] fabricação de ferro em cadinho → fabricação de aço de cadinho
+- Cap. 43 [frase] detalhes mais finos da fabricação de aço → detalhes mais delicados da fabricação de aço
+- Cap. 44 [frase] fazendo-se de difícil → fazendo-se de inacessível
+- Cap. 44 [frase] frio amargo → frio cortante
+- Cap. 44 [gíria] se coçando de impaciência → morrendo de impaciência
+- Cap. 44 [gíria] ansioso quanto uma formiga numa frigideira quente → agitado como formiga em brasa
+- Cap. 44 [gíria] nutre ambições de lobo → é ambicioso como um lobo
+- Cap. 44 [frase] Este tolo irmão mais novo não tem → Este humilde não tem
+- Cap. 44 [gíria] ver cachorros se mordendo → ver cachorro mordendo cachorro
+- Cap. 44 [frase] jogar um lado contra o outro → colocar um lado contra o outro
+- Cap. 44 [frase] O caminho de um governante nada mais é do que a palavra controle. Uma vez que o senhor apreenda sua essência, poderá solidificar seu poder → Governar se resume a uma palavra: controle. Dominando isso, o senhor consolida seu poder
+- Cap. 44 [frase] ele não era desprovido de inteligência → não lhe faltava inteligência
+- Cap. 44 [termo] ofensa capital → crime capital
+- Cap. 44 [frase] Qin Chuanyun cuspiu com ódio → Qin Chuanyun disparou, cheio de ódio
+- Cap. 44 [gíria] lutariam até o amargo fim → lutariam até o fim
+- Cap. 44 [frase] ambos os homens eriçaram de hostilidade → ambos trocaram olhares hostis
+- Cap. 45 [frase] falhei em meu julgamento das pessoas → errei ao julgar as pessoas
+- Cap. 45 [frase] navegassem por Qingzhou sem esforço → fizessem o que quisessem em Qingzhou
+- Cap. 45 [frase] adotava avidamente as estratégias de Pang Yukun → seguia à risca os conselhos de Pang Yukun
+- Cap. 45 [gíria] cravar uma cunha entre a família Qin e Xiao Ming → semear discórdia entre a família Qin e Xiao Ming
+- Cap. 45 [gíria] sem-vergonha, como uma tartaruga sem dentes → sem-vergonha de cara lavada
+- Cap. 45 [frase] atingir ambos os lados e extrair benefícios deles → apertar os dois lados e tirar proveito deles
+- Cap. 45 [gíria] colhia as recompensas → colhia os frutos
+- Cap. 45 [frase] como você lida com isso é com você → como resolve isso fica a seu critério
+- Cap. 45 [frase] O coração de Wang Chengchou se levantou → Wang Chengchou respirou aliviado
+- Cap. 45 [frase] Até que um veredito seja alcançado, não deve haver mais disseminação de acusações → Até sair um veredito, nada de espalhar mais acusações
+- Cap. 45 [frase] lançando um ao outro um olhar odioso → trocando um olhar de ódio
+- Cap. 45 [gíria] apertar a coleira → apertar a rédea
+- Cap. 45 [gíria] lâmina pendurada sobre o pescoço da família Qin → espada pendurada sobre a cabeça da família Qin
+- Cap. 45 [frase] cuspiu Qin Chuanyun → disparou Qin Chuanyun
+- Cap. 45 [frase] ofensa que poderia ser tão menor ou tão grave quanto Xiao Ming decidisse → crime cuja gravidade seria a que Xiao Ming decidisse
+- Cap. 45 [frase] O rosto de Wei Hong se contraiu de relutância → Wei Hong fez uma careta de relutância
+- Cap. 46 [frase] Wang Shijie sentado abaixo deles → sentado em posição inferior
+- Cap. 46 [frase] já não consigo lê-lo → já não consigo decifrá-lo
+- Cap. 46 [frase] tem o porte de um príncipe virtuoso → tem jeito de príncipe virtuoso
+- Cap. 46 [gíria] o Irmão Wang tem um bom ponto → o Irmão Wang tem razão
+- Cap. 46 [gíria] ele virou a página → ele mudou da água para o vinho
+- Cap. 46 [frase] pisar em ovos ao redor dele → pisar em ovos com ele
+- Cap. 46 [coerência] Wang Chengchou assentiu e suspirou (fala seguinte à dele mesmo) → Sun Yuanzhi assentiu e suspirou (referente corrigido pelo contexto; original repete o nome)
+- Cap. 46 [frase] olhos brilharam de cálculo → olhos brilharam, calculista
+- Cap. 46 [frase] benefícios óbvios → lucros mais evidentes
+- Cap. 46 [frase] Wang Shijie fez pouco caso → Wang Shijie desdenhou
+- Cap. 46 [frase] Seria uma falha minha não valorizar → Eu estaria em falta se não valorizasse
+- Cap. 46 [frase] abordou cuidadosamente seu tema principal → foi com cuidado ao assunto principal
+- Cap. 46 [frase] cultivar uma equipe de especialistas → formar uma equipe de especialistas
+- Cap. 46 [gíria] segredo exclusivo → segredo guardado a sete chaves
+- Cap. 47 [frase] um prelúdio para a construção de minas estatais → primeiro passo para criar minas estatais
+- Cap. 47 [frase] políticas cada vez mais expansivas → políticas cada vez mais abrangentes
+- Cap. 47 [frase] O fardo da execução recaía sobre ele → O trabalho de executar tudo recaía sobre Pang Yukun
+- Cap. 47 [frase] toda a casa em alvoroço → toda a residência em alvoroço
+- Cap. 47 [frase] tirado de seus pensamentos → despertado de sua concentração
+- Cap. 47 [frase] Li San sorriu com cumplicidade → Li San deu um sorrisinho entendido
+- Cap. 47 [frase] rivalizava com o auge da Dinastia Song → rivalizava com a do auge da Dinastia Song
+- Cap. 47 [frase] aliviar despesas urgentes → cobrir despesas urgentes
+- Cap. 47 [frase] Entregando uma carta, Xiao Ming a abriu → Li San entregou-lhe uma carta; Xiao Ming a abriu
+- Cap. 47 [gíria] entendeu a implicação → entendeu o recado
+- Cap. 47 [frase] acabei de ofender cada príncipe → acabei de arranjar briga com todos os príncipes
+- Cap. 47 [gíria] podemos muito bem aceitá-lo → o jeito é aceitar
+- Cap. 47 [frase] manobrar entre todos os príncipes → me equilibrar entre todos os príncipes
+- Cap. 48 [frase] não tinha um histórico poderoso → não tinha família poderosa por trás
+- Cap. 48 [frase] Xiao Ming o dispensou com um gesto → fez um gesto para ele parar
+- Cap. 48 [frase] Agora você está pensando com sabedoria → Agora sim, você pensou direito
+- Cap. 48 [frase] garantindo passagem segura → garantindo trânsito livre
+- Cap. 48 [gíria] todo grande empreendimento começa em algum lugar → ninguém começa grande
+- Cap. 48 [frase] aproveitando seu Cristal da Ciência → usando o Cristal da Ciência
+- Cap. 48 [frase] como dissipar uma névoa, trazendo clareza e ambição → como se uma névoa se dissipasse: tudo ficou claro, e ele se encheu de ambição
+- Cap. 48 [frase] abalado por seu conhecimento recém-adquirido → atordoado com o conhecimento que acabara de receber
+- Cap. 48 [frase] sinalizando-lhe → fazendo-lhe um sinal
+- Cap. 48 [frase] conduzido uma transação tão grande e fácil → feito um negócio tão grande e fácil
+- Cap. 48 [frase] tinha fundos amplos → tinha dinheiro de sobra
+- Cap. 49 [frase] cobertos de teias de aranha e espessos de poeira → cobertos de teias de aranha e de poeira grossa
+- Cap. 49 [frase] encheria os alojamentos até a capacidade → lotaria os alojamentos
+- Cap. 49 [frase] indivíduos vestidos em farrapos → gente em farrapos
+- Cap. 49 [frase] não tinham opinião favorável sobre → não tinham boa opinião do
+- Cap. 49 [coerência] residência real → residência do príncipe
+- Cap. 49 [frase] homens capazes → homens em idade de trabalho
+- Cap. 49 [frase] Logicamente, os bárbaros deveriam perceber → Em tese, os bárbaros deviam saber
+- Cap. 49 [frase] todo homem, além dos idosos, mulheres e crianças, pode lutar → fora idosos, mulheres e crianças, todo homem pode lutar
+- Cap. 49 [frase] seria uma vitória custosa → mesmo vencendo, sairia caro demais
+- Cap. 49 [frase] direto, mas não sem inteligência → direto, mas tinha cabeça
+- Cap. 49 [gíria] atormentando a família Wang → dando dor de cabeça à família Wang
+- Cap. 49 [frase] contrabandistas sempre estavam por aí → sempre havia contrabandistas
+- Cap. 49 [frase] não nutria boa vontade pelos bárbaros → não tinha nenhuma simpatia pelos bárbaros
+- Cap. 49 [frase] era impotente para mudar isso → não tinha como mudar isso
+- Cap. 49 [gíria] conexões privadas → contatos por baixo dos panos
+- Cap. 49 [frase] Novecentos e cinquenta deles — nem demais nem de menos —, mas, para Xiao Ming, eram cruciais → Novecentos e cinquenta deles. Para Xiao Ming, eram cruciais
+- Cap. 49 [coerência] distrito das oficinas / distrito de oficinas → distrito fabril (unificado)
+- Cap. 49 [frase] varreu o olhar sobre eles → passou os olhos por eles
+- Cap. 49 [frase] mão de obra de primeira pelos padrões de escravos → mão de obra da melhor qualidade, para padrões de escravos
+- Cap. 49 [frase] Depois de verificar sua qualidade → Depois de examiná-los
+- Cap. 49 [frase] já era bem versado em sua produção → já dominava sua produção
+- Cap. 49 [frase] tarefas eram intensivas em mão de obra... escravos eram mais do que suficientes → tarefas exigiam muita mão de obra... escravos davam conta de sobra
+- Cap. 49 [frase] tão sem sentido quanto palavras vazias → não passavam de palavras vazias
+- Cap. 49 [frase] elevar seu moral e fazê-los gradualmente sentir um senso de pertencimento → levantar o moral deles e fazê-los, aos poucos, sentir que pertenciam ao lugar
+- Cap. 49 [coerência] dúvida: falta a resposta de Xiao Ming entre a queixa de Lu Fei e o "Se é assim..." (lacuna também no original); mantido sem inventar fala
+- Cap. 50 [coerência] área das oficinas (2x) → distrito fabril
+- Cap. 50 [frase] mais de 900 bocas adicionais → mais de 900 bocas a mais
+- Cap. 50 [frase] drenagem contínua das reservas → gasto contínuo das reservas
+- Cap. 50 [frase] estabelecendo sua própria empresa comercial ou aproveitando as famílias... o tempo era essencial → montando sua própria guilda de mercadores, fosse usando as famílias... não havia tempo a perder
+- Cap. 50 [frase] suportar uma acusação (3x) → arcar com uma acusação
+- Cap. 50 [frase] irrompeu em suor frio, tremendo como se atingido por um calafrio → começou a suar frio, tremendo de calafrio
+- Cap. 50 [frase] parecia estar se inclinando a apoiar → parecia inclinada a apoiar
+- Cap. 50 [frase] duas questões inteiramente diferentes → duas coisas bem diferentes
+- Cap. 50 [frase] tirar vantagem da ignorância → se aproveitar da ignorância
+- Cap. 50 [frase] com as forças apoiando Xiao Ming → com gente poderosa por trás de Xiao Ming
+- Cap. 50 [frase] se sentiu um tanto impotente → ficou sem saber o que dizer
+- Cap. 50 [frase] tomar emprestada a autoridade deles → usar a autoridade deles a seu favor
+- Cap. 50 [frase] leite, carne bovina e carne de carneiro para seu sustento diário → leite, carne de boi e de carneiro para viver
+- Cap. 50 [frase] sem crias... animais para pastorear... Nessa altura, enfrentarão a fome → sem filhotes... rebanho para pastorear... Aí, passarão fome
+- Cap. 50 [frase] não queria suportar a culpa → não queria ficar com a culpa
+- Cap. 50 [frase] empurrar Wang Chengchou a tomar a iniciativa → induzir Wang Chengchou a tomar a iniciativa
+- Cap. 50 [frase] trocaram olhares, suas expressões estranhas → trocaram olhares, com expressões estranhas
+- Cap. 50 [frase] empreendimento incrivelmente lucrativo → negócio lucrativo demais
+- Cap. 50 [gíria] espalhar a palavra → espalhar a notícia
+- Cap. 50 [frase] deixar circular o método → deixar vazar o método
+- Cap. 50 [frase] com um ponto fraco nas mãos do Príncipe Qi → com um trunfo nas mãos do Príncipe Qi contra nós
+- Cap. 50 [frase] fez um sinal de positivo → levantou o polegar, aprovando
+- Cap. 50 [frase] completando o ingrediente final → fechando o último ingrediente
+- Cap. 50 [frase] isto cheira tão oleoso → que cheiro de gordura
+- Cap. 50 [frase] testemunhar o processo → ver de perto a fabricação
+- Cap. 50 [frase] estava soltando vapor → soltava vapor
+- Cap. 50 [termo] derreter e refinar a gordura da banha e do sebo... não teriam refinado o óleo → derreter e purificar a banha e o sebo... não teriam feito esse refino
+- Cap. 50 [frase] retirados da superfície → retirados com uma escumadeira
+- Cap. 50 [gíria] ficou momentaneamente atônita antes de entender → ficou um instante sem entender; depois caiu a ficha
+- Cap. 50 [gíria] o senhor é realmente afortunado → o senhor é um homem de sorte
+- Cap. 50 [frase] passar três frases sem trazer tais tópicos → falar três frases sem puxar esse tipo de assunto
+- Cap. 50 [gíria] Conduzo meus negócios de forma justa e não tirarei vantagem → Faço negócio direito e não vou passar a perna
+- Cap. 50 [coerência] gordura não refinada (após o refino descrito) → gordura purificada
+- Cap. 50 [frase] pequenos quadrados padrão → quadradinhos de tamanho padrão
+- Cap. 47 [coerência] as quatro grandes famílias → os Quatro Grandes Clãs (unificado com o cap. 51)
+- Cap. 51 [frase] olhos brilhando como estrelas → olhos brilhando
+- Cap. 51 [frase] recolher uma parte dele → buscar uma parte dele
+- Cap. 51 [frase] fixar um valor → definir o preço
+- Cap. 51 [frase] 50 taéis por barra não é um preço absurdo → não é um preço exagerado
+- Cap. 51 [frase] Wang Shijie pareceu magoado → fez cara de dor
+- Cap. 51 [frase] não teve como responder → ficou sem resposta
+- Cap. 51 [frase] lucros enormes com as vendas em volume → lucros enormes vendendo em grande quantidade
+- Cap. 51 [coerência] chefe da divisão comercial / estabelecer a divisão comercial → chefe da guilda de mercadores / estabelecer a guilda
+- Cap. 51 [frase] adotado a mentalidade de um mercador → pegado o jeito de mercador
+- Cap. 51 [frase] retomar o controle sobre o comércio → retomar o controle do comércio
+- Cap. 51 [frase] trabalhar a meu favor → colaborar comigo
+- Cap. 51 [frase] assentiu em aprovação → assentiu, satisfeito
+- Cap. 51 [gíria] inflacionariam os preços secretamente → aumentariam os preços por baixo dos panos
+- Cap. 51 [gíria] ambas as famílias se conteriam → ambas as famílias pensariam duas vezes
+- Cap. 51 [frase] empreendimentos de Qin Chuanyun → negócios de Qin Chuanyun
+- Cap. 51 [frase] dedicar a estação do inverno a expandir... fábricas dedicadas à produção de vinho, à fabricação de sabão... → passar o inverno expandindo... fábricas próprias para vinho, sabão...
+- Cap. 51 [gíria] efeito cascata → efeito borboleta
+- Cap. 51 [frase] foi incrível no banho! É como se todos os meus banhos anteriores tivessem sido desperdiçados → que banho incrível! Parece que todos os meus banhos até hoje foram em vão
+- Cap. 51 [frase] remove a oleosidade! Minha pele fica gordurosa → tira a oleosidade! Minha pele fica oleosa
+- Cap. 51 [gíria] o yi zi é totalmente vergonhoso → o yi zi não chega nem aos pés
+- Cap. 51 [frase] se apoderado ansiosamente do sabão → disputado o sabão
+- Cap. 51 [frase] como os plebeus poderiam apreciar seu verdadeiro valor? → o que os plebeus entendem do valor dele?
+- Cap. 51 [frase] havia subornado as pessoas certas → tinha agradado quem importava
+- Cap. 51 [valor] desconto do sabão: original oferece 5 taéis e a reação/margem dizem 3; mantido 3 taéis em toda a negociação (valor coerente repetido)
+- Cap. 52 [frase] casas prestigiadas → casas importantes
+- Cap. 52 [frase] se tornava indispensável, levando-as a sair em massa → virava item obrigatório, e elas saíram em peso
+- Cap. 52 [gíria] se juntado ao frenesi → entrado na febre
+- Cap. 52 [frase] Eu apenas peguei → Eu só peguei
+- Cap. 52 [gíria] Com velocidade de relâmpago → Num piscar de olhos
+- Cap. 52 [frase] tão absurdamente popular → popular desse jeito
+- Cap. 52 [frase] uma importante clientela → uma clientela importante
+- Cap. 52 [frase] colhia lucros substanciais → estava lucrando alto
+- Cap. 52 [frase] alcançado ampla popularidade... vendendo excepcionalmente bem → já eram bem conhecidos... vendendo muito bem
+- Cap. 52 [frase] não demorou a ganhar força → não demorou a fazer sucesso
+- Cap. 52 [frase] não familiarizados com as últimas tendências → por fora das últimas novidades
+- Cap. 52 [frase] sorriu com desdém → deu um sorrisinho de superioridade
+- Cap. 52 [frase] atormentada pelo mau odor corporal → que sofre de mau cheiro no corpo
+- Cap. 52 [frase] disputam sua atenção → disputam a atenção dela
+- Cap. 52 [frase] Pelo bem dos meus irmãos, vou testar → Pelos meus irmãos aqui, vou testar em mim mesmo
+- Cap. 52 [frase] tráfego incessante → movimento sem parar
+- Cap. 52 [frase] enxamearam Qingzhou como gatos atraídos pelo cheiro de peixe. Sua primeira providência era buscar uma audiência → invadiram Qingzhou como gatos atrás de peixe. A primeira coisa que faziam era pedir audiência
+- Cap. 52 [frase] mãos doloridas de tanto receber presentes sem fim → mãos doendo de tanto receber presente
+- Cap. 52 [gíria] mercadores permaneciam implacáveis → mercadores não arredavam pé
+- Cap. 52 [frase] se insinuar junto a Xiao Ming por meio de descontos e favores... métodos mais escusos... ataques velados → agradar Xiao Ming com descontos e favores... métodos mais sujos... ataques escondidos
+- Cap. 52 [termo] depósitos da propriedade → almoxarifados da residência
+- Cap. 52 [frase] dividida entre alegria e exaustão → entre a alegria e a exaustão
+- Cap. 52 [frase] se deleitavam com iguarias... trabalhavam incansavelmente para acomodar o fluxo interminável → se fartavam de iguarias... trabalhavam sem parar para dar conta do fluxo sem fim
+- Cap. 52 [frase] assentiu vigorosamente → assentiu com força
+- Cap. 52 [frase] traziam doces e confeitos como tributo → traziam doces de presente
+- Cap. 52 [coerência] residência real do Príncipe Qi! Tal desordem é inconveniente! → residência do Príncipe Qi! Essa bagunça é uma vergonha!
+- Cap. 52 [frase] iniciar um sermão → começar um sermão
+- Cap. 52 [frase] encolheu-se, agarrou a manga de Ziyuan e fugiu → se encolheu, agarrou a manga de Ziyuan e saiu correndo
+- Cap. 52 [frase] a casa está apenas animada → a casa está só animada
+- Cap. 52 [frase] empreendimentos comerciais serão atingidos → negócios vão sair perdendo
+- Cap. 52 [frase] criado nos ensinamentos confucianos → formado nos ensinamentos confucianos
+- Cap. 52 [frase] nada contribuíam para a produção e apenas lucravam com transações → não produziam nada, só lucravam comprando e vendendo
+- Cap. 52 [coerência] negócios dos Wang, dos Qin e de Xiao → negócios dos Wang, dos Qin e da guilda dele
+- Cap. 52 [frase] limitando os lucros → pondo um teto nos lucros
+- Cap. 52 [frase] abrir a tecnologia a mercadores de fora → abrir a tecnologia para mercadores de fora
+- Cap. 52 [frase] produtos de baixo escalão → produtos de menor valor
+- Cap. 52 [frase] a tecnologia seria apenas parcialmente aberta → a abertura seria só parcial
+- Cap. 52 [termo] boom econômico → crescimento econômico
+- Cap. 52 [frase] explicasse a natureza vantajosa para todos do seu plano → explicasse que o plano era bom para todos
+- Cap. 53 [frase] O influxo de mercadores → A chegada de mercadores
+- Cap. 53 [gíria] recebidos com um anúncio que os deixou em frenesi... afixada por toda a cidade → surpreendidos por um anúncio que os deixou em polvorosa... afixada em toda a cidade
+- Cap. 53 [frase] Mais detalhes podem ser discutidos na Repartição de Patentes → Detalhes, na Repartição de Patentes
+- Cap. 53 [frase] perguntaram sobre a Repartição... correram para o prédio, situado em frente → perguntaram o que era... e correram para o prédio, em frente
+- Cap. 53 [frase] profundamente inquietos → bem inquietos
+- Cap. 53 [frase] instantaneamente sem palavras → sem palavras na hora
+- Cap. 53 [frase] impedindo a entrada de mercadores de fora → barrando mercadores de fora
+- Cap. 53 [frase] não era exclusivo desta época... suprimiam a concorrência de forasteiros → não era exclusividade da época... abafavam a concorrência de fora
+- Cap. 53 [frase] poderia me esclarecer? / nos esclareça → poderia me explicar? / nos explique
+- Cap. 53 [frase] assumiu mais uma vez o papel de professor → voltou a fazer papel de professor
+- Cap. 53 [frase] extrairia lucros dos mercadores. Alguns aspectos do seu plano era melhor deixar sem dizer → tiraria sua parte dos lucros dos mercadores. Alguns aspectos do plano era melhor não contar
+- Cap. 53 [frase] obrigados a aderir. Sem a filiação à guilda → obrigados a entrar. Sem entrar para a guilda
+- Cap. 53 [frase] foram apresentados ao conceito da guilda → conheceram o conceito da guilda
+- Cap. 53 [gíria] é mesmo impressionante. Primeiro, ele nos surpreende... e agora está formando → não é pouca coisa. Primeiro nos surpreende... agora forma
+- Cap. 53 [frase] conjunto de documentos técnicos → maço de documentos técnicos
+- Cap. 53 [frase] nos dará alguma consideração especial → vai nos dar um tratamento especial
+- Cap. 53 [gíria] Vamos apenas esperar e ver como as coisas se desenrolam → Vamos esperar para ver no que dá
+- Cap. 53 [frase] mercadores sob o comando do Rei de Yan, da família Cui, do Rei de Chu... (referentes ambíguos) → mercadores do Rei de Yan, da família Cui; do Rei de Chu, da família Li; e do Rei de Liang, da família Zheng
+- Cap. 53 [coerência] senhores regionais (2x) → príncipes enfeudados
+- Cap. 53 [frase] adornados com ouro, em pequenos agrupamentos, cada um um magnata rico → cobertos de ouro, em grupinhos, cada um um ricaço
+- Cap. 53 [frase] Sentado à cabeceira do salão, observou a multidão → Sentado no lugar de honra do salão, passou os olhos pela multidão
+- Cap. 53 [frase] cartas escritas pessoalmente por nobres de alta patente... garantir favores → cartas de próprio punho de nobres importantes... conseguir favores
+- Cap. 53 [frase] cartas não tinham significado. Reputação passada de arrogância e desafio → cartas não valiam nada. Fama antiga de arrogante e desafiador
+- Cap. 53 [frase] sentados abaixo, exibiam uma mistura de expressões: alguns presunçosos → sentados diante dele, tinham expressões variadas: alguns convencidos
+- Cap. 53 [frase] o salão irrompeu em murmúrios → o salão se encheu de murmúrios
+- Cap. 53 [frase] serão disponibilizados para os mercadores produzirem → serão liberados para os mercadores produzirem
+- Cap. 53 [frase] permanecerá restrita, mas aqueles que aderirem à guilda ganharão → continuará restrita, mas quem entrar para a guilda terá
+- Cap. 53 [frase] funcionará da seguinte forma... haverá regulamentos → funcionará assim... haverá regras
+- Cap. 53 [coerência] conhecimento armazenado em seu arquivo tecnológico → conhecimento do Cristal da Ciência
+- Cap. 53 [frase] leiloados de forma justa dentro da guilda → leiloados de forma justa entre os membros
+- Cap. 53 [frase] conceitos eram transmitidos... remodelaram completamente sua compreensão do comércio → ideias eram apresentadas... mudaram completamente o entendimento que tinham do comércio
+- Cap. 53 [frase] desvelou um grande mapa → desenrolou um grande mapa
+- Cap. 53 [frase] cada prefeitura servindo como uma zona comercial → cada prefeitura sendo uma zona comercial
+- Cap. 53 [frase] Aderir à guilda... A decisão é de vocês. Não forçarei ninguém → Entrar para a guilda... Vocês decidem. Não vou forçar ninguém
+- Cap. 53 [frase] ponderando cuidadosamente suas opções → pesando bem as opções
+- Cap. 54 [termo] no Taverna da Família Wei → no Restaurante da Família Wei
+- Cap. 54 [frase] garçons mal tinham tempo de respirar: negócios explodido graças ao influxo → garçons mal conseguiam respirar: o movimento explodira com a chegada
+- Cap. 54 [frase] mestre estrategista. Com esse movimento, embora permaneça em Qingzhou, ele efetivamente colocou... quem aderir terá de seguir sua liderança → estrategista de primeira. Com essa jogada, sem sair de Qingzhou, ele pôs... quem entrar terá de obedecer a ele
+- Cap. 54 [coerência] detém as chaves do vinho fino, do perfume e do sabão → tem na mão o Qingzhou Embriagado, o perfume e o sabão
+- Cap. 54 [frase] pagar uma soma enorme apenas para vender em terras que deveriam pertencer ao Rei de Yan. Pressioná-lo fazendo o Rei emitir uma proibição → pagar uma fortuna só para vender em terras do Rei de Yan. Pressioná-lo com uma proibição do Rei
+- Cap. 54 [frase] não se importaria... simplesmente contrabandeariam... não perderia muito. Mas você e eu? Seríamos nós a perder → pouco se importaria... contrabandeariam mesmo assim... perderia pouco. Mas nós dois? Nós é que perderíamos
+- Cap. 54 [frase] não temos escolha senão aderir à guilda → só nos resta entrar para a guilda
+- Cap. 54 [frase] movimento brilhante. Não temos alternativas → jogada brilhante. Não temos saída
+- Cap. 54 [gíria] nenhuma alavanca sobre o Príncipe Qi → nenhum poder de barganha contra o Príncipe Qi
+- Cap. 54 [frase] vasculharam o mapa em busca de suas cidades natais → procuraram no mapa suas cidades de origem
+- Cap. 54 [frase] se não dessem um lance alto o suficiente, se contentar em produzir sabão → se o lance não fosse alto o bastante, acabariam só produzindo sabão
+- Cap. 54 [coerência] residência real de Qi → residência do Príncipe Qi
+- Cap. 54 [frase] altamente detalhado, delineando claramente → bem detalhado, com... bem marcados
+- Cap. 54 [frase] Apenas uma coisinha que eu montei → Só uma coisinha que fiz
+- Cap. 54 [frase] recursos para implementar seus planos → dinheiro para pôr seus planos em prática
+- Cap. 54 [frase] centro de mercadores, eruditos e cortesãs → ponto de encontro de mercadores, eruditos e cortesãs
+- Cap. 54 [frase] multidão irrompeu em sussurros → multidão começou a cochichar
+- Cap. 54 [frase] fortuna vale pelo menos dez milhões... contribui com um milhão para o Príncipe Wei todos os anos → fortuna é de pelo menos dez milhões... entrega um milhão ao Príncipe Wei todo ano
+- Cap. 54 [frase] tigelas de refeição → tigelas de comer
+- Cap. 54 [frase] ficado eufórico com meras dezenas de milhares → ficado todo feliz com umas dezenas de milhares
+- Cap. 54 [frase] observou friamente → disse, frio
+- Cap. 54 [coerência] território de cada senhor feudal tem mercadores imensamente ricos. Não é nada especial → território de cada príncipe enfeudado tem mercadores riquíssimos. Não tem nada de especial
+- Cap. 54 [coerência] riqueza rivaliza com a de todo o reino → rivaliza com a do império inteiro
+- Cap. 54 [gíria] O queixo caiu. Cem milhões em termos modernos. Versão do Império Da Yu do lendário mercador → Ficou de boca aberta. Cem milhões em dinheiro de hoje. Em Da Yu, o equivalente ao lendário mercador
+- Cap. 54 [frase] tijolos trazem sua marca, cada um carimbado → tijolos ainda trazem a marca dele, carimbados
+- Cap. 54 [gíria] peixes na tábua de corte... matar e tomar sua riqueza → gado para o abate... matar e ficar com a riqueza dele
+- Cap. 54 [frase] calafrio frio... império onde os oficiais governavam sobre a riqueza → calafrio... império em que o poder mandava no dinheiro
+- Cap. 54 [frase] resistido ao impulso de discutir. Não era hora para um debate → segurado a vontade de discutir. Não era hora de debate
+- Cap. 54 [frase] deixar que eu os fique → deixar que eu fique com eles
+- Cap. 54 [frase] mercador de destaque sob o Rei de Yan → mercador importante do Rei de Yan
+- Cap. 54 [gíria] A expressão azedou → Fechou a cara
+- Cap. 54 [frase] rivalidades de longa data → rivalidade antiga
+- Cap. 54 [frase] vinculados pelos regulamentos da guilda → presos às regras da guilda
+- Cap. 54 [gíria] perderia prestígio diante do Príncipe Wei → perderia a face diante do Príncipe Wei
+- Cap. 54 [frase] silêncio caiu... elevar o lance... recuperar o custo → fez-se silêncio... cobrir o lance... recuperar o investimento
+- Cap. 54 [frase] sorriu com desdém, sabendo que havia alcançado seu objetivo → sorriu, satisfeito, sabendo que tinha conseguido o que queria
+- Cap. 54 [gíria] quando a narceja e a amêijoa lutam, o pescador lucra → em briga de dois, o terceiro leva
+- Cap. 54 [frase] estabelecendo o precedente... outros senhores feudais monopolizados por magnatas locais. Guerra de lances... sociedade conjunta... parceria corporativa moderna → abrindo o precedente... outros príncipes enfeudados arrematados por ricaços locais. Disputa de lances... sociedade... parceria empresarial moderna
+- Cap. 54 [frase] estavam perfeitamente alinhadas → estavam do mesmo lado
+- Cap. 54 [frase] totalidade de Da Yu dividida. Com investimento inicial zero, ganhar sete milhões → Da Yu inteiro dividido. Sem investir nada, embolsar sete milhões
+- Cap. 54 [frase] duas maiores transações... outros territórios alcançaram somas bem menores... algumas foram simplesmente ignoradas → duas maiores vendas... outros territórios renderam bem menos... algumas ninguém quis
+- Cap. 54 [frase] modelo não era incomum nos tempos modernos: havia nomeado agentes, posicionando-se como distribuidor principal → modelo não era novidade nos tempos modernos: nomeara agentes e ficara como distribuidor principal
+- Cap. 54 [frase] estava apenas começando → estava só começando
+- Cap. 55 [frase] motivo de celebração → motivo para comemorar
+- Cap. 55 [frase] expressões de alegria desenfreada → caras de alegria sem tamanho
+- Cap. 55 [frase] começar a operar simultaneamente → começar a funcionar ao mesmo tempo
+- Cap. 55 [frase] desesperadamente precisando de prata → precisando muito de prata
+- Cap. 55 [gíria] De lutar para juntar... subitamente ter sete milhões em mãos, sentiu como um novo-rico... rapidamente desanimou → De ralar para juntar... ter de repente sete milhões na mão, sentiu-se um novo-rico... o ânimo murchou na hora
+- Cap. 55 [frase] A percepção sobre o Príncipe Qi mudou ligeiramente → A visão que tinha do Príncipe Qi mudou um pouco
+- Cap. 55 [frase] camaradagem à parte, os negócios precisavam ser tratados → deixando a camaradagem de lado, era hora de tratar de negócios
+- Cap. 55 [frase] construir a área de mineração logo serão insuficientes → montar a mineração logo não vão bastar
+- Cap. 55 [frase] juntaram as mãos simultaneamente. Não é preciso, eu entendo → juntaram as mãos ao mesmo tempo. Nem precisa falar, eu entendo
+- Cap. 55 [frase] nada pode ser realizado. Demonstrou grande talento e ganhou quantia substancial, naturalmente o admiramos. Pelo bem do planejamento de longo prazo, prata usada para o feudo → nada se faz. Mostrou grande talento e ganhou uma bela quantia, é natural que o admiremos. Pensando a longo prazo, prata deve ir para o feudo
+- Cap. 55 [frase] sorriu amargamente. Prata nem teria tempo de esquentar em suas mãos antes de desaparecer → sorriu sem graça. A prata nem esquentaria na mão dele antes de sumir
+- Cap. 55 [frase] ficaram encantados → ficaram radiantes
+- Cap. 55 [frase] compras de produção → compras da produção
+- Cap. 55 [frase] Com um floreio do pincel → Com uma pincelada
+- Cap. 55 [frase] não hesitou em gastar com transporte marítimo. Império era apenas um mercado, e apenas pequena parte do mundo. Mercado estava no exterior, somente dominando... controlar a riqueza → não economizou no transporte marítimo. Da Yu era só um mercado, pequeno diante do mundo. Mercado estava lá fora, só dominando... se controlava a riqueza
+- Cap. 55 [gíria] já não hesitavam e se preparavam para avançar com ousadia → sem hesitar, prontos para tocar o trabalho com tudo
+- Cap. 55 [frase] perspectiva econômica moderna, gastar grandes somas poderia estimular... benefícios recaindo sobre o povo comum → ponto de vista da economia moderna, gastar muito estimularia... quem ganharia, no fim, era o povo comum
+- Cap. 55 [frase] Guardando no bolso as notas restantes, seguiu alegremente de volta → Com as notas restantes no bolso, voltou contente
+- Cap. 55 [frase] considerar melhorar sua vida pessoal? Talvez visitar um bordel e conversar com uma cortesã para se divertir? → pensar em melhorar a própria vida? Quem sabe visitar um bordel e conversar com uma cortesã?
+- Cap. 55 [frase] fantasiava se as cortesãs eram tão bonitas quanto estrelas de cinema, um súbito tropel de cascos → imaginava se as cortesãs eram tão bonitas quanto estrelas de cinema, um barulho de cascos
+- Cap. 55 [frase] Numa situação dessas, não pôde deixar de se preocupar. Ministros próximos, além de Qian Dafu, não conseguia confiar plenamente... pessoas eram estranhas, confiança levaria tempo para se construir. Enquanto Lu Fei avançava, não pôde evitar ficar nervoso. Sombra do assassino pairava em sua mente → Não conseguiu evitar a preocupação. Homens de confiança, tirando Qian Dafu, ainda não confiava plenamente... eram estranhos, e confiança leva tempo. Com Lu Fei vindo a galope, ficou nervoso. Sombra do assassino rondava sua mente
+- Cap. 55 [frase] conteve o cavalo... parecia magoado → freou o cavalo... parecia ressentido
+- Cap. 55 [frase] quantia substancial, impressionantes sete milhões → bela quantia, nada menos que sete milhões
+- Cap. 55 [gíria] Não somos sua própria carne e sangue? → Não somos dos seus?
+- Cap. 55 [frase] partido com sorriso enigmático. Havia armado para Xiao Ming, garantindo que nem um tael restasse para ele mesmo → saído com sorriso enigmático. Tinha armado para Xiao Ming, para não sobrar nem um tael para ele
+- Cap. 55 [frase] estava justamente planejando entregar... maior prioridade → estava justamente para entregar... prioridade número um
+- Cap. 55 [frase] nunca haviam sido verdadeiramente ricos. Sorriu tolamente → nunca tinham tido dinheiro de verdade. Sorriu, bobo de alegria
+- Cap. 55 [frase] acenou com a mão, e Lu Fei montou, partindo alegremente → fez um gesto, e Lu Fei montou e partiu contente
+- Cap. 55 [gíria] Suspiro, décadas de trabalho duro, desaparecidas num instante → Ai, ai... décadas de trabalho duro, sumidas num instante
+- Cap. 55 [frase] orientando os servos a arrumar → mandando os servos arrumar
+- Cap. 55 [frase] vivido frugalmente. Melhorar sua alimentação, pois via bastante óleo, carne bovina, carne de veado → vivido com pouco. Comeria melhor: havia muito óleo, carne de boi, de veado
+- Cap. 55 [frase] presentes realmente abundantes. Manterão residência bem abastecida por um tempo → presentes foram muitos mesmo. Vão manter a residência abastecida por um bom tempo
+- Cap. 55 [frase] esconderam prata dentro de seus presentes, disse graciosamente, ao se aproximar e entregar → esconderam prata no meio dos presentes, disse, graciosa, aproximando-se e entregando-lhe
+- Cap. 55 [frase] pegou-as e olhou. Totalizavam duzentos mil, cada nota carimbada com o caractere Cao, assim como as outras → pegou e olhou: duzentos mil, cada nota carimbada com o caractere Cao, como as outras
+- Cap. 55 [frase] Guarde em segurança e certifique-se de que Pang não descubra, lembrou → Guarde bem e cuide para Pang não descobrir, avisou
+- Cap. 55 [frase] deve ter sido toda levada por Pang, certo? → foi toda levada por Pang, não foi?
+- Cap. 55 [frase] gastasse em causas adequadas... guardar fundos particulares não era contra as regras, melhorar qualidade de vida era necessário → gastasse no que importa... guardar dinheiro particular não era proibido, melhorar a qualidade de vida era preciso
+- Cap. 55 [valor] resto do leilão: original soma 2,5 milhões + 1 milhão da corte = 3 milhões (conta não fecha); mantido 2,5 + 500 mil recebidos nos caps. 47–48 = 3 milhões, e a distribuição 1 + 1,5 + 2 + 2 + 1 = 7,5 milhões fecha com os 7 do leilão + 500 mil
+- Cap. 56 [coerência] retorno dos mercadores de Qingzhou... estabelecido a guilda de mercadores e leiloado os direitos por todo o Da Yu rapidamente se espalhou → volta dos mercadores que tinham ido a Qingzhou... estabelecido a guilda comercial e leiloado por todo o Da Yu os direitos, se espalhou rápido
+- Cap. 56 [frase] nobres particularmente sensíveis a tais assuntos → nobres especialmente atentos a esse tipo de coisa
+- Cap. 56 [frase] cavalgava ao lado do Sexto Príncipe. Seguiam guardas, servos e cães vasculhando a mata → cavalgava junto com o Sexto Príncipe. Seguiam guardas e servos, e cães vasculhavam a mata
+- Cap. 56 [frase] segurando o arco, examinava a floresta → de arco na mão, examinava a floresta
+- Cap. 56 [frase] tivesse tanta astúcia → fosse tão astuto
+- Cap. 56 [gíria] truques mesquinhos. Passando os dias misturado com mercadores baixos, desgraçado de origem vil → truques baratos. Passa os dias misturado com mercadorzinho, desgraçado de origem baixa
+- Cap. 56 [frase] o que a filha de um mero magistrado pode fazer? Transformará numa fênix — que risível → o que pode fazer a filha de um simples magistrado? Vai transformá-lo numa fênix — ridículo
+- Cap. 56 [frase] sorriso frio ficou ainda mais largo → sorriso frio se alargou ainda mais
+- Cap. 56 [gíria] se agarrando a qualquer esperança. Por que mais buscaria... apenas 100 mil. Não é mais que a esmola dada a um mendigo → se agarrando a qualquer palha. Senão, por que buscaria... só 100 mil. Isso é esmola de mendigo
+- Cap. 56 [frase] cervo saiu correndo das árvores. Colocou uma flecha no arco → cervo disparou por entre as árvores. Encaixou uma flecha no arco
+- Cap. 56 [frase] olhos brilharam de compreensão — expressão frequentemente usada para simbolizar. Esporeou o cavalo para a frente → olhos brilharam: entendeu a alusão — expressão usada para. Esporeou o cavalo
+- Cap. 56 [frase] Quando você ascender ao trono... nos campos de caça. Isso sim seria um esporte → Quando subir ao trono... no campo de caça. Aí sim seria diversão
+- Cap. 56 [frase] Com um brilho frio nos olhos, soltou a flecha. A flecha atingiu a garganta, fazendo-o desabar → De olhos frios, soltou a flecha. Ela atingiu a garganta, que desabou
+- Cap. 56 [frase] Do outro lado da cidade... em seu escritório, carta vinda de Qingzhou. Ao lado dele estava Li Zhong, que lançou um olhar à mensagem → Na cidade... em seu gabinete, carta de Qingzhou. Ao lado, Li Zhong lançou um olhar à carta
+- Cap. 56 [frase] intriga saiu pela culatra. Ele tentou incriminar, mas acabou perdendo a confiança → armação saiu pela culatra. Tentou incriminar e acabou perdendo a confiança
+- Cap. 56 [frase] forçar a se juntar a ele contra mim... exatamente como o Príncipe Wei fez naquela época → forçar a ficar do lado dele contra mim... igualzinho ao Príncipe Wei na época
+- Cap. 56 [frase] relatar a tentativa ao Imperador. Permaneceu em silêncio. Está confraternizando com mercadores → contar a tentativa ao Imperador. Ficou calado. Anda misturado com mercadores
+- Cap. 56 [frase] pequeno mendigo seja mais inteligente. Sorriso se aprofundou → mendiguinho seja mais esperto. Sorriso se alargou
+- Cap. 56 [frase] acredita que ele é útil, enviar uma carta esclarecendo o assunto, evitar ressentimento persistente → acha que ele pode ser útil, mandar uma carta esclarecendo tudo, evitar que fique ressentimento
+- Cap. 56 [frase] observá-lo um pouco mais. Se o momento for certo → observá-lo mais um pouco. Na hora certa
+- Cap. 56 [gíria] Água distante não mata a sede imediata → Água longe não mata a sede de agora
+- Cap. 56 [coerência] discutia assuntos com conselheiros, membros poderosos, um dos quatro grandes clãs → conversava com conselheiros, figurões, um dos Quatro Grandes Clãs
+- Cap. 56 [frase] O Príncipe Herdeiro tinha a família Zhao, Xiao Zhen tinha a família Li → Atrás do Príncipe Herdeiro estava a família Zhao; atrás de Xiao Zhen, a família Li
+- Cap. 56 [frase] oficial idoso de cabelos grisalhos, falou gravemente → oficial idoso, de cabelos grisalhos, falou, grave
+- Cap. 56 [frase] avisei contra movimentos imprudentes. Se distanciou de nós → avisei para não fazer movimentos imprudentes. Se afastou de nós
+- Cap. 56 [frase] bateu o punho na mesa, rasgando a carta → bateu o punho na mesa e rasgou a carta
+- Cap. 56 [frase] Não importa de que lado ele escolha, apenas uma figura menor. Não me importo nem um pouco → Não importa o lado que ele escolha: só uma figura menor. Pouco me importa
+- Cap. 56 [frase] mudado completamente, fortalecendo terras e criando novas invenções. Pode se tornar aliado valioso → mudou completamente: fortalece as terras e cria invenções novas. Pode virar aliado valioso
+- Cap. 56 [frase] Quando ele for útil, o Pai já estará morto → Quando ele puder ser útil, o Pai já estará morto
+- Cap. 56 [coerência] permanecia alheio a tudo. Concentrava inteiramente... seu vinho haviam desencadeado → não fazia ideia de nada. Totalmente concentrado... seu Qingzhou Embriagado haviam desencadeado
+- Cap. 56 [frase] não passava de cidade distante, lugar que levava meio mês para ser alcançado de carruagem → era só uma cidade distante, a meio mês de carruagem
+- Cap. 56 [frase] supervisionou pessoalmente estaleiros, oficinas e minas espalhadas. Usou os fundos para pagar salários atrasados e começou a colaborar na construção → inspecionou pessoalmente estaleiros, oficinas e minas espalhados. Usou o dinheiro para pagar salários atrasados e passou a trabalhar na construção
+- Cap. 56 [frase] franziu a testa ao examinar um novo projeto que Xiao Ming havia desenhado → franziu a testa examinando um projeto novo desenhado por Xiao Ming
+- Cap. 56 [frase] tábuas para as pessoas pisarem. Como ela é movida? → tábuas para pisar. Como ela gira?
+- Cap. 56 [frase] dependiam de trabalho humano, muito parecidas com uma roda gigante de hamster → dependiam de força humana, quase uma roda de hamster gigante
+- Cap. 56 [frase] Nunca ouvi falar de tal aparelho → Nunca ouvi falar de um aparelho desses
+- Cap. 56 [gíria] O rosto de Pang Yukun escureceu → Pang Yukun fechou a cara
+- Cap. 56 [frase] Teorias de papel! → Teoria no papel!
+- Cap. 56 [termo] mecanismo acionado por engrenagens, roda de engrenagem, correia transportadora de baldes, continuamente elevada, reduzia significativamente os custos → engrenagens, roda dentada, correia com baldes, elevada sem parar, cortava muito o custo
+- Cap. 56 [frase] lançava silenciosamente as bases. Pequena borboleta continuava batendo as asas, enviando ondulações. Ondulações se tornassem onda de maré, remodelando a dinâmica de poder → punha em silêncio as bases. Borboletinha seguia batendo as asas, mandando ondulações. Virarem uma maré, mudando o equilíbrio de poder
+- Cap. 56 [frase] o descartassem como mendigo, não tinham ideia de que estavam subestimando. Rodas da história já estavam girando, alma escondida dentro de um príncipe esquecido → o tratassem como mendigo, não faziam ideia de que subestimavam. Rodas da história já giravam, alma escondida num príncipe esquecido
+- Cap. 57 [frase] roda de corrente movida por bois, finamente trabalhada, foi concluída → roda de corrente, movida por bois e bem-acabada, ficou pronta
+- Cap. 57 [valor] roda puxada por um boi (frase seguinte: movida por dois bois) → puxada por dois bois (valor coerente do mesmo parágrafo)
+- Cap. 57 [frase] olhou, chocado... transportava continuamente água para a margem → olhou, pasmo... levava sem parar água para a margem
+- Cap. 57 [frase] trilhas mencionadas eram bastante largas, calhas profundas. Cada elevação podia trazer grande volume → trilhas bem largas e calhas profundas. Cada volta trazia grande volume
+- Cap. 57 [frase] antepassados serviram como oficiais menores, longe das fileiras dos clãs. Estudou diligentemente, ensinamentos ancestrais, assistir um governante → antepassados tinham sido oficiais menores, longe dos clãs. Estudou com afinco, ensinamento da família, servir a um governante
+- Cap. 57 [frase] esperança gradualmente se transformou em decepção. Burocracia atual, oficiais sem apoiadores, chance de ascender, se ligassem a famílias, frequentemente relegados → esperança foi virando decepção. Burocracia de Da Yu, oficial sem padrinhos, chance de subir, se encostasse numa família, acabava muitas vezes
+- Cap. 57 [frase] imperadores sucessivos, influência havia diminuído significativamente, relatara minuciosamente práticas corruptas, apenas para ser bloqueado → imperadores, influência tinha caído muito, denunciara em detalhe casos de corrupção, só para ser barrado
+- Cap. 57 [frase] defendia políticas de apaziguamento enquanto bárbaros se tornavam mais agressivos, pagando tributos mais altos. Ainda assim, se abstivessem, continuavam realizando incursões ao longo das fronteiras → pregava o apaziguamento: bárbaros ficavam mais agressivos, pagava tributos cada vez maiores. Mesmo assim, evitassem, seguiam fazendo incursões nas fronteiras
+- Cap. 57 [frase] fatores combinados com intensificação da luta, se fragmentaria em caos, muito parecido com o caído Império Dai, fogos de guerra engolindo a terra. Naquela época, provavelmente marchariam → tudo somado à luta cada vez mais intensa, se fragmentaria no caos, como o caído Império Dai, guerra engolindo a terra. Então marchariam
+- Cap. 57 [frase] denunciara apaixonadamente, despertar o governante, apenas para receber ordem, designando-o para acompanhar até seu feudo → denunciara com veemência, acordar o governante, só para receber ordem, mandando-o acompanhar ao feudo
+- Cap. 57 [frase] haviam entorpecido seu coração. Se resignara a servir um príncipe, esperando o dia em que poderia se aposentar. Chama há muito extinta tremulava fracamente → tinham anestesiado seu coração. Resignara-se a servir a um príncipe, esperando o dia de se aposentar. Chama há muito apagada tremulava fraca
+- Cap. 57 [frase] Da Yu não possa ser salvo, talvez este canto possa → Da Yu não tenha salvação, talvez este cantinho tenha
+- Cap. 57 [frase] ao longo dos últimos dois meses, não lhe escapara. Poderia verdadeiramente se tornar, fez acenar levemente, sorriso surgindo → nos últimos dois meses, não lhe tinha escapado. Poderia mesmo se tornar, o fez acenar de leve, sorriso raro
+- Cap. 57 [frase] virou a cabeça, notando Pang sorrindo, olhando para uma pedra preciosa. Calafrio percorreu a espinha de Xiao Ming → virou a cabeça e viu Pang sorrindo, olhando uma pedra preciosa. Calafrio lhe percorreu a espinha
+- Cap. 57 [gíria] saiu de seus pensamentos, é de fato talentoso, eu me rendo, for promovida, beneficiará grandemente a recuperação agrícola → voltou a si, é mesmo talentoso, dou-me por vencido, for espalhada, vai ajudar muito a recuperação da agricultura
+- Cap. 57 [frase] aparelho inusitado, também haviam acompanhado, observavam fascinadas → aparelho novo, também tinham vindo junto, observavam, fascinadas
+- Cap. 57 [frase] sorrir com muito mais frequência agora → sorrir muito mais agora
+- Cap. 57 [frase] olhos se moveram ao redor, isso é uma coisa boa, rosto sombrio habitual, muito mais leniente, ajudá-lo com os assuntos → olhos passearam ao redor, isso é bom, cara sombria de sempre, muito mais tolerante, ajudá-lo nos assuntos
+- Cap. 57 [frase] não entendendo completamente, curiosidade infantil logo venceu → sem entender direito, curiosidade de criança logo venceu
+- Cap. 57 [frase] depois de recuperar a compostura, se concentrará em produzir em massa, com o objetivo de abastecer, grande problema → recuperada a compostura, vai se concentrar em produzir em massa, para abastecer, problemão
+- Cap. 57 [frase] palavras abordavam problema muito real, possuía muitas tecnologias, mais crítica, única maneira de ampliar → palavras tocavam num problema bem real, tinha muitas tecnologias, a pior delas, único jeito de ampliar
+- Cap. 57 [frase] artesãos de suas próprias oficinas, delegar a construção das rodas, dentro de poucos dias poderiam estar em toda parte → artesãos das próprias oficinas, delegar a construção das rodas, em poucos dias haveria rodas por toda parte
+- Cap. 57 [frase] erro crucial, tentar fazer tudo sozinho enquanto negligenciava, maior autoridade, projetos de infraestrutura, embora tivesse estabelecido equipes, esquecera → erro crucial: tentar fazer tudo sozinho, esquecendo, maior autoridade, obras de infraestrutura, tinha criado as equipes, mas esquecera
+- Cap. 57 [frase] contudo, sua versão diferia, ainda tinha seus próprios campos sob estrutura cooperativa, pontos que ele propunha seriam recompensas, trocados no fim do ano → mas a versão dele era diferente, continuava com seus próprios campos numa estrutura cooperativa, pontos seriam recompensa, trocados no fim do ano
+- Cap. 57 [frase] discutindo essa ideia, viu seu potencial maior, para apaziguar o povo, estações agrícolas movimentadas, ofereceria chance de ganhar renda extra, participação em projetos renderia pontos, transformando efetivamente numa força barata → conversando sobre a ideia, viu um potencial maior, para agradar o povo, épocas de maior trabalho no campo, daria chance de renda extra, participar das obras renderia pontos, transformando numa mão de obra barata
+- Cap. 57 [frase] acenou repetidamente, trabalho forçado gerava ressentimento, conquistaria apoio popular → acenou várias vezes, trabalho forçado gera ressentimento, conquistaria o apoio do povo
+- Cap. 57 [frase] implementar esse sistema, ficará profundamente grato → puser esse sistema em prática, ficará muito grato
+- Cap. 57 [frase] só posso esperar que sim, só unindo-os poderia manter firmemente seu feudo → espero que sim, só com o povo unido a ele manteria o feudo firme nas mãos
+- Cap. 57 [coerência] fundou a guilda de mercadores, estabelecera um rumo, se concentrar na agricultura e ajudar na infraestrutura, enquanto o apoiava lealmente → fundou a guilda comercial, traçara o rumo, cuidar da agricultura e ajudar nas obras, apoiando-o lealmente
+- Cap. 57 [frase] depois de finalizar o plano, treinar outros, assunto foi resolvido → fechado o plano, treinar os outros, assunto estava resolvido
+- Cap. 57 [frase] nunca perdia uma oportunidade, deliberadamente projetara com complexidade adicional, componente crítico: rolamentos, apenas seu Departamento podia produzir → nunca perdia uma chance, projetara de propósito com complexidade a mais, componente crítico, os rolamentos, só o Departamento podia produzir
+- Cap. 58 [termo] rolamentos tipicamente usados em componentes rotativos, reduzindo significativamente o atrito durante o movimento. Carga de trabalho drasticamente reduzida, apenas dois → rolamentos usados em peças rotativas, reduzindo muito o atrito. Aliviaram drasticamente o esforço, só dois
+- Cap. 58 [frase] em sua vida anterior, podia ser rastreada até o século XVII, componente mais crucial, enquanto a carcaça → na vida anterior dele, remontava ao século XVII, peça mais crucial; a carcaça
+- Cap. 58 [frase] não podia produzir com capacidades tecnológicas atuais, método de fazer esferas, envolvia deixar gotas caírem livremente, ao descerem moldava naturalmente, semelhante a como a água forma, bacia de resfriamento solidificava rapidamente as esferas em esferas → não tinha como produzir com a tecnologia atual, método para fazer as esferas, consistia em deixar gotas caírem, na queda moldava, como a água forma, bacia de água fria solidificava as esferas na hora
+- Cap. 58 [frase] esferas resultantes variavam de tamanho, superfícies irregulares, próximo passo era retificar as esferas em tornos, torná-las o mais uniformes → esferas saíam de tamanhos variados, superfície irregular, passo seguinte era retificá-las nos tornos, deixá-las o mais uniformes
+- Cap. 58 [frase] deliberadamente criou, quase impossível de replicar sem o rolamento, já tinha em vista vender aos proprietários de minas → criou de propósito, quase impossível de copiar sem ele, já estava de olho em vender aos donos de minas
+- Cap. 58 [frase] emitindo ordens para enviar, naturalmente perceberam, graças à recente série, monitoravam de perto, aproveitar oportunidades antes dos outros → mandando enviar, logo perceberam, com a série recente, vigiavam de perto, aproveitar as oportunidades antes dos outros
+- Cap. 58 [frase] não se deu ao trabalho de esconder, instruiu a instalar em suas terras agrícolas para demonstrações públicas → não fez questão de esconder, mandou instalar em suas terras para demonstração pública
+- Cap. 58 [frase] esta roda é incrível, bombeia em um dia, faziam em dez dias → que roda incrível, bombeia num dia, faziam em dez
+- Cap. 58 [frase] primeiros a ouvir a notícia, encontraram o local dentro de um dia, trouxera consigo um servo, reconheceu instantaneamente o homem como, suas mãos o denunciaram → primeiros a saber, acharam o local em um dia, trouxera um servo, reconheceu na hora: era, as mãos o denunciavam
+- Cap. 58 [frase] você está errado, respondeu com confiança → errado, respondeu, confiante
+- Cap. 58 [frase] ainda dependesse de bois, quase equivalente à de uma pequena bomba d'água elétrica, com bois trabalhando em turnos → mesmo dependendo de bois, quase igualava a de uma pequena bomba elétrica, com os bois trabalhando em turnos
+- Cap. 58 [coerência] havia retornado, autoproclamados Quatro Talentos, recente influxo de mercadores, quatro homens se agarravam, se ligar a qualquer empreendimento lucrativo → já voltara, autoproclamados Quatro Grandes Talentos, chegada recente de mercadores, os quatro se agarravam, pegar carona em qualquer negócio lucrativo
+- Cap. 58 [frase] estudando o projeto e gravando-o na memória, fizeram o mesmo, depois do recente leilão espremera de seus bolsos, agora eles estavam desesperados, economizar custos → estudando a roda e gravando o projeto na memória, faziam o mesmo, depois do leilão recente tinha espremido dos bolsos deles, agora estavam desesperados, economizar
+- Cap. 58 [frase] riu consigo mesmo, não os expôs, impedir outros de fazer engenharia reversa, Repartição em vigor, impedir a replicação não autorizada, resto do Império Da Yu → riu por dentro, não os desmascarou, impedir que fizessem engenharia reversa, Repartição funcionando, impedir cópias não autorizadas, resto do império
+- Cap. 58 [gíria] depois de demorarem um pouco, quatro homens finalmente partiram → depois de enrolarem um pouco, os quatro finalmente foram embora
+- Cap. 58 [frase] claramente estão tentando roubar, fez bico com desdém → estão claramente tentando roubar, fazendo bico de desdém
+- Cap. 58 [gíria] sorriu fracamente, deixe-os roubar, se eles conseguem realmente replicá-lo, isso é outra questão → sorriu de leve, deixe roubar, se vão conseguir copiar mesmo, aí é outra história
+- Cap. 58 [frase] olhar percorreu as terras agrícolas movimentadas, havia recentemente concluído o recrutamento, alistando 5.000 novos soldados, enquanto o resto foi distribuído → passou os olhos pelas terras movimentadas, acabara de concluir o recrutamento: 5.000 soldados novos, e o resto distribuído
+- Cap. 58 [frase] em mãos, ambições haviam crescido, eles planejavam recrutar mais 5.000 tropas, força militar total, contudo instruiu a priorizar filhos de pescadores costeiros para os novos recrutas → na mão, ambição crescera, planejavam recrutar mais 5.000, força total, mas mandou dar prioridade, nos novos recrutas, aos filhos de pescadores da costa
+- Cap. 58 [frase] tarefa da noite para o dia, mesmo habilidades básicas, nesta era em que raramente se aventuravam para além da vista da costa, ao selecionar jovens, cultivar a primeira geração de verdadeiros marinheiros → coisa de uma noite, até as habilidades básicas, numa época em que raramente perdiam a costa de vista, escolhendo jovens, formar a primeira geração de marinheiros de verdade
+- Cap. 58 [coerência] planos se desdobravam, em suas terras agrícolas os novos soldados aravam, com suor encharcando seus uniformes, áreas não desenvolvidas, desmatar terras para a agricultura, equipou o Corpo de Construção militar, entregues imediatamente → planos avançavam, nas terras dele os soldados novos aravam, o suor encharcando os uniformes, áreas ainda não desbravadas, desmatamento para a agricultura, equipara o Corpo de Construção, entregues na hora
+- Cap. 58 [frase] seguiu o olhar e riu, nunca vi soldados cultivando a terra antes → acompanhou o olhar e riu, nunca vi soldado cultivando a terra
+- Cap. 58 [frase] deu um leve peteleco em sua testa, fique comigo, você verá muitas coisas pela primeira vez → deu um peteleco leve na testa dela, fique comigo e você vai ver muita coisa pela primeira vez
+- Cap. 58 [frase] quando retornaram, neve ainda estava derretendo, exatamente como seu feudo → quando voltaram, neve ainda derretia, igualzinho ao feudo dele
+- Cap. 58 [frase] em apenas dois ou três meses, havia introduzido inovações desconhecidas para o Império, estavam rapidamente expandindo, contudo o futuro era incerto, na família real ficar parado significava cair → em só dois ou três meses, introduzira inovações desconhecidas em Da Yu, expandiam rápido, mas o futuro era incerto, na família imperial ficar parado era cair
+- Cap. 58 [frase] ao entrarem na movimentada Cidade, pelo menos ele havia dado o primeiro passo, para comprar terras, construir oficinas e transformar → ao entrarem na Cidade, movimentada, pelo menos dera o primeiro passo, para comprarem terras, construírem oficinas e transformarem
+- Cap. 58 [coerência] o licor eram apenas produtos de baixo nível aos seus olhos, toque de conteúdo tecnológico, verdadeiros tesouros em sua mente ainda esperavam para se tornar realidade → o Qingzhou Embriagado eram só produtos de baixo valor aos olhos dele, toque de tecnologia, verdadeiros tesouros na mente dele ainda esperavam para virar realidade
+- Cap. 58 [frase] contudo um problema gritante havia surgido, seu feudo carecia, enviar artesãos de vários condados, longe de ser suficiente, estabelecer sua própria reserva técnica → mas um problema gritante tinha surgido: o feudo carecia, mandar artesãos dos condados, longe de bastar, criar sua própria reserva de técnicos
+- Cap. 58 [frase] à medida que a primavera se aproximava, projetos de infraestrutura, influxo de mercadores → com a primavera se aproximando, obras de infraestrutura, chegada de mercadores
+- Cap. 58 [frase] enquanto outros eram obcecados, silenciosamente armava, que um dia remodelaria → enquanto os outros eram obcecados, armava em silêncio, que um dia mudaria
+- Cap. 58 [valor] dúvida: 5.000 recrutas + mais 5.000 na primavera com total de 13.000 implica base de 3.000, mas o cap. 49 registra só ~300 tropas atuais (3.000 era a força máxima antiga); mantido 13.000 do original sem fechar a base
+- Cap. 59 [frase] desta vez eu lhe trouxe três mil escravos → desta vez trouxe três mil escravos para Vossa Alteza
+- Cap. 59 [frase] antes mesmo que fosse procurar para perguntar se tinha novos escravos, já havia tomado a iniciativa, apenas alguns dias haviam se passado desde que fora concluída, já retornara, relatar seu carregamento → antes mesmo de ir procurar para perguntar por escravos novos, já tomara a iniciativa, tinham se passado só alguns dias desde que ficara pronta, já voltara, relatar o carregamento
+- Cap. 59 [frase] voz carregava incredulidade → voz era de incredulidade
+- Cap. 59 [frase] riu com ar presunçoso, agradecer aos céus pelo presente, forte nevasca, rotas comerciais abertas, não podiam arcar com tantos escravos, fez uma pausa, depois acrescentou, viajei por várias tribos, eram bastante astutos, venderam-nos a preços altos, precisava urgentemente → riu, presunçoso, agradecer aos céus por esse presente, nevasca forte, rotas de comércio abertas, não tinham como manter tantos escravos, fez uma pausa e acrescentou, percorri várias tribos, foram bem astutos, venderam caro, precisava com urgência
+- Cap. 59 [frase] acenou com satisfação, já não se preocupava com o fato de serem inimigos de longa data, desenvolvimento de seu feudo, todo o resto era secundário → acenou, satisfeito, já não se preocupava com o fato de serem inimigos antigos, desenvolvimento do feudo, o resto era secundário
+- Cap. 59 [frase] frequentemente atacavam, morriam durante a jornada, enquanto aqueles que sobreviviam viviam em miséria, retornava vivo, rumores frequentemente falavam, soltando-os na natureza apenas para caçá-los, um jogo para passar o tempo → atacavam com frequência, morriam no caminho, os que sobreviviam viviam numa miséria, voltava vivo, corriam rumores, soltando-os no mato só para caçá-los, como passatempo
+- Cap. 59 [frase] um preço mais alto não importa, que tenham sido capturadas já é uma humilhação, como sejam trazidas de volta, diga seu preço, ficarei com todos → preço mais alto não importa, terem sido capturadas já é uma humilhação, como voltem, diga o preço, fico com todos
+- Cap. 59 [coerência] a guilda de mercadores, influxo de mercadores estrangeiros eram todos prova disso, realmente receber uma parte dele era outra → a guilda comercial, chegada de mercadores de fora eram a prova, receber uma parte dele era outra
+- Cap. 59 [frase] sorriso fraco, havia se tornado uma lenda, sua reputação se espalhara como fogo, como se fossem slogans de um esquema de pirâmide, você fará fortuna → sorriso leve, virara lenda, a fama se espalhara como fogo, como slogan de pirâmide, você faz fortuna
+- Cap. 59 [coerência] teria falado com você sobre isso, disse casualmente, como você já está trabalhando comigo, é um dos meus homens, entrar para a guilda de mercadores é dado como certo → teria falado disso com você, disse, casual, como já trabalha comigo, é um dos meus, entrar para a guilda comercial é ponto pacífico
+- Cap. 59 [coerência] contudo também estabeleci minha própria companhia comercial, se você estiver disposto, de agora em diante você será um dos meus homens, ele fez uma pausa, eu poderia lhe conceder → mas também criei minha própria guilda de mercadores, se quiser, de agora em diante você é um dos meus homens, fez uma pausa, posso lhe conceder
+- Cap. 59 [frase] todo o corpo tremeu, soaram em seus ouvidos → tremeu inteiro, soaram aos ouvidos dele
+- Cap. 59 [frase] plebeus tinham pouca esperança de ascender de status, mesmo aqueles que passavam tinham que enfrentar, um processo brutal de triagem, não apenas o conhecimento, sua origem familiar, aqueles sem apoiadores eram silenciosamente eliminados, apenas os três primeiros escapavam desse processo e ganhavam entrada → plebeu tinha pouca esperança de subir de status, mesmo quem passava tinha de enfrentar, uma triagem brutal, não só o conhecimento, a origem da família, quem não tinha padrinhos era eliminado em silêncio, só os três primeiros escapavam do processo e entravam
+- Cap. 59 [frase] tornar-se oficial não era nada menos que uma fênix → virar oficial era nada menos que uma fênix
+- Cap. 59 [frase] nunca esquecerá, caiu de joelhos com um baque alto → nunca vai esquecer, caiu de joelhos com um baque
+- Cap. 59 [gíria] em sua mente, cenoura pendurada numa vara, algo para balançar diante daqueles que podiam ser úteis, nesta era tal promessa era mais preciosa que ouro → para ele, cenoura numa vara, para balançar diante de quem podia ser útil, nesta época uma promessa dessas valia mais que ouro
+- Cap. 59 [gíria] não comemore cedo demais, posso facilmente tirar, tudo dependerá do seu próprio mérito → não comemore antes da hora, posso tirar com a mesma facilidade, tudo vai depender do seu mérito
+- Cap. 59 [frase] eu entendo, se algum dia precisar de mim, atravessarei fogo e água → entendo, se um dia precisar de mim, atravesso fogo e água
+- Cap. 59 [frase] sorriu fracamente → sorriu de leve
+- Cap. 59 [coerência] depois de dispensar, novos escravos estavam alojados, com o influxo de trabalhadores, dentro da zona de oficinas, manter curiosos afastados → dispensado, escravos novos estavam alojados, com a chegada dos trabalhadores, dentro do distrito, afastar curiosos
+- Cap. 59 [frase] quando Xiao Ming chegou, amontoados, muito diferentes, haviam drenado cada resquício de vida de seus olhos, apenas os jovens ainda carregavam um brilho de luz → quando chegou, amontoados, muito diferentes, tinham drenado todo resquício de vida dos olhos deles, só os jovens ainda tinham um brilho no olhar
+- Cap. 59 [frase] ordenou aos guardas que separassem, deixando aqueles entre treze e trinta anos, faixa etária mais capaz de aprender, apenas trezentos se encaixavam, o resto havia morrido há muito tempo → mandou os guardas separarem, deixando os de treze a trinta anos, faixa que mais aprende, só trezentos se encaixavam, os demais tinham morrido havia muito tempo
+- Cap. 59 [frase] lançaria a base para seu império industrial → lançaria as bases do seu império industrial
+- Cap. 59 [frase] ele se postou diante deles, sua voz era calma, nem excessivamente gentil → postou-se diante deles, a voz era calma, nem gentil demais
+- Cap. 59 [frase] os roubaram de seus lares, mas agora eu comprei → os arrancaram de seus lares, mas agora eu comprei
+- Cap. 59 [frase] tremor de choque percorreu a multidão, ouvir essas palavras → choque percorreu a multidão, ouvir aquilo
+- Cap. 59 [frase] não os forçarei a ficar, aqueles que desejarem partir podem ir → não vou forçar ninguém a ficar, quem quiser partir pode ir
+- Cap. 59 [frase] se olharam incertos, ninguém se moveu → se entreolharam, incertos, ninguém se mexeu
+- Cap. 59 [frase] se escolherem ficar, vocês não serão escravos, eu lhes ensinarei habilidades, aqueles que trabalharem duro ganharão comida, roupas, prata → se escolherem ficar, não serão escravos, vou ensinar um ofício a vocês, quem trabalhar duro ganha comida, roupa, prata
+- Cap. 59 [frase] brilho em seus olhos ardeu → brilho nos olhos deles ardeu
+- Cap. 59 [frase] não lhes darei correntes, eu lhes darei um futuro → não vou dar correntes a vocês, vou dar um futuro
+- Cap. 59 [frase] nenhuma única pessoa partiu → ninguém partiu
+- Cap. 59 [frase] eles não eram mais escravos, engrenagens haviam começado a girar → não eram mais escravos, engrenagens tinham começado a girar
+- Cap. 59 [frase] nos anos vindouros, enquanto outros disputavam poder, silenciosamente lançava a base → nos anos seguintes, enquanto os outros disputavam o poder, lançava em silêncio as bases
+- Cap. 59 [frase] suas mãos forjariam, eles olhariam para trás, esperança havia renascido → as mãos deles forjariam, olhariam para trás, esperança tinha renascido
+- Cap. 59 [valor] dúvida: de 3.000, só 300 entre 13–30 anos e "os demais tinham morrido havia muito tempo", embora idosos e crianças tenham sido separados vivos na mesma cena; mantido o texto do original sem inventar destino para os 2.700
+- Cap. 60 [frase] estavam de frente para ele, perguntou a um rapaz um tanto magro → estavam diante dele, perguntou o nome a um rapaz meio magro
+- Cap. 60 [frase] embora o rapaz fosse esguio, era o mais animado entre eles, olhos que não paravam de se mover ao redor, absorvendo o ambiente → embora esguio, o rapaz era o mais animado deles, olhos que não paravam de correr ao redor, absorvendo tudo
+- Cap. 60 [frase] Reportando ao meu mestre, meu nome é Lu Tong → Meu mestre, meu nome é Lu Tong
+- Cap. 60 [frase] diante disso gritou, Sétimo Príncipe do Império Da Yu, Sua Alteza o Príncipe Qi, você deve tratá-lo como Vossa Alteza → gritou, Sétimo Príncipe de Da Yu, Sua Alteza, o Príncipe Qi, trate-o por Vossa Alteza
+- Cap. 60 [frase] o termo mestre era como os escravos tratavam os bárbaros, sinal de desrespeito para com Xiao Ming → mestre era como os escravos chamavam os bárbaros, aquilo era desrespeito a Xiao Ming
+- Cap. 60 [frase] tendo sido comprados das pradarias, haviam viajado por mar diretamente até este lugar, agora ele exclamou com alegria, este escravo humilde, bárbaros romperam a Cidade, fui capturado por eles → comprados nas pradarias, tinham viajado por mar direto até ali, agora exclamou, alegre, este humilde escravo, bárbaros tomaram a Cidade, fui capturado
+- Cap. 60 [frase] eles falaram um após o outro, nós voltamos, finalmente estamos em casa, isso é maravilhoso → falando um após o outro, voltamos, finalmente em casa, que maravilha
+- Cap. 60 [frase] sentiu um rubor de constrangimento, culpa de seu predecessor, agora ele tinha que arcar → sentiu o rosto esquentar de vergonha, culpa do antecessor, agora era ele quem tinha de arcar
+- Cap. 60 [frase] pensando rapidamente, ele disse, depois de suportar inúmeras dificuldades, removam as algemas deles imediatamente → pensando rápido, disse, depois de tantas dificuldades, tirem as algemas deles já
+- Cap. 60 [frase] lágrimas escorreram por seu rosto, ele caiu de joelhos, pressionando o rosto, e lamentou, eu voltei → lágrimas escorreram, caiu de joelhos, apertando o rosto, e chorou, voltei
+- Cap. 60 [frase] a visão de retornar para casa já era suficiente para comover → só a ideia de voltar para casa já comovia
+- Cap. 60 [frase] geralmente era silencioso e nunca desobedecia às ordens, também falou com um olhar de vergonha, estas são todas pessoas de Qingzhou, imploro a Vossa Alteza que restaure seus registros, os liberte de sua condição → geralmente calado e que nunca desobedecia, também falou, com cara de vergonha, são todos gente de Qingzhou, imploro que restaure os registros deles, os liberte da condição
+- Cap. 60 [frase] é claro, como vocês são pessoas de Qingzhou, restauro sua liberdade, fornecerei prata, vocês podem retornar cada um às suas cidades natais → claro, como são gente de Qingzhou, restauro a liberdade de vocês, darei prata, cada um pode voltar à sua cidade de origem
+- Cap. 60 [frase] depois que ele terminou de falar, nenhum dos escravos se moveu, eles se olharam → quando ele terminou de falar, nenhum escravo se mexeu, entreolharam-se
+- Cap. 60 [frase] me ajudavam a escapar das pradarias, agora não tenho casa, a maioria deles é como eu, poucos de nós conseguem encontrar todos os membros de sua família → me ajudavam a fugir das pradarias, agora não tenho casa, a maioria deles é como eu, poucos de nós conseguiriam encontrar toda a família
+- Cap. 60 [frase] ficou em silêncio por um longo momento, só traz sofrimento ao seu povo, incontáveis exemplos na história haviam provado → ficou em silêncio por um bom tempo, só traz sofrimento ao povo, incontáveis exemplos da história provavam
+- Cap. 60 [frase] ele fez uma reverência, tenha sido devido ao general defensor abandonar a cidade, responsabilidade inescapável, ofereço minhas desculpas → fez uma reverência, tenha sido porque o general defensor abandonou a cidade, responsabilidade da qual não posso fugir, peço desculpas
+- Cap. 60 [frase] rapidamente se ajoelharam, como nós, escravos humildes, podemos aceitar tal gesto → se ajoelharam depressa, como nós, humildes escravos, podemos aceitar um gesto desses
+- Cap. 60 [frase] uma expressão estranha brilhando em seus olhos enquanto observavam → com uma expressão estranha nos olhos, observando
+- Cap. 60 [frase] enquanto Qingzhou é pobre, causa raiz é que nossos soldados não são fortes o suficiente, cavalos não são robustos o suficiente, estou trabalhando incansavelmente, estou precisando de pessoas capazes → Qingzhou é pobre, causa de fundo é que nossos soldados não são fortes o bastante, nem cavalos robustos o bastante, trabalho sem descanso, preciso de gente capaz
+- Cap. 60 [frase] foram comovidos pelas palavras apaixonadas, se Vossa Alteza não me rejeitar → foram tocados pelas palavras inflamadas, se Vossa Alteza não me recusar
+- Cap. 60 [frase] enquanto outros pareciam hesitantes → outros pareciam hesitantes
+- Cap. 60 [frase] que perdera ambos os pais, ele disse, aqueles que desejarem ficar são bem-vindos, se alguém desejar voltar, não o forçarei a ficar e fornecerei prata para sua jornada → que perdera os pais, disse, quem quiser ficar é bem-vindo, quem quiser voltar, não vou forçar a ficar, e dou prata para a viagem
+- Cap. 60 [frase] várias vozes soaram → disseram várias vozes
+- Cap. 60 [frase] vá e pergunte aos outros escravos, se forem pessoas de Qingzhou, restaure sua liberdade, forneça despesas de viagem se necessário, se desejarem ficar, pague-os como artesãos → vá perguntar aos outros escravos, se forem gente de Qingzhou, restaure a liberdade deles, dê ajuda de custo para a viagem se precisarem, se quiserem ficar, pague como artesãos
+- Cap. 60 [frase] Chen Wenlong acenou e foi para dentro da oficina, ao mesmo tempo aqueles que queriam voltar seguiram Chen Wenlong → Chen Wenlong acenou e entrou na oficina, os que queriam voltar o seguiram
+- Cap. 60 [frase] deixando cerca de duzentos para trás, esperando suas ordens, agora que não tinham casa, e Xiao Ming, um príncipe, estava disposto a acolhê-los, era muito melhor do que sofrer, onde poderiam ser mortos → restando umas duzentas, esperando ordens, sem casa para onde voltar, e com Xiao Ming, um príncipe, disposto a acolhê-las, muito melhor do que sofrer, onde podiam ser mortas
+- Cap. 60 [frase] olhando para as duzentas pessoas restantes, como vocês escolheram ficar, de agora em diante vocês são meu povo, eu os selecionei para lhes ensinar, vocês retornarão a Qingzhou comigo e viverão no pátio, começarei a instruí-los nessas habilidades → olhando para as duzentas restantes, como escolheram ficar, de agora em diante vocês são meu povo, selecionei vocês para ensinar-lhes, voltam a Qingzhou comigo e vão morar no pátio, começo a instruí-los
+- Cap. 60 [frase] Lu Tong e os outros fizeram uma reverência e responderam → responderam Lu Tong e os outros, fazendo uma reverência
+- Cap. 60 [frase] fez Zhao Long e Zhao Hu levá-los de volta, ele não estava preocupado se eles estariam dispostos a se tornar artesãos, comparado à sua condição, aquilo já era uma melhora significativa, à medida que o status subisse no futuro, aqueles jovens passariam a se orgulhar de seus novos papéis → mandou Zhao Long e Zhao Hu levá-los de volta, não se preocupava se estariam dispostos a virar artesãos: comparado à condição, já era uma melhora e tanto, conforme o status subisse, aqueles jovens passariam a se orgulhar dos novos papéis
+- Cap. 60 [frase] para cultivar um grupo de técnicos, havia investido pesadamente, comprara especificamente o pátio vizinho, uma vez conectados esse pátio e a residência seriam ligados por um pequeno beco, separados apenas por um portão → para formar um grupo de técnicos, investira pesado, comprara o pátio vizinho justamente, ligados o pátio e a residência se comunicariam por um bequinho, separados só por um portão
+- Cap. 60 [frase] depois que Zhao Long e Zhao Hu escoltaram até o pátio, eles foram imediatamente ao quartel-general militar, guardas foram adicionados, embora essas duzentas pessoas tivessem sido arranjadas, aumentaram a segurança para sua proteção, se essas duzentas se rebelassem representariam uma ameaça significativa, era apenas uma precaução → depois de escoltarem até o pátio, Zhao Long e Zhao Hu foram direto ao quartel-general, guardas foram acrescentados, embora as duzentas pessoas tivessem sido arranjadas, os dois reforçaram a segurança para protegê-lo: se elas se rebelassem seriam uma ameaça e tanto, era só precaução
+- Cap. 60 [frase] não se opôs a isso, algumas palavras suas seriam suficientes para subjugar completamente aqueles jovens, seu verdadeiro caráter teria que ser observado ao longo do tempo, afinal em sua posição ele não podia, se eles se provassem leais isso seria ideal, mas se o traíssem ou prejudicassem os interesses, ele não hesitaria → não se opôs, algumas palavras bastassem para conquistar de vez aqueles jovens, o caráter verdadeiro deles teria de ser observado com o tempo, afinal na posição dele não podia, se se mostrassem leais, ótimo, mas se o traíssem ou prejudicassem os interesses, não hesitaria
+- Cap. 60 [frase] como membro da família real, ele sempre lembrava, ser excessivamente misericordioso, pois tal misericórdia não apenas o colocaria em perigo, mas também os milhões de pessoas em seu feudo → como membro da família imperial, lembrava sempre, ser misericordioso demais, uma misericórdia dessas poria em perigo não só ele, mas os milhões de pessoas do feudo
+- Caps. 41–60 [frase] aspas retas de diálogo (834) → aspas curvas “ ” (417 pares, contagem par verificada capítulo a capítulo)
+
+## Capítulos 61–80
+- Cap. 61 [frase] O amor dos pais pelos filhos sempre pensa no futuro → O amor dos pais sempre olha para o futuro dos filhos
+- Cap. 63 [coerência] biblioteca de tecnologia → Cristal da Ciência
+- Cap. 63 [frase] o que não era custo-efetivo → o que não compensava
+- Cap. 63 [frase] influxo repentino de encomendas → enxurrada repentina de encomendas
+- Cap. 63 [gíria] são um grupo misto → são de todo tipo
+- Cap. 63 [valor] dúvida: 2.000 escravos recém-comprados vs. 950 registrados no cap. 48; mantido o valor do original, divergência já registrada no contexto
+- Cap. 64 [gíria] levantou sinais de alerta → acendeu um alerta
+- Cap. 64 [gíria] acertara um nervo → tocara num ponto sensível
+- Cap. 64 [frase] darem consideração a Xiao Ming → agirem por respeito a Xiao Ming
+- Cap. 64 [frase] corrupção no meio oficial / questão do meio oficial → corrupção na burocracia / questão interna da burocracia
+- Cap. 64 [frase] A previdência de Vossa Alteza → A visão de futuro de Vossa Alteza
+- Cap. 64 [gíria] um erudito pode ser julgado de novo depois de três dias → depois de três dias, é preciso olhar para um erudito com outros olhos
+- Cap. 64 [frase] estava curta de fundos → estava sem fundos
+- Cap. 64 [frase] o ar carregava um toque de calor primaveril → o ar já trazia um sopro de calor da primavera
+- Cap. 65 [coerência] residência real → residência do príncipe
+- Cap. 65 [gíria] uma pequena dica é tudo de que se precisa → basta uma pequena dica
+- Cap. 65 [frase] fora estimulado por esse incidente → fora motivado por esse incidente
+- Cap. 65 [frase] discutir o artesanato → discutir a técnica
+- Cap. 66 [gíria] pessoas levadas ao limite → pessoas levadas ao desespero
+- Cap. 67 [gíria] Qualquer um pode falar grosso → Falar é fácil
+- Cap. 68 [gíria] virou uma nova página → mudou de vida
+- Cap. 68 [termo] projeto (blueprint, 2 ocorrências) → desenho
+- Cap. 68 [frase] foi um passo mais lento → demorou um instante a mais
+- Cap. 69 [coerência] rolos da roda d'água → rolamentos da roda d'água (30.000 × 300 = 9.000.000 taéis confere)
+- Cap. 69 [coerência] distrito industrial (3 ocorrências) → distrito fabril
+- Cap. 69 [frase] a martelo de forja hidráulico foi concluída / produzir a martelo → o martelo foi concluído / produzir o martelo
+- Cap. 69 [gíria] untar as mãos dos oficiais → molhar a mão dos oficiais
+- Cap. 69 [frase] sociedade centrada nos oficiais → sociedade dominada pelos oficiais
+- Cap. 70 [coerência] ordem de desbravamento de terras agrícolas → decreto de desbravamento
+- Cap. 70 [frase] esforços medíocres na construção das lavouras militares → empenho pela metade na implantação das lavouras militares
+- Cap. 70 [coerência] dúvida: Wei Tong ameaça em nome da "família Qin" sendo membro da família Wei (original); mantido, divergência já registrada no contexto
+- Cap. 71 [gíria] assistir aos tigres lutarem de uma distância segura / e colher os benefícios → assistir de camarote aos tigres lutarem / e colher os frutos
+- Cap. 71 [frase] Cangzhou era um prêmio lucrativo → Cangzhou era uma presa valiosa
+- Cap. 72 [gíria] batismo de fogo e sangue → banho de fogo e sangue
+- Cap. 72 [frase] desaparecessem silenciosamente na história → sumissem em silêncio da história
+- Cap. 72 [gíria] um peso sair de seu peito → um peso sair dos ombros
+- Cap. 72 [frase] palavras finais carregando uma advertência → com uma advertência nas palavras finais
+- Cap. 72 [frase] produção pudesse logo ser otimizada → produção pudesse logo ganhar ritmo
+- Cap. 73 [frase] tinha um fluxo interminável de ideias → era uma fonte inesgotável de ideias
+- Cap. 73 [gíria] A verdade está dentro do alcance dos canhões → A verdade está ao alcance dos canhões
+- Cap. 74 [coerência] biblioteca de tecnologia → Cristal da Ciência
+- Cap. 74 [frase] história contemporânea (3 ocorrências) → história que ele conhecia
+- Cap. 74 [frase] forças fantoches modernas → forças fantoches dos tempos modernos
+- Cap. 74 [frase] carregava o aroma → trazia o aroma
+- Cap. 75 [frase] por cerca de um acre de distância → por um bom trecho
+- Cap. 75 [coerência] Capitão Lu → Comandante Lu
+- Cap. 75 [frase] sempre priorizava o lucro → sempre punha o interesse acima de tudo
+- Cap. 76 [coerência] Capitão Lu → Comandante Lu
+- Cap. 76 [gíria] as montanhas e os rios permanecem os mesmos. Nos encontraremos de novo → o mundo dá voltas. Ainda nos encontraremos
+- Cap. 76 [gíria] tocado um nervo → tocado num ponto sensível
+- Cap. 76 [gíria] um pedaço de argila a ser moldado → massa de modelar para ele moldar
+- Cap. 77 [gíria] tocado num nervo / agarrara a fraqueza → tocado num ponto sensível / achara o ponto fraco
+- Cap. 77 [frase] exigência administrável → exigência viável
+- Cap. 77 [frase] dúvida: original omite a fala em que a execução é anunciada antes de "Executado?"; mantido sem inventar fala
+- Cap. 78 [gíria] famílias precisam ser castradas → famílias precisam ter as garras cortadas
+- Cap. 78 [frase] garantir algum lucro puro → garantir um ganho concreto
+- Cap. 78 [frase] é um conto de advertência → serve de advertência
+- Cap. 78 [frase] uma bagunça dispersa → uma bagunça generalizada
+- Cap. 79 [gíria] escravos são uma mistura → escravos são de todo tipo
+- Cap. 79 [coerência] grande zona industrial → grande distrito fabril
+- Cap. 79 [valor] original diz três milhões de shi; mantidos dois milhões, valor exigido nos caps. 77–78 e já registrado no livro de valores (alocação 10.000 + 70.000 + 20.000 = 100.000 confere)
+- Cap. 80 [frase] alunos seniores ensinavam alunos juniores → alunos mais avançados ensinavam os iniciantes
+- Cap. 80 [coerência] massacre das setenta e duas famílias → massacre dos setenta e dois membros da família Fang
+- Cap. 80 [frase] século XV da era moderna → século XV
+- Cap. 80 [frase] analfabetismo era desenfreado → analfabetismo era generalizado
+- Cap. 61 [frase] aspas retas de diálogo (40) → aspas curvas “ ” (20 pares, contagem par verificada)
+- Cap. 62 [frase] aspas retas de diálogo (60) → aspas curvas “ ” (30 pares, contagem par verificada)
+- Cap. 63 [frase] aspas retas de diálogo (34) → aspas curvas “ ” (17 pares, contagem par verificada)
+- Cap. 64 [frase] aspas retas de diálogo (42) → aspas curvas “ ” (21 pares, contagem par verificada)
+- Cap. 65 [frase] aspas retas de diálogo (32) → aspas curvas “ ” (16 pares, contagem par verificada)
+- Cap. 66 [frase] aspas retas de diálogo (38) → aspas curvas “ ” (19 pares, contagem par verificada)
+- Cap. 67 [frase] aspas retas de diálogo (28) → aspas curvas “ ” (14 pares, contagem par verificada)
+- Cap. 68 [frase] aspas retas de diálogo (64) → aspas curvas “ ” (32 pares, contagem par verificada)
+- Cap. 69 [frase] aspas retas de diálogo (24) → aspas curvas “ ” (12 pares, contagem par verificada)
+- Cap. 70 [frase] aspas retas de diálogo (42) → aspas curvas “ ” (21 pares, contagem par verificada)
+- Cap. 71 [frase] aspas retas de diálogo (44) → aspas curvas “ ” (22 pares, contagem par verificada)
+- Cap. 72 [frase] aspas retas de diálogo (42) → aspas curvas “ ” (21 pares, contagem par verificada)
+- Cap. 73 [frase] aspas retas de diálogo (22) → aspas curvas “ ” (11 pares, contagem par verificada)
+- Cap. 74 [frase] aspas retas de diálogo (22) → aspas curvas “ ” (11 pares, contagem par verificada)
+- Cap. 75 [frase] aspas retas de diálogo (46) → aspas curvas “ ” (23 pares, contagem par verificada)
+- Cap. 76 [frase] aspas retas de diálogo (52) → aspas curvas “ ” (26 pares, contagem par verificada)
+- Cap. 77 [frase] aspas retas de diálogo (54) → aspas curvas “ ” (27 pares, contagem par verificada)
+- Cap. 78 [frase] aspas retas de diálogo (50) → aspas curvas “ ” (25 pares, contagem par verificada)
+- Cap. 79 [frase] aspas retas de diálogo (32) → aspas curvas “ ” (16 pares, contagem par verificada)
+- Cap. 80 [frase] aspas retas de diálogo (26) → aspas curvas “ ” (13 pares, contagem par verificada)
+
+## Capítulos 81–100
+
+- Cap. 82 [termo] de uma vila próxima → de uma aldeia próxima
+- Cap. 82 [gíria] mesmo que significasse perder a face → mesmo que tivesse de passar vergonha
+- Cap. 82 [frase] assentiu, apreciativo, e disse → assentiu com aprovação e disse
+- Cap. 83 [frase] menos provável era que ele o lhes desse → menos ele estava disposto a dá-lo a eles
+- Cap. 83 [frase] Xiao Ming não tinha uso para esse tipo de gente → Esse tipo de gente não servia para Xiao Ming
+- Cap. 83 [frase] começar a se apresentar diariamente → começar a se apresentar para o serviço diariamente
+- Cap. 83 [gíria] um melão não será doce se for arrancado da videira à força → fruta colhida à força não amadurece
+- Cap. 84 [frase] para processar plenamente as palavras → para absorver plenamente as palavras
+- Cap. 84 [gíria] tinham algo pelo que esperar → tinham algo para aguardar com expectativa
+- Cap. 85 [termo] vila/vilas (9 ocorrências) → aldeia/aldeias
+- Cap. 85 [termo] incentivar a criação de animais → incentivar a pecuária
+- Cap. 86 [frase] aspas retas → aspas curvas “ ”
+- Cap. 86 [gíria] o seu momento é perfeito → você chegou na hora certa
+- Cap. 87 [frase] aspas retas/simples → aspas curvas “ ”/‘ ’
+- Cap. 87 [gíria] construir abertamente a estrada de tábuas enquanto secretamente se atravessa Chencang → fingir um caminho enquanto se avança por outro, como em Chencang
+- Cap. 87 [gíria] como se uma torta tivesse caído do céu → como se a sorte grande tivesse caído do céu
+- Cap. 87 [frase] não carecerá mais de fundos para viajar → não ficará mais sem dinheiro para viajar
+- Cap. 88 [frase] aspas retas/simples → aspas curvas “ ”/‘ ’
+- Cap. 88 [gíria] não sairia do caminho → não sairia dos trilhos
+- Cap. 88 [frase] simplesmente lhes faltava exposição → simplesmente lhes faltava contato com ideias novas
+- Cap. 89 [frase] aspas retas → aspas curvas “ ”
+- Cap. 89 [frase] tubo de cerâmica cozido em argila → tubo de argila cozida
+- Cap. 89 [frase] sobre uma tábua de rolagem → sobre uma placa plana
+- Cap. 89 [gíria] As garotas não tinham resistência a coisas bonitas → As garotas não resistiam a coisas bonitas
+- Cap. 90 [frase] aspas retas → aspas curvas “ ”
+- Cap. 90 [frase] Se o vidro pode vazar hoje → Se a informação sobre o vidro vazou hoje (e ajuste da oração seguinte)
+- Cap. 90 [frase] alerta gritante → alerta claro
+- Cap. 91 [frase] aspas retas → aspas curvas “ ”
+- Cap. 91 [termo] mercador Lü → mercador Lu
+- Cap. 91 [gíria] trezentos desses num dia sem suar → trezentos desses num dia sem esforço
+- Cap. 92 [frase] aspas retas → aspas curvas “ ”
+- Cap. 92 [frase] depois que suas palavras caíram → depois que ele falou
+- Cap. 92 [valor] abrir as vendas cinco meses antes → quatro meses antes (acesso em 2 meses × espera geral de 6 meses, repetidos no capítulo)
+- Cap. 92 [gíria] continuou a adoçar o acordo → continuou a tornar a proposta mais atraente
+- Cap. 92 [frase] por dentro ria maniacamente → por dentro ria, satisfeito
+- Cap. 93 [frase] aspas retas → aspas curvas “ ”
+- Cap. 93 [gíria] um grande jogador, para o jogo → uma família poderosa, para o seu lado
+- Cap. 93 [gíria] vitória contra probabilidades esmagadoras → vitória contra forças muito superiores
+- Cap. 93 [termo] como capitão de Qingzhou → como Capitão de Qingzhou
+- Cap. 94 [frase] aspas retas/simples → aspas curvas “ ”/‘ ’
+- Cap. 94 [gíria] É realmente algo → É de lascar
+- Cap. 94 [gíria] nem se tivesse dez tripas → nem com dez vezes mais ousadia
+- Cap. 94 [frase] estações de trabalho para cinco pessoas abaixo → bancadas para cinco pessoas na parte de baixo
+- Cap. 94 [dúvida] salto na fonte entre a advertência sobre venda de cavalos e a menção a cimento → mantido como na fonte/tradução, sem inventar trecho; motivo: lacuna também presente no original consultado
+- Cap. 95 [frase] aspas retas/simples → aspas curvas “ ”/‘ ’
+- Cap. 95 [gíria] um reino de conhecimento → um campo de conhecimento
+- Cap. 95 [gíria] eram a fundação do feudo → eram o alicerce do feudo
+- Cap. 96 [frase] aspas retas → aspas curvas “ ”
+- Cap. 96 [gíria] completamente sem lei → completamente sem limites
+- Cap. 96 [frase] seguindo a liderança de Xiao Ming → seguindo Xiao Ming
+- Cap. 97 [frase] aspas retas → aspas curvas “ ”
+- Cap. 97 [gíria] jogou novamente a carta emocional → apelou novamente para o lado emocional
+- Cap. 97 [frase] os olhos dartando ao redor → os olhos se movendo rapidamente
+- Cap. 97 [termo] guilda (2 ocorrências) → câmara
+- Cap. 98 [frase] aspas retas → aspas curvas “ ”
+- Cap. 98 [termo] associação de nível alto na guilda → associação de nível alto na câmara
+- Cap. 98 [frase] Não são os defeitos de uma pessoa que preocupam, mas sua falta de vulnerabilidades → O preocupante não é uma pessoa ter defeitos, e sim não ter pontos fracos que possam ser explorados
+- Cap. 98 [gíria] mero entretenimento de fundo → mero pano de fundo
+- Cap. 99 [frase] aspas retas → aspas curvas “ ”
+- Cap. 99 [termo] uma vila fora da cidade (2 ocorrências) → uma casa de campo fora da cidade
+- Cap. 99 [gíria] não estava seguindo o roteiro habitual → não estava agindo como de costume
+- Cap. 99 [gíria] preparando para tirar vantagem do caos → preparando para se aproveitar do caos
+- Cap. 99 [gíria] O que há para não gostar? → Só há vantagens.
+- Cap. 99 [gíria] um espinho em seu flanco → uma pedra em seu sapato
+- Cap. 100 [frase] aspas retas → aspas curvas “ ”
+- Cap. 100 [gíria] tirar vantagem do caos bárbaro → nos aproveitar do caos bárbaro
+- Cap. 100 [frase] tem desígnios sobre Qingzhou → tem planos para Qingzhou
+- Cap. 100 [termo] ofícios (2 ocorrências, técnicas de produção) → técnicas
+- Cap. 100 [frase] um súbito "whoosh" → um súbito silvo
+- Cap. 100 [termo] A vila era construída junto à água → A casa era construída junto à água
+- Cap. 100 [gíria] bem em seus calcanhares → logo atrás dele
+
+## Capítulos 101–120
+- Cap. 101 [frase] aspas retas → aspas curvas “ ”
+- Cap. 101 [frase] O encontro deles com os guardas → O encontro com os guardas
+- Cap. 102 [frase] aspas retas → aspas curvas “ ”
+- Cap. 102 [termo] repartição governamental (2 ocorrências) → escritório do governo
+- Cap. 102 [frase] vocês dois conhecem seus crimes? → vocês dois reconhecem seus crimes?
+- Cap. 102 [gíria] enxergue através desse engano → perceba esse engano
+- Cap. 102 [gíria] você diz que preto é branco e branco é preto → você inverte preto e branco
+- Cap. 103 [frase] aspas retas → aspas curvas “ ”
+- Cap. 103 [gíria] estava nutrindo um tigre → estava criando um tigre
+- Cap. 103 [gíria] chutar a família Wang enquanto ela estava caída → atacar a família Wang já caída
+- Cap. 103 [frase] O sobrinho acredita em você → Seu sobrinho acredita em você
+- Cap. 103 [frase] torceu os lábios → torceu a boca
+- Cap. 104 [frase] aspas retas → aspas curvas “ ”
+- Cap. 104 [valor] Vinte li ao norte → Vinte milhas ao norte (original: twenty miles)
+- Cap. 104 [frase] o inimigo que defendia a fortaleza → o inimigo diante da fortaleza
+- Cap. 104 [gíria] não cedem até verem seus próprios caixões → só cedem quando veem a morte de perto
+- Cap. 104 [frase] rachaduras começariam a se formar → começariam a surgir divisões
+- Cap. 105 [frase] aspas retas → aspas curvas “ ”
+- Cap. 105 [gíria] a palavra do Segundo Irmão é lei → quem manda é o Segundo Irmão
+- Cap. 105 [frase] seus pensamentos alinhando-se com os de Wang Chengping → pensando o mesmo que Wang Chengping
+- Cap. 107 [valor] percorrido vários li → percorrido várias milhas (original: several miles)
+- Cap. 107 [gíria] se banqueteando com suas riquezas → riquezas dela nas mãos de Xiao Ming
+- Cap. 107 [gíria] uma bênção disfarçada → um mal que veio para bem
+- Cap. 107 [coerência] mercado leste → Mercado Leste
+- Cap. 107 [frase] monopolizavam as linhas vitais econômicas do feudo → controlavam a economia do feudo
+- Cap. 108 [frase] fala sem atribuição (referente ambíguo) → acrescentado “disse Xiao Ming”
+- Cap. 108 [gíria] o céu tem olhos → o céu está vendo
+- Cap. 108 [frase] enviaram ondas de choque pelas famílias poderosas → abalaram as famílias poderosas
+- Cap. 108 [frase] o homem podia ser ensinado → o homem era sensato
+- Cap. 109 [coerência] mercado leste → Mercado Leste
+- Cap. 109 [coerência] Ministro Pang → Administrador-Chefe Pang
+- Cap. 109 [gíria] pensa fora da caixa → pensa de um jeito diferente
+- Cap. 109 [gíria] atrair as serpentes para fora → fazer as serpentes saírem da toca
+- Cap. 110 [coerência] Ministro Pang (2 ocorrências) → Administrador-Chefe Pang
+- Cap. 110 [gíria] velhos hábitos custam a morrer → velhos hábitos não morrem fácil
+- Cap. 110 [frase] disse Xiao Ming, sentindo dor de cabeça → disse Xiao Ming, preocupado
+- Cap. 111 [frase] isso seria a nossa Sua Alteza → isso seria o nosso Príncipe
+- Cap. 111 [gíria] atrair as cobras para fora → fazer as cobras saírem da toca
+- Cap. 111 [frase] ele precisava se temperar → ele precisava se fortalecer
+- Cap. 112 [coerência] Pang Yukun sentou-se à esquerda e à direita de Xiao Ming → Pang Yukun sentou-se ao lado de Xiao Ming
+- Cap. 112 [frase] sorriso estranho brincando em seus lábios → sorriso estranho nos lábios
+- Cap. 113 [coerência] guardas secretos disfarçados de assassinos → guardas secretos disfarçados de servos
+- Cap. 113 [frase] “Clang!” Um som metálico surdo soou → Um som metálico surdo soou
+- Cap. 114 [termo] máquina de colheita → ceifadeira
+- Cap. 114 [gíria] se dispersaram como pássaros e feras → se dispersaram em todas as direções
+- Cap. 114 [frase] Ele tem uma força séria → Ele é muito forte
+- Cap. 114 [coerência] dúvida: Capitão Lu (caps. 101–113) × Comandante Lu (caps. 114–115, original Commandant) — mantida a forma de cada capítulo, pois o glossário registra ambas e a troca pode refletir o original; unificar exige decisão sobre a forma canônica
+- Cap. 115 [frase] a opressão dos plebeus pela nobreza → a opressão que a nobreza exercia sobre os plebeus
+- Cap. 115 [frase] seguiremos sua liderança → seguiremos Vossa Alteza
+- Cap. 115 [gíria] atravessará fogo e água → enfrentará qualquer perigo
+- Cap. 116 [termo] oficial médico Sun (24 ocorrências) → Oficial Médico Sun
+- Cap. 116 [gíria] devolveu a bola para o Oficial Médico Sun → devolveu o argumento ao Oficial Médico Sun
+- Cap. 117 [frase] refletindo os problemas do povo comum para os superiores → levando os problemas do povo comum aos superiores
+- Cap. 117 [frase] ponte entre a residência do Príncipe e a base → ponte entre a residência do Príncipe e o povo
+- Cap. 118 [termo] oficial médico Sun (4 ocorrências) → Oficial Médico Sun
+- Cap. 118 [frase] sentir uma dor de cabeça surgindo → se sentir sobrecarregado
+- Cap. 119 [termo] oficial médico Sun (15 ocorrências) → Oficial Médico Sun
+- Cap. 119 [gíria] combinação de cenoura e porrete → combinação de pressão e incentivo
+- Cap. 120 [gíria] arrancarei suas bocas → arrancarei suas línguas
+- Cap. 120 [coerência] Ziyuan retornou com Xiao Ming / avisou / interveio (3 ocorrências) → Lu Luo (quem o buscou no cap. 119; Ziyuan já estava na residência)
+
+## Capítulos 121–140
+- Cap. 121 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 122 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 122 [coerência] Príncipe Yong (original: King Kang) → Príncipe Kang
+- Cap. 122 [termo] oficial médico Sun → Oficial Médico Sun
+- Cap. 123 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 124 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 125 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 126 [gíria] virou uma nova página → se endireitou
+- Cap. 126 [termo] impeachment dos ministros → denúncia dos ministros
+- Cap. 126 [valor] três gerações de altos funcionários → quatro gerações (caps. 127 e 140 registram quatro gerações)
+- Cap. 127 [frase] protegendo a nação acima e trazendo paz ao povo abaixo → protegendo o país e trazendo paz ao povo
+- Cap. 129 [gíria] não pode ser empurrado para lá e para cá → não se deixa intimidar
+- Cap. 130 [gíria] mata dois pássaros com uma pedra → mata dois coelhos com uma cajadada só
+- Cap. 130 [frase] seu reinado tranquilo fosse traído pelos outros príncipes → ser traído pelos outros príncipes depois de um governo tão tranquilo
+- Cap. 131 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 131 [gíria] têm tanto medo dos bárbaros que nem conseguem manter as calças no lugar → estão se borrando de medo dos bárbaros
+- Cap. 131 [frase] faça a luta pesada por você → faça o trabalho pesado por você
+- Cap. 132 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 132 [gíria] me chutar quando estou caído → se aproveitar da minha fraqueza
+- Cap. 133 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 133 [termo] repositório de conhecimento → banco de dados de tecnologia (forma dos caps. 116/119/123)
+- Cap. 134 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 134 [termo] facção belicista → facção da guerra (forma canônica)
+- Cap. 134 [frase] sua posição é elevada demais → sua postura é intransigente demais
+- Cap. 134 [gíria] Um pai tigre não gera um filho cão → Filho de peixe, peixinho é
+- Cap. 135 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 135 [termo] repositório de conhecimento → banco de dados de tecnologia
+- Cap. 135 [valor] os cinco trabalharam → os quatro trabalharam (só quatro pessoas nomeadas na cena; original diz cinco)
+- Cap. 136 [frase] disse: “.” (fala vazia também no original) → frase sem fala vazia
+- Cap. 137 [gíria] os artesãos cortavam custos → os artesãos economizavam nos materiais
+- Cap. 138 [gíria] irmãos que haviam compartilhado a mesma calça na infância → irmãos de infância inseparáveis
+- Cap. 138 [gíria] pegando carona nas costas do pai → à sombra do pai
+- Cap. 138 [coerência] um coronel do Exército de Qingzhou (Lu Fei) → o comandante do Exército de Qingzhou
+- Cap. 139 [frase] versos do poema fundidos numa linha → quebra de verso restaurada (forma do cap. 138)
+- Cap. 139 [coerência] todas as outras seis prefeituras → todas as seis prefeituras (total é seis)
+- Cap. 140 [coerência] poema em versão divergente da dos caps. 138–139 → texto unificado com os caps. 138–139 (mesmo poema no jornal)
+
+## Capítulos 141–160
+- Cap. 141 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 141 [frase] pele tão lisa quanto gordura coagulada → pele lisa e macia
+- Cap. 141 [gíria] Três dias de separação, e é preciso olhar para ele com novos olhos → Depois de três dias sem vê-lo, é preciso olhá-lo com outros olhos
+- Cap. 142 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 142 [frase] lamaçais lamacentos → atoleiros de lama
+- Cap. 142 [frase] Colocando uma fachada profunda → Com ar profundo
+- Cap. 142 [gíria] não lhe haviam dado um grama de respeito → não lhe deram a menor consideração
+- Cap. 143 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 143 [termo] exército de Qingzhou (minúscula) → Exército de Qingzhou
+- Cap. 143 [coerência] pilares de pedra (2 ocorrências; propostos de tijolos) → pilares de tijolos
+- Cap. 144 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 144 [frase] caminho oficial → estrada oficial
+- Cap. 144 [coerência] exilou para Cangzhou (original; destino dos caps. 141–142 é Qingzhou) → exilou para Qingzhou
+- Cap. 144 [termo] residência Qi → residência do Príncipe Qi
+- Cap. 145 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 145 [gíria] enfrentarei fogo e inundação sem hesitação → não hesitarei diante de fogo nem de água
+- Cap. 145 [gíria] Ah, história antiga → Ah, isso já faz muito tempo
+- Cap. 145 [termo] grande comandante / exército de Qingzhou (minúsculas) → Grande Comandante / Exército de Qingzhou
+- Cap. 146 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 146 [gíria] espancar os bárbaros até eles beijarem o chão → moer os bárbaros na porrada
+- Cap. 146 [termo] príncipe feudal → príncipe enfeudado (forma canônica)
+- Cap. 146 [coerência] vinho branco de Qingzhou (Qingzhou Embriagado é destilado) → destilado de Qingzhou
+- Cap. 147 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 147 [gíria] no vinho está a verdade → o vinho solta a língua
+- Cap. 147 [frase] armas que mudariam o jogo → armas que mudariam tudo
+- Cap. 147 [frase] Firme e seguro → Com calma e firmeza
+- Cap. 148 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 148 [frase] produzir canhões a sério → produzir canhões em ritmo pleno
+- Cap. 148 [gíria] Mantenham um olhar atento sobre tudo → Fiquem de olho em tudo
+- Cap. 149 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 149 [frase] entrou no momento exato → entrou bem na hora
+- Cap. 150 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 150 [termo] distrito industrial → distrito fabril (forma canônica)
+- Cap. 151 [termo] distrito industrial → distrito fabril (forma canônica)
+- Cap. 152 [frase] rodovia importante → estrada principal
+- Cap. 153 [gíria] essa coisa tem impacto → o tranco é forte
+- Cap. 154 [frase] fez um sinal de positivo → levantou o polegar para ele
+- Cap. 155 [frase] dano linear / dano em área; espetar balas de espinheiro açucaradas num palito → dano em linha reta / dano numa área; um espeto atravessa frutas açucaradas
+- Cap. 155 [frase] cinquenta serão mais do que bastantes → cinquenta bastarão de sobra
+- Cap. 156 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 156 [frase] O rosto de Lu Fei ficou verde → Lu Fei ficou pálido
+- Cap. 156 [gíria] Poupe seu fôlego → Não gaste saliva
+- Cap. 157 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 157 [gíria] adoro quebrar ossos duros como os seus → adoro dobrar gente assim (duro na queda)
+- Cap. 157 [gíria] arrancar sua língua de cachorro → arrancar essa língua suja
+- Cap. 157 [frase] desabou numa pilha → desabou no chão
+- Cap. 158 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 158 [gíria] Um soldado treina por mil dias para ser usado numa batalha → Treina-se um soldado por mil dias para usá-lo num só momento
+- Cap. 159 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 159 [gíria] como uma matilha de cães perseguidos → como se fugissem de um incêndio
+- Cap. 159 [termo] distrito industrial → distrito fabril (forma canônica)
+- Cap. 159 [frase] dano linear / dano em área → dano em linha reta / dano numa área
+- Cap. 160 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 160 [frase] imperador cão do povo do sul → imperador-cão dos sulistas
+- Cap. 160 [gíria] tapa descarado em seu rosto → tapa na cara dele
+
+## Capítulos 161–180
+- Cap. 161 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 161 [gíria] não chorará até ver o caixão → só vai se convencer quando o desastre estiver diante dele
+- Cap. 162 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 162 [frase] estreitas nas extremidades e bojuda no meio → estreitas nas extremidades e bojudas no meio
+- Cap. 162 [gíria] acende um fogo nas pessoas → faz a pessoa se mexer
+- Cap. 163 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 163 [frase] embalar numa falsa sensação de segurança → deixar numa falsa sensação de segurança
+- Cap. 163 [frase] Os planos raramente acompanham as mudanças → Plano nenhum acompanha mudança tão rápida
+- Cap. 164 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 164 [termo] isqueiro de pederneira (fire striker) → aceiro (forma canônica)
+- Cap. 164 [frase] se dissolveram de volta na escuridão → sumiram na escuridão
+- Cap. 165 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 165 [frase] Perfidia → Perfídia; mergulharam na linha do fogo → entraram na linha de frente do incêndio
+- Cap. 165 [frase] Niu Ben disse (referente ambíguo) → Niu Ben disse ao homem
+- Cap. 166 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 166 [termo] associação de mercadores → guilda de mercadores
+- Cap. 166 [frase] Seu subordinado já providenciou → Este subordinado já providenciou
+- Cap. 166 [gíria] ficar com o crédito → levar o mérito
+- Cap. 167 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 167 [frase] Que experiência familiar → Que sensação conhecida
+- Cap. 167 [frase] É hora de briga interna? → É hora de brigar entre nós?
+- Cap. 167 [frase] Proteja-se de todos os perigos, e ainda assim caia → Guardou-se de todo perigo, e caiu
+- Cap. 167 [frase] aparência pior do que o habitual → péssima aparência
+- Cap. 167 [termo] milícias locais → milícias aldeãs (forma canônica)
+- Cap. 167 [gíria] matar dois pássaros com uma pedra só → matar dois coelhos com uma cajadada só
+- Cap. 168 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 168 [gíria] entrar para a milícia o meu traseiro → milícia coisa nenhuma
+- Cap. 168 [frase] trabalhadores de longo prazo sob a aristocracia → empregados de longa data da aristocracia
+- Cap. 168 [gíria] Nos seus sonhos! → Nem sonhando!
+- Cap. 169 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 169 [termo] construtor de civilizações → Criador de Civilizações (forma canônica)
+- Cap. 169 [frase] aberto a bombardeio por canhões estrangeiros → arrombado a tiros de canhão estrangeiros
+- Cap. 169 [frase] Servos devem ser cultivados e conquistados → Servos se conquistam com cuidado
+- Cap. 170 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 170 [coerência] Príncipe Kang guardava Youzhou / território do Príncipe Kang → Príncipe Yong (2 ocorrências, conforme original)
+- Cap. 170 [gíria] Não levante o moral do inimigo e enfraqueça nosso próprio espírito → Não exalte o inimigo nem rebaixe os nossos
+- Cap. 170 [frase] Envergonhei-me diante de → Passei vergonha diante de
+- Cap. 170 [frase] sorriso impotente; quem enxerga longe intimidando quem enxerga perto → sorriso resignado; quem enxerga longe leva vantagem sobre quem enxerga perto
+- Cap. 171 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 171 [coerência] Príncipe Kang defendeu Shanhaiguan → Príncipe Yong (conforme original)
+- Cap. 171 [coerência] atrás de vós → atrás de Vossa Alteza
+- Cap. 171 [frase] Os atores principais ainda não haviam chegado → Os principais ainda não haviam chegado
+- Cap. 171 [frase] com facilidade praticada → com a facilidade de quem já fez isso muitas vezes
+- Cap. 172 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 172 [frase] na razão, estava certo → racionalmente, era o certo
+- Cap. 172 [frase] irmãos de armas → companheiros de armas
+- Cap. 172 [frase] Use sua maldita cabeça! → Use a cabeça, droga!
+- Cap. 172 [gíria] vou chover o inferno sobre eles → vou fazer chover fogo sobre eles
+- Cap. 173 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 173 [frase] elevada a um status reverenciado → elevada a uma tática consagrada
+- Cap. 173 [coerência] Ele se virou para Gurtai [...] e disse (referente trocado) → Gurtai [...] disse
+- Cap. 173 [termo] Trabucos! → Catapultas! (forma canônica)
+- Cap. 174 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 174 [frase] foram explodidos em pedaços → foram despedaçados pelas explosões
+- Cap. 174 [coerência] estais ferido? → está ferido?
+- Cap. 175 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 175 [coerência] remanescentes das forças do Príncipe Kang → Príncipe Yong (conforme original)
+- Cap. 175 [coerência] falais sério / por vossa promessa → fala sério / por sua promessa
+- Cap. 175 [gíria] Minha palavra é ferro → Minha palavra é lei
+- Cap. 175 [termo] Taiji Beishan → Beishan Taiji (ordem canônica)
+- Cap. 175 [frase] dúvida: resposta à pergunta do soldado omitida também no original → mantida a omissão, sem inventar resposta
+- Cap. 176 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 176 [termo] Canhão/Canhões Huihui → Canhão/Canhões Gigantes Huihui (forma canônica)
+- Cap. 176 [frase] mercador com rosto de chinês Han → mercador de feições han
+- Cap. 177 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 177 [termo] Canhões Huihui → Canhões Gigantes Huihui (forma canônica)
+- Cap. 177 [termo] Taiji Beishan → Beishan Taiji (ordem canônica)
+- Cap. 177 [frase] como espetos em frutas cristalizadas → como espeto atravessando frutas açucaradas
+- Cap. 177 [frase] Fogo livre! → Fogo à vontade!
+- Cap. 178 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 178 [termo] Canhões Huihui → Canhões Gigantes Huihui (forma canônica)
+- Cap. 178 [frase] estratégia de emparelhar cavalos / tropas de baixo escalão → troca desigual / tropas descartáveis
+- Cap. 179 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 179 [coerência] Então voltou-se para Luo Xin (referente trocado) → Xiao Ming voltou-se para Luo Xin
+- Cap. 179 [gíria] era jogo justo → ninguém podia reclamar
+- Cap. 179 [gíria] pulando de raiva → bufando de raiva
+- Cap. 179 [termo] Sim, Capitão! (a Lu Fei) → Sim, Comandante! (forma canônica)
+- Cap. 180 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 180 [frase] O cadinho da guerra → A forja da guerra
+- Cap. 180 [frase] Meramente vinte mil defensores → Apenas vinte mil defensores
+- Cap. 180 [valor] Depois de trezentas balas (havia menos de trezentas) → Depois de disparar as balas restantes
+
+## Capítulos 181–200
+- Cap. 181 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 182 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 183 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 183 [gíria] Deixem que chorem até se acabarem → Deixem que chorem à vontade
+- Cap. 184 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 184 [frase] carne de cavalo explodida → carne de cavalo despedaçada pelas explosões
+- Cap. 184 [frase] Isso não está fora de ordem? → Isso não foge à hierarquia?
+- Cap. 185 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 186 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 186 [coerência] À frente, Luo Xin e Niu Ben (Niu Ben estava ao lado de Xiao Ming; a dupla que compete é Luo Xin/Lu Fei) → À frente, Luo Xin e Lu Fei
+- Cap. 186 [frase] sua força me humilha → admiro sua força
+- Cap. 187 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 187 [gíria] defensores da guerra → partidários da guerra
+- Cap. 188 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 188 [termo] defensores da guerra (3 ocorrências) → partidários da guerra (uniformização com o cap. 187)
+- Cap. 189 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 190 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 190 [gíria] virar uma nova página → mudar de vida
+- Cap. 191 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 191 [gíria] Um problema luxuoso → Um problema de rico
+- Cap. 192 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 192 [gíria] Melhor preparado do que arrependido → Melhor prevenir do que remediar
+- Cap. 192 [dúvida] toda a cavalaria = mil homens × cap. 182 total de dois mil após nova unidade de mil; mantido como no original (unidade nova ainda não formada/treinada é leitura possível; sem registro no LIVRO-DE-VALORES)
+- Cap. 193 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 194 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 195 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 195 [coerência] falecido Príncipe Kang (original: Prince Yong) → falecido Príncipe Yong
+- Cap. 195 [gíria] fábrica de rumores → máquina de boatos
+- Cap. 196 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 196 [frase] mercado de Da Yu Qingzhou poderia → mercado de Da Yu, Qingzhou poderia (vírgula do referente)
+- Cap. 197 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 197 [frase] Desencadeado pelo esplendor → Diante do esplendor
+- Cap. 197 [frase] jogando a culpa para outro (era mérito) → transferindo o mérito para outro
+- Cap. 198 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 198 [frase] duas fileiras de lágrimas rolaram → as lágrimas rolaram
+- Cap. 199 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 199 [termo] Capitão Lu Fei → Comandante Lu Fei (forma canônica)
+- Cap. 199 [termo] Reino de Da Yu → Império Da Yu (forma canônica)
+- Cap. 199 [gíria] dar importância àqueles funcionários civis → dar moral àqueles funcionários civis
+- Cap. 200 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 200 [termo] falcões da guerra → partidários da guerra (uniformização com os caps. 187–188)
+- Cap. 200 [gíria] segurando a linha de vida deles → com a vida deles nas mãos
+- Cap. 200 [gíria] quem quer discutir com dinheiro? → quem briga com dinheiro?
+
+## Capítulos 201–220
+- Cap. 201 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 201 [gíria] tinha lhe dado alguma consideração → tinha lhe dado prestígio
+- Cap. 201 [frase] Depois do canto → Depois do brado
+- Cap. 201 [frase] comandou como se estivesse a mil milhas de distância → comandou de longe como se estivesse no próprio campo de batalha
+- Cap. 201 [frase] vencer todas as piadas armazenadas no cérebro → superar todo o repertório guardado no cérebro
+- Cap. 202 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 202 [gíria] quem virará o jogo / outros virarão o jogo → quem reverterá a situação / outros reverterão a situação
+- Cap. 202 [frase] Você fala tão levianamente → Você fala como se fosse fácil
+- Cap. 202 [frase] entregue casualmente / entregue livremente → entregue levianamente / entregue assim, sem mais
+- Cap. 202 [gíria] esfriaria os corações de nossos soldados → desanimaria nossos soldados
+- Cap. 203 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 203 [gíria] ficam na margem agindo todos justos → ficam de fora, posando de justos
+- Cap. 203 [termo] facção a favor da guerra → partidários da guerra
+- Cap. 203 [frase] prometendo tratá-lo com vinho outro dia → prometendo convidá-lo para beber vinho outro dia
+- Cap. 203 [frase] poder e alcance são dezenas de vezes mais fortes → poder e alcance são dezenas de vezes maiores
+- Cap. 203 [gíria] Até uma mulher inteligente não pode cozinhar sem arroz → Nem a melhor cozinheira faz comida sem ingredientes
+- Cap. 203 [frase] guardas imperiais (minúsculas) → Guardas Imperiais; equipados aos guardas → entregues aos Guardas Imperiais
+- Cap. 204 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 204 [frase] folhas vermelhas caindo flutuando → folhas vermelhas esvoaçando ao cair
+- Cap. 204 [frase] apenas sua mãe não tinha origem → apenas sua mãe não tinha respaldo familiar
+- Cap. 204 [termo] dei-lhe Qingzhou como seu domínio → dei-lhe Qingzhou como feudo
+- Cap. 204 [gíria] nunca esqueça sua intenção original → nunca esqueça seu propósito inicial
+- Cap. 204 [frase] o mais velho é favorecido em relação ao mais novo → prevalece o mais velho sobre os mais novos
+- Cap. 204 [gíria] não tenha ambições selvagens → não tenha ambições desmedidas
+- Cap. 204 [gíria] usar tanto o bastão quanto a cenoura → usar tanto o chicote quanto a cenoura
+- Cap. 204 [frase] um presente muito fino → um presente especial
+- Cap. 205 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 205 [frase] sentiu um calor no coração → sentiu-se tocado
+- Cap. 205 [gíria] chance para ele ganhar prata; ele tem coragem! → chance para ele ganhar dinheiro; que atrevimento!
+- Cap. 205 [gíria] como um peixe devolvido à água → como um peixe na água
+- Cap. 205 [frase] proporcionar a este humilde general um bom momento → proporcionar diversão a este humilde general
+- Cap. 205 [gíria] formular isso tão delicadamente → falar com tanto rodeio
+- Cap. 205 [gíria] proíbe os plebeus de acender lamparinas enquanto os oficiais ateiam fogo → é como o magistrado que pode atear fogo, mas proíbe o povo de acender lamparinas
+- Cap. 206 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 206 [frase] Meu pai me concedeu um casamento em breve → Meu pai arranjou meu casamento, que será em breve
+- Cap. 206 [gíria] aquele filhinho de papai mimado → aquele riquinho mimado
+- Cap. 206 [termo] Reino de Da Yu → Império Da Yu
+- Cap. 206 [frase] sua futura noiva → sua futura esposa
+- Cap. 206 [frase] o que está debaixo das suas calças → o que você tem debaixo das calças
+- Cap. 206 [gíria] depois seria tarde demais para chorar → aí já seria tarde demais para se arrepender
+- Cap. 206 [frase] quão assustador era o poder de compra → quão impressionante era o poder de compra
+- Cap. 207 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 207 [frase] até o Príncipe Herdeiro foi dispensado → até o Príncipe Herdeiro foi barrado
+- Cap. 207 [frase] Os três desceram a ponte (referente ambíguo) → Xiao Ming e as duas criadas desceram a ponte
+- Cap. 207 [frase] sua futura noiva → sua futura esposa
+- Cap. 207 [frase] homem moderno pego usando meias de seda → homem moderno pego usando meias-calças
+- Cap. 207 [frase] Duas vozes soaram — a segunda pertencendo a Zhao Long e Zhao Hu → Ouviram-se vozes — uma familiar e outras, inconfundíveis, de Zhao Long e Zhao Hu
+- Cap. 207 [coerência] filho mais velho do diretor da Corte dos Sacrifícios Imperiais, Qin Chengming → Qin Rui, filho mais velho de Qin Chengming, diretor da Corte dos Sacrifícios Imperiais
+- Cap. 208 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 208 [frase] um homem esvaziado pelo vinho e pelas mulheres → um homem consumido pelo vinho e pelas mulheres
+- Cap. 208 [gíria] Qin Rui tinha língua de prata → Qin Rui tinha lábia
+- Cap. 208 [termo] Festival de Outono junto ao lago → Festival da Secagem de Outono junto ao lago
+- Cap. 208 [gíria] como se nossos corações batessem como um só → como se estivéssemos em sintonia
+- Cap. 208 [frase] Tal inteligência era inestimável → Essas informações eram inestimáveis
+- Cap. 208 [gíria] Pássaros da mesma plumagem → Farinha do mesmo saco
+- Cap. 208 [gíria] é melhor a cidade se preparar para tempo tempestuoso → é melhor a cidade se preparar para a confusão
+- Cap. 209 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 209 [frase] não ousa oferecer comentários casualmente → não ousa opinar levianamente
+- Cap. 209 [frase] frascos de vidro de perfume de Qingzhou → frascos de perfume de vidro de Qingzhou
+- Cap. 209 [frase] As mulheres abaixo começaram a debater → As mulheres presentes começaram a debater
+- Cap. 209 [frase] não podia agir de forma muito voluntariosa → não podia agir de forma muito caprichosa
+- Cap. 209 [frase] parecia que seu disfarce tinha sido descoberto → ele tinha sido reconhecido
+- Cap. 209 [gíria] enquanto espremiam os miolos → enquanto quebravam a cabeça
+- Cap. 210 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 210 [frase] caiu em silêncio mortal → caiu em silêncio absoluto
+- Cap. 210 [frase] um fazendo o vilão, o outro o mediador → um fazendo papel de vilão, o outro de mediador
+- Cap. 210 [termo] Encontro de Poesia do Festival de Outono → Encontro de Poesia do Festival da Secagem de Outono
+- Cap. 210 [frase] que insulto aos olhos de todos os presentes → que afronta a todos os presentes
+- Cap. 210 [gíria] Você está abaixo de mim → Você não está à minha altura
+- Cap. 210 [termo] como senhores feudais → como príncipes enfeudados
+- Cap. 211 [coerência] aspas retas nos diálogos → aspas curvas; parágrafos iniciais sem linha em branco → separados
+- Cap. 211 [frase] esmagavam ainda mais qualquer esperança → frustravam ainda mais qualquer esperança
+- Cap. 211 [gíria] passar uma vergonha irreparável → passar uma vergonha tremenda
+- Cap. 211 [gíria] não era só para exibição → não servia só de enfeite
+- Cap. 211 [frase] a inspiração o atingiu. Ele soltou: → a inspiração lhe veio. Ele recitou de repente:
+- Cap. 211 [frase] compor poesia na hora → improvisar poesia
+- Cap. 211 [frase] O rosto de Xiao Ming murchou → A expressão de Xiao Ming desabou
+- Cap. 212 [coerência] aspas retas nos diálogos → aspas curvas; parágrafos sem linha em branco → separados
+- Cap. 212 [gíria] não tinham coluna vertebral → não tinham fibra
+- Cap. 212 [frase] Pan Yu desmoronaria sob pressão → Pan Yu cederia sob pressão
+- Cap. 212 [frase] voz cortou como gelo → voz gelada cortou o ar
+- Cap. 212 [gíria] esta serpente me enganou → esse canalha me enganou
+- Cap. 212 [frase] desabou como um cadáver → desabou, pálido como um cadáver
+- Cap. 212 [frase] vislumbrar sua noiva → vislumbrar sua futura esposa
+- Cap. 212 [frase] esculpindo sua influência em Chang'an → consolidando sua influência em Chang'an
+- Cap. 213 [coerência] aspas retas nos diálogos → aspas curvas; parágrafos sem linha em branco → separados
+- Cap. 213 [frase] nenhum talento garboso → nenhum jovem talentoso e garboso
+- Cap. 213 [frase] mais a Princesa Xiangcheng de carona → mais a Princesa Xiangcheng acompanhando o grupo
+- Cap. 213 [frase] você abalaria Chang'an tão cedo → você causaria tanto impacto em Chang'an tão cedo
+- Cap. 213 [gíria] O estômago de Xiao Ming afundou → O coração de Xiao Ming apertou
+- Cap. 213 [gíria] seu ramo de oliveira → seu gesto de reconciliação
+- Cap. 213 [gíria] estava diversificando suas apostas → não estava apostando num só lado
+- Cap. 213 [frase] Seu pai propôs casamento à família Fei em seu nome → Seu pai pediu a mão de Fei Yue'er à família Fei em seu nome
+- Cap. 214 [coerência] aspas retas nos diálogos → aspas curvas; parágrafos sem linha em branco → separados
+- Cap. 214 [frase] ficou momentaneamente sobrecarregado pela quantidade → ficou momentaneamente impressionado com a quantidade
+- Cap. 214 [frase] Presentes tão generosos me deixam indigno de sua bondade → Não mereço tamanha generosidade
+- Cap. 214 [frase] O favor do Grande Chanceler Fei me humilha → O favor do Grande Chanceler Fei me honra
+- Cap. 214 [frase] rede de inteligência era inferior → rede de informações era inferior
+- Cap. 214 [frase] usando artilharia para ir roendo o território → usando artilharia para ir conquistando aos poucos o território
+- Cap. 214 [frase] Por favor, elabore, Grande Chanceler → Por favor, explique, Grande Chanceler
+- Cap. 214 [coerência] dúvida: "se casasse longe, em Chang'an" mantido conforme original (contexto sugere feudo distante; sem base para trocar o topônimo)
+- Cap. 215 [coerência] aspas retas nos diálogos → aspas curvas; parágrafos sem linha em branco → separados
+- Cap. 215 [termo] seu próprio domínio ainda instável → seu próprio feudo ainda instável
+- Cap. 215 [termo] facções da guerra e da paz → partidários da guerra e da paz
+- Cap. 215 [frase] semeia inquietação em Chang'an → semeia agitação em Chang'an
+- Cap. 215 [frase] entregar os presentes do Imperador Xiao Wenxuan → entregar os presentes ao Imperador Xiao Wenxuan
+- Cap. 215 [frase] sessão de rotina, acima da patente deles → sessão de rotina, à qual a patente deles não dava acesso
+- Cap. 215 [frase] Cada centímetro, Pai → Inteiramente, Pai
+- Cap. 215 [frase] É só um bastão → É só um tubo
+- Cap. 215 [frase] olhe por ele em direção à distância → olhe por ele para longe
+- Cap. 216 [coerência] aspas retas nos diálogos → aspas curvas; parágrafos sem linha em branco → separados
+- Cap. 216 [frase] nenhuma arte negra envolvida → nenhuma magia envolvida
+- Cap. 216 [frase] Corado de orgulho pelo presente → Radiante de orgulho pelo presente
+- Cap. 216 [frase] A inveja do Príncipe de Shu era a que ardia mais quente → A inveja do Príncipe de Shu era a mais intensa
+- Cap. 216 [termo] chegou ao meu território → chegou ao meu feudo
+- Cap. 216 [coerência] Enquanto Qi defendia Cangzhou → Enquanto o Príncipe Qi defendia Cangzhou
+- Cap. 216 [termo] os príncipes reais podiam ter seus territórios confiscados → os príncipes imperiais podiam ter seus territórios confiscados
+- Cap. 216 [frase] Poucos justificavam tais riscos → Poucos se arriscariam assim por ele
+- Cap. 216 [gíria] A autodestruição do Príncipe de Shu havia resolvido → O Príncipe de Shu tinha atirado no próprio pé e resolvido
+- Cap. 217 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 217 [termo] um Estado vassalo não pode ficar sem seu rei vassalo → um feudo não pode ficar sem seu príncipe
+- Cap. 217 [frase] você deveria refletir sobre si mesmo → você deveria refletir sobre sua conduta
+- Cap. 217 [gíria] também amava seu vinho → também gostava de um vinho
+- Cap. 217 [frase] isso mostrava seu favor por Xiao Ming → isso demonstrava sua confiança em Xiao Ming
+- Cap. 217 [frase] legado da família Luo não termine abruptamente → linhagem da família Luo não se extinga de repente
+- Cap. 217 [frase] Quem sussurrava no ouvido do Imperador era perigoso → Quem tinha acesso ao ouvido do Imperador era perigoso
+- Cap. 217 [termo] desenvolver o seu território → desenvolver o seu feudo
+- Cap. 217 [frase] O Príncipe é o Príncipe, e eu sou eu. Isso é diferente → O que o Príncipe dá é dele; o que eu dou é meu. São coisas diferentes
+- Cap. 218 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 218 [frase] Quando Xiao Ming viu essa formação, não pôde deixar de se sentir um pouco impotente → Ao ver aquela comitiva, Xiao Ming não pôde deixar de se sentir um pouco sem saída
+- Cap. 218 [frase] Fei Ji riu impotente diante disso → Fei Ji riu, sem ter o que dizer
+- Cap. 218 [frase] Estes são o meu povo, os meus súditos → Este é o meu povo, os meus súditos
+- Cap. 218 [gíria] eles já perderam a cabeça → eles já perderam o juízo
+- Cap. 218 [frase] não vou me conter só porque você é um forasteiro → não vou pegar leve com você só porque você não é da família
+- Cap. 218 [termo] defender o principado → defender o feudo
+- Cap. 218 [frase] Depois que a família Qin foi tratada → Depois que o caso da família Qin foi resolvido
+- Cap. 218 [termo] De volta ao seu próprio território → De volta ao seu próprio feudo
+- Cap. 218 [frase] desde o seu retorno, ocorreu um evento alegre → tenho uma boa notícia para o seu retorno
+- Cap. 219 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 219 [frase] continuar lhes proporcionando proteção e conveniência → continuar a protegê-los e a melhorar-lhes a vida
+- Cap. 219 [frase] ele estava verdadeiramente cercado de infortúnios → ele estava verdadeiramente cercado de ameaças
+- Cap. 219 [frase] Qingzhou cultivara um grupo de construtores navais → Qingzhou formara um grupo de construtores navais
+- Cap. 219 [gíria] precisava ser colocado na agenda → precisava entrar na pauta
+- Cap. 219 [frase] assim como Pang Yukun, Lu Fei e Luo Xin mostraram pouca reação → Pang Yukun, Lu Fei e Luo Xin, porém, mostraram pouca reação
+- Cap. 219 [frase] Xiao Ming, porém, vinha de uma origem moderna → Xiao Ming, porém, vinha do mundo moderno
+- Cap. 219 [frase] mesmo que eu tenha de renunciar a comida e sono → mesmo que eu tenha de ficar sem comer nem dormir
+- Cap. 219 [frase] ele não podia relaxar a meta → ele não podia afrouxar a meta
+- Cap. 220 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 220 [frase] Quando Zhang Liang levantou essa questão para Xiao Ming → Quando Zhang Liang apresentou o problema a Xiao Ming
+- Cap. 220 [frase] minha viagem a Chang'an empurrou isso ainda mais para trás → minha viagem a Chang'an adiou isso ainda mais
+- Cap. 220 [frase] Esse assunto também precisava de atenção → A tripulação também precisava de atenção
+- Cap. 220 [frase] Agora que seu sustento foi cortado → Agora que o meio de vida lhes foi tirado
+- Cap. 220 [frase] avaliar a situação pessoalmente → ver a situação com os próprios olhos
+- Cap. 220 [frase] embarcações se desintegraram e afundaram devido a materiais inferiores corroendo na água do mar ou se partindo em tempestades → embarcações apodreceram na água do mar ou se partiram em tempestades e afundaram
+- Cap. 220 [termo] atualizações sobre os desenvolvimentos recentes do território → novidades recentes do feudo
+- Cap. 220 [frase] Considerem isso uma fase educacional — reintroduziremos as novas patentes → Considerem isso uma fase de adaptação — reintroduziremos os novos títulos
+
+## Capítulos 221–240
+- Cap. 221 [frase] Minerar não era tão simples quanto jogar mais gente nisso → Minerar não era tão simples quanto simplesmente pôr mais gente para trabalhar nisso
+- Cap. 221 [termo] lucros das guildas comerciais → lucros das guildas de mercadores
+- Cap. 222 [gíria] ajustar-se a tempos mais magros → ajustar-se às vacas magras
+- Cap. 222 [gíria] unte algumas palmas → molhe a mão de alguns
+- Cap. 222 [frase] fazendo-o ficar um pouco mais ereto → fazendo-o endireitar a postura
+- Cap. 223 [frase] ganhando uma apreciação mais profunda pela complexidade → compreendendo melhor a complexidade
+- Cap. 223 [frase] Ao contrário de sua situação atual, em que constantemente faltavam materiais ou peças → Era bem diferente de sua situação atual, em que constantemente faltavam materiais ou peças
+- Cap. 224 [frase] contrabandistas de sal tinham de ser tratados — pela confiança do Príncipe → tinham de ser enfrentados — para não trair a confiança do Príncipe
+- Cap. 224 [frase] forçar os contrabandistas a sair → forçar os contrabandistas a sair do esconderijo
+- Cap. 224 [frase] O Governador Yang tem alguma ousadia — sabendo que Vossa Alteza estava vindo, e ainda assim desaparecendo → Que ousadia a do Governador Yang: sabia que Vossa Alteza estava vindo e mesmo assim sumiu
+- Cap. 224 [gíria] Dengzhou certamente ascenderá à proeminência → Dengzhou certamente ganhará destaque
+- Cap. 225 [frase] Pare de se ajoelhar → Pode se levantar
+- Cap. 225 [frase] Yue Yun era apaixonado → Yue Yun era impetuoso
+- Cap. 225 [coerência] O senhor está certo / o senhor provavelmente não viu / O senhor não vai nos punir → Vossa Alteza está certo / Vossa Alteza provavelmente não viu / Vossa Alteza não vai nos punir
+- Cap. 225 [frase] sentiu-se completamente leal em seu coração → entregou-lhe a lealdade de coração
+- Cap. 226 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 226 [coerência] Vossa Alteza já nos perdoou / Este é Vossa Alteza → Sua Alteza já nos perdoou / Este é Sua Alteza
+- Cap. 226 [coerência] dúvida: fala ao mostrar o desenho está truncada no original; mantido “É assim?” pelo contexto imediato
+- Cap. 227 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 227 [frase] deixá-la sofrer em particular → deixá-la sofrer em paz
+- Cap. 227 [gíria] Com os recrutas a reboque → Acompanhado pelos recrutas
+- Cap. 227 [frase] partir com fundos para a viagem → partir com dinheiro para a viagem
+- Cap. 227 [valor] dúvida: população de Dengzhou “mal chega a cem mil” mantida conforme original; confronta cap. 224 (100 mil domicílios na prefeitura; cidade com 50 mil domicílios/100 mil pessoas), sem base para converter domicílios em pessoas
+- Cap. 228 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 228 [frase] sorriso malicioso → sorriso maroto
+- Cap. 228 [frase] recebessem fundos para a viagem → recebessem dinheiro para a viagem
+- Cap. 228 [frase] não é um homem simples → não é um homem comum
+- Cap. 228 [gíria] entrou com um oficial a reboque → entrou acompanhado por um oficial
+- Cap. 228 [gíria] guardaremos ferozmente → guardaremos a sete chaves
+- Cap. 228 [frase] cinco mil cavalos finos → cinco mil cavalos excelentes
+- Cap. 228 [gíria] Sua Majestade me cortará a cabeça → Sua Majestade mandará cortar minha cabeça
+- Cap. 228 [termo] capacidade da oficina militar → capacidade do Arsenal Militar
+- Cap. 228 [frase] fazendo uma exigência ultrajante → pedindo um preço exorbitante
+- Cap. 229 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 229 [frase] oito mil taéis eram uma taxa especial → eram um preço especial
+- Cap. 229 [gíria] antes de se alinhar → antes de entrar na linha
+- Cap. 229 [termo] um mirador e um acendedor → um apontador e um disparador
+- Cap. 229 [gíria] eles haviam trazido aquilo para si mesmos → bem feito para eles
+- Cap. 229 [valor] dúvida: 30 estátuas espaçadas de 10 m despedaçadas por um acerto, mantido conforme original; sem valor alternativo coerente no texto
+- Cap. 230 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 230 [gíria] Então esse é o jogo deles → Então é esse o plano deles
+- Cap. 230 [termo] receita da guilda comercial → receita da guilda de mercadores
+- Cap. 230 [gíria] verdadeiros poços de dinheiro → verdadeiros ralos de dinheiro
+- Cap. 230 [gíria] Suspeito de motivos ocultos → Suspeito de segundas intenções
+- Cap. 230 [termo] Departamento de Engenharia e às oficinas militares → Departamento de Engenharia e ao Arsenal Militar
+- Cap. 230 [frase] o influxo de mercadores em Qingzhou aumentou → o fluxo de mercadores para Qingzhou aumentou
+- Cap. 230 [valor] vinte canhões por “quarenta mil” no original → quatrocentos mil taéis mantido (20 × 20.000; já registrado)
+- Cap. 231 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 231 [frase] Com o afluxo de mercadores → Com o fluxo de mercadores
+- Cap. 231 [frase] ele é filial → ele tem piedade filial
+- Cap. 231 [gíria] terá de dar esse respeito à nossa família Zhao → terá de demonstrar esse respeito à nossa família Zhao
+- Cap. 231 [coerência] não tem propriedade em Chang'an, naturalmente ficaria na melhor estalagem de Qingzhou → não tem propriedade em Qingzhou (topônimo do original incoerente com a conclusão)
+- Cap. 231 [gíria] espiãzinha pela metade → espiãzinha de meia-tigela
+- Cap. 231 [frase] Um lugar para aprender conhecimento → Um lugar para adquirir conhecimento
+- Cap. 232 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 232 [frase] De pé junto à tribuna → De pé junto ao estrado
+- Cap. 232 [termo] pessoal técnico do Departamento de Engenharia, das minas e das oficinas militares → do Departamento de Engenharia, das minas e do Arsenal Militar
+- Cap. 232 [frase] um mapa-múndi preciso encarava a plateia → um mapa-múndi preciso estava diante da turma
+- Cap. 232 [gíria] paciência — e de pele grossa → paciência — e de casca grossa
+- Cap. 232 [frase] Luo Xin era praticamente um ignorante → Luo Xin era como se não soubesse nada
+- Cap. 233 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 233 [coerência] teoria do céu esférico e da terra quadrada → teoria da Terra esférica (é o que ele explicaria a Yue Yun para navegação; nome no original mistura a teoria tradicional)
+- Cap. 233 [frase] Aquele garoto era ensinável → Aquele garoto aprendia rápido
+- Cap. 233 [gíria] usar isso como alavanca contra ele → usar isso para pressioná-lo
+- Cap. 233 [gíria] um grande peso sair de seu coração → um grande peso sair dos ombros
+- Cap. 234 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 234 [frase] respondeu, desamparado / sentiu-se completamente desamparado → respondeu, resignado / sentiu-se completamente sem saída
+- Cap. 234 [gíria] não descansarão até eu ser comido até a pobreza → não descansarão até me deixarem pobre de tanto comer
+- Cap. 234 [gíria] Isso quase me matou! → Quase morri de rir!
+- Cap. 234 [frase] engolindo uma bocada de saliva → engolindo em seco
+- Cap. 234 [termo] O arquivo do Cristal da Ciência registrava → Os registros do Cristal da Ciência diziam
+- Cap. 235 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 235 [gíria] nunca provaram um pedaço do bolo → nunca ficaram com uma fatia desse lucro
+- Cap. 235 [termo] povo comum em seu território → povo comum em seu feudo
+- Cap. 235 [frase] sinais de carga, chamadas para acordar → toque de carga, toque de despertar
+- Cap. 235 [frase] era apenas para dar um aviso a todos → era apenas para preparar todos
+- Cap. 235 [coerência] hospedado no Taverna da Família Wei → hospedado na Taverna da Família Wei
+- Cap. 235 [gíria] vamos apenas iscar o anzol e esperar → vamos apenas preparar a isca e esperar
+- Cap. 236 [frase] haviam enterrado um bom número de informantes dentro de Qingzhou → haviam infiltrado um bom número de informantes em Qingzhou
+- Cap. 236 [termo] agentes adormecidos já estacionados dentro de Qingzhou → agentes dormentes já infiltrados em Qingzhou
+- Cap. 236 [coerência] dono do Taverna / diante do Taverna da Família Wei (3×) → dono da Taverna / diante da Taverna da Família Wei
+- Cap. 236 [gíria] se dissolveu na multidão → sumiu na multidão
+- Cap. 236 [frase] por que estão invertendo a história? → por que estão distorcendo os fatos?
+- Cap. 237 [frase] três artesãos plantados por Li San → três artesãos usados como isca por Li San
+- Cap. 237 [coerência] olhar o Taverna da Família Wei → olhar a Taverna da Família Wei
+- Cap. 237 [frase] rede de inteligência de Zhao tinha gerações de idade → tinha gerações de existência
+- Cap. 237 [gíria] Esse fracasso está sobre seus ombros → A responsabilidade por esse fracasso é sua
+- Cap. 237 [termo] Zhang Liu não deve deixar meu território → não deve deixar meu feudo
+- Cap. 237 [gíria] um tapa direto em seu rosto → um tapa direto na cara dele
+- Cap. 237 [frase] Espião sempre fora difícil de se prevenir → Espionagem sempre fora difícil de prevenir
+- Cap. 237 [gíria] com Wang Xuan a reboque → acompanhado por Wang Xuan
+- Cap. 237 [frase] trouxe secretamente um lote deles para a rede → trouxe secretamente um grupo deles para a rede
+- Cap. 238 [coerência] no Taverna / de volta ao Taverna da Família Wei → na Taverna / de volta à Taverna da Família Wei
+- Cap. 238 [frase] é sua ideia de etiqueta de Qingzhou? → é a sua ideia de como um hóspede deve se comportar em Qingzhou?
+- Cap. 238 [coerência] Jovem Senhor (2×) → jovem senhor
+- Cap. 238 [gíria] Farei com que prove balas de chumbo → Farei com que experimente balas de chumbo
+- Cap. 238 [frase] com prata brilhando em sua mão → com um brilho prateado na mão
+- Cap. 239 [termo] trezentos mil da Cavalaria de Armadura Negra → trezentos mil da Cavalaria Xuanjia
+- Cap. 239 [frase] Príncipe Qi com quem vocês brincavam → Príncipe Qi de quem vocês zombavam
+- Cap. 239 [termo] deixe meu território / em todo o território / ambiente de seu território → deixe meu feudo / em todo o feudo / ambiente de seu feudo
+- Cap. 239 [coerência] Espião estão em toda parte → Espiões estão em toda parte
+- Cap. 239 [valor] cinco tópicos orientadores → quatro tópicos orientadores (só quatro listados no original)
+- Cap. 239 [frase] se tornou um de desgraça pública → se tornou sinônimo de desgraça pública
+- Cap. 239 [frase] Uma correção excessiva era necessária → Era preciso exagerar na correção
+- Cap. 240 [gíria] forças ocultas de repente baixassem a cabeça → forças ocultas de repente se recolhessem
+- Cap. 240 [gíria] Com todo o lote de teares a reboque → Com todo o lote de teares
+- Cap. 240 [termo] oficina (têxtil, 6×) → fábrica (têxtil)
+- Cap. 240 [frase] a apenas dois bairros residenciais de distância → a apenas dois quarteirões
+- Cap. 240 [gíria] teremos alavancagem → teremos poder de barganha
+- Cap. 240 [gíria] evitaria ser estrangulado por um único fornecedor → evitaria ficar refém de um único fornecedor
+
+## Capítulos 241–260
+- Cap. 242 [termo] o arquivo tecnológico uma vez registrara → o Cristal da Ciência uma vez registrara
+- Cap. 244 [gíria] ficando melhor em navegar pela corte → ficando melhor em lidar com a corte
+- Cap. 244 [frase] compartilhar a alegria do que acumulá-la → compartilhar a alegria do que guardá-la só para si
+- Cap. 245 [gíria] nunca afrouxou o aperto sobre o comércio → nunca deixou o comércio de lado
+- Cap. 246 [frase] alguém tinha um em mãos particulares → alguém tinha um fora do palácio
+- Cap. 247 [gíria] sentindo-se um corte acima dos demais → sentindo-se um nível acima dos demais
+- Cap. 248 [termo] conhecimento de seu arquivo de tecnologia → conhecimento do Cristal da Ciência
+- Cap. 249 [termo] telescópio (2×) → telescópio monocular
+- Cap. 250 [frase] Em vez disso, ele se infiltraria (sem antecedente) → Ele se infiltraria
+- Cap. 250 [termo] telescópio → telescópio monocular
+- Cap. 250 [gíria] Desapareça! → Some daqui!
+- Cap. 253 [termo] um vibrador para sacudir o concreto → um vibrador de concreto para sacudir a massa
+- Cap. 253 [coerência] corpo de construção permanente → Corpo de Construção permanente
+- Cap. 254 [gíria] latia ordens → gritava ordens
+- Cap. 255 [frase] programa de criação de cavalos da cavalaria de Qingzhou fora fraco → criação de cavalos de guerra em Qingzhou fora fraca
+- Cap. 257 [gíria] jogar o jogo do desgaste → travar uma guerra de desgaste
+- Cap. 257 [gíria] latiu Guduo → disparou Guduo
+- Cap. 259 [gíria] trair suas raízes → trair as próprias origens
+- Cap. 260 [termo] roupas de algodão em meu território → roupas de algodão em meu feudo
+- Dúvida Cap. 251: original chama Chagatai de "Khan" (2×); mantido "chefe de estandarte" da tradução, pois o cap. 254 confirma o posto (qishou) e Khan é o soberano — opção coerente com o glossário.
+
+## Capítulos 261–280
+- Cap. 261 [termo] Príncipe de Chu → Rei de Chu
+- Cap. 261 [frase] enxergava através dos truques → percebia bem os truques
+- Cap. 262 [termo] Guardas Imperiais (2×) → Guarda Imperial
+- Cap. 263 [frase] ele não deixou passar e saiu em perseguição → ele não desistiu e saiu em perseguição
+- Cap. 264 [frase] Risadas ecoaram gentilmente → Risadas bem-humoradas ecoaram
+- Cap. 264 [frase] impostos aleatórios e severos → impostos arbitrários e pesados
+- Cap. 264 [frase] puxem um para fora e disparem → tragam um e disparem
+- Cap. 265 [termo] navios de transporte dos Guardas Imperiais → navios de transporte da Guarda Imperial
+- Cap. 265 [frase] desbloquear seu potencial → liberar seu potencial
+- Cap. 265 [frase] tornava os canhões mais consistentes em qualidade → tornava a qualidade dos canhões mais uniforme
+- Cap. 265 [frase] Só os canhões já eram o bastante para administrar → Só os canhões já davam trabalho bastante
+- Cap. 266 [termo] campo de treinamento de armas de fogo / campo de armas de fogo → Campo de Armas de Fogo
+- Cap. 266 [coerência] vocativo “Sua Majestade” (5×) → “Vossa Majestade”
+- Cap. 266 [frase] seus olhos derivaram para → seus olhos se voltaram para
+- Cap. 267 [frase] exquisitamente vestidas → primorosamente vestidas
+- Cap. 267 [gíria] arrulhou docemente → murmurou com voz doce
+- Cap. 267 [gíria] terminar suas indulgências → se satisfazer
+- Cap. 268 [frase] indulgência da noite anterior → excessos da noite anterior
+- Cap. 268 [frase] dinheiro e mulheres igualmente → tanto dinheiro quanto mulheres
+- Cap. 268 [frase] eram a tendência principal → predominavam
+- Cap. 268 [frase] tinha relatado de volta → tinha relatado
+- Cap. 269 [termo] Residência do Príncipe → residência do Príncipe Qi
+- Cap. 269 [termo] por meio dos Guardas Imperiais → por meio da Guarda Imperial
+- Cap. 269 [gíria] só sopro e nenhum impacto → muito sopro e nenhum impacto
+- Cap. 269 [frase] começar a fazer atualizações → começar a modernizar seus produtos
+- Cap. 270 [frase] re-levantamento completo → novo levantamento completo
+- Cap. 270 [frase] Comida é comida e desaparece → Comida se come e acaba
+- Cap. 270 [frase] preocupação escrita no rosto → preocupação estampada no rosto
+- Cap. 270 [frase] se elas rompessem sob pressão → se elas cedessem sob pressão
+- Cap. 271 [termo] aspas retas → aspas curvas
+- Cap. 271 [termo] residência do príncipe → residência do Príncipe Qi
+- Cap. 271 [frase] cultivos novos/valiosos → culturas novas/valiosas
+- Cap. 271 [termo] As oficinas militares trabalhavam → A fábrica militar trabalhava
+- Cap. 272 [termo] aspas retas → aspas curvas
+- Cap. 272 [termo] residência do príncipe (2×) → residência do Príncipe Qi
+- Cap. 273 [termo] aspas retas → aspas curvas
+- Cap. 273 [frase] cultivos importantes / os cultivos de Qingzhou → culturas importantes / as culturas de Qingzhou
+- Cap. 273 [frase] bom cenário de hotéis e restaurantes → bom setor de hotéis e restaurantes
+- Cap. 273 [gíria] Estou convencido → Fechado!
+- Cap. 274 [termo] aspas retas → aspas curvas
+- Cap. 274 [frase] senioridade para arriscar o pescoço → antiguidade para arriscar o pescoço
+- Cap. 274 [frase] a indústria culinária → o ramo da alimentação
+- Cap. 275 [termo] aspas retas → aspas curvas
+- Cap. 275 [frase] posta sobre a letra / posta sobre melodia → com a letra / com melodia
+- Cap. 275 [frase] localizada nos costumes → adaptada aos costumes
+- Cap. 275 [frase] reputação de base em terras distantes → reputação entre o povo de terras distantes
+- Cap. 276 [termo] aspas retas → aspas curvas
+- Cap. 276 [gíria] noite de bebida pesada → noite de bebedeira
+- Cap. 277 [termo] aspas retas → aspas curvas
+- Cap. 277 [termo] residência do príncipe → residência do Príncipe Qi
+- Cap. 277 [frase] deu as boas-vindas a outro Ano Novo → viu chegar outro Ano Novo
+- Cap. 277 [gíria] as pessoas lhe davam prestígio → as pessoas o tratavam com respeito
+- Cap. 278 [termo] aspas retas → aspas curvas
+- Cap. 278 [gíria] apontar dedos → apontar o dedo
+- Cap. 278 [frase] mudaram suas velas → ajustaram as velas
+- Cap. 279 [termo] aspas retas → aspas curvas
+- Cap. 279 [frase] pausaram o massacre → interromperam o massacre
+- Cap. 279 [frase] os números puros → a superioridade numérica
+- Cap. 280 [termo] aspas retas → aspas curvas
+- Cap. 280 [termo] mil catties → mil jin
+- Cap. 280 [frase] qualidade psicológica → preparo psicológico
+- Cap. 280 [frase] assentiu pesadamente → assentiu com gravidade
+
+## Capítulos 281–300
+- Cap. 281 [termo] aspas retas → aspas curvas
+- Cap. 281 [termo] Era das Grandes Navegações → Era das Explorações
+- Cap. 281 [termo] residência do príncipe → residência do Príncipe Qi
+- Cap. 282 [termo] aspas retas → aspas curvas
+- Cap. 282 [frase] era assim que ele era crítico → era essa a importância dele
+- Cap. 282 [frase] mal esquentou o assento antes de correr → mal tinha esquentado o assento e já corria
+- Cap. 283 [termo] aspas retas → aspas curvas
+- Cap. 283 [termo] armas de mecha (4×, com concordância) → mosquetes de mecha
+- Cap. 283 [termo] residência do príncipe → residência do Príncipe Qi
+- Cap. 283 [gíria] personagens e cenário pé no chão → personagens e cenário próximos da realidade
+- Cap. 283 [frase] Xiao Ming nunca assistiu ao palco → Xiao Ming não olhava para o palco
+- Cap. 283 [frase] esticado demais a mão de obra escrava → sobrecarregado a mão de obra escrava
+- Cap. 283 [frase] agitou uma onda na mente → despertou um turbilhão na mente
+- Cap. 283 [frase] erros microscópicos, contra os quais nada podia fazer → erros microscópicos e inevitáveis
+- Cap. 284 [termo] aspas retas → aspas curvas
+- Cap. 284 [termo] residência (4×) → residência do Príncipe Qi
+- Cap. 284 [frase] chover moedas sobre o palco com moedas de cobre → fazer chover moedas de cobre sobre o palco
+- Cap. 284 [gíria] Acertamos na mosca hoje → Tiramos a sorte grande hoje
+- Cap. 284 [frase] com os olhos triangulares fulminando → lançando um olhar fulminante com os olhos triangulares
+- Cap. 284 [frase] apertou os olhos estreitos numa linha → apertou os olhos estreitos até virarem duas fendinhas
+- Cap. 285 [termo] aspas retas → aspas curvas
+- Cap. 285 [termo] residência do príncipe/da residência (4×) → residência do Príncipe Qi
+- Cap. 285 [frase] garota bem desenvolta → garota de língua bem afiada
+- Cap. 286 [termo] aspas retas → aspas curvas
+- Cap. 286 [termo] armas de mecha (2×) → mosquetes de mecha
+- Cap. 286 [gíria] fez cara feia → fechou a cara
+- Cap. 286 [frase] trocar esta caixa por todo o seu valor → tirar todo o proveito desta caixa
+- Cap. 287 [termo] aspas retas → aspas curvas
+- Cap. 287 [termo] minério negro/branco de tungstênio → minério de tungstênio preto/branco
+- Cap. 287 [coerência] bondade de Sua Alteza (referente ambíguo) → bondade da Imperatriz Viúva
+- Cap. 287 [frase] No Departamento de Engenharia, trazendo o pó, foi direto ao departamento → Com o pó de tungstênio, foi direto ao Departamento de Engenharia
+- Cap. 287 [frase] talentos totalmente remontados → talentos totalmente reagrupados
+- Cap. 288 [termo] aspas retas → aspas curvas
+- Cap. 288 [termo] armas de mecha (6×, com concordância) → mosquetes de mecha
+- Cap. 288 [termo] minério negro de tungstênio → minério de tungstênio preto
+- Cap. 288 [frase] Depois, com Zhang Liu, cada membro foi designado. Encontraram Zhang Liu → Encontraram Zhang Liu. Depois, cada membro foi designado
+- Cap. 289 [termo] aspas retas → aspas curvas
+- Cap. 289 [gíria] esfriaria o coração das pessoas → magoaria as pessoas
+- Cap. 289 [gíria] quase derreteu os ossos de Xiao Ming → quase fez Xiao Ming derreter
+- Cap. 290 [termo] aspas retas → aspas curvas
+- Cap. 290 [frase] vamos vestir os homens primeiro → vamos começar vestindo os homens
+- Cap. 290 [frase] uniformes eram um tipo de poder de combate → uniformes também contavam como poder de combate
+- Cap. 290 [gíria] sorrindo tão largamente que sua boca quase se partiu → sorrindo de orelha a orelha
+- Cap. 290 [gíria] rosto instantaneamente ficou verde → instantaneamente fechou a cara
+- Cap. 291 [termo] aspas retas → aspas curvas
+- Cap. 291 [termo] Pang Changshi (4×) → Administrador-Chefe Pang
+- Cap. 291 [gíria] mente afiada (2×) → perspicaz
+- Cap. 291 [gíria] coração afundou → coração apertou
+- Cap. 292 [termo] aspas retas → aspas curvas
+- Cap. 292 [termo] residência do príncipe → residência do Príncipe Qi
+- Cap. 292 [gíria] Sem esterco, não há fragrância de arroz → Sem esterco, não há arroz perfumado
+- Cap. 292 [frase] Para forjar ferro, é preciso primeiro ser forte → Para forjar ferro, é preciso ter força própria
+- Cap. 292 [gíria] proteger suas apostas → garantir uma saída
+- Cap. 293 [termo] aspas retas → aspas curvas
+- Cap. 293 [termo] Pang Changshi → Administrador-Chefe Pang
+- Cap. 293 [gíria] visão tão rasa → visão tão curta
+- Cap. 293 [frase] sou provido de tudo → tenho tudo de que preciso
+- Cap. 293 [frase] conseguir fechar as contas → conseguir nos sustentar
+- Cap. 293 [frase] têm uma boa mentalidade → têm a mente aberta
+- Cap. 294 [termo] aspas retas → aspas curvas
+- Cap. 294 [termo] oficina de armamentos → Arsenal Militar
+- Cap. 294 [termo] era da pederneira → era do mosquete de pederneira
+- Cap. 294 [frase] fase madura de produção → fase de produção consolidada
+- Cap. 295 [termo] aspas retas → aspas curvas
+- Cap. 295 [termo] Urb��n (caractere corrompido) → Urbán
+- Cap. 295 [termo] residência do príncipe/da residência → residência do Príncipe Qi
+- Cap. 295 [frase] Ordens saíam rápidas da boca de Xiao Ming → Xiao Ming dava ordens em rápida sucessão
+- Cap. 295 [termo] Dos canhões às pederneiras → Dos canhões aos mosquetes de pederneira
+- Cap. 295 [termo] guardas secretos → Guardas Secretos
+- Cap. 296 [termo] aspas retas → aspas curvas
+- Cap. 296 [termo] oficina de armamentos → Arsenal Militar
+- Cap. 296 [frase] Quando chegar a hora, não poupe → Quando chegar a hora, não tenha pena dele
+- Cap. 296 [frase] fazer um movimento tão grande em Qingzhou → investir tão pesado em Qingzhou
+- Cap. 297 [termo] aspas retas → aspas curvas
+- Cap. 297 [termo] Taiji Beishan (8×) → Beishan Taiji
+- Cap. 297 [frase] riu friamente em seu coração → riu com frieza por dentro
+- Cap. 297 [gíria] soprava para onde o vento o levasse → ia para onde o vento soprasse
+- Cap. 297 [frase] têm/tinha um ponto válido (2×) → têm/tinha razão
+- Cap. 297 [gíria] empurrando sua agenda sem parar → insistindo em seu plano sem parar
+- Cap. 297 [frase] acompanhando as palavras de Beishan → concordando com as palavras de Beishan
+- Cap. 298 [termo] aspas retas → aspas curvas
+- Cap. 298 [termo] oficina de armamentos (2×) → Arsenal Militar
+- Cap. 298 [frase] refugiados baratos → refugiados de mão de obra barata
+- Cap. 298 [gíria] solução três em um → solução completa
+- Cap. 298 [frase] a quantidade ainda precisa acompanhar → a quantidade ainda precisa aumentar
+- Cap. 299 [termo] aspas retas → aspas curvas
+- Cap. 299 [termo] oficina de armamentos (3×) → Arsenal Militar
+- Cap. 299 [termo] portões da residência → portões da residência do Príncipe Qi
+- Cap. 299 [frase] três movimentos tradicionais de antigamente → mesmos três golpes de antigamente
+- Cap. 299 [gíria] desenvolveu um coração bondoso → ficou bonzinho de repente
+- Cap. 299 [frase] tristeza de uma linha de frente cortada → sofrimento de uma frente cortada
+- Cap. 299 [frase] ainda não perdera a cabeça → ainda não enlouquecera
+- Cap. 300 [termo] aspas retas → aspas curvas
+- Cap. 300 [termo] oficina de armamentos → Arsenal Militar
+- Cap. 300 [gíria] rosto tão comprido quanto o rabo de um cavalo → cara de enterro
+- Cap. 300 [frase] Isso é duro → Isso é difícil de aceitar
+- Cap. 300 [frase] assuntos celestiais e geografia → astronomia e geografia
+- Cap. 300 [gíria] sorriram amargamente → sorriram sem graça
+
+## Capítulos 301–320
+- Cap. 301 [termo] aspas retas → aspas curvas
+- Cap. 301 [frase] fáceis de os estrangeiros intimidarem → alvo fácil para os estrangeiros
+- Cap. 301 [frase] com os olhos mostrando um significado mais profundo → com um olhar carregado de significado
+- Cap. 301 [frase] Depois de uma ampulheta de tempo → Depois do tempo de uma ampulheta
+- Cap. 302 [termo] aspas retas → aspas curvas
+- Cap. 302 [frase] A sobrancelha de Yue Yun franziu → Yue Yun franziu a testa
+- Cap. 302 [gíria] com piratas? Não havia raciocínio → com piratas? Não havia conversa
+- Cap. 302 [frase] posso ajudar a fazer apresentações → posso intermediar o contato
+- Cap. 303 [termo] aspas retas → aspas curvas
+- Cap. 303 [termo] oficina militar → Arsenal Militar
+- Cap. 303 [valor] calibre .75 → calibre 0,75
+- Cap. 303 [frase] Quando a cavalaria inimiga carregar → Quando a cavalaria inimiga avançar
+- Cap. 303 [frase] haviam atravessado limpo → haviam atravessado de lado a lado
+- Cap. 303 [frase] sua arquearia é incomparável → seu tiro com arco é incomparável
+- Cap. 304 [termo] aspas retas → aspas curvas
+- Cap. 304 [termo] oficina militar/oficina (3×) → Arsenal Militar
+- Cap. 304 [frase] especialistas em arquearia montada → especialistas em tiro com arco a cavalo
+- Cap. 304 [gíria] seu primeiro gosto da futura arma → seu primeiro contato com a futura arma
+- Cap. 304 [termo] residência do príncipe (2×) → residência do Príncipe Qi
+- Cap. 304 [termo] províncias do sul → prefeituras do sul
+- Cap. 304 [gíria] Não provoque um velho → Não caçoe de um velho
+- Cap. 304 [frase] A inteligência que Wang Xuan trouxera era precisa → As informações que Wang Xuan trouxera eram precisas
+- Cap. 304 [frase] a cavalaria e a arquearia dos bárbaros → a cavalaria e os arqueiros dos bárbaros
+- Cap. 305 [termo] aspas retas → aspas curvas
+- Cap. 305 [termo] Passo de Hulao → Passo Hulao
+- Cap. 305 [frase] um jogador-chave no império → uma figura-chave no império
+- Cap. 305 [frase] Grande construção significava grande dinheiro → Obra grande significava dinheiro grande
+- Cap. 305 [frase] Feng mudou de tópico → Feng mudou de assunto
+- Cap. 305 [frase] capacidade construtiva de Qingzhou → capacidade de construção de Qingzhou
+- Cap. 305 [termo] residência do príncipe → residência do Príncipe Qi
+- Cap. 306 [termo] aspas retas → aspas curvas
+- Cap. 306 [termo] Príncipe de Qingzhou → Príncipe Qi
+- Cap. 306 [frase] daria descarga nos resíduos → levaria os resíduos embora
+- Cap. 306 [gíria] Suspiro, Vossa Alteza → Ai, Vossa Alteza
+- Cap. 306 [termo] residência do príncipe → residência do Príncipe Qi
+- Cap. 306 [termo] sua princesa → sua princesa consorte
+- Cap. 306 [frase] Chang'an nem é melhor que Qingzhou mais → Chang'an já nem é melhor que Qingzhou
+- Cap. 307 [termo] aspas retas → aspas curvas
+- Cap. 307 [frase] A seca resultante cortou as colheitas → A seca resultante reduziu as colheitas
+- Cap. 307 [termo] arquivo científico → Cristal da Ciência
+- Cap. 307 [termo] saiu da residência → saiu da residência do Príncipe Qi
+- Cap. 307 [gíria] tiraria vantagem/tirar vantagem → se aproveitaria/se aproveitar
+- Cap. 308 [termo] aspas retas → aspas curvas
+- Cap. 308 [frase] proibindo a extorsão de preços em aves → proibindo preços abusivos para aves
+- Cap. 308 [frase] melhores fritos por imersão → melhores bem fritos
+- Cap. 308 [frase] estação de fritura → banca de fritura
+- Cap. 308 [termo] conselheiro-chefe → Administrador-Chefe
+- Cap. 308 [termo] 200 tornos/brocas movidas → 200 furadeiras/elas movidas
+- Cap. 308 [termo] oficina militar → Arsenal Militar
+- Cap. 309 [termo] aspas retas → aspas curvas
+- Cap. 309 [frase] instalação de refeições adequada → refeitório adequado
+- Cap. 309 [termo] oficina militar/oficina (3×) → Arsenal Militar
+- Cap. 309 [gíria] não podemos cortar caminho → não podemos pular etapas
+- Cap. 309 [frase] serão sua linha de vida → serão sua garantia de sobrevivência
+- Cap. 309 [gíria] coçando de inveja → morrendo de inveja
+- Cap. 309 [frase] Fiquem mais apertados → Apertem a formação
+- Cap. 310 [termo] aspas retas → aspas curvas
+- Cap. 310 [frase] cavalaria bárbara em carga/cargas de cavalaria → avanço da cavalaria bárbara/avanços de cavalaria
+- Cap. 310 [termo] formação em quadrado oco → formação quadrada oca
+- Cap. 310 [termo] salva lateral (2×) → bordada
+- Cap. 310 [frase] tática de atraso → manobra para ganhar tempo
+- Cap. 310 [frase] o saldo nos outros → o número de mortos nos outros
+- Cap. 311 [termo] aspas retas → aspas curvas
+- Cap. 311 [coerência] Zhu Siwu → Zhu Wuliu
+- Cap. 311 [frase] marchar em passo → marchar no passo
+- Cap. 311 [termo] capitães ousados → Capitães Valentes
+- Cap. 311 [termo] caixa de areia (3×) → maquete (em caixa de areia)
+- Cap. 311 [termo] formação em quadrado oco → formação quadrada oca
+- Cap. 311 [frase] Contra a arquearia bárbara → Contra os arqueiros bárbaros
+- Cap. 311 [frase] limpar o campo de batalha → varrer o campo de batalha
+- Cap. 312 [termo] aspas retas → aspas curvas
+- Cap. 312 [termo] quadrado oco (3×) → formação quadrada oca
+- Cap. 312 [termo] caixa de areia → maquete
+- Cap. 312 [frase] carregar em formação apertada → avançar em formação cerrada
+- Cap. 312 [frase] simulação de batalha simulada → batalha simulada
+- Cap. 312 [gíria] alimentá-los com colher → dar tudo mastigado
+- Cap. 312 [termo] residência do príncipe → residência do Príncipe Qi
+- Cap. 312 [termo] Academia do Exército → Academia Militar
+- Cap. 313 [termo] aspas retas → aspas curvas
+- Cap. 313 [frase] fumos tóxicos → vapores tóxicos
+- Cap. 313 [frase] Conhecimento de livro está morto até você trazê-lo à vida → Conhecimento de livro é morto até ganhar vida na prática
+- Cap. 313 [gíria] Exatamente certo → Isso mesmo
+- Cap. 313 [frase] Faz um tempo desde que verifiquei → Faz tempo que não venho ver
+- Cap. 313 [termo] residência do príncipe → residência do Príncipe Qi
+- Cap. 313 [gíria] falando grande → se gabando
+- Cap. 313 [termo] nenhum grau → nenhum título
+- Cap. 314 [termo] aspas retas → aspas curvas
+- Cap. 314 [frase] pontos quentes para secas → regiões propensas a secas
+- Cap. 314 [frase] Fome de Henan → Fome em Henan
+- Cap. 314 [frase] comércio baseado em escambo → comércio por escambo
+- Cap. 314 [termo] filho secundário → filho de concubina
+- Cap. 314 [gíria] cachorrinhos do Rei de Chu → capachos do Rei de Chu
+- Cap. 314 [frase] dúvida: fala após "ele disse:" ausente na fonte; mantida lacuna sem inventar texto
+- Cap. 315 [termo] aspas retas → aspas curvas
+- Cap. 315 [frase] Ele estava começando a duvidar (referente ambíguo) → Cao Zhengyang estava começando a duvidar
+- Cap. 315 [frase] foram alvejados em pedaços → foram crivados de tiros
+- Cap. 315 [gíria] Qual é seu ponto? → Aonde você quer chegar?
+- Cap. 315 [gíria] minha linha de base → meu limite inegociável
+- Cap. 315 [gíria] mudou de marcha → mudou de rumo
+- Cap. 315 [frase] toneladas de propriedade → montanhas de bens
+- Cap. 316 [termo] aspas retas → aspas curvas
+- Cap. 316 [frase] atmosfera na câmara → atmosfera no escritório
+- Cap. 316 [frase] haviam embalado a guerra → haviam apresentado a guerra
+- Cap. 316 [frase] já espiara além do horizonte → já enxergara além do horizonte
+- Cap. 316 [frase] reunião escalasse tão rapidamente → reunião tomasse esse rumo tão rapidamente
+- Cap. 316 [gíria] camelo em declínio/juntando-se ao seu campo → camelo magro/entrando para o seu lado
+- Cap. 316 [frase] Com os dois hóspedes ido → Com a saída dos dois hóspedes
+- Cap. 316 [termo] residência do príncipe → residência do Príncipe Qi
+- Cap. 316 [frase] apagão de notícias → bloqueio de notícias
+- Cap. 316 [frase] As sobrancelhas de Xiao Ming franziram → Xiao Ming franziu a testa
+- Cap. 317 [termo] aspas retas → aspas curvas
+- Cap. 317 [frase] onda quebrando através de tudo → onda arrasando tudo
+- Cap. 317 [termo] guardas imperiais (2×) → Guarda Imperial
+- Cap. 317 [frase] empurrando os limites da lealdade → testando os limites da lealdade
+- Cap. 317 [frase] franziu Fei Yue'er → disse Fei Yue'er, franzindo a testa
+- Cap. 317 [frase] situação poderia ficar confusa → situação poderia sair do controle
+- Cap. 317 [coerência] Yongzhou (2×) → Jizhou
+- Cap. 317 [termo] guardas secretos (2×) → Guardas Secretos
+- Cap. 317 [gíria] despachar a corte → se livrar da corte
+- Cap. 317 [frase] deixou Xiao Ming para trás com uma silhueta sombria → se afastou, a silhueta sombria
+- Cap. 318 [termo] aspas retas → aspas curvas
+- Cap. 318 [frase] olhos estavam quentes de emoção → olhos estavam marejados de emoção
+- Cap. 318 [frase] homem de ferro e aço → homem de ferro
+- Cap. 318 [gíria] alimentarei aqueles bastardos aos peixes → darei aqueles bastardos de comer aos peixes
+- Cap. 318 [termo] oficina militar → Arsenal Militar
+- Cap. 318 [termo] residência do príncipe → residência do Príncipe Qi
+- Cap. 318 [termo] Era das Explorações → Era das Grandes Navegações
+- Cap. 319 [termo] aspas retas → aspas curvas
+- Cap. 319 [frase] olho afiado → olhar aguçado
+- Cap. 319 [frase] linha de vida dos Wokou → ponto vital dos Wokou
+- Cap. 319 [frase] armazém de armazenamento no escritório → armazém do escritório
+- Cap. 319 [frase] mova estas sementes/faça-as plantar → leve estas sementes/mande plantá-las
+- Cap. 319 [frase] plantio selvagem de batata → plantio de batata em campo aberto
+- Cap. 320 [termo] aspas retas → aspas curvas
+- Cap. 320 [frase] riu impotente → riu sem jeito
+- Cap. 320 [frase] fizeram seu caminho de volta → voltaram
+- Cap. 320 [frase] franzindo profundamente → franzindo a testa, preocupado
+- Cap. 320 [frase] coletando inteligência → coletando informações
+- Cap. 320 [frase] liderou a carga → liderou o ataque
+- Cap. 320 [gíria] companheiro de equipe porco ainda era um companheiro de equipe → aliado incompetente ainda era um aliado
+- Cap. 320 [termo] residência do príncipe → residência do Príncipe Qi
+
+## Capítulos 321–340
+- Cap. 321 [termo] aspas retas → aspas curvas
+- Cap. 321 [frase] olhos eram afiados e alertas → olhar era aguçado e alerta
+- Cap. 321 [gíria] só para salvar a face → só para não perder a face
+- Cap. 321 [gíria] Você tem espinha dorsal → Você tem fibra
+- Cap. 321 [frase] começando a soltar → começando a delegar
+- Cap. 321 [frase] claramente segurando algo → claramente querendo dizer algo
+- Cap. 321 [frase] intimidou Lu Luo novamente → implicou com Lu Luo de novo
+- Cap. 321 [frase] Não estou com humor → Não estou de humor
+- Cap. 322 [termo] aspas retas → aspas curvas
+- Cap. 322 [coerência] território do príncipe / viu o príncipe → território do Príncipe Qi / viu o Príncipe Qi
+- Cap. 322 [frase] vença uma grande vitória → conquiste uma grande vitória
+- Cap. 322 [frase] tesouro ficando baixo → tesouro escasso
+- Cap. 322 [frase] pensamento muito à frente → muito adiante do seu tempo
+- Cap. 322 [frase] fazer pleno uso de → aproveitar ao máximo
+- Cap. 322 [frase] adquirir propriedade → adquirir imóveis
+- Cap. 322 [termo] armas frias e quentes → armas brancas e de fogo
+- Cap. 322 [frase] colocando em bom uso → pondo em prática
+- Cap. 322 [termo] oficina militar → Arsenal Militar
+- Cap. 322 [frase] para ofensa → para o ataque
+- Cap. 322 [frase] carros implantados → carros posicionados
+- Cap. 322 [frase] inimigo começasse a quebrar/carregariam para fora → formação inimiga começasse a ruir/sairiam em carga
+- Cap. 323 [termo] aspas retas → aspas curvas
+- Cap. 323 [termo] soldados de mosquete/lutadores de espada e escudo → mosqueteiros/combatentes de espada e escudo
+- Cap. 323 [frase] rapidamente implantados → posicionados rapidamente
+- Cap. 323 [coerência] outras províncias → outras prefeituras
+- Cap. 323 [coerência] residência do príncipe → residência do Príncipe Qi
+- Cap. 323 [frase] colocar ideias em ação → pôr ideias em prática
+- Cap. 323 [frase] cultivo de culturas → cultivo das plantações
+- Cap. 323 [frase] construir fundações fortes → consolidar as bases
+- Cap. 323 [termo] escritório do governador → Gabinete do Governador
+- Cap. 323 [frase] lutando para processar a ideia → tentava assimilar a ideia
+- Cap. 323 [frase] registro grosso listando → volumoso registro com
+- Cap. 323 [gíria] cada caminho da vida → todas as profissões
+- Cap. 323 [frase] significassem tudo → valessem acima de tudo
+- Cap. 324 [termo] aspas retas → aspas curvas
+- Cap. 324 [coerência] Aldeia da Família Zhu (2×) → Aldeia Zhujia
+- Cap. 324 [frase] estava apenas derivando → estava apenas deixando o tempo passar
+- Cap. 324 [frase] juntar-se ao governo → ingressar no governo
+- Cap. 324 [frase] não era só sobre riqueza — era sobre glória → não se tratava só de riqueza, mas de glória
+- Cap. 324 [frase] calor consistente/olhos vagamente → aquecimento constante/olhos, distraído
+- Cap. 324 [coerência] pelo príncipe/nosso príncipe/o príncipe (4×) → pelo Príncipe Qi/nosso Príncipe Qi/o Príncipe Qi
+- Cap. 324 [gíria] atingiram um nervo → tocaram num ponto sensível
+- Cap. 324 [frase] poderia se tornar um passivo → poderia virar um problema
+- Cap. 324 [termo] Ping Family Lane → Beco da Família Ping
+- Cap. 324 [frase] movimento mais inteligente já fez → decisão mais inteligente já tomou
+- Cap. 324 [frase] relatar ao Pai → informar meu pai
+- Cap. 324 [frase] Com prova/apoiaria mover ativos → Com essa prova/apoiaria a transferência de bens
+- Cap. 325 [termo] aspas retas → aspas curvas
+- Cap. 325 [coerência] residência do príncipe → residência do Príncipe Qi
+- Cap. 325 [frase] crise encarando-o/carregando para a frente cegamente → crise diante dele/avançava às cegas
+- Cap. 325 [frase] exército amarrada lidando → ocupado lidando
+- Cap. 325 [frase] despejar fundos → investir fundos
+- Cap. 325 [frase] implantar todo o exército/já se implantaram → deslocar todo o exército/já se deslocaram
+- Cap. 325 [frase] empurrar em direção a → avançar rumo a
+- Cap. 325 [frase] entregue a galope total → trazido a galope
+- Cap. 325 [coerência] imperador → Imperador
+- Cap. 325 [frase] derrubar a rebelião → sufocar a rebelião
+- Cap. 325 [frase] está favorecendo novamente → está sendo parcial de novo
+- Cap. 325 [termo] Guardas Imperiais → Guarda Imperial
+- Cap. 325 [frase] oportunidade/impulso massivo → enorme oportunidade/reforço populacional
+- Cap. 325 [gíria] uma história diferente → outra história
+- Cap. 325 [termo] soldados/tropas de mosquete → mosqueteiros
+- Cap. 325 [coerência] cada província (2×) → cada prefeitura
+- Cap. 325 [frase] logística mais suave → fluindo melhor
+- Cap. 325 [frase] administraria o quadro geral → cuidaria do panorama geral
+- Cap. 325 [frase] tropas só estivera usando → só estavam usando
+- Cap. 326 [termo] aspas retas → aspas curvas
+- Cap. 326 [termo] tropas/unidades de mosquete → mosqueteiros
+- Cap. 326 [frase] cavalaria empurrando tão longe → avançando tanto
+- Cap. 326 [gíria] manter um olhar atento → ficar de olho
+- Cap. 326 [frase] cavalos despojados ao essencial → só o equipamento essencial
+- Cap. 326 [frase] saudação afiada → saudação marcial
+- Cap. 326 [frase] assentiu em voz alta → respondeu em voz alta
+- Cap. 326 [frase] plano resolvido → plano definido
+- Cap. 326 [frase] estacionar nosso exército → aquartelar nosso exército
+- Cap. 326 [frase] público ansioso → população apreensiva
+- Cap. 326 [frase] ousa mirar/mirando → ousa atacar/alvo deve ser
+- Cap. 326 [termo] Guardas Imperiais → Guarda Imperial
+- Cap. 326 [coerência] ira do príncipe → ira do Príncipe Yong
+- Cap. 326 [frase] tornara inchado → ficara obeso
+- Cap. 326 [frase] séquito massivo → enorme número de seguidores
+- Cap. 326 [termo] aproveitadores → especuladores
+- Cap. 326 [frase] socorro ao desastre → socorrer as vítimas da calamidade
+- Cap. 326 [frase] colheita massiva/Grão é abundante → colheita enorme/Há grão de sobra
+- Cap. 326 [coerência] império → Império
+- Cap. 326 [frase] fazer seu caminho às muralhas → seguir para as muralhas
+- Cap. 326 [frase] engajados em batalha/não engajaram → travavam batalha/não entraram em combate
+- Cap. 326 [frase] fogo de flechas → chuva de flechas
+- Cap. 326 [frase] quebraram fileiras → romperam a formação
+- Cap. 326 [frase] derrubando retardatários → abatendo os que ficavam para trás
+- Cap. 327 [termo] aspas retas → aspas curvas
+- Cap. 327 [frase] Relatando, senhor → Apresentando relatório, senhor
+- Cap. 327 [frase] entregando atualizações urgentes → trazendo relatórios urgentes
+- Cap. 327 [frase] olhos se iluminaram com reconhecimento → brilharam ao reconhecer o nome
+- Cap. 327 [frase] coletar inteligência (2×) → coletar informações
+- Cap. 327 [gíria] temperamento quente → temperamento explosivo
+- Cap. 327 [frase] Já expusemos seus movimentos → Já descobrimos os movimentos deles
+- Cap. 327 [frase] pesquisaram a área → reconheceram a área
+- Cap. 327 [frase] passar por este passo → por esta passagem
+- Cap. 327 [termo] pontos de estrangulamento → pontos de passagem obrigatória
+- Cap. 327 [frase] ataques com muito suprimento → incursões que exigem muitos suprimentos
+- Cap. 327 [frase] carregava o risco sério → trazia o sério risco
+- Cap. 327 [frase] começar a se montar na área → tomar posição na área
+- Cap. 327 [frase] rajadas curtas → arrancadas curtas
+- Cap. 327 [frase] suposição de pior caso → estimativa mais pessimista
+- Cap. 327 [frase] pressionando firmemente para a frente → avançando sem parar
+- Cap. 327 [frase] liderar a missão → comandar a vanguarda da missão
+- Cap. 327 [frase] fornecera uma abertura → abrira uma brecha
+- Cap. 327 [frase] era toda sobre saquear → tinha um único objetivo: saquear
+- Cap. 327 [gíria] região fora limpa → saqueada até não restar nada
+- Cap. 327 [frase] guiar o caminho → mostrar o caminho
+- Cap. 327 [frase] nome queimado em pesadelos → gravado a fogo em pesadelos
+- Cap. 327 [frase] aguardando mais inteligência → mais informações
+- Cap. 327 [frase] Os locais todos fugiram → Os moradores fugiram todos
+- Cap. 327 [frase] malícia calculista → malícia calculada
+- Cap. 327 [frase] pesquisar flancos/estejamos livres → vasculhar flancos/estiver tudo limpo
+- Cap. 328 [termo] aspas retas → aspas curvas
+- Cap. 328 [frase] estava calmamente, esperando → aguardava calmamente
+- Cap. 328 [frase] ganhou uma profunda apreciação → passou a valorizar profundamente
+- Cap. 328 [frase] rotas ásperas → rotas difíceis
+- Cap. 328 [frase] trombeta rítmica → toque ritmado de trombeta
+- Cap. 328 [frase] carro quadrado deslocado/cobertura de fogo → carro em forma de caixa desencontrado/campo de tiro
+- Cap. 328 [frase] arreios desanexados → desatrelados
+- Cap. 328 [termo] portadores de escudo → combatentes de escudo
+- Cap. 328 [termo] tropas de mosquete → mosqueteiros
+- Cap. 328 [frase] canhões espiavam → despontavam
+- Cap. 328 [frase] prontos para carregar → prontos para a carga
+- Cap. 328 [frase] dez mil/três mil de cavalaria → dez mil/três mil cavaleiros
+- Cap. 328 [frase] Sem cinco vezes seu número → Sem vantagem de cinco para um
+- Cap. 328 [frase] falange apertada → falange cerrada
+- Cap. 328 [gíria] aninhados/mal tapar seus dentes → no centro/mal dariam para o buraco do dente
+- Cap. 328 [frase] caractere ousado → caractere bem visível
+- Cap. 328 [frase] Carga! → À carga!
+- Cap. 328 [frase] arquearia envolvente/salva quebraria/varreria → ataques envolventes de arqueiros/romperia/entraria varrendo
+- Cap. 328 [frase] cavalaria em carga → cavalaria que avançava
+- Cap. 328 [frase] Mais tiros estavam vindo → Mais tiros viriam
+- Cap. 329 [termo] aspas retas → aspas curvas
+- Cap. 329 [termo] fogo de salva em três estágios → fogo em salvas de três fileiras
+- Cap. 329 [termo] tropas de mosquete → mosqueteiros
+- Cap. 329 [frase] cavaleiros em carga/carregando atrás → que avançavam/que vinha atrás em carga
+- Cap. 329 [frase] rugido se juntou à briga → entrou na batalha
+- Cap. 329 [frase] ficou congelado → ficou paralisado
+- Cap. 329 [frase] carga de flanqueamento → avanço pelos flancos
+- Cap. 329 [frase] janela estreita → breve intervalo
+- Cap. 329 [frase] sustentava poder de fogo → mantinha o poder de fogo
+- Cap. 329 [frase] assalto quebrou → ataque ruiu
+- Cap. 329 [gíria] como fogo selvagem → como fogo em palha seca
+- Cap. 329 [frase] Carga!/carregar novamente → À carga!/avançar novamente
+- Cap. 329 [frase] espiou através de telescópio → observou pelo telescópio
+- Cap. 329 [frase] barragem/chovendo ferro → bombardeio/fazendo chover ferro
+- Cap. 329 [frase] linhas apertadas enquanto carregavam → fileiras cerradas na carga
+- Cap. 329 [frase] inimigo quebrado → inimigo destroçado
+- Cap. 329 [frase] três mil de cavalaria/colapsaram → três mil cavaleiros/entraram em colapso
+- Cap. 330 [termo] aspas retas → aspas curvas
+- Cap. 330 [frase] carga imparável/marca de invencibilidade → avanço imparável/símbolo de invencibilidade
+- Cap. 330 [frase] varrendo de ambos os flancos → avançando por ambos os flancos
+- Cap. 330 [frase] cortando selvagemente através das tropas → abrindo caminho a golpes entre as tropas
+- Cap. 330 [frase] cadáveres alinhando a estrada → enfileirados ao longo da estrada
+- Cap. 330 [frase] memória o levou à raiva → o encheu de fúria
+- Cap. 330 [frase] Massacre vinha facilmente → Massacrar era fácil
+- Cap. 330 [frase] carregou/carregando direto → avançou/avançando direto
+- Cap. 330 [frase] haviam falhado com seu povo → haviam abandonado seu povo
+- Cap. 330 [frase] voz rachou de gritar → ficou rouca de tanto gritar
+- Cap. 330 [frase] sabres erguidos e trovejando → de sabres erguidos, avançando como trovão
+- Cap. 330 [frase] cavalaria enxameou/apertados → avançou em massa/amontoados
+- Cap. 330 [frase] Lâminas balançaram → cortaram o ar
+- Cap. 330 [frase] formação quebrou/quebrou em caos/caído em caos → se rompeu/entrou em caos
+- Cap. 330 [frase] puxão afiado nas rédeas → puxão firme
+- Cap. 330 [frase] colidiram/lâminas atingindo → se chocaram/lâminas se chocando
+- Cap. 330 [frase] guerreiro endurecido/igualou golpe por golpe → veterano/acompanhava golpe a golpe
+- Cap. 330 [termo] tropas de mosquete → mosqueteiros
+- Cap. 330 [frase] Ele começou para a frente → fez menção de avançar
+- Cap. 330 [frase] cruzaram caminhos → se cruzaram
+- Cap. 330 [gíria] montanha de dívida de sangue/recuperá-la → dívida de sangue imensa/cobrá-la
+- Cap. 331 [termo] aspas retas → aspas curvas
+- Cap. 331 [termo] estações de retransmissão/retransmissão → estações de correio/correio
+- Cap. 331 [coerência] Mansão do Governador (2×) → Gabinete do Governador
+- Cap. 331 [frase] aniquilamento campal → aniquilação em campo aberto
+- Cap. 331 [frase] vitória verdadeira e total → completa e incontestável
+- Cap. 331 [coerência] Salão do Governador → salão do Gabinete do Governador
+- Cap. 331 [termo] forte de carros → fortaleza de carros
+- Cap. 331 [frase] assalto direto/liderar o assalto → ataque direto/encabeçar o ataque
+- Cap. 331 [termo] guarda imperial/guardas imperiais → Guarda Imperial
+- Cap. 331 [frase] neste caso de Jizhou → nesta questão de Jizhou
+- Cap. 331 [gíria] apunhaladas pelas costas → traições pelas costas
+- Cap. 331 [frase] perdê-las em nome de outra pessoa → lutando por outro
+- Cap. 331 [gíria] usado como lâmina de outro → usado como arma de outro
+- Cap. 331 [frase] temperaria suas tropas → forjaria suas tropas
+- Cap. 331 [frase] números por si só → pura superioridade numérica
+- Cap. 331 [frase] desgastar por atrito → numa guerra de atrito
+- Cap. 331 [frase] comoção surgiu → ouviu-se uma comoção
+- Cap. 331 [frase] flutuava. Pairando → flutuava, pairando
+- Cap. 331 [frase] estender por um fator de cinco → multiplicar por cinco
+- Cap. 331 [frase] limite rígido → limite intransponível
+- Cap. 332 [termo] aspas retas → aspas curvas
+- Cap. 332 [frase] Lin congelou → ficou paralisado
+- Cap. 332 [frase] flutuava firmemente → seguia flutuando
+- Cap. 332 [frase] amarrara longa o bastante → deixara a corda longa o bastante
+- Cap. 332 [frase] desenvolvimento adicional → mais desenvolvimento
+- Cap. 332 [frase] pegar direções de vento → aproveitar ventos de direções diferentes
+- Cap. 332 [frase] andar de balão → voar de balão
+- Cap. 332 [gíria] Estou ansioso por isso → Quero ver isso
+- Cap. 332 [frase] tecnologia não estava lá → ainda não existia
+- Cap. 332 [frase] altitude/agilidade fracas → limitadas
+- Cap. 332 [frase] derivar impotente → ficar à deriva, impotente
+- Cap. 332 [frase] Some-se a isso → Somando-se a isso
+- Cap. 332 [frase] quantos olhos atrairia → quantos olhares
+- Cap. 332 [frase] pessoas-chave → pessoas importantes
+- Cap. 332 [frase] ao ser pioneiro do voo → pioneiro do voo
+- Cap. 332 [frase] voo pronto/capaz de levar passageiros → voo com passageiros
+- Cap. 332 [frase] embalar o balão → dobrar e guardar o balão
+- Cap. 332 [frase] pessoas enxameavam → se aglomeravam
+- Cap. 332 [frase] esclarecer a compreensão pública → ampliar a compreensão do público
+- Cap. 332 [frase] respeito se instalou → tomou conta deles
+- Cap. 332 [termo] anel protetor → cordão de proteção
+- Cap. 332 [gíria] não é só para exibição → não serve só de enfeite
+- Cap. 333 [termo] aspas retas → aspas curvas
+- Cap. 333 [frase] se tornou tendência e moda → virou moda
+- Cap. 333 [gíria] não muito certa da cabeça → meio maluca
+- Cap. 333 [gíria] queixo quase caiu → ficou de queixo caído
+- Cap. 333 [frase] esfera maciça → enorme esfera
+- Cap. 333 [coerência] Vinho Branco Qingzhou Embriagado → vinho Qingzhou Embriagado
+- Cap. 333 [frase] pela palavra de outros → por indicação de outros
+- Cap. 333 [frase] reportavam notícias para longe → espalhavam notícias ao longe
+- Cap. 333 [frase] tarefa deixada para → tarefa a cargo de
+- Cap. 333 [frase] ostentava o título de Presidente → ainda era presidente
+- Cap. 333 [coerência] residência do Príncipe → residência do Príncipe Qi
+- Cap. 333 [frase] Câmara não tinha voz/Correndo imediatamente → não decidia/Correu imediatamente
+- Cap. 333 [termo] colocações de anúncio → espaços de anúncio
+- Cap. 333 [frase] era faminta por informação → era carente de informação
+- Cap. 333 [frase] transferiu a tecnologia/não menos que → repassou/pelo menos
+- Cap. 333 [frase] disse suavemente → disse, tranquilizador
+- Cap. 333 [frase] podia abrigar espaços → podia comportar espaços
+- Cap. 333 [gíria] bolsos fundos → bolsos cheios
+- Cap. 333 [frase] fluxo de mercadores → movimento de mercadores
+- Cap. 333 [frase] uniformes personalizados → uniformes sob medida
+- Cap. 334 [termo] aspas retas → aspas curvas
+- Cap. 334 [frase] notas de cinquenta mil taéis → notas no valor de cinquenta mil taéis
+- Cap. 334 [frase] uso público/ganho privado/reportada ao escritório → uso coletivo/ganho pessoal/prestada em contas ao governo
+- Cap. 334 [frase] assentiu em concordância → assentiu, concordando
+- Cap. 334 [termo] oficina têxtil → fábrica têxtil
+- Cap. 334 [termo] chefe/escritório administrativo → diretor/administração
+- Cap. 334 [coerência] guardar a prata → guardar as notas
+- Cap. 334 [frase] atmosfera de aprendizagem → ambiente de estudos
+- Cap. 334 [termo] escritório de comando → posto de comando
+- Cap. 334 [frase] gangue montada no último minuto → bando reunido às pressas
+- Cap. 334 [frase] trinta mil tropas → trinta mil homens
+- Cap. 334 [frase] esses caras → esses sujeitos
+- Cap. 334 [gíria] Batalhão tão podre → em frangalhos
+- Cap. 334 [termo] folha de pagamento → folha de soldo
+- Cap. 334 [frase] força de combate/desabariam → poder de combate/ruiriam
+- Cap. 334 [frase] todo comandante se envolvia nisso → todos os comandantes faziam isso
+- Cap. 334 [gíria] governava com punho de ferro → comandava com mão de ferro
+- Cap. 334 [frase] roubando salários → embolsando o soldo
+- Cap. 334 [frase] militares purificados/cruzar aquela linha → efetivos saneados/ultrapassar esse limite
+- Cap. 334 [frase] resto dos militares → restante das forças militares
+- Cap. 334 [frase] multidão de uniforme → turba de uniforme
+- Cap. 334 [termo] Os Guardas → A Guarda Imperial
+- Cap. 334 [frase] quebrarmos o cerco → rompermos o cerco
+- Cap. 334 [frase] olhar afiado → olhar aguçado
+- Cap. 334 [gíria] Cuspo! → Bah!
+- Cap. 334 [frase] latir para o Exército → falar assim com o Exército
+- Cap. 334 [frase] quem é maior → quem é mais importante
+- Cap. 334 [frase] intenção assassina em cada olhar → olhar assassino em cada rosto
+- Cap. 335 [termo] aspas retas → aspas curvas
+- Cap. 335 [frase] olhos afiados como lâminas → olhar cortante como lâmina
+- Cap. 335 [frase] latiu He Kui → berrou He Kui
+- Cap. 335 [frase] aura perigosa/possuiria → ar perigoso/teria
+- Cap. 335 [frase] surra adequada/quadro maior → boa surra/panorama geral
+- Cap. 335 [frase] levantar o cerco → romper o cerco
+- Cap. 335 [frase] He Kui zombou → deu um sorriso de escárnio
+- Cap. 335 [gíria] estômago cheio de raiva → fervendo de raiva
+- Cap. 335 [frase] força quebrada/montada/amargo → destroçada/reunida/ressentido
+- Cap. 335 [termo] soldados mosqueteiros → mosqueteiros
+- Cap. 335 [termo] vagões de suprimento → carroças de suprimentos
+- Cap. 335 [frase] arrastando famílias enquanto se arrastavam → conduzindo famílias, arrastando-se
+- Cap. 335 [frase] falha em responder → omissão
+- Cap. 335 [frase] esperava confiantemente a força chegar → aguardava confiante a chegada
+- Cap. 335 [frase] valor queimado em ossos → gravado nos ossos
+- Cap. 335 [frase] carregar primeiro → atacar na frente
+- Cap. 335 [frase] lei de ferro → lei férrea
+- Cap. 335 [frase] arma que os quebrara → que os dobrara
+- Cap. 336 [termo] aspas retas → aspas curvas
+- Cap. 336 [frase] vítimas do desastre → vítimas da calamidade
+- Cap. 336 [coerência] Cidade de Yunzhou/Cangzhou → cidade de Yunzhou/Cangzhou
+- Cap. 336 [frase] pão no vapor → pão cozido no vapor
+- Cap. 336 [gíria] arrepiando-lhes a pele → de arrepiar
+- Cap. 336 [frase] franziu profundamente a testa → franziu a testa, preocupado
+- Cap. 336 [coerência] o governador → o Governador
+- Cap. 336 [coerência] mansão do governador → Gabinete do Governador
+- Cap. 336 [termo] depósitos de comida → depósitos de grãos
+- Cap. 336 [frase] bem maior → bem comum
+- Cap. 336 [frase] quatorze mil tropas → quatorze mil homens
+- Cap. 336 [frase] linha vital → artéria vital
+- Cap. 336 [frase] onda maciça → enorme onda
+- Cap. 336 [frase] visão colocou pressão → pôs pressão
+- Cap. 336 [frase] dez metros fora da cidade → dez metros da cidade
+- Cap. 336 [frase] olhos ficaram afiados → olhar ficou cortante
+- Cap. 336 [frase] franziu a testa para ele → franziu a testa, encarando-o
+- Cap. 337 [termo] aspas retas → aspas curvas
+- Cap. 337 [coerência] Cidade de Yunzhou → cidade de Yunzhou
+- Cap. 337 [frase] vítimas de/do desastre → vítimas da calamidade
+- Cap. 337 [frase] guardou sua expressão arrogante → abandonou o ar arrogante
+- Cap. 337 [frase] quadro maior/ajuda seus inimigos → panorama geral/favorece o inimigo
+- Cap. 337 [frase] mar infinito de pessoas → mar sem fim
+- Cap. 337 [frase] tentou testá-lo → o pôs à prova
+- Cap. 337 [frase] rosto mudou → expressão mudou
+- Cap. 337 [frase] desastre em Jizhou → calamidade em Jizhou
+- Cap. 337 [gíria] mostrara suas verdadeiras cores → sua verdadeira face
+- Cap. 337 [frase] alcançar o trono → tomar o trono
+- Cap. 337 [gíria] cruzada aquela linha → cruzado aquele limite
+- Cap. 337 [frase] questão nas mentes → pensamento na mente
+- Cap. 337 [frase] suspirou em seu coração → suspirou intimamente
+- Cap. 337 [frase] bufou friamente → bufou com frieza
+- Cap. 337 [coerência] império → Império
+- Cap. 337 [frase] noite ficou mais profunda → noite avançou
+- Cap. 337 [frase] ansioso para atacar → ter pressa de atacar
+- Cap. 337 [frase] mexer com os bárbaros → provocar os bárbaros
+- Cap. 337 [frase] multidão maciça → enorme multidão
+- Cap. 338 [termo] aspas retas → aspas curvas
+- Cap. 338 [coerência] Cidade de Yunzhou → cidade de Yunzhou
+- Cap. 338 [frase] vítimas do/de desastre → vítimas da calamidade
+- Cap. 338 [frase] onda maciça → enorme onda
+- Cap. 338 [frase] canto alto de galo → canto forte
+- Cap. 338 [frase] totalmente vestido com armadura → vestindo armadura completa
+- Cap. 338 [frase] forças espalhadas → forças sobrecarregadas
+- Cap. 338 [frase] calor se ergueu em seu coração → sentiu o coração aquecer
+- Cap. 338 [frase] políticas favoráveis ao povo → em favor do povo
+- Cap. 338 [gíria] povo atrás de mim → povo ao meu lado
+- Cap. 338 [frase] moral desabará → moral ruirá
+- Cap. 338 [frase] juntou as mãos → juntou as mãos em reverência
+- Cap. 338 [frase] falem honestamente → falem com franqueza
+- Cap. 338 [termo] acampamento principal → posto de comando
+- Cap. 338 [frase] pequeno monte sendo atacado → pequeno morro atacado
+- Cap. 338 [frase] apertaram suas armas → agarraram suas armas
+- Cap. 338 [frase] canhões trovejaram à vida → trovejaram
+- Cap. 338 [frase] congelaram de medo → paralisaram de medo
+- Cap. 338 [frase] quebrou a primeira onda → rompeu
+- Cap. 338 [frase] olhou ansiosamente → observou, ansioso
+- Cap. 338 [frase] careciam de espírito → não tinham ânimo
+- Cap. 338 [gíria] podre até o núcleo → podre até a raiz
+- Cap. 338 [frase] rugiu em seu coração → rugiu por dentro
+- Cap. 338 [frase] era profundamente confiável → gozava de total confiança
+- Cap. 338 [frase] lançar um assalto feroz → desferir um ataque feroz
+- Cap. 339 [termo] aspas retas → aspas curvas
+- Cap. 339 [coerência] Cidade de Yunzhou → cidade de Yunzhou
+- Cap. 339 [frase] desdobrou/despachada a milícia → posicionou/enviada
+- Cap. 339 [termo] soldados/tropas mosqueteiras → mosqueteiros
+- Cap. 339 [frase] lâminas afiadas/de prontidão para carregar → sabres afiados/prontos para atacar
+- Cap. 339 [frase] entendia a ordem militar → respeitava a hierarquia militar
+- Cap. 339 [frase] Companheiros aldeões → Conterrâneos
+- Cap. 339 [frase] somos todos pessoas de Jizhou → somos todos de Jizhou
+- Cap. 339 [frase] gritos mais emocionais → carregados de emoção
+- Cap. 339 [frase] No chão → Lá embaixo
+- Cap. 339 [frase] se reuniam através de gritos → se reencontravam aos gritos
+- Cap. 339 [gíria] por um bocado de comida → por um prato de comida
+- Cap. 339 [frase] multidão congelou → ficou paralisada
+- Cap. 339 [frase] frio se infiltrou no coração → arrepio percorreu o coração
+- Cap. 339 [gíria] podre até o núcleo/nos sangram até secar → podre até a raiz/nos sugam até a última gota
+- Cap. 339 [coerência] sétimo príncipe/imperador/império → Sétimo Príncipe/Imperador/Império
+- Cap. 339 [frase] guardas de elite da Guarda → homens da guarda de elite
+- Cap. 339 [frase] voz quebrando de dor → voz embargada pela dor
+- Cap. 339 [frase] canto tomara a decisão por ele → fizera Xiao Ming decidir
+- Cap. 339 [frase] ficou emocionado → ficou exultante
+- Cap. 339 [frase] Carreguem/carregaram/continuava carregando → À carga/avançaram/continuava o avanço
+- Cap. 339 [frase] desabaram num monte → caíram amontoados
+- Cap. 339 [frase] congelou de medo → paralisou de medo
+- Cap. 340 [termo] aspas retas → aspas curvas
+- Cap. 340 [coerência] Cidade de Yunzhou/Portão Norte → cidade de Yunzhou/portão norte
+- Cap. 340 [frase] Rendai-vos e não sereis mortos (3×) → Quem se render não será morto
+- Cap. 340 [frase] onda de fogo de canhão → salva de canhões
+- Cap. 340 [frase] baixas maciças → baixas enormes
+- Cap. 340 [frase] carregou para fora → saiu em carga
+- Cap. 340 [frase] colidissem com a multidão → se chocassem
+- Cap. 340 [frase] onda de maré → onda gigantesca
+- Cap. 340 [frase] observou friamente → observou com frieza
+- Cap. 340 [gíria] encher o estômago → matar a fome
+- Cap. 340 [frase] mesmo canto ecoou → mesmo grito ecoou
+- Cap. 340 [frase] linhas de frente colidindo → vanguarda se chocando
+- Cap. 340 [frase] som do fogo avançando → som dos tiros que avançavam
+- Cap. 340 [frase] esgueirou-se para a multidão → misturou-se à multidão
+- Cap. 340 [frase] olhos relutantes → olhar relutante
+- Cap. 340 [frase] reportou → informou
+- Cap. 340 [frase] guerra pré-moderna → guerra de épocas anteriores
+- Cap. 340 [frase] exército maciço → exército enorme
+- Cap. 340 [frase] maioria de suas pessoas → maioria dos seus homens
+- Cap. 340 [frase] 5.000 tropas/multidões → 5.000 homens/turbas
+- Cap. 340 [frase] descobrir como lidar → decidir o que fazer
+- Cap. 340 [frase] em primeiro lugar → para começar
+- Cap. 340 [gíria] conselho acertara em cheio → fora certeiro
+- Cap. 340 [frase] não eram um ativo → não eram um recurso
+- Cap. 340 [frase] benefício populacional → ganho populacional
+- Cap. 340 [frase] vítimas do desastre → vítimas da calamidade
+- Cap. 340 [frase] usados como ferramentas → usados como instrumentos
+- Cap. 340 [frase] morrerão de mortes horríveis/cheio de buracos → terão mortes horríveis/cheio de brechas
+
+## Capítulos 341–360
+- Cap. 341 [termo] aspas retas → aspas curvas
+- Cap. 341 [coerência] Cidade de Yunzhou/Portão Norte → cidade de Yunzhou/portão norte
+- Cap. 341 [frase] Tal boa fortuna existe?! → Existe mesmo tanta sorte?!
+- Cap. 341 [gíria] através das bocas dos que fugiam → de boca em boca pelos que fugiam
+- Cap. 341 [coerência] Comandante Niu → Comandante Niu Ben
+- Cap. 341 [gíria] gigantesco moedor de carne → enorme matadouro
+- Cap. 341 [coerência] família real → família imperial
+- Cap. 342 [termo] aspas retas → aspas curvas
+- Cap. 342 [coerência] Cidade de Jizhou → cidade de Jizhou
+- Cap. 342 [frase] força maciça/formações maciças → força enorme/formações gigantescas
+- Cap. 342 [gíria] rato preso num saco → rato encurralado
+- Cap. 342 [frase] noventa mil infantaria → noventa mil de infantaria
+- Cap. 342 [frase] Planícies planas como estas são perfeitas → Uma planície aberta como esta é perfeita
+- Cap. 343 [termo] aspas retas → aspas curvas
+- Cap. 343 [frase] formação maciça → formação gigantesca
+- Cap. 343 [coerência] Cidade de Yunzhou → cidade de Yunzhou
+- Cap. 343 [frase] cavalaria enxameante → cavalaria em enxame
+- Cap. 343 [frase] água ao redor de pedra → água ao redor de uma pedra
+- Cap. 343 [gíria] táticas de bater e correr → táticas de atacar e recuar
+- Cap. 343 [frase] linha de comida → linha de suprimento de comida
+- Cap. 343 [frase] olhava curioso ao redor → olhava com curiosidade ao redor
+- Cap. 344 [termo] aspas retas → aspas curvas
+- Cap. 344 [coerência] Cidade de Yunzhou → cidade de Yunzhou
+- Cap. 344 [frase] onda maciça → onda gigantesca
+- Cap. 344 [gíria] tropas lixo → tropas imprestáveis
+- Cap. 344 [gíria] Uma conta de cada vez → Acertaremos uma por uma
+- Cap. 344 [gíria] sem ajuda dos céus, sem apoio da terra → sem ajuda do céu nem da terra
+- Cap. 344 [gíria] quadro maior → panorama geral
+- Cap. 344 [frase] linha de grãos carregada por trabalhadores → grãos transportados por trabalhadores
+- Cap. 345 [termo] aspas retas → aspas curvas
+- Cap. 345 [coerência] Shendu → Shengdu
+- Cap. 345 [coerência] Cidade de Jizhou → cidade de Jizhou
+- Cap. 345 [frase] planícies planas → planícies abertas
+- Cap. 345 [gíria] do que somos feitos → do que somos capazes
+- Cap. 345 [gíria] A maré está virando → O jogo está virando
+- Cap. 345 [frase] soldados portando mosquetes → mosqueteiros
+- Cap. 345 [termo] finta → ataque de diversão
+- Cap. 345 [frase] engajamento → confronto
+- Cap. 346 [termo] aspas retas → aspas curvas
+- Cap. 346 [coerência] Cidade de Jizhou → cidade de Jizhou
+- Cap. 346 [frase] dispositivo atual → disposição atual
+- Cap. 346 [frase] onde as multidões são densas → onde houver maior concentração de inimigos
+- Cap. 346 [termo] couraças prateadas → peitorais prateados
+- Cap. 347 [termo] aspas retas → aspas curvas
+- Cap. 347 [coerência] Cidade de Jizhou → cidade de Jizhou
+- Cap. 347 [coerência] corte real → corte imperial
+- Cap. 347 [gíria] Isso é ruim → Estamos encrencados
+- Cap. 347 [frase] perdesse aquela batalha feio → perdesse feio aquela batalha
+- Cap. 347 [frase] ambição inchando → ambição crescendo
+- Cap. 347 [frase] oficiais amantes da paz → oficiais pacifistas
+- Cap. 348 [termo] aspas retas → aspas curvas
+- Cap. 348 [coerência] Cidade de Jizhou/Residência → cidade de Jizhou/residência
+- Cap. 348 [coerência] governador de Qingzhou/Governador Zhan → prefeito de Qingzhou/Prefeito Zhan
+- Cap. 348 [gíria] assistam aos tigres lutarem → assistir de camarote enquanto eles se matam
+- Cap. 348 [frase] Baixas podiam ser lidáveis → Baixas podiam ser absorvidas
+- Cap. 348 [frase] equipe → criadagem
+- Cap. 348 [frase] como um homem forte ele mesmo → sendo ele próprio um homem forte
+- Cap. 348 [gíria] em primeira mão → de perto
+- Cap. 349 [termo] aspas retas → aspas curvas
+- Cap. 349 [coerência] Governador Zhan → Prefeito Zhan
+- Cap. 349 [coerência] exército real → exército imperial
+- Cap. 349 [gíria] riu de coração → riu com vontade
+- Cap. 349 [frase] separados e fáceis de esmagar → isolados e fáceis de esmagar
+- Cap. 349 [frase] Súditos fortes → Súditos poderosos
+- Cap. 349 [frase] ter egoísmo pessoal → pensar nos meus interesses pessoais
+- Cap. 350 [termo] aspas retas → aspas curvas
+- Cap. 350 [coerência] Governador Zhan → Prefeito Zhan
+- Cap. 350 [frase] congelado em espanto → paralisado de espanto
+- Cap. 350 [frase] incrível demais para eles processarem → tão incrível que mal conseguiam acreditar no que viam
+- Cap. 350 [frase] carreguei através de milhares de tropas → avancei contra milhares de soldados
+- Cap. 350 [frase] poder de fogo que poderia trazer → poder de fogo que conseguiria empregar
+- Cap. 351 [termo] aspas retas → aspas curvas
+- Cap. 351 [coerência] Governador Zhan → Prefeito Zhan
+- Cap. 351 [frase] batalha maciça → batalha gigantesca
+- Cap. 351 [frase] distribuindo soldados → posicionando soldados
+- Cap. 351 [frase] blocos estruturados → blocos organizados
+- Cap. 351 [frase] pegaremos eles → os pegaremos
+- Cap. 351 [frase] Envie bandeiras → Sinalize com bandeiras
+- Cap. 351 [termo] oficial de sinais de bandeira → oficial sinalizador
+- Cap. 351 [frase] tropas mais de elite → tropas de maior elite
+- Cap. 352 [termo] aspas retas → aspas curvas
+- Cap. 352 [termo] oficial de sinais → oficial sinalizador
+- Cap. 352 [frase] desdobrou uma contraformação → dispôs uma formação para contrabalançá-la
+- Cap. 352 [frase] avançaram em onda → avançaram como uma onda
+- Cap. 352 [coerência] fuzis → mosquetes
+- Cap. 352 [frase] linhas de mosquetes → linhas de mosqueteiros
+- Cap. 352 [frase] cavalaria fresca → cavalaria recém-chegada
+- Cap. 353 [termo] aspas retas → aspas curvas
+- Cap. 353 [termo] Preguem esses canhões → Encravem esses canhões
+- Cap. 353 [termo] ouvidos de ignição → orifícios de ignição
+- Cap. 353 [coerência] Tenda Prateada Bárbara → Tenda prateada bárbara
+- Cap. 353 [coerência] bandeira real → estandarte imperial
+- Cap. 353 [termo] oficial de sinais → oficial sinalizador
+- Cap. 353 [frase] artilheiros se rearmaram → artilheiros recarregaram
+- Cap. 354 [termo] aspas retas → aspas curvas
+- Cap. 354 [coerência] palácio do Príncipe Yong → residência do Príncipe Yong
+- Cap. 354 [gíria] riu de coração → riu com vontade
+- Cap. 354 [coerência] servir a um rei → servir ao imperador
+- Cap. 354 [coerência] senhores inúteis → príncipes inúteis
+- Cap. 354 [frase] tinha o terreno alto → estava numa posição elevada
+- Cap. 354 [gíria] pressionar nossa vantagem → aproveitar nossa vantagem
+- Cap. 354 [gíria] conquistaram sua glória → se cobriram de glória
+- Cap. 355 [termo] aspas retas → aspas curvas
+- Cap. 355 [coerência] Cidade de Yunzhou → cidade de Yunzhou
+- Cap. 355 [gíria] em primeira mão → de perto
+- Cap. 355 [frase] Cavalheiros → Senhores
+- Cap. 355 [frase] o passo era defensável → Shanhaiguan era defensável
+- Cap. 355 [frase] tiroteio direto → duelo de artilharia
+- Cap. 355 [frase] irradiou alegria → ficou radiante de alegria
+- Cap. 355 [frase] Macio, gorducho, mimado → Mole, gorducho e mimado
+- Cap. 356 [termo] aspas retas → aspas curvas
+- Cap. 356 [valor] duzentos canhões deixados → duzentos e cinquenta (coerente com caps. 347/355 e livro de valores)
+- Cap. 356 [coerência] família real → família imperial
+- Cap. 356 [coerência] vítimas de desastre → vítimas da calamidade
+- Cap. 356 [frase] usando sua antiguidade → valendo-se de ser mais velho
+- Cap. 356 [gíria] sem movimentos → sem saída
+- Cap. 356 [frase] controlasse o passo → controlasse Shanhaiguan
+- Cap. 357 [termo] aspas retas → aspas curvas (+dup. 360)
+- Cap. 357 [gíria] arma quente → arma cobiçada (+dup. 360)
+- Cap. 357 [gíria] puxando os cordões → mexendo os pauzinhos (+dup. 360)
+- Cap. 357 [gíria] riu de coração → riu com vontade (+dup. 360)
+- Cap. 357 [frase] mérito ofusca o governante → mérito ofusca o soberano (+dup. 360)
+- Cap. 357 [frase] com significado oculto → com um subentendido (+dup. 360)
+- Cap. 357 [frase] entende as coisas → entende como as coisas funcionam (+dup. 360)
+- Cap. 357 [frase] soldados mosqueteiros → mosqueteiros (+dup. 360)
+- Cap. 357 [frase] em má forma → muito enfraquecido (+dup. 360)
+- Cap. 357 [frase] veio andando com sua grande barriga → veio bamboleando com sua barriga enorme (+dup. 360)
+- Cap. 358 [termo] aspas retas → aspas curvas (+dup. 361)
+- Cap. 358 [frase] mais de meia mês → mais de meio mês (+dup. 361)
+- Cap. 358 [frase] o passo mais forte → a passagem mais forte (+dup. 361)
+- Cap. 358 [frase] logo fora do passo → bem diante de Shanhaiguan (+dup. 361)
+- Cap. 358 [frase] canhões atrás do portão → canhões diante do portão (sentido do original) (+dup. 361)
+- Cap. 358 [frase] bagunça retalhada → ficou todo retalhado (+dup. 361)
+- Cap. 359 [termo] aspas retas → aspas curvas (+dup. 362)
+- Cap. 359 [frase] explodidas numa terrível bagunça → ficaram em ruínas sob o fogo (+dup. 362)
+- Cap. 359 [frase] explosão maciça sacudiu todo o passo → explosão gigantesca sacudiu toda Shanhaiguan (+dup. 362)
+- Cap. 359 [frase] confusão em massa → confusão generalizada (+dup. 362)
+- Cap. 359 [frase] quão bagunçada estava a muralha → o estado lastimável da muralha (+dup. 362)
+- Cap. 359 [frase] deixou voar → soltou a catapulta (+dup. 362)
+- Cap. 359 [gíria] coração virou gelo → coração gelou (+dup. 362)
+- Cap. 359 [gíria] seria lavado aqui → seria apagado aqui (+dup. 362)
+- Nota: caps. 360–362 são duplicatas da fonte (357=360, 358=361, 359=362); originais 360–362 não buscados; correções de 357–359 aplicadas também às duplicatas, mantidos os títulos de cada arquivo.
+
+## Capítulos 363–380
+- Cap. 363 [termo] aspas retas → aspas curvas
+- Cap. 363 [gíria] como galinhas sem cabeça → como baratas tontas
+- Cap. 363 [termo] Retomamos o passo → Retomamos Shanhaiguan
+- Cap. 363 [termo] quando o passo fora perdido → quando Shanhaiguan fora perdida
+- Cap. 363 [termo] tomar aquele passo primeiro → tomar Shanhaiguan primeiro
+- Cap. 364 [termo] aspas retas → aspas curvas
+- Cap. 364 [termo] o passo outrora mais formidável → Shanhaiguan, outrora a passagem mais formidável
+- Cap. 364 [termo] encostados no passo → encostados em Shanhaiguan
+- Cap. 364 [termo] batalha pelo passo → batalha por Shanhaiguan
+- Cap. 364 [frase] excelente material militar → dariam excelentes soldados
+- Cap. 365 [termo] aspas retas → aspas curvas
+- Cap. 365 [gíria] dar um gostinho do próprio remédio → fazê-los provar do próprio veneno
+- Cap. 365 [frase] paguem dez vezes mais → paguem em décuplo
+- Cap. 365 [termo] oficiais políticos militares → comissários políticos
+- Cap. 366 [termo] aspas retas → aspas curvas
+- Cap. 366 [termo] de além do passo → de além de Shanhaiguan
+- Cap. 366 [frase] pão no vapor → pão cozido no vapor
+- Cap. 367 [termo] aspas retas → aspas curvas
+- Cap. 367 [termo] residência do príncipe → residência do Príncipe
+- Cap. 367 [frase] servimos sob ele → servimos a ele
+- Cap. 368 [termo] aspas retas → aspas curvas
+- Cap. 368 [termo] residência do príncipe → residência do Príncipe
+- Cap. 368 [gíria] pequena amante do dinheiro → pequena gananciosa
+- Cap. 368 [gíria] armadilha açucarada → isca dourada
+- Cap. 368 [gíria] subir como um cavalo negro → surgir como um azarão
+- Cap. 369 [termo] aspas retas → aspas curvas
+- Cap. 369 [gíria] acertado o alvo → acertado em cheio
+- Cap. 369 [frase] indústrias agrícolas e pastoris → atividades agrícolas e pastoris
+- Cap. 370 [termo] aspas retas → aspas curvas
+- Cap. 370 [termo] armas de mecha → mosquetes de mecha (2x)
+- Cap. 371 [termo] aspas retas → aspas curvas
+- Cap. 371 [frase] obrigação de reportar de volta → obrigação de prestar contas
+- Cap. 371 [gíria] O que eu digo é definitivo → Minha palavra é final
+- Cap. 372 [termo] aspas retas → aspas curvas
+- Cap. 372 [frase] parte do capital estatal → parte do capital do Estado
+- Cap. 372 [frase] fora um enorme lucro de guerra → lucrara enormemente com aquela campanha
+- Cap. 363 [coerência] Shanhaiguan fora perdida → Shanhaiguan fora perdido (gênero unificado)
+- Cap. 373 [termo] aspas retas → aspas curvas
+- Cap. 373 [frase] oficiais mais sensíveis → oficiais mais atentos
+- Cap. 373 [gíria] não é um homem de perder → não é homem de sair perdendo
+- Cap. 373 [frase] estacionou tropas pesadas → estacionou um grande contingente
+- Cap. 374 [termo] aspas retas → aspas curvas
+- Cap. 374 [frase] passeara com o exército de Qingzhou → passeara pela cidade (original incoerente)
+- Cap. 374 [frase] perca no vapor → perca cozida no vapor
+- Cap. 375 [termo] aspas retas → aspas curvas
+- Cap. 375 [termo] residência do príncipe → residência do Príncipe
+- Cap. 375 [termo] propriedade real → residência do Príncipe
+- Cap. 375 [gíria] o mundo gira na sua palma → o mundo gira na palma da sua mão
+- Cap. 376 [termo] aspas retas → aspas curvas
+- Cap. 376 [gíria] sorrindo tão largamente que suas bocas quase alcançavam as orelhas → sorrindo de orelha a orelha
+- Cap. 377 [termo] aspas retas → aspas curvas
+- Cap. 377 [gíria] não comprou as palavras → não se deixou convencer pelas palavras
+- Cap. 377 [frase] forças esticadas demais → forças espalhadas demais
+- Cap. 377 [frase] exército de armas de fogo adequado → exército de armas de fogo de verdade
+- Cap. 378 [termo] aspas retas → aspas curvas
+- Cap. 378 [termo] residência real → residência do Príncipe
+- Cap. 378 [frase] Suspintando → Suspirando
+- Cap. 378 [frase] segurava todos para trás → impedia todos de avançar
+- Cap. 378 [gíria] no grande esquema → no quadro geral
+- Cap. 379 [termo] aspas retas → aspas curvas
+- Cap. 379 [frase] 5.000 cavalaria couraçada → 5.000 cavaleiros couraçados
+- Cap. 379 [termo] oficina militar → Arsenal Militar
+- Cap. 379 [frase] procissão → comitiva (3x)
+- Cap. 380 [termo] aspas retas → aspas curvas
+- Cap. 380 [termo] oficina militar → Arsenal Militar
+- Cap. 380 [frase] príncipe de perfil baixo → príncipe discreto
+- Cap. 380 [frase] tirei vantagem da Guarda Jinwu → contei com a Guarda Jinwu (original ambíguo)
+- Cap. 380 [frase] enxergara direto através da situação → enxergara claramente a situação
+## Capítulos 381–400
+- Cap. 381 [termo] aspas retas → aspas curvas
+- Cap. 381 [frase] humor mudou de sombrio para luminoso → humor melhorou de repente
+- Cap. 381 [gíria] você é o melhor para mim → você é o melhor comigo
+- Cap. 381 [frase] sem um pano de fundo poderoso / falta de pano de fundo → sem uma retaguarda poderosa / falta de retaguarda
+- Cap. 381 [frase] os olhos dele vacilaram → o olhar dele vacilou
+- Cap. 382 [termo] aspas retas → aspas curvas
+- Cap. 382 [termo] fogos (firecrackers, 4x) → bombinhas
+- Cap. 382 [frase] ele não estava familiarizado com eles → elas não lhe eram estranhas (negação invertida)
+- Cap. 382 [frase] riu calorosamente → gargalhou
+- Cap. 382 [frase] cercaram Xiao Ming ansiosamente → cercaram Xiao Ming, ansiosos para tentar
+- Cap. 382 [frase] fortalecendo sua reivindicação ao trono → reforçando sua legitimidade no trono
+- Cap. 382 [gíria] sorriu, mostrando os dentes → sorriu de orelha a orelha
+- Cap. 382 [frase] dúvida: diálogo inicial atribui “Sétimo Irmão” a Xiao Wenxuan no original; mantido literal por não haver base para reatribuir falas
+- Cap. 383 [termo] aspas retas → aspas curvas
+- Cap. 383 [frase] Passar por isso em segurança? → Sair dessa em segurança?
+- Cap. 383 [gíria] dizer uma boa palavra por mim → interceder por mim
+- Cap. 383 [frase] fiel a si mesmo → bem do seu jeito
+- Cap. 383 [frase] chance de Chu ao trono / seu favor → chance de Chu chegar ao trono / favor do Imperador
+- Cap. 383 [frase] descobrir a profundidade real de Xiao Ming → sondar o quanto Xiao Ming realmente sabia
+- Cap. 383 [frase] disse levemente → disse, casualmente
+- Cap. 383 [frase] Os olhos de Xiao Ming se moveram → Xiao Ming desviou o olhar
+- Cap. 383 [frase] Tio me elogia demais → O senhor me elogia demais, tio
+- Cap. 383 [frase] O que é melhor é que → E o melhor:
+- Cap. 383 [frase] a posição será perdida → perderá a posição
+- Cap. 383 [frase] esfregou as têmporas de dor → esfregou as têmporas, com dor
+- Cap. 383 [frase] planos foram interrompidos → planos haviam sido atrapalhados
+- Cap. 383 [frase] recusou um pouco → fez uma recusa de fachada
+- Cap. 383 [frase] promovido a herdeiro → nomeado herdeiro
+- Cap. 383 [termo] poder real → poder imperial
+- Cap. 383 [frase] olhos chocados → olhar chocado
+- Cap. 383 [frase] A boca se abriu de surpresa → ficou de boca aberta, surpreso
+- Cap. 383 [gíria] sentiu um frio no coração → sentiu o coração gelar
+- Cap. 383 [frase] Seguindo o grito, o som de armas se chocando irrompeu → Logo após o grito, ouviu-se o choque de armas
+- Cap. 383 [frase] rosto mudou muito / chutou para o chão → rosto se transformou / derrubou com um chute
+- Cap. 383 [frase] disse urgentemente → disse, aflito
+- Cap. 384 [termo] aspas retas → aspas curvas
+- Cap. 384 [frase] ajudou a firmá-lo → o amparou
+- Cap. 384 [frase] descansar por um tempo → se recuperar por um tempo
+- Cap. 384 [frase] metade fosse sangue de Da Yu → tivessem metade de sangue de Da Yu
+- Cap. 384 [gíria] tensão atingia um ponto de ruptura → tensão chegava ao limite
+- Cap. 384 [frase] Você recebe notícias rápido mesmo → As notícias chegam rápido a você, hein
+- Cap. 384 [frase] a mão da espada enfraqueceu → a mão que segurava a espada perdeu a força
+- Cap. 384 [termo] futuro rei → futuro imperador
+- Cap. 384 [frase] brincar de um jogo tão absurdo → brincar de algo tão absurdo
+- Cap. 384 [frase] ferimentos foram encontrados → encontraram ferimentos
+- Cap. 384 [gíria] conseguir algum mérito significa / Sonhe! → algum mérito lhe dá o direito / Nem sonhe!
+- Cap. 384 [frase] zombou friamente → deu um sorriso frio de escárnio
+- Cap. 384 [gíria] espada assassina (2x) → espada para matar / espada de ninguém
+- Cap. 384 [frase] olhos estavam muito profundos → olhar era muito profundo
+- Cap. 384 [frase] darei a você justiça → farei justiça por você
+- Cap. 385 [termo] aspas retas → aspas curvas
+- Cap. 385 [frase] rosto nebuloso e indistinto → rosto pouco nítido
+- Cap. 385 [frase] não são aptas a estar aqui → não têm lugar aqui
+- Cap. 385 [termo] príncipes reais → príncipes imperiais
+- Cap. 385 [gíria] tocaram um nervo → tocaram num ponto sensível
+- Cap. 385 [frase] corda de arco sendo solta (2x) → estalo de corda de arco
+- Cap. 385 [frase] alcançou as armas → estendeu a mão para as armas
+- Cap. 385 [frase] que estivera guardando (concordância) → que guardavam
+- Cap. 385 [frase] chão tão brilhante quanto o dia → chão como se fosse dia
+- Cap. 385 [frase] perdido metade de seus números → perdido metade dos homens
+- Cap. 385 [frase] maior parte do dano era nos braços → ferimentos eram sobretudo nos braços
+- Cap. 385 [gíria] vou mostrar como se comportar → vocês vão aprender a se comportar
+- Cap. 385 [frase] explodam-nos → façam-nos voar pelos ares
+- Cap. 385 [frase] atirou diretamente na multidão → lançou-o direto contra a multidão
+- Cap. 385 [frase] disparariam por um minuto → ficariam disparando por um minuto
+- Cap. 385 [frase] cortando através do inimigo → abrindo caminho a golpes de sabre
+- Cap. 385 [frase] não podiam prestar atenção às da frente → não conseguiam dar conta das da frente
+- Cap. 385 [frase] alcance de dez metros → raio de dez metros
+- Cap. 385 [frase] olhos ferozes → olhar feroz
+- Cap. 385 [frase] sentou-se dentro da carruagem → estava sentado dentro da carruagem
+- Cap. 385 [frase] tentando matá-lo rapidamente → queria matá-lo de uma vez
+- Cap. 385 [frase] enquanto ele saltava, sacando → e ele se levantou de um salto, sacando
+- Cap. 386 [termo] aspas retas → aspas curvas
+- Cap. 386 [gíria] erudito fraco que nem consegue amarrar uma galinha → erudito franzino, incapaz de segurar uma galinha
+- Cap. 386 [frase] jogar aquele jogo / jogá-lo → entrar nesse jogo / ir até o fim
+- Cap. 386 [gíria] coração esfriou → coração gelou
+- Cap. 386 [frase] som de cascos pesados → tropel pesado
+- Cap. 386 [frase] pesado suspiro → longo suspiro
+- Cap. 386 [frase] viu o visitante → viu o recém-chegado
+- Cap. 386 [frase] voz como vento frio no inverno → voz fria como vento de inverno
+- Cap. 386 [termo] ferimentos de faca → ferimentos de lâmina
+- Cap. 386 [termo] residência do príncipe → residência do Príncipe
+- Cap. 386 [frase] Leve-o rapidamente e os soldados feridos → Leve-o depressa, junto com os soldados feridos
+- Cap. 386 [frase] nunca soltaria fogos novamente → não soltaria mais fogos naquela noite
+- Cap. 386 [valor] cem guardas morreram todos → quase todos caíram (restavam ~30 e havia feridos)
+- Cap. 386 [frase] Peço-lhe que me defenda → Peço-lhe que faça justiça por mim
+- Cap. 386 [frase] Isso é ilegalidade → desrespeito absoluto às leis
+- Cap. 386 [frase] peito subia e descia pesadamente → peito arfava
+- Cap. 386 [frase] alcançara grande mérito → prestara grandes serviços
+- Cap. 386 [frase] darei a você justiça → farei justiça por você
+- Cap. 386 [frase] vingar aquele ódio → se vingar daquilo
+- Cap. 386 [frase] sinto-me à vontade / disse levemente → fico tranquilo / disse, calmo
+- Cap. 386 [frase] colocar em posição desesperada → deixar sem saída
+- Cap. 386 [frase] não continuaria a suportar → não toleraria mais aquilo calado
+- Cap. 386 [frase] Um evento tão grande / nenhuma notícia foi recebida → Algo tão grave / não chegou notícia alguma
+- Cap. 386 [frase] soldados sob o Príncipe Qi → sob o comando do Príncipe Qi
+- Cap. 386 [frase] Naquela época, ninguém poderia → Então, ninguém conseguiria
+- Cap. 386 [gíria] esmagarei até virar pó → vou reduzi-los a pó
+- Cap. 387 [termo] aspas retas → aspas curvas
+- Cap. 387 [termo] residência real (2x) → residência do Príncipe / de príncipe; layout → disposição
+- Cap. 387 [frase] verificaram da cabeça aos pés → examinaram-no da cabeça aos pés
+- Cap. 387 [frase] pesado suspiro → longo suspiro
+- Cap. 387 [frase] rosto bajulador / barriga projetada → sorriu bajulador / barrigão saliente
+- Cap. 387 [gíria] Veja eu esquecendo → Que cabeça a minha
+- Cap. 387 [coerência] assassinato recente (2x) → recente tentativa de assassinato
+- Cap. 387 [gíria] velhos jogadores famintos por poder → velhos raposões sedentos de poder
+- Cap. 387 [frase] armavam armadilhas → armavam ciladas
+- Cap. 387 [frase] ficar extra alerta → redobrar a atenção
+- Cap. 387 [frase] deixar ele ver seu verdadeiro rosto → mostrar-lhe sua verdadeira face
+- Cap. 387 [gíria] rosto ficar feio → fechar a cara
+- Cap. 387 [frase] humilhado por um júnior → humilhado por alguém mais jovem
+- Cap. 387 [frase] levantasse isso ao Imperador → levasse isso ao Imperador
+- Cap. 387 [frase] governante descuidado e inútil / mente clara sobre tudo → desleixado e incompetente / mente lúcida a respeito de tudo
+- Cap. 387 [frase] detinha a segurança → tinha nas mãos a segurança
+- Cap. 387 [frase] arrastar para baixo → puxar para baixo
+- Cap. 387 [frase] atitude sem-vergonha → descaramento
+- Cap. 387 [frase] verão as coisas claramente → enxergarão as coisas com clareza
+- Cap. 387 [frase] benefício real → benefício de verdade
+- Cap. 387 [termo] senhores reais → príncipes enfeudados
+- Cap. 387 [frase] eu sou você no futuro → eu sou o que você será no futuro
+- Cap. 387 [frase] alguma honestidade → um pouco de honestidade
+- Cap. 387 [frase] fazer a coisa tão grande ou pequena / fazer o Imperador não gostar → dar ao caso a dimensão que quiser / voltar o Imperador contra você
+- Cap. 387 [gíria] esfaquear um ao outro → apunhalar um ao outro pelas costas
+- Cap. 387 [frase] deu-lhe um polegar para cima / vê as coisas claramente → ergueu o polegar em aprovação / enxerga com clareza
+- Cap. 387 [termo] príncipes reais → príncipes imperiais
+- Cap. 387 [frase] porco gordo sob sua vigilância → porco gordo nas suas mãos
+- Cap. 387 [frase] tirar vantagem dele → aproveitar-se dele
+- Cap. 387 [frase] oficiais locais / por qualquer motivo → autoridades locais / sob qualquer pretexto
+- Cap. 388 [termo] aspas retas → aspas curvas
+- Cap. 388 [frase] olhos continuavam se movendo / calculando o propósito → olhar ia de um lado a outro / tentava calcular o que havia por trás
+- Cap. 388 [termo] postos de controle de impostos → postos de cobrança de impostos
+- Cap. 388 [frase] taxar era padrão / pegar dinheiro se você podia → prática comum / arrancar dinheiro, se era possível
+- Cap. 388 [frase] você espera que eu pague em vez disso → acha que eu é que devo lhe pagar
+- Cap. 388 [frase] ergueu os olhos levemente → ergueu ligeiramente o olhar
+- Cap. 388 [gíria] traçando o limite → deixando sua posição bem clara
+- Cap. 388 [frase] completamente murcho → perdera todo o ânimo
+- Cap. 388 [frase] leve seu tempo → leve o tempo que precisar
+- Cap. 388 [frase] olhar complicado → olhar indecifrável
+- Cap. 388 [frase] pesadamente taxados → impostos pesados que incidiam sobre eles
+- Cap. 388 [frase] renda do comércio exterior apenas com impostos era enorme → peso dos impostos sobre o comércio exterior era enorme (original incoerente)
+- Cap. 388 [frase] objetivo de espalhá-lo → estendê-lo aos demais
+- Cap. 388 [termo] senhores reais → príncipes enfeudados
+- Cap. 388 [frase] presos ao acordo / lidaria um por um → amarrados ao acordo / trataria um a um
+- Cap. 388 [frase] pilha de documentos de seu casaco → maço de documentos de dentro da roupa
+- Cap. 388 [frase] sistema comercial de baixo nível → comércio atrasado
+- Cap. 388 [frase] vender arroz para obter canhões → trocar arroz por canhões
+- Cap. 388 [frase] carruagem rolou para longe → carruagem afastou-se
+- Cap. 388 [frase] não conseguiu mais segurar → não conseguiu se conter
+- Cap. 388 [gíria] deu alavancagem / espremendo por isso → deu uma vantagem / apertando com ela
+- Cap. 388 [frase] lucráramos à margem → lucráramos assistindo de fora
+- Cap. 388 [frase] marchar / inimigo cansado → avançar / inimigo já desgastado
+- Cap. 388 [frase] obteria crédito → levaria o crédito
+- Cap. 388 [frase] assumir Qingzhou → tomar Qingzhou para si
+- Cap. 388 [frase] acordo perverso → acordo cruel
+- Cap. 388 [gíria] estou preocupado com isso → estou quebrando a cabeça com isso
+- Cap. 388 [frase] guerra total → guerra aberta
+- Cap. 388 [frase] tempo livre para vir atrás de nós → tempo de sobra para vir para cima de nós
+- Cap. 388 [frase] pensa nas coisas até o fim → pensa em tudo mesmo
+- Cap. 389 [termo] aspas retas → aspas curvas
+- Cap. 389 [frase] misterioso e nebuloso → misterioso e enevoado
+- Cap. 389 [termo] bebê real → filho que ela está carregando
+- Cap. 389 [frase] desequilibrara o Imperador → abalara o Imperador
+- Cap. 389 [frase] o quanto a estimava → o quanto a prezava
+- Cap. 389 [frase] maior beleza de Zhao → maior beldade de Zhao
+- Cap. 389 [frase] ficou presa visitando a família → ficou retida visitando a família
+- Cap. 389 [frase] desenvolveram sentimentos profundos → se apaixonaram de verdade
+- Cap. 389 [frase] armou uma armadilha / suprimir a rebelião → preparou uma cilada / reprimir a rebelião
+- Cap. 389 [frase] lançou um golpe → deu um golpe
+- Cap. 389 [termo] palácio frio → Palácio Frio
+- Cap. 389 [gíria] tenha cuidado com suas palavras → meça suas palavras
+- Cap. 389 [termo] estudo imperial / ficar de guarda → Estudo Imperial / montar guarda
+- Cap. 389 [frase] mal lançou um olhar → mal olhou
+- Cap. 389 [frase] um fracasso como esse / disparou → um inútil como esse / vociferou
+- Cap. 389 [frase] se ele for removido → se ele for deposto
+- Cap. 389 [gíria] paz em seu coração → paz de espírito
+- Cap. 389 [frase] explodiu / atingido sua culpa → explodiu de raiva / tocado em sua culpa
+- Cap. 389 [frase] ordenara que recuasse → ordenara que não interviesse
+- Cap. 389 [frase] fazer um juramento → prestar um juramento
+- Cap. 389 [termo] rosto mudou levemente / imperador fundador / senhores poderosos → expressão mudou ligeiramente / Imperador Fundador / senhores enfeudados
+- Cap. 389 [frase] momentos de morte / batalha pela sucessão era feroz → leito de morte / disputa estava acirrada
+- Cap. 389 [frase] seria seguido ou não → seria cumprido ou não
+- Cap. 389 [termo] executor / legalmente levantar tropas → guardião do juramento / levantar tropas legitimamente
+- Cap. 390 [termo] aspas retas → aspas curvas
+- Cap. 390 [termo] estudo imperial (várias) → Estudo Imperial; imperador fundador → Imperador Fundador
+- Cap. 390 [frase] sentou-se em pensamento profundo → estava sentado, mergulhado em pensamentos
+- Cap. 390 [frase] nascido de sua Imperatriz → filho de sua Imperatriz
+- Cap. 390 [frase] não seria mais sobre ordem → já não se trataria de ordem
+- Cap. 390 [frase] levantara o juramento → trouxera o juramento à tona
+- Cap. 390 [termo] remover o Príncipe Herdeiro (várias) → depor/deposição
+- Cap. 390 [frase] mais poder simbólico do que real → valor mais simbólico do que prático
+- Cap. 390 [frase] Para ser honesto → Para falar a verdade
+- Cap. 390 [frase] causara tamanha bagunça → fizera tamanha confusão
+- Cap. 390 [frase] a Imperatriz se iluminou → o rosto da Imperatriz se iluminou
+- Cap. 390 [frase] sonho ousado / sonhou uma vez → sonho ambicioso / sonhou
+- Cap. 390 [frase] expressão suavizou → suavizou-se
+- Cap. 390 [frase] não examinou suas pessoas → não selecionou seu pessoal
+- Cap. 390 [frase] sorriso floresceu → sorriso se abriu
+- Cap. 390 [frase] carimbar com selo / se torna lei / acalmar a batalha → selar / força de lei / arrefecer a disputa
+- Cap. 390 [frase] afiado o suficiente → perspicaz o bastante
+- Cap. 390 [frase] especialista em ler pessoas / detectar → especialista em decifrar pessoas / perceber
+- Cap. 390 [termo] comando real / convocação real → ordem imperial / convocação imperial
+- Cap. 390 [frase] olhar cauteloso no rosto → expressão cautelosa
+- Cap. 390 [frase] se moveu para perto → aproximou-se
+- Cap. 390 [coerência] não é apenas sobre o assassinato → não se trata só da tentativa de assassinato
+- Cap. 390 [frase] tinha um histórico ruim → tinha desavenças
+- Cap. 390 [frase] rosto mudou / se virou → expressão mudou / virou o rosto
+- Cap. 390 [frase] estivera pacífico → vivera em paz
+- Cap. 390 [frase] Sua Majestade o verá → Sua Majestade o receberá
+- Cap. 390 [frase] carimbou o juramento → selou o juramento
+- Cap. 390 [frase] trabalharei duro / aliviar seus fardos → me esforçarei para governar bem / aliviar o peso sobre o senhor
+- Cap. 390 [gíria] príncipes correrem soltos → príncipes agirem sem freio
+- Cap. 390 [frase] se curvando para eles um por um → cumprimentando-os com reverência, um a um
+- Cap. 390 [frase] irei primeiro → vou na frente
+- Cap. 390 [gíria] O que ele comeu hoje? → Que bicho o mordeu hoje?
+- Cap. 390 [frase] rosto irritado → expressão irritada
+- Cap. 390 [frase] sorriso impotente → sorriso resignado
+- Cap. 390 [frase] contrato forçando o resto a desistir → instrumento para forçar os demais a abrir mão
+- Cap. 390 [frase] usou uma vez / ainda o elogiam hoje → recorreu / ainda é elogiado por isso hoje
+- Cap. 391 [termo] aspas retas → aspas curvas
+- Cap. 391 [frase] olhos suavizaram → olhar suavizou-se
+- Cap. 391 [termo] recebera uma facada → recebera um golpe de lâmina
+- Cap. 391 [frase] ponto-chave → ponto central
+- Cap. 391 [frase] assunto seria abafado → caso seria abafado
+- Cap. 391 [gíria] sua própria carne e sangue → seu próprio sangue
+- Cap. 391 [termo] estudo imperial → Estudo Imperial
+- Cap. 391 [frase] Comparado ao acordo e aos canhões, isso não era nada → Diante do acordo, até os canhões não eram nada
+- Cap. 391 [termo] província de Shanxi → Província de Shanxi
+- Cap. 391 [frase] qualidade famosa na história posterior → famosas pela qualidade em tempos posteriores
+- Cap. 391 [frase] desperdiçaria mão de obra demais → exigiria mão de obra demais
+- Cap. 391 [frase] vinha de olho nas terras → vinha cobiçando as terras
+- Cap. 391 [gíria] vender até as calças → vender até a roupa do corpo
+- Cap. 391 [frase] riu de coração aberto → riu com vontade
+- Cap. 391 [frase] mercadores eram baixos aos seus olhos → gente inferior a seus olhos
+- Cap. 391 [termo] mercadores reais (3x) → mercadores imperiais
+- Cap. 391 [gíria] Sem mais palavras → Sem mais delongas
+- Cap. 391 [termo] poder e status → poder e posição
+- Cap. 391 [frase] fez sinal de positivo → ergueu o polegar em aprovação
+- Cap. 391 [frase] brincava com a arma → manuseava a arma, divertindo-se
+- Cap. 391 [frase] ajudar a disparar / ficou afeiçoado → ajudá-lo a disparar / passou a gostar ainda mais
+- Cap. 391 [frase] Com o Príncipe Yong resolvido → já acertado
+- Cap. 391 [frase] gravetos para fogueira → pedaços de lenha
+- Cap. 391 [termo] senhores do sul → príncipes enfeudados do sul
+- Cap. 391 [frase] escrever no contrato / fosse uma cláusula → incluir no contrato / virasse uma cláusula
+- Cap. 391 [frase] ele controlava o comércio → passaria a controlar o comércio
+- Cap. 391 [frase] basicamente finalizado → praticamente fechado
+- Cap. 391 [termo] sessão da corte / corte da manhã → audiência da corte / audiência matinal da corte
+- Cap. 391 [frase] corte quieta → corte silenciosa
+- Cap. 391 [frase] reprimira / apenas status → contivera / apenas a condição
+- Cap. 391 [gíria] sorriu amplamente → sorriu de orelha a orelha
+- Cap. 391 [frase] itens bem fora / permita que entrem → logo ali fora / permita que os tragam
+- Cap. 391 [termo] Tragam os bens → Tragam os equipamentos
+- Cap. 391 [frase] a carruagem anunciou sua chegada → anunciou-se a chegada da carruagem
+- Cap. 392 [termo] aspas retas → aspas curvas
+- Cap. 392 [termo] unidade de armas de fogo (3x) → Batalhão de Armas de Fogo
+- Cap. 392 [frase] ficaram no meio da formação → estavam no centro da formação
+- Cap. 392 [frase] pareceu surpreso / uma arma longa após a outra, parecidas → mostrou-se surpreso / armas longas, parecidas com bastões, uma após a outra
+- Cap. 392 [termo] pai → Pai
+- Cap. 392 [termo] cordão (mecha, 3x) → corda/mecha
+- Cap. 392 [frase] riu feliz → riu, satisfeito
+- Cap. 392 [frase] prestando muita atenção → acompanhando de perto
+- Cap. 392 [termo] poder (mosquete, 3x) → potência
+- Cap. 392 [frase] praticado carregar e atirar → treinado o carregamento e o tiro
+- Cap. 392 [frase] inflamando a pólvora e atirando / estrondo alto → detonando a pólvora e disparando / estrondo forte
+- Cap. 392 [gíria] são barulhentas → fazem um barulho e tanto
+- Cap. 392 [frase] detinha Shanhaiguan, chave para o norte → tinha nas mãos, chave do norte
+- Cap. 392 [termo] fogo em salva → tiros em salva
+- Cap. 392 [termo] armas frias e quentes trocavam de dominância → transição entre armas brancas e armas de fogo
+- Cap. 392 [frase] general Ming / uma vez / se atrapalhando → general da dinastia Ming / certa vez / atrapalhando-se
+- Cap. 392 [frase] equipavam apenas dois / armas frias → só tinham dois / armas brancas
+- Cap. 392 [frase] compartilhavam essa dúvida → tinham a mesma dúvida
+- Cap. 392 [frase] matar cavalaria tribal → abater cavaleiros tribais
+- Cap. 392 [frase] alvos vazios → alvos intactos
+- Cap. 392 [frase] compensar isso → suprir essa fraqueza
+- Cap. 392 [frase] e quanto ao poder e ao alcance → e a potência e o alcance
+- Cap. 392 [frase] era tudo sobre vender → era só para vender
+- Cap. 392 [frase] Funcionando ou não → Valendo ou não
+- Cap. 392 [frase] fechar a lacuna tecnológica com o Ocidente → reduzir a defasagem tecnológica em relação ao Ocidente
+- Cap. 392 [frase] viagem era sobre dinheiro → viagem tinha um objetivo: dinheiro
+- Cap. 392 [frase] aprimorar a indústria → desenvolver a indústria
+- Cap. 392 [frase] equipem um lote / dar à unidade → adquiram um lote / equipemos o Batalhão
+- Cap. 392 [frase] experiência real → experiência de verdade
+- Cap. 393 [termo] aspas retas → aspas curvas
+- Cap. 393 [frase] decepcionado com o número → com a quantidade
+- Cap. 393 [frase] odiassem gastar → detestassem gastar
+- Cap. 393 [frase] prata sair sem a parte deles → prata escoar sem que tirassem sua parte
+- Cap. 393 [frase] lutas partidárias / vendendo o país / leais apenas aos clãs → disputas entre facções / vendendo a pátria / lealdade só aos clãs
+- Cap. 393 [termo] oficiais civis/corruptos → burocratas civis/corruptos
+- Cap. 393 [frase] governança civil → administração civil
+- Cap. 393 [frase] sorriu com escárnio em silêncio → deu um sorriso de escárnio, em silêncio
+- Cap. 393 [frase] desviada camada por camada → desviada em cada etapa
+- Cap. 393 [frase] canos inúteis / falhas de disparo / ficariam com as boas → canos defeituosos / falhas de ignição / armas boas
+- Cap. 393 [gíria] afiavam suas facas → afiavam as lâminas
+- Cap. 393 [frase] números das armas / vender o máximo possível → quantidade de armas / venderia o máximo que pudesse
+- Cap. 393 [frase] ignoraria as tempestades / ficar seguro → deixaria de lado as turbulências / manter-se a salvo
+- Cap. 393 [frase] disse ansiosamente → disse, animado
+- Cap. 393 [frase] estenderam e inflá-lo → estenderam-no no chão e enchê-lo
+- Cap. 393 [frase] balão ficou de pé → balão estava ereto
+- Cap. 393 [frase] comemoraram animados → exclamaram, animados
+- Cap. 393 [frase] manter a dignidade → manter a compostura
+- Cap. 393 [coerência] subiram no balão (2x) → subiram na cesta do balão
+- Cap. 393 [frase] pai / arriscar sua vida → Pai / pôr sua vida em risco
+- Cap. 393 [gíria] fez todos suarem → fez todos suarem frio
+- Cap. 393 [frase] rosto era uma mistura → expressão misturava
+- Cap. 393 [frase] uso prático continuava incerto → utilidade prática ainda era incerta
+- Cap. 393 [frase] rosto chocado/astuto → expressão chocada/astuta
+- Cap. 393 [frase] bem manuseado / reconhecimento antes da batalha → bem operado / reconhecimento prévio do campo de batalha
+- Cap. 393 [frase] capim sob o balão / deve ficar tudo bem → capim no chão / não deve acontecer nada
+- Cap. 393 [frase] treinar operadores para você → para o senhor
+- Cap. 393 [frase] custava para fazer → custava para ser feito
+- Cap. 393 [frase] colocar a prata no próprio bolso → embolsar a prata da corte
+- Cap. 393 [frase] experimentar andar de balão → experimentar o balão
+- Cap. 393 [frase] blocos pressionando molas → blocos sobre as molas
+- Cap. 393 [frase] arrumou os colchões → posicionou os colchões
+- Cap. 393 [frase] explodiram de surpresa → exclamaram, surpresos
+- Cap. 393 [frase] quicara magicamente → fora lançado como por magia
+- Cap. 393 [frase] rosto ficou sério → expressão ficou séria
+- Cap. 393 [frase] Isto são só molas → São só molas
+- Cap. 393 [frase] controlaram o balão para descer → fizeram o balão descer
+- Cap. 393 [frase] paisagem entrou em vista → paisagem foi se revelando
+- Cap. 393 [frase] cidade calma e ampla → cidade tranquila e vasta
+- Cap. 393 [frase] Pai, como é? → Pai, o que achou?
+- Cap. 393 [frase] riu de coração aberto → gargalhou
+- Cap. 394 [termo] aspas retas → aspas curvas
+- Cap. 394 [coerência] De pé no balão / olhava por telescópio sobre → Na cesta do balão / observava com telescópio
+- Cap. 394 [frase] continuou persuadindo → insistiu, tentando persuadi-lo
+- Cap. 394 [frase] sorriu/regozijando-se secretamente → sorriu/comemorando por dentro
+- Cap. 394 [termo] guardas da esquerda e da direita / protetores pessoais → Guardas da Esquerda e da Direita / guarda pessoal
+- Cap. 394 [frase] levantando todas as questões → fazendo todas as perguntas
+- Cap. 394 [frase] Pelos cálculos dele → Pelos cálculos de Xiao Ming
+- Cap. 394 [termo] tubos simples → canos simples
+- Cap. 394 [frase] Um canhão poderia produzir mosquetes → material de um canhão daria para mosquetes
+- Cap. 394 [frase] inflando o preço → cobrando bem acima do custo
+- Cap. 394 [frase] Compre cinco mil primeiro → Fiquemos com cinco mil primeiro
+- Cap. 394 [frase] canhões são precificados → você precifica seus canhões
+- Cap. 394 [frase] olhos brilharam → olhar brilhou
+- Cap. 394 [frase] pechinchasse até cerca de → pechinchasse até baixar para cerca de
+- Cap. 394 [frase] vê através de tudo → enxerga tudo com clareza
+- Cap. 394 [frase] cena movimentada → movimento lá embaixo
+- Cap. 394 [frase] milhões são mais bem gastos com você → é melhor gastar com você aqueles milhões
+- Cap. 394 [frase] entendeu os pensamentos → entendeu o raciocínio
+- Cap. 394 [frase] sua percepção / disse feliz → sua visão das coisas / disse, contente
+- Cap. 394 [frase] forças fortes / segurança do império repousa sobre você → forças poderosas / segurança do Império está nas suas mãos
+- Cap. 394 [frase] disse seriamente / verdadeiro sentimento → com sinceridade / sentimento sincero
+- Cap. 394 [frase] resto de vida pacífico / reviravoltas → resto da vida em paz / sobressaltos
+- Cap. 394 [frase] pai / por completo → Pai / com todas as forças
+- Cap. 394 [frase] favorito de dentro da corte → favorito da corte
+- Cap. 394 [frase] rastreou a ligação / As respostas são só duas → seguiu o rastro / Só há duas possibilidades
+- Cap. 394 [frase] pensou profundamente → mergulhou em pensamentos
+- Cap. 394 [coerência] assassinato tivesse sucesso/funcionasse/plano de assassinato → atentado desse certo/plano do atentado
+- Cap. 394 [frase] próximo na linha → próximo na linha de sucessão
+- Cap. 394 [gíria] matando dois pássaros com uma pedra → matando dois coelhos com uma cajadada só
+- Cap. 394 [frase] esperteza / perturbado → astúcia / preocupado
+- Cap. 394 [frase] execute conforme a lei → que seja executado conforme a lei
+- Cap. 394 [frase] não posso ser indelicado → não posso faltar com a fraternidade
+- Cap. 394 [frase] pupilas se estreitaram / você é muito bom → pupilas se contraíram / você agiu muito bem
+- Cap. 394 [termo] executor do juramento → guardião do juramento
+- Cap. 394 [frase] escapou do teste habilmente / amargo por dentro → saiu-se bem no teste / gosto amargo
+- Cap. 394 [frase] muitos oficiais e talentos → muitos funcionários e gente talentosa
+- Cap. 395 [termo] aspas retas → aspas curvas
+- Cap. 395 [termo] oficiais do Ministério (várias) → funcionários do Ministério
+- Cap. 395 [frase] Limpando/limpou a garganta → Pigarreando/pigarreou
+- Cap. 395 [frase] marcharam para a frente → avançaram
+- Cap. 395 [frase] rua reta → rua em linha reta
+- Cap. 395 [frase] se ocuparam → se puseram a trabalhar
+- Cap. 395 [frase] guardas e guardas de honra / trabalho estava feito → guarda de honra / tarefa cumprida
+- Cap. 395 [frase] conhecendo seu lugar → sabendo qual era seu lugar
+- Cap. 395 [frase] regras palacianas → regras do palácio
+- Cap. 395 [frase] Esses cozinheiros vinham → pratos preparados por cozinheiros
+- Cap. 395 [frase] toda a agitação → toda a correria
+- Cap. 395 [frase] brindando educadamente → fazendo brindes corteses
+- Cap. 395 [termo] senhores dos principados regionais → príncipes enfeudados das regiões
+- Cap. 395 [frase] pausado suas lutas → feito pausar suas disputas
+- Cap. 395 [frase] residência barulhenta aquietou-se / suspirou pesadamente → residência silenciou / soltou um longo suspiro
+- Cap. 395 [frase] espécie de compensação → compensação
+- Cap. 395 [frase] senso de responsabilidade → sentimento de responsabilidade
+- Cap. 395 [frase] rituais serão preparados → serão conduzidos
+- Cap. 395 [termo] dinheiro de casamento → gratificação pelo casamento
+- Cap. 395 [frase] repartições de governo limpas / subornos → repartições íntegras / propina
+- Cap. 395 [gíria] sorriu amplamente → sorriu de orelha a orelha
+- Cap. 395 [frase] é só dizer → é só pedir
+- Cap. 395 [frase] acompanhando os oficiais para fora → ao despedi-los
+- Cap. 395 [frase] Você deveria ver sua noiva → O senhor deveria ir ver sua noiva
+- Cap. 395 [frase] falaram gentilmente → disseram, gentis
+- Cap. 395 [frase] não eram adequados para homens → não cabiam a homens
+- Cap. 395 [frase] Xiao Ming riu → deu uma risadinha
+- Cap. 395 [frase] coroa em seu cabelo / aparência como joia → coroa sobre os cabelos / ar de joia
+- Cap. 395 [frase] sinalizando para ele levantar → indicando que levantasse
+- Cap. 395 [frase] expectativa / como Fei Yue'er era → ansiedade / qual seria a aparência
+- Cap. 395 [frase] riram, cobrindo a boca → riram, tapando a boca
+- Cap. 395 [frase] firmemente apertadas → apertadas com força
+- Cap. 395 [frase] dor e alegria misturadas / levantou corajosamente → entre dor e alegria / tomou coragem e levantou
+- Cap. 395 [frase] cabelos esvoaçantes / nariz esguio / pintura em tinta → cabelos soltos / nariz delicado / pintura a nanquim
+- Cap. 395 [frase] sorriso que encanta, deixando belezas pálidas → sorriso capaz de encantar e empalidecer as beldades
+- Cap. 395 [frase] mais refinadas / temperamento gentil natural → mais belas / doçura natural
+- Cap. 395 [frase] estudando como se para memorizar → examinando-se como se quisessem memorizar
+- Cap. 395 [frase] rituais a completar / momento feliz → rituais a cumprir / momento de felicidade do casal
+- Cap. 395 [gíria] veteranas que podiam dizer qualquer coisa → veteranas sem papas na língua
+- Cap. 395 [frase] sugerisse apressar a intimidade → os apressasse para a intimidade
+- Cap. 395 [frase] amarrar o manto / compartilhar taças → atar as vestes / partilhar as taças
+- Cap. 395 [termo] gorjeta → gratificação
+- Cap. 395 [frase] quarto estava constrangedor / encarou o teto → clima era constrangedor / ficou olhando para o teto
+- Cap. 395 [frase] está tarde. Você deveria descansar → já é tarde. Deveria descansar
+- Cap. 395 [gíria] dissera sem vergonha → tivera a cara de pau de dizer
+- Cap. 396 [termo] aspas retas → aspas curvas
+- Cap. 396 [frase] encostaram a cabeça na janela → colaram o ouvido à janela
+- Cap. 396 [frase] escutar escondidas (2x) → escutar atrás da porta
+- Cap. 396 [gíria] torceu os lábios → fez beicinho
+- Cap. 396 [frase] acompanhar essas coisas → anotar essas datas
+- Cap. 396 [frase] momentos íntimos → encontros íntimos
+- Cap. 396 [frase] figuras sombrias → silhuetas
+- Cap. 396 [frase] pense nisso como nos ajudar → encare como uma ajuda a nós
+- Cap. 396 [frase] construir um bom relacionamento → criar uma boa relação
+- Cap. 396 [frase] sorriu feliz → sorriu, contente
+- Cap. 396 [frase] sentia calorosa em relação a elas → sentia-se acolhida por elas
+- Cap. 396 [frase] sons que fizeram seus rostos corarem → sons que as fizeram corar
+- Cap. 396 [frase] parecia confusa → ficou sem entender
+- Cap. 396 [frase] Levantando os olhos, viu → Ao sair, viu
+- Cap. 396 [frase] ficaram de pé sorrindo → levantaram-se sorrindo
+- Cap. 396 [frase] chamou timidamente → disse, tímida
+- Cap. 396 [frase] toque de preocupação → ponta de preocupação
+- Cap. 396 [frase] lençóis manchados com um pouco de sangue → lençol manchado de sangue
+- Cap. 396 [frase] pudessem lutar e machucar → pudessem se debater e machucar
+- Cap. 396 [frase] não era ignorante → não era ingênua no assunto
+- Cap. 396 [frase] viu o que seguravam / sorriu suavemente → viu o lençol que seguravam / sorriu de leve
+- Cap. 396 [frase] como ela pode ter um filho → como eu poderia ter um filho
+- Cap. 396 [frase] proximidade / aceitando seu novo papel → intimidade / acostumando-se ao novo papel
+- Cap. 396 [frase] quem controlava o próprio destino → qual filha era dona do próprio destino
+- Cap. 396 [termo] roupa de casamento → traje cerimonial
+- Cap. 396 [frase] foram de liteira → seguiram de liteira
+- Cap. 396 [frase] incapaz de suportar o olhar → sem conseguir sustentar o olhar
+- Cap. 396 [frase] Tendo uma beleza assim / disse casualmente → Com uma beldade assim ao lado / disse, descontraído
+- Cap. 396 [gíria] herói poderoso, bem galanteador → grande herói, bem bom de lábia
+- Cap. 396 [frase] minha senhora → minha princesa
+- Cap. 396 [frase] assuntos infinitos → conversa sem fim
+- Cap. 396 [frase] ares habituais → ares típicos
+- Cap. 396 [frase] explodisse por uma palavra → explodisse por causa de uma palavra
+- Cap. 396 [frase] chorava por ser repreendida / pequenas brigas → chorava ao ser repreendida / pequenas desavenças
+- Cap. 396 [frase] Depois de rir → Depois das risadas
+- Cap. 396 [frase] relatos do jornal / olhou para o futuro com esperança → relatos dos jornais / encheu-se de esperança quanto ao futuro
+- Cap. 396 [frase] conversaram todo o caminho → conversaram durante todo o trajeto
+- Cap. 396 [frase] tem realmente sorte → é mesmo um homem de sorte
+- Cap. 396 [frase] disse astutamente → disse, astuta
+- Cap. 396 [gíria] sorriu amplamente / pai → sorriu de orelha a orelha / Pai
+- Cap. 396 [termo] mãe consorte → Consorte Mãe
+- Cap. 396 [frase] respiraram mais aliviados → respiraram aliviados
+- Cap. 396 [frase] Que moça fina → Que moça distinta
+- Cap. 396 [frase] com afeição, deixando-a tímida → com carinho, deixando-a envergonhada
+- Cap. 397 [termo] aspas retas → aspas curvas
+- Cap. 397 [frase] conversava calorosamente / confortável → conversava com carinho / à vontade
+- Cap. 397 [frase] sentou-se observando, planejando quietamente → ficou sentado observando-as, planejando em silêncio
+- Cap. 397 [frase] sombra em sua mente → sombra sobre ele
+- Cap. 397 [termo] senhor regional → príncipe enfeudado
+- Cap. 397 [frase] nenhum acidente → nenhum imprevisto
+- Cap. 397 [coerência] assassinato (3x) → tentativa de assassinato
+- Cap. 397 [frase] Segundo pai / Ambos são os mais prováveis / pensativamente → Segundo meu pai / As duas hipóteses são as mais prováveis / pensativo
+- Cap. 397 [frase] testara sobre isso → testara a esse respeito
+- Cap. 397 [frase] abafar as coisas / um aviso será dado → abafar o caso / haverá uma advertência
+- Cap. 397 [frase] pai também / Como mais posso encarar / raiva subiu → meu pai também / Como poderei encarar / raiva aflorou
+- Cap. 397 [frase] traição digna de morte / O pior é tirar seu título → punível com a morte / No máximo, tirar-lhe o título
+- Cap. 397 [frase] Deixe seu pai cuidar → Deixe seu pai resolver
+- Cap. 397 [termo] mãe → Mãe
+- Cap. 397 [frase] sozinha aqui, sozinha no palácio profundo / pensativamente → só aqui, isolada nas profundezas do palácio / refletindo
+- Cap. 397 [frase] Reis são os mais impiedosos / status (2x) / bullying → Os reis são os mais impiedosos de todos / posição / perseguições
+- Cap. 397 [frase] lados sombrios → lado sombrio
+- Cap. 397 [frase] contassem os presentes → inventariassem os presentes
+- Cap. 397 [frase] chamaram alegremente de → passaram a chamá-la alegremente de
+- Cap. 397 [frase] assentiu com satisfação → assentiu, satisfeito
+- Cap. 397 [frase] paz em casa / caos ao voltar → harmonia em casa / confusão ao chegar
+- Cap. 397 [frase] ajudando ansiosamente a contar a lista → ajudando com empenho a conferir a lista
+- Cap. 397 [frase] deu ainda mais tranquilidade → deixou ainda mais tranquilo
+- Cap. 397 [frase] a pegou e examinou → tirou-a e a examinou
+- Cap. 397 [gíria] Ele ficara bem servido → Ele se dera bem
+- Cap. 397 [frase] evento final do casamento da manhã → última cerimônia do casamento, naquela manhã
+- Cap. 397 [frase] mesas receberam / elites → mesas abrigaram / elite
+- Cap. 397 [gíria] uma grande colheita → uma bela bolada
+- Cap. 397 [frase] vendida para converter → vendida para virar prata
+- Cap. 397 [frase] alegremente ocupado → trabalhava animado
+- Cap. 397 [frase] enviara secretamente / contatara para ajudar → enviara em segredo / pedira ajuda
+- Cap. 397 [frase] sabiamente se retirou → retirou-se discretamente
+- Cap. 397 [frase] pegaram um mercador / disse firmemente → capturaram / disse, mas firme
+- Cap. 397 [frase] Pegaram? / olhos se estreitaram → Capturaram? / olhar se estreitou
+- Cap. 397 [frase] plantou espiões / antecedentes / negociava com nossa Câmara / bebida → infiltrou espiões / histórico / fazia negócios com a nossa Câmara / bebida alcoólica
+- Cap. 397 [frase] E quanto à captura? → E como foi a captura?
+- Cap. 397 [frase] ajudando sua ascensão → contribuindo para seu fortalecimento
+- Cap. 397 [frase] aldeia sem lei / existem rivalidades / subornar por informações → sem lei alguma / há rivalidades / subornar em troca de informações
+- Cap. 397 [frase] minimizar o assunto → abafar o caso
+- Cap. 397 [frase] um rancor que não podia deixar passar → uma afronta que não podia deixar passar
+- Cap. 398 [termo] aspas retas → aspas curvas
+- Cap. 398 [termo] estudo imperial (2x) → Estudo Imperial
+- Cap. 398 [frase] relatava quietamente / franziu profundamente → fazia relatório em voz baixa / franziu muito
+- Cap. 398 [frase] pegaram/pegado o mercador → capturaram/capturado
+- Cap. 398 [frase] têm seguido / retomar a qualquer momento que ordenar → vêm seguindo-os / retomá-lo se ordenar
+- Cap. 398 [frase] você lidou bem → você agiu bem
+- Cap. 398 [gíria] aceitará uma perda quietamente → engolirá uma perda calado
+- Cap. 398 [frase] esperamos para ver → esperemos para ver
+- Cap. 398 [frase] terá um momento difícil → estará numa situação difícil
+- Cap. 398 [termo] paz do império → paz do Império
+- Cap. 398 [termo] família real → família imperial
+- Cap. 398 [termo] guardas secretos → Guardas Secretos
+- Cap. 398 [frase] disse/falou firmemente → disse/respondeu, firme
+- Cap. 398 [frase] segurando o depoimento → apertando o depoimento na mão
+- Cap. 398 [frase] Como mais poderia explicar → Como poderia prestar contas
+- Cap. 398 [frase] garantir equidade → garantir justiça para eles
+- Cap. 398 [frase] com raiva disso → furioso com aquilo
+- Cap. 398 [frase] preocupação apareceu em seus olhos → transpareceu em seu olhar
+- Cap. 398 [frase] causar problemas → provocar uma reação
+- Cap. 398 [frase] assustada como um cervo / expressão suavizou → como uma corça / suavizou-se
+- Cap. 398 [frase] sorriu impotente → sorriu, resignado
+- Cap. 398 [termo] pai (2x) → Pai
+- Cap. 398 [frase] movimentos / adivinhamos → manobras / deduzimos
+- Cap. 398 [frase] julgue sabiamente → faça um julgamento justo
+- Cap. 398 [frase] olhou para ela / suspirou profundamente → lançou-lhe um olhar / suspirou fundo
+- Cap. 398 [frase] resposta satisfatória → resposta que o satisfaça
+- Cap. 398 [frase] disse brevemente → disse, sucinto
+- Cap. 398 [frase] abafar as coisas → abafasse o caso
+- Cap. 398 [frase] pensou profundamente / édito imperial → mergulhou em pensamentos / decreto imperial
+- Cap. 398 [termo] senhor regional / tabu sério → príncipe enfeudado / grave tabu
+- Cap. 398 [frase] mais animada, agitada por rumores → mais agitada, com rumores
+- Cap. 398 [frase] fervilhava com conversas → fervilhava de comentários
+- Cap. 398 [coerência] assassinara seus irmãos → atentara contra a vida dos irmãos
+- Cap. 398 [coerência] escândalo do assassinato aquietou-se → escândalo da tentativa de assassinato arrefeceu
+- Cap. 398 [frase] imagem fraca → imagem de fraqueza
+- Cap. 398 [termo] oficiais / poder real / imperador / senhores regionais → funcionários / poder imperial / Imperador / príncipes enfeudados
+- Cap. 398 [frase] papel-chave → papel decisivo
+- Cap. 398 [frase] exilara, apoiado pelo Rei → exilou, mesmo apoiado pelo Rei
+- Cap. 398 [frase] olhar de cima → menosprezar
+- Cap. 398 [frase] poderes em ascensão no leste → poderes do leste, em ascensão
+- Cap. 398 [frase] Com a resposta clara, escolheu → Com a questão resolvida, decidiu
+- Cap. 398 [frase] carregando muitos presentes → levando muitos presentes
+- Cap. 398 [frase] cidade desaparecer / sorriu levemente → sumir ao longe / sorriu de leve
+- Cap. 398 [frase] viver quietamente → viver em paz
+- Cap. 399 [termo] aspas retas → aspas curvas
+- Cap. 399 [termo] oficiais (várias) → funcionários/autoridades
+- Cap. 399 [frase] entrou em vista para Xiao Ming → surgiu diante de Xiao Ming
+- Cap. 399 [frase] não era outra senão → era
+- Cap. 399 [frase] foi tranquila no geral → transcorreu tranquila, no geral
+- Cap. 399 [frase] chorou frequentemente / aproveitou a paisagem → chorava com frequência / passou a apreciar a paisagem
+- Cap. 399 [frase] idade brincalhona / livre das preocupações, ficou animada → idade de brincar / livre de preocupações, voltou a ficar animada
+- Cap. 399 [frase] remoía os problemas → remoía os acontecimentos
+- Cap. 399 [termo] família real / terras de Wei, Yong e Chu → família imperial / territórios de Wei, Yong e Chu
+- Cap. 399 [frase] fé nos príncipes / apenas um conforto → confiança nos príncipes / só um consolo
+- Cap. 399 [gíria] peidar depois de baixar as calças → tirar as calças para peidar
+- Cap. 399 [frase] avistaram sua bandeira e começaram a comemorar → avistaram a bandeira e começaram a aclamar
+- Cap. 399 [frase] sem saber o que fazer sem ele → na ausência dele
+- Cap. 399 [frase] De pé no navio → Do convés
+- Cap. 399 [frase] apresentar os oficiais a você → apresentar-lhe os funcionários
+- Cap. 399 [termo] aparência rígida / grande comandante dos exércitos de seis prefeituras / erudito quieto com mente astuta → ar severo / Grande Comandante das Seis Prefeituras / erudito calado e astuto
+- Cap. 399 [frase] ocasionalmente cobriu a boca / apresentações elegantes, facilitando lembrar → de vez em quando tapava a boca / espirituosas, fáceis de guardar
+- Cap. 399 [frase] alcançava a doca / conduziu seu grupo para terra → aproximava-se da doca / desembarcou à frente do grupo
+- Cap. 399 [frase] ouvira cedo sobre o retorno → soubera com antecedência do retorno
+- Cap. 399 [frase] multidão trocou olhares e gritou → todos se entreolharam e saudaram em coro
+- Cap. 399 [frase] assassinos em cada esquina → assassinos a cada esquina
+- Cap. 399 [frase] ficou sobrecarregada → sentiu-se intimidada
+- Cap. 399 [frase] assentiu gentilmente / cumprimentava oficiais / parecer majestosa / não há necessidade de cerimônia → assentiu de leve / recebia funcionários / parecer imponente / dispensem as cerimônias
+- Cap. 399 [frase] sorriu levemente / verdadeiramente filha / foi confiante → sorriu de leve / filha sem dúvida / soou confiante
+- Cap. 399 [frase] cabeças baixas, relutantes em olhar → cabeça baixa, sem ousar olhar
+- Cap. 399 [frase] encarar era rude → encarar era falta de educação
+- Cap. 399 [frase] carruagem de cavalos / conduziu a bordo → carruagem / ajudou a subir
+- Cap. 399 [frase] levantaram as cabeças / conquistar uma beleza / compartilhar dinheiro de casamento → ergueram a cabeça / conquistar uma beldade / distribuir dinheiro do casamento
+- Cap. 399 [frase] teve boas relações / esperava isso → se deu bem / já esperava por isso
+- Cap. 399 [frase] multidão cercou / revistá-lo → todos cercaram / apalpá-lo em busca do dinheiro
+- Cap. 399 [frase] cercarem brincalhonamente → cercarem, brincalhões
+- Cap. 399 [frase] bateu no peito / comportamento jovial / tem relações tão boas → pôs a mão no peito / jeito descontraído / se dá tão bem
+- Cap. 399 [frase] sem peso ou rigidez como em Chang'an → sem a solenidade nem a rigidez de Chang'an
+- Cap. 399 [frase] chocado com o esplendor / menos impressionante → deslumbrado / menos imponente
+- Cap. 399 [frase] olhar bem para Qingzhou / puxando a cortina levemente → conhecer Qingzhou direito / afastando um pouco a cortina
+- Cap. 399 [frase] estrada era coberta não de terra → estrada não era de terra
+- Cap. 399 [frase] Nem mercadores nem carruagens deixavam marcas → Nem pés nem rodas deixavam marcas
+- Cap. 399 [frase] Cascos soavam especialmente altos → som dos cascos era especialmente alto
+- Cap. 399 [frase] portões da cidade → portão da cidade
+- Cap. 399 [frase] saudaram a carruagem → prestaram continência à carruagem
+- Cap. 399 [frase] mesmo tipo de estradas / ruas ficaram lotadas → estradas do mesmo tipo / ruas se encheram de gente
+- Cap. 399 [frase] passavam com sorrisos → passavam sorrindo
+- Cap. 399 [frase] puxando carroças para lá e para cá, ocupados → empurrando carroças de um lado para outro, atarefados
+- Cap. 399 [frase] jovens em mantos brancos brincando / Seus peitos traziam → jovens de manto branco passeando / No peito, traziam
+- Cap. 399 [frase] flutuando acima, assustando-a o suficiente → flutuando sobre eles, o que a assustou a ponto de
+- Cap. 399 [frase] mais ricas do que as que passamos / número quase iguala Chang'an → mais prósperas do que as dos lugares por onde passamos / quantidade quase iguala a de Chang'an
+- Cap. 400 [termo] aspas retas → aspas curvas
+- Cap. 400 [termo] mãe consorte (2x) → Consorte Mãe
+- Cap. 400 [frase] carruagem rolou com suave tilintar → seguiu com suave tilintar das rodas
+- Cap. 400 [frase] coisas únicas → novidades exclusivas
+- Cap. 400 [frase] ideias científicas a deixaram confusa → conceitos científicos a deixaram perdida
+- Cap. 400 [frase] viajou rápido → avançou depressa
+- Cap. 400 [frase] desceram alegremente / carregar para dentro → desceram animadas / levar para dentro
+- Cap. 400 [frase] voltou da mina especialmente → voltara da mina só para
+- Cap. 400 [frase] passado por isso / sorriu de volta, dizendo não há necessidade → passado por aquilo / sorriu em resposta: dispensem as cerimônias
+- Cap. 400 [frase] servirei junto com vocês / trabalhar juntos nas tarefas diárias → servirei ao lado de vocês / colaborem nas tarefas do dia a dia
+- Cap. 400 [frase] pequeno pacote → pacotinho
+- Cap. 400 [frase] boa impressão / servissem fielmente → uma boa impressão / servissem com lealdade
+- Cap. 400 [frase] disseram os servos, fazendo muitos sorrirem → agradeceram os servos, o que fez muitos sorrirem
+- Cap. 400 [frase] sabe conquistar as pessoas → sabe conquistar as pessoas mesmo
+- Cap. 400 [frase] sorriu quietamente / pai → sorriu de leve / meu pai
+- Cap. 400 [frase] disse alto → disse em voz alta
+- Cap. 400 [frase] guardar sentimentos ruins / não me culpe por ser severo → guardar má vontade / não me culpem se eu for severo
+- Cap. 400 [frase] pessoa mais confiável / quando o perigo chegar → pessoa de maior confiança / em caso de perigo
+- Cap. 400 [frase] disse suavemente / uma vez me disse para confiar mais no futuro → disse, suave / disse-me para confiar mais daqui em diante
+- Cap. 400 [frase] se apressou a dizer → apressou-se a dizer
+- Cap. 400 [frase] servirá lealmente e fará o melhor → servirá com lealdade e dará o melhor de si
+- Cap. 400 [frase] sorriu gentilmente → sorriu com doçura
+- Cap. 400 [termo] quarto de dormir → aposentos do casal
+- Cap. 400 [frase] vagou como uma criança → pôs-se a explorar o quarto como uma criança
+- Cap. 400 [frase] examinou-se cuidadosamente → examinou-se com atenção
+- Cap. 400 [frase] brincar diante do espelho / olhos se iluminaram → se divertir diante do espelho / olhar se iluminou
+- Cap. 400 [frase] cama de madeira usual → cama de madeira comum
+- Cap. 400 [frase] Nos tempos antigos, madeira maciça que não era macia → Na Antiguidade, madeira maciça, pouco macias
+- Cap. 400 [frase] sustentado por molas e preenchido / alto padrão para esta era → apoiado em molas e estofado / produto de luxo para a época
+- Cap. 400 [frase] pressionou com o dedo, quicou de volta rapidamente → apertou-o com o dedo, voltou de imediato
+- Cap. 400 [frase] planejando produzir para os mercadores → pretendo produzir para vender aos mercadores
+- Cap. 400 [frase] sentou-se levemente / quicou para cima / abrindo bem a boca → sentou-se devagar / foi lançada para cima / de boca aberta
+- Cap. 400 [frase] Como é? / dormiremos nisto → E então? / é aqui que vamos dormir
+- Cap. 400 [frase] corou levemente → corou de leve
+- Cap. 400 [frase] pensou por um momento / bem a tempo → pensou um instante / bem na hora
+- Cap. 400 [gíria] Rindo alto três vezes, a boca salivou → Deu três gargalhadas e ficou com água na boca
+- Cap. 400 [frase] familiarize-se com as coisas → familiarize-se com o lugar
+- Cap. 400 [frase] pareceu surpresa enquanto saíam → olhou surpresa enquanto saíam
+- Cap. 400 [frase] sorriu travessamente / rolou alegremente → sorriu, travessa / rolou de um lado para outro, feliz
+- Cap. 400 [frase] disse à porta → disse já à porta
+- Cap. 400 [frase] colheita de batatas / traria um milagre para Qingzhou → plantação de batatas / faria um milagre em Qingzhou
+- Cap. 400 [frase] montaram em seus cavalos → montaram a cavalo
+- Cap. 400 [frase] bem antes do inverno, estação de comida escassa / opções de comida → pouco antes do inverno, época de escassez / opções de alimento
+- Cap. 400 [frase] avançou e disse respeitosamente → adiantou-se e disse, respeitoso
+- Cap. 400 [frase] Não há necessidade de cerimônia → Dispensem as cerimônias
+- Cap. 400 [termo] fileiras elevadas de terra → leiras elevadas de terra
+- Cap. 400 [frase] cuidaram cuidadosamente / Você disse / Se bem cuidada / manual que você nos deu sem relaxar / disse animado, rosto corado → cuidaram com esmero / O senhor disse / Bem cuidada / manual que o senhor nos deu, sem afrouxar / disse, animado, rosto vermelho
+- Cap. 400 [frase] rendimento da batata / verdadeiro morador → rendimento / morador de pleno direito
+- Cap. 400 [frase] verificar o que há dentro / disse animado / campos sem fim → ver o que há debaixo da terra / disse, animado / campos a perder de vista
+- Cap. 400 [frase] plantaram um total / Ele aguardava ansiosamente → haviam plantado, ao todo / Xiao Ming aguardava com ansiedade
+
+## Capítulos 401–420
+
+- Cap. 401 [termo] fileiras elevadas de terra (2x) → leiras elevadas de terra
+- Cap. 401 [frase] simpatia erudita → compaixão de erudito
+- Cap. 401 [frase] segurando as batatas como se fossem o mundo inteiro → como se tivesse o mundo inteiro nas mãos
+- Cap. 401 [frase] recursos raros que faltavam dentro do país → recursos escassos no país
+- Cap. 402 [frase] condição de escravo está suspensa → está revogada
+- Cap. 402 [frase] novo ponto de crescimento comercial → nova fonte de crescimento comercial
+- Cap. 402 [frase] bem lida em poesia e livros → versada em poesia e livros
+- Cap. 402 [frase] mais ansiava por ela → mais se apegava a ela
+- Cap. 402 [frase] só batatas fritas até ficarem meio cheias → e mesmo assim ficaram meio satisfeitas
+- Cap. 402 [termo] quarto de dormir → aposentos
+- Cap. 403 [termo] mansão do governador (2x) → Gabinete do Governador
+- Cap. 403 [termo] oficina militar (3x) → Arsenal Militar
+- Cap. 403 [frase] Pai enviou → Meu pai enviou
+- Cap. 403 [termo] marinheiros de velas → gajeiros
+- Cap. 403 [coerência] casacas-vermelhas/cinzentas → Casacas Vermelhas/Cinzentas
+- Cap. 404 [termo] mansão/repartição do governador (3x) → Gabinete do Governador
+- Cap. 404 [gíria] quebrar ovos contra pedras → atirar ovos contra pedra
+- Cap. 404 [frase] esfriar aquilo → esfriar os ânimos
+- Cap. 404 [frase] assentiu por dentro → assentiu para si
+- Cap. 404 [frase] tudo bem preparado → tudo bem planejado
+- Cap. 404 [termo] guilda dos mercadores → guilda de mercadores
+- Cap. 404 [frase] potros para pastoreio → potros para criar a pasto
+- Cap. 404 [gíria] fiquem com essa pechincha → fiquem com esse lucro
+- Cap. 405 [coerência] academia de química/escola de medicina → Academia de Química/Escola de Medicina
+- Cap. 405 [frase] membros técnicos fundamentais → quadros técnicos essenciais
+- Cap. 405 [frase] máquina a vapor qualificada → máquina a vapor em condições
+- Cap. 405 [gíria] ficar para trás e ser intimidado → ficar para trás e ser esmagado
+- Cap. 405 [frase] ambiente completo para trabalhar → todas as condições para trabalhar
+- Cap. 406 [gíria] navegação tranquila na corte → trajetória tranquila na corte
+- Cap. 406 [gíria] escureceu como fígado de porco → ficou roxo como fígado de porco
+- Cap. 406 [gíria] comentários frios → sarcasmo
+- Cap. 406 [termo] tratado injusto (2x) → tratado desigual
+- Cap. 406 [coerência] império tratado como nação mais favorecida dos holandeses → tratamento de nação mais favorecida em todo o império
+- Cap. 406 [frase] Qi sempre careceu de estaleiros → sempre teve poucos estaleiros
+- Cap. 406 [gíria] fazer um nome para si no mar → fazer nome também no mar
+- Cap. 407 [termo] reis vassalos de sobrenome estrangeiro (2x) → de outro sobrenome (+dup. 411)
+- Cap. 407 [gíria] observar a cara do Rei de Chu → medir cada passo pelo humor do Rei de Chu (+dup. 411)
+- Cap. 407 [gíria] Sua Majestade não pode ser mantido no escuro → Nada escapa a Sua Majestade (+dup. 411)
+- Cap. 407 [gíria] filhote de lobo → cria de lobo (+dup. 411)
+- Cap. 407 [frase] visão de Sua Majestade é como um farol → discernimento … como um farol (+dup. 411)
+- Cap. 407 [gíria] jogar jogos políticos → fazer politicagem (+dup. 411)
+- Cap. 407 [coerência] território de Qi → feudo do Príncipe Qi (+dup. 411)
+- Cap. 408 [gíria] linha de fundo → limite (+dup. 412)
+- Cap. 408 [coerência] briga entre o governador e Li Wei → entre Pang Yukun e Li Wei (+dup. 412)
+- Cap. 408 [termo] mansão do governador/mansão → Gabinete do Governador/Gabinete (+dup. 412)
+- Cap. 408 [frase] com grande ímpeto → com ar furioso (+dup. 412)
+- Cap. 408 [termo] oficina de aço → Oficina de Aço (+dup. 412)
+- Cap. 408 [frase] classificação industrial fina/refinar indústrias (4x) → segmentação industrial detalhada/segmentar (+dup. 412)
+- Cap. 408 [frase] corpo-mãe → tronco (+dup. 412)
+- Cap. 408 [frase] repartição do governo → órgão do governo (+dup. 412)
+- Cap. 409 [frase] refinar a estrutura/indústria (3x) → segmentar (+dup. 413)
+- Cap. 409 [frase] celebração dupla → dupla comemoração (+dup. 413)
+- Cap. 409 [frase] assentiu pesadamente → assentiu com firmeza (+dup. 413)
+- Cap. 409 [coerência] recursos industriais reais → da família real (+dup. 413)
+- Cap. 409 [frase] cuidadosamente nutrido → cultivado com esmero (+dup. 413)
+- Cap. 409 [frase] especialistas centrais → principais especialistas (+dup. 413)
+- Cap. 409 [termo] navios de primeiro/segundo/terceiro nível → de primeira/segunda/terceira classe (+dup. 413)
+- Cap. 409 [gíria] a cara … não saberá onde se esconder → não terá onde enfiar a cara (+dup. 413)
+- Cap. 410 [frase] características únicas de Qingzhou → especialidades de Qingzhou (+dup. 414)
+- Cap. 410 [frase] pessoas ricas e despreocupadas → ricaços ociosos (+dup. 414)
+- Cap. 410 [gíria] rir e chorar ao mesmo tempo → não sabia se ria ou chorava (+dup. 414)
+- Cap. 410 [frase] aquilo estava economizado → isso ele economizava (+dup. 414)
+- Cap. 410 [frase] bênção dupla → dupla bênção (+dup. 414)
+- Cap. 410 [frase] Contaram a Zhang Kun → Contaram-lhe (+dup. 414)
+- Cap. 410 [frase] sonhando alto demais → devaneando (+dup. 414)
+- Cap. 410 [coerência] academia naval → Academia Naval (+dup. 414)
+- Cap. 415 [frase] lutar uma batalha brilhante para mim → travar uma batalha brilhante por mim
+- Cap. 415 [frase] status de escravos está levantado → condição de escravos está revogada
+- Cap. 415 [gíria] Suas palavras têm grande peso → Vossa palavra vale ouro
+- Cap. 415 [coerência] Acompanhado por Xiao Ming, Zhang Liang → Acompanhando Xiao Ming, Zhang Liang
+- Cap. 415 [frase] batismo requer o decreto → cabe a Vossa Alteza batizá-lo
+- Cap. 415 [coerência] velas de primeira classe → navios de primeira classe
+- Cap. 415 [termo] oficina militar → Arsenal Militar
+- Cap. 416 [frase] teve uma realização → se deu conta
+- Cap. 416 [frase] Com essa clareza → Com isso claro
+- Cap. 416 [frase] perdeu o ânimo de admirar → perdeu a vontade de admirar
+- Cap. 416 [frase] pensamentos vistos num relance/sorriu tolamente → lera os pensamentos num relance/sorriu, sem graça
+- Cap. 416 [valor] dois mil wokou → três mil wokou (1.000+3.000=4.000, conforme livro de valores)
+- Cap. 417 [frase] Não era sensibilidade da parte de Claire → Não era melindre de Claire
+- Cap. 417 [frase] presença militar tênue → frágil
+- Cap. 417 [gíria] eliminariam a ameaça pela raiz → cortariam a ameaça pela raiz
+- Cap. 417 [frase] armas revelaram ganância em seus olhos → ganância surgiu em seus olhos diante das armas
+- Cap. 417 [frase] estilo de combate holandês → padrão de combate holandês
+- Cap. 418 [frase] Abaixo da cidade → Ao pé da muralha
+- Cap. 418 [frase] estabelecer um inimigo poderoso → arranjar um inimigo poderoso
+- Cap. 418 [frase] fazer concessões a eles → ceder a eles
+- Cap. 418 [frase] Sua glória era a lealdade → A lealdade era sua glória
+- Cap. 418 [frase] confiança era firme → confiança era grande
+- Cap. 419 [coerência] batalhão de engenharia → Batalhão de Engenharia
+- Cap. 419 [gíria] linha(s) de fundo (2x) → linha(s) vermelha(s)
+- Cap. 419 [frase] acionistas daqueles interesses → acionistas da companhia
+- Cap. 419 [coerência] navio líder de três conveses → quatro conveses (referência do cap. 415, conforme inconsistências)
+- Cap. 419 [frase] caído numa caverna de gelo → caído num poço de gelo
+- Cap. 420 [gíria] pato cozido que não pode voar → já está no papo, não vai voar para longe
+- Cap. 420 [termo] oficina militar → Arsenal Militar
+- Cap. 420 [coerência] Reis de Wei e de Chu → Príncipe Wei e Rei de Chu
+- Cap. 420 [gíria] tinham pontos fracos nas mãos dele → ele tinha os dois na mão
+- Cap. 420 [termo] escritório da prefeitura → Repartição da Prefeitura
+- Cap. 420 [gíria] perseguidos feio → perseguidos sem dó
+- Cap. 420 [coerência] formarei um exército forte → formarei uma frota forte
+- Cap. 420 [coerência] Comandante Yang → Governador Yang
+- Cap. 401 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 402 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 403 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 404 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 405 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 406 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 407 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 408 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 409 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 410 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 411 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 412 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 413 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 414 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 415 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 416 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 417 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 418 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 419 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 420 [coerência] aspas retas nos diálogos → aspas curvas
+
+## Capítulos 421–446
+- Cap. 421 [coerência] Reis de Chu e de Wei → Rei de Chu e Príncipe Wei
+- Cap. 421 [frase] levou meia mês → levou meio mês
+- Cap. 421 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 422 [termo] séquitos armados → retentores armados
+- Cap. 422 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 423 [coerência] fonte reconfirmada vazia (“content is being processed”) → mantidos só título + nota de lacuna
+- Cap. 424 [coerência] fonte reconfirmada vazia (“content is being processed”) → mantidos só título + nota de lacuna
+- Cap. 425 [termo] território do meu senhorio → meu feudo
+- Cap. 425 [termo] sob o senhorio do Príncipe Qi → sob o domínio do Príncipe Qi
+- Cap. 425 [termo] Companhia Comercial Holandesa → Companhia Holandesa das Índias Orientais
+- Cap. 425 [frase] humor humilhado de Claire → abatimento de Claire
+- Cap. 425 [gíria] galo de briga → galo de rinha
+- Cap. 425 [termo] uma leva de fuzileiros navais → um corpo de fuzileiros navais
+- Cap. 425 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 426 [termo] clãs do meu senhorio → clãs do meu feudo
+- Cap. 426 [coerência] consorte de Vossa Alteza (vocativo a Fei Yue'er) → princesa consorte
+- Cap. 426 [frase] parecia pesado de coração → estava com o coração pesado
+- Cap. 426 [frase] o Príncipe Qi zarpou com o sino → o navio Príncipe Qi zarpou ao som do sino
+- Cap. 426 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 427 [frase] “Olhando para os seis navios…, Xiao Ming perguntou.” (sem pergunta no original) → “Xiao Ming olhou para os seis navios…” (+dup. 437)
+- Cap. 427 [coerência] Consorte (vocativo) → Princesa consorte (+dup. 437)
+- Cap. 427 [gíria] entrar no jogo → entrar na farsa (+dup. 437)
+- Cap. 427 [frase] ficou tão tímido → ficou tão covarde (+dup. 437)
+- Cap. 427 [frase] rosto ficou muito feio / origem forte → expressão ficou sombria / forte respaldo (+dup. 437)
+- Cap. 427 [termo] Vice Kim → Vice-general Kim (+dup. 437)
+- Cap. 427 [termo] O Vice Kim bufou → O vice-general Kim bufou (+dup. 437)
+- Cap. 427 [coerência] aspas retas nos diálogos → aspas curvas (+dup. 437)
+- Cap. 428 [frase] arroz de três safras → arroz de três colheitas anuais (+dup. 438)
+- Cap. 428 [frase] sob controle real → sob controle da corte imperial (+dup. 438)
+- Cap. 428 [frase] para dentro do casco para vigilância → para dentro do porão, sob vigilância (+dup. 438)
+- Cap. 428 [frase] perdeu o ânimo de provar → perdeu a vontade de provar (+dup. 438)
+- Cap. 428 [coerência] aspas retas nos diálogos → aspas curvas (+dup. 438)
+- Cap. 429 [frase] “Eu já disse antes: ‘Quem eles pegam é feito escravo’” → “Então faça o mesmo com eles” (+dup. 439)
+- Cap. 429 [gíria] “cocheiros” marítimos → “carreteiros do mar” (+dup. 439)
+- Cap. 429 [frase] Navios galeões → Galeões (+dup. 439)
+- Cap. 429 [gíria] quem não é de nossa tribo sempre tem corações diferentes → quem não é dos nossos sempre terá intenções diferentes (+dup. 439)
+- Cap. 429 [coerência] Batalha da Ilha Huajue → Batalha da Ilha Juehua (+dup. 439)
+- Cap. 429 [gíria] última linha de vida → tábua de salvação (+dup. 439)
+- Cap. 429 [coerência] Comandante Yang (Yang Chengye) → Governador Yang (+dup. 439)
+- Cap. 429 [coerência] aspas retas nos diálogos → aspas curvas (+dup. 439)
+- Cap. 430 [gíria] não eram suficientes para encher os dentes de Goryeo → seriam presa fácil para Goryeo (+dup. 440)
+- Cap. 430 [gíria] fatiando… como cortar legumes → cortando… como faca em manteiga (+dup. 440)
+- Cap. 430 [frase] sorriram simplesmente com isso → sorriram com simplicidade ao ouvir isso (+dup. 440)
+- Cap. 430 [frase] preços claros → preços definidos (+dup. 440)
+- Cap. 430 [frase] capital privado tinha de ser aberto → tinha de ser liberado (+dup. 440)
+- Cap. 430 [frase] pesca/fabricações tinham de ser abertas → tinham de ser liberadas (+dup. 440)
+- Cap. 430 [frase] jogarão todo o entusiasmo nos negócios → dedicarão todo o entusiasmo aos negócios (+dup. 440)
+- Cap. 430 [coerência] aspas retas nos diálogos → aspas curvas (+dup. 440)
+- Cap. 431 [termo] abalone cozido lentamente → abalone ensopado (+dup. 441)
+- Cap. 431 [termo] abalone cozido daquela maneira → abalone ensopado daquela maneira (+dup. 441)
+- Cap. 431 [gíria] coração já coçando de antecipação → já ansioso para prová-los (+dup. 441)
+- Cap. 431 [coerência] porto militar → porto naval (+dup. 441)
+- Cap. 431 [frase] honestamente tirar a caixa → tirar a caixa, resignado (+dup. 441)
+- Cap. 431 [frase] ajudar em sua saúde → fortalecer sua saúde (+dup. 441)
+- Cap. 431 [gíria] rastejou como uma cabaça rolando → rolou pelo chão (+dup. 441)
+- Cap. 431 [frase] rosto ficou extremamente feio → expressão ficou péssima (+dup. 441)
+- Cap. 431 [coerência] aspas retas nos diálogos → aspas curvas (+dup. 441)
+- Cap. 432 [coerência] pai, o Cã, como um trovão → pai, o Khan (enfureceu terrivelmente) (+dup. 442)
+- Cap. 432 [coerência] Grande Cã → Grande Khan (+dup. 442)
+- Cap. 432 [frase] estremeceu no coração → estremeceu por dentro (+dup. 442)
+- Cap. 432 [coerência] porto militar → porto naval (+dup. 442)
+- Cap. 432 [frase] sal doméstico → sal comum (+dup. 442)
+- Cap. 432 [frase] Meia mês passou → Meio mês passou (+dup. 442)
+- Cap. 432 [frase] voltar na frente → ir na frente (+dup. 442)
+- Cap. 432 [coerência] aspas retas nos diálogos → aspas curvas (+dup. 442)
+- Cap. 433 [coerência] academia de física → Academia de Física (+dup. 443)
+- Cap. 433 [coerência] academia de química → Academia de Química (+dup. 443)
+- Cap. 433 [frase] não é apenas meu crédito → não é apenas meu mérito (+dup. 443)
+- Cap. 433 [frase] pódio central do laboratório → bancada central do laboratório (+dup. 443)
+- Cap. 433 [frase] corpo da biela é um membro longo → é uma peça longa (+dup. 443)
+- Cap. 433 [frase] seções em I têm força suficiente → têm resistência suficiente (+dup. 443)
+- Cap. 433 [coerência] aspas retas nos diálogos → aspas curvas (+dup. 443)
+- Cap. 434 [coerência] academia de física → Academia de Física (+dup. 444)
+- Cap. 434 [frase] não abrir máquinas a vapor para mercadores → não liberar máquinas a vapor aos mercadores (+dup. 444)
+- Cap. 434 [frase] gradualmente abriria máquinas a vapor para mercadores → gradualmente liberaria… aos mercadores (+dup. 444)
+- Cap. 434 [frase] terra era a linha de vida do povo → terra era o sustento do povo (+dup. 444)
+- Cap. 434 [gíria] revolução industrial poderia pousar suavemente → poderia ocorrer sem sobressaltos (+dup. 444)
+- Cap. 434 [termo] oficina militar (chegada de Song Changping) → Arsenal Militar (+dup. 444)
+- Cap. 434 [termo] novo fuzil da oficina militar → novo fuzil do Arsenal Militar (+dup. 444)
+- Cap. 434 [termo] ferramenta de gancho → faca de gancho (+dup. 444)
+- Cap. 434 [frase] sua velocidade só alcança um terço… → sua cadência de tiro só alcança um terço… (+dup. 444)
+- Cap. 434 [coerência] aspas retas nos diálogos → aspas curvas (+dup. 444)
+- Cap. 435 [frase] em produção e equipamento → em produção e em uso (+dup. 445)
+- Cap. 435 [frase] pólvora negra de baixo explosivo → de baixo poder explosivo (+dup. 445)
+- Cap. 435 [frase] baixo/alto explosivo (segunda ocorrência) → baixo/alto poder explosivo (+dup. 445)
+- Cap. 435 [frase] selava a câmara durante o disparo → selava o cano durante o disparo (+dup. 445)
+- Cap. 435 [termo] lâmina de gancho → faca de gancho (+dup. 445)
+- Cap. 435 [termo] voltou à oficina militar → voltou ao Arsenal Militar (+dup. 445)
+- Cap. 435 [frase] sentir-se muito confortado → sentir-se muito tranquilo (+dup. 445)
+- Cap. 435 [termo] área de oficinas → distrito de oficinas (+dup. 445)
+- Cap. 435 [coerência] oficina de tornos → Oficina de Tornos (+dup. 445)
+- Cap. 435 [coerência] aspas retas nos diálogos → aspas curvas (+dup. 445)
+- Cap. 436 [coerência] oficina de máquinas a vapor → Oficina de Máquinas a Vapor (+dup. 446)
+- Cap. 436 [frase] rebaixado de Shengdu → rebaixado e afastado de Shengdu (+dup. 446)
+- Cap. 436 [frase] alguma inteligência sutil indicando → alguns indícios indicando (+dup. 446)
+- Cap. 436 [frase] “Que inteligência sutil?” → “Que indícios?” (+dup. 446)
+- Cap. 436 [frase] sofreu o atentado em Chang'an → sofreu a tentativa de assassinato em Chang'an (+dup. 446)
+- Cap. 436 [frase] distribuições de cidades militares → localização das cidades militares (+dup. 446)
+- Cap. 436 [gíria] engordar os bárbaros → fortalecer os bárbaros (+dup. 446)
+- Cap. 436 [gíria] terra de ninguém → zona sem lei (+dup. 446)
+- Cap. 436 [frase] suas explosões ou a construção naval → seus canhões ou a construção naval (+dup. 446)
+- Cap. 436 [gíria] soldados vindo e defesas respondendo → responder a cada ataque com a defesa (+dup. 446)
+- Cap. 436 [gíria] desenvolvimento era a verdade dura → era a verdade incontestável (+dup. 446)
+- Cap. 436 [frase] exposta aos cascos de ferro deles → exposta à cavalaria deles (+dup. 446)
+- Cap. 436 [coerência] Guardas Imperiais → Guarda Imperial (+dup. 446)
+- Cap. 436 [coerência] aspas retas nos diálogos → aspas curvas (+dup. 446)
+- Dúvida Cap. 428: original diz “Taiwan's indigenous mountain tribes” e a tradução mantém “tribos montanhesas indígenas de Ryukyu” — opção mantida por coerência interna (ilha tratada como Ryukyu no lote); não alterado sem decisão.
+- Dúvida Cap. 435: original diz bala “round-shaped” e a tradução mantém “forma cilíndrica” — opção mantida por coerência com a bala Minié descrita no próprio capítulo; não revertido.
+
+
+## Capítulos 447–466
+
+- Cap. 447 [frase] assistiram o tigre lutar da montanha → assistiram de camarote à luta
+- Cap. 447 [frase] se preparavam para afiar seus cavalos e armas → se preparavam, afiando as armas e aprontando os cavalos
+- Cap. 447 [frase] a carta não mostrava preocupação antiga — apenas ambição → a carta não mostrava a preocupação de antes — apenas ambição
+- Cap. 447 [frase] a oficina militar de repente tinha encomendas → a Oficina Militar de repente tinha encomendas
+- Cap. 447 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 448 [termo] trezentos mil cordões de notas → trezentos mil cordões de moedas
+- Cap. 448 [termo] seiscentos mil cordões de notas → seiscentos mil cordões de moedas
+- Cap. 448 [frase] farei os tesouros de Qingzhou se prepararem para receber esses materiais → mandarei preparar o tesouro de Qingzhou para receber esses materiais
+- Cap. 448 [frase] possam implementar suas políticas de cima para baixo → possam implementar as políticas de Vossa Alteza de cima para baixo
+- Cap. 448 [frase] escaparia da governança caótica → sairia da governança caótica
+- Cap. 448 [frase] para preparar e reservar oficiais para necessidades futuras → para formar oficiais e manter uma reserva deles para necessidades futuras
+- Cap. 448 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 449 [frase] responsabilidades dos oficiais seriam mais especializadas e menores em número → responsabilidades dos oficiais seriam mais especializadas e enxutas
+- Cap. 449 [frase] nem entraria em pânico na governança → nem deixaria a governança ao acaso
+- Cap. 449 [frase] seu poder não era o maior; ele apenas supervisionava → ele não concentrava o maior poder; apenas supervisionava
+- Cap. 449 [termo] passarem em exames e entrarem no oficialato → passarem em exames e ingressarem na administração
+- Cap. 449 [frase] eu os considerarei especialmente → terão consideração especial
+- Cap. 449 [gíria] uma oportunidade de uma vida → uma oportunidade única na vida
+- Cap. 449 [frase] sem organização ou pessoal concretos → sem estrutura nem pessoal definidos
+- Cap. 449 [frase] linhagem erudita, produzindo três gerações → linhagem de eruditos, que produziu três gerações
+- Cap. 449 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 450 [termo] entre no oficialato de Qingzhou → entre na administração de Qingzhou
+- Cap. 450 [frase] ansiosa para empurrar sua família para a política → ansiosa para colocar a família na política
+- Cap. 450 [frase] muitos alunos realizados e ex-oficiais → muitos discípulos bem-sucedidos e ex-oficiais
+- Cap. 450 [frase] Durante uma reunião de conselho recente → Durante uma reunião recente do conselho
+- Cap. 450 [frase] se transformaria em veteranos escorregadios do sistema → se transformaria em velhos raposões do sistema
+- Cap. 450 [gíria] é mais fácil lutar contra um tigre do que lidar com moscas → o problema não é o tigre, são as moscas
+- Cap. 450 [gíria] zumbiam como abelhas → fervilhavam de animação
+- Cap. 450 [frase] balançando as cabeças enquanto liam → balançando a cabeça enquanto liam
+- Cap. 450 [frase] àqueles que estiveram relaxando → aqueles que estiveram enrolando
+- Cap. 450 [frase] não testaria conhecimento memorizado chato → não testaria decoreba
+- Cap. 450 [frase] Orgulho? Nos seus sonhos → Orgulho? Só nos sonhos
+- Cap. 450 [gíria] darmos um chamado de despertar ao Doutor Sun → darmos uma sacudida no Doutor Sun
+- Cap. 450 [gíria] Não deixarei alguém monopolizar o assento e não fazer nada → Não deixarei alguém ocupar o cargo sem fazer nada
+- Cap. 450 [frase] aquela foi uma grande metáfora → aquela foi uma boa comparação
+- Cap. 450 [gíria] deveria ir para casa vender feijão vermelho em vez de desperdiçar espaço → deveria voltar para casa e arranjar outro ofício, em vez de ocupar espaço à toa
+- Cap. 450 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 451 [frase] alunos da Academia de Administração Pública → alunos do Departamento de Administração Pública
+- Cap. 451 [frase] a academia está apenas se sustentando por pouco → a academia mal se sustenta
+- Cap. 451 [frase] o Doutor Sun não consiga superar isso → o Doutor Sun não consiga aceitar isso
+- Cap. 451 [frase] Se ele não conseguir superar, então encontrarei → Se ele não conseguir aceitar, então encontrarei
+- Cap. 451 [frase] Pessoas envenenadas por essa mentalidade → Pessoas presas a essa mentalidade
+- Cap. 451 [gíria] sempre entoando sobre a ortodoxia confuciana → sempre pregando a ortodoxia confuciana
+- Cap. 451 [frase] ainda reside dentro das nossas fronteiras → ainda fica dentro do nosso território
+- Cap. 451 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 452 [gíria] O legalismo é duro e rígido, fácil de quebrar → O legalismo é duro e rígido demais; quebra fácil
+- Cap. 452 [coerência] Até o imperador, Xiao Wenxuan, fora pessoalmente → Até o imperador anterior, Xiao Wenxuan, fora pessoalmente
+- Cap. 452 [gíria] Embora quisesse quebrar esse estereótipo → Embora quisesse romper essa ortodoxia
+- Cap. 452 [gíria] Ele tinha uma agenda pessoal — promover o pensamento legalista a Xiao Ming → Ele tinha um objetivo pessoal — difundir o pensamento legalista junto a Xiao Ming
+- Cap. 452 [frase] administrar família, país e mundo → cuidar da família, governar o país e pacificar o mundo
+- Cap. 452 [frase] 'ouvir o Caminho pela manhã, disposto a morrer ao entardecer' → ‘ouvir o Caminho pela manhã, disposto a morrer ao entardecer’
+- Cap. 452 [frase] 'Cem Escolas de Pensamento' → ‘Cem Escolas de Pensamento’
+- Cap. 452 [gíria] Pang era simplesmente um legalista disfarçado sob um exterior confuciano → Pang era simplesmente um legalista sob uma fachada confuciana
+- Cap. 452 [frase] Cem Escolas de Pensamento mostrarão → As Cem Escolas de Pensamento mostrarão
+- Cap. 452 [frase] independente da Academia de Administração Pública → independente do Departamento de Administração Pública
+- Cap. 452 [gíria] onde a cura não pode ser dura demais → onde o remédio não pode ser forte demais
+- Cap. 452 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 453 [frase] finalizaram a ordem das salas → definiram a organização das salas
+- Cap. 453 [frase] nunca prejudicaria a seleção dos capazes → nunca comprometeria a seleção dos capazes
+- Cap. 453 [gíria] pegando a essência e descartando a escória. É por isso que tenho terreno comum com eles → aproveitando o melhor de cada uma e descartando o resto. É por isso que tenho afinidade com eles
+- Cap. 453 [gíria] Se ele lhes colocasse um grande rótulo, a corte explodiria → Se ele lhes pusesse um rótulo pesado, a corte se revoltaria
+- Cap. 453 [gíria] impedir que o povo sofresse com pensamentos nocivos → impedir que o povo fosse envenenado por ideias nocivas
+- Cap. 453 [frase] um grande caractere "Yong" → um grande caractere “Yong” (雍)
+- Cap. 453 [gíria] ele já teria causado uma grande cena → ele já teria feito um escândalo
+- Cap. 453 [gíria] mostra que estou sempre em seu coração → mostra que você sempre se lembra de mim
+- Cap. 453 [frase] Naturalmente não posso fugir da responsabilidade com as armas de fogo → Naturalmente não posso faltar à palavra quanto às armas de fogo
+- Cap. 453 [frase] O Príncipe Yong sempre favorecera a violência → O Príncipe Yong sempre adorara a violência
+- Cap. 453 [frase] feudos do Príncipe Liang e do Príncipe Yong → feudos do Rei de Liang e do Príncipe Yong
+- Cap. 453 [frase] Mas o Príncipe Liang é outra questão → mas o Rei de Liang é outra questão
+- Cap. 453 [gíria] meus mercadores poderiam explorar a oportunidade → meus mercadores poderiam aproveitar a oportunidade
+- Cap. 453 [frase] Quando meu pai ordenar, o senhor estará → Quando meu pai der a ordem, o senhor estará
+- Cap. 453 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 454 [frase] o Príncipe Liang → o Rei de Liang
+- Cap. 454 [frase] disse o Príncipe Yong com descuido → disse o Príncipe Yong com displicência
+- Cap. 454 [frase] era menos eficaz do que negociar interesses → era menos eficaz do que negociar com base em interesses
+- Cap. 454 [frase] suas realizações podem ser veneno → o mérito excessivo pode virar veneno
+- Cap. 454 [frase] Alcançar longe demais só deixa os outros infelizes → Querer ir longe demais só deixa os outros infelizes
+- Cap. 454 [gíria] naturalmente queria capitalizar o lucrativo comércio de fronteira → naturalmente queria aproveitar o lucrativo comércio de fronteira
+- Cap. 454 [gíria] expandir seu próprio comércio — uma vitória dupla → expandir seu próprio comércio — dois ganhos de uma vez
+- Cap. 454 [gíria] protegido por camadas de soldados → guardado por fileiras de soldados
+- Cap. 454 [frase] O arsenal estava cheio → O Arsenal estava cheio
+- Cap. 454 [frase] vagou pelo arsenal → vagou pelo Arsenal
+- Cap. 454 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 455 [frase] armazém do arsenal → armazém do Arsenal
+- Cap. 455 [frase] produzido pela oficina militar → produzido pela Oficina Militar
+- Cap. 455 [frase] encomendados sob medida pelo Príncipe Liang e pelo Príncipe Zhao → encomendados sob medida pelo Rei de Liang e pelo Rei de Zhao
+- Cap. 455 [frase] aqueles canhões eram para o Príncipe Liang → aqueles canhões eram para o Rei de Liang
+- Cap. 455 [frase] vender canhões ao Príncipe Liang → vender canhões ao Rei de Liang
+- Cap. 455 [gíria] os negócios deveriam ser mais pessoais → os negócios deveriam favorecer a família
+- Cap. 455 [frase] não estavam preparados para o Príncipe Liang → não estavam preparados para o Rei de Liang
+- Cap. 455 [gíria] precisava inventar algumas ideias astutas → precisava bolar alguns truques
+- Cap. 455 [frase] O Príncipe Liang comprou 400 canhões → O Rei de Liang comprou 400 canhões
+- Cap. 455 [frase] eu quero mais do que o Príncipe Liang → eu quero mais do que o Rei de Liang
+- Cap. 455 [frase] eu realmente quero ajudar, mas não tenho poder → eu realmente quero ajudar, mas não está ao meu alcance
+- Cap. 455 [gíria] sempre fora uma pessoa que aproveitava os recursos ao seu redor → sempre fora uma pessoa que vivia do que a terra lhe dava
+- Cap. 455 [gíria] Se ele comesse mais, os outros comeriam menos → Quem ficasse com mais deixaria menos para os outros
+- Cap. 455 [frase] construída sobre o controle dos recursos vitais → construída sobre o controle dos recursos essenciais
+- Cap. 455 [gíria] se preparava para começar uma jornada para fazer o mundo inteiro trabalhar para Qingzhou. Agora era hora de ele trocar produtos de alta tecnologia por cem milhões de camisas → se preparava para fazer o mundo inteiro trabalhar para Qingzhou, trocando produtos de alta tecnologia por montanhas de mercadorias baratas
+- Cap. 455 [gíria] alguém esteja atiçando problemas para difamar → alguém esteja provocando tumulto para difamar
+- Cap. 455 [frase] violou os princípios do céu e cometeu grande traição → violou os princípios celestiais e cometeu alta traição
+- Cap. 455 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 456 [frase] Desde quando eu parei de cuidar de assuntos sérios, permitindo que esses letrados confucianos falem bobagens o dia inteiro! → Desde quando deixei de cuidar dos assuntos sérios para esses letrados confucianos falarem bobagens o dia inteiro!
+- Cap. 456 [gíria] aprender tais 'habilidades ardilosas' é desprezível → aprender tais ‘truques’ é desprezível
+- Cap. 456 [frase] estão fazendo escândalo por nada → estão fazendo escândalo à toa
+- Cap. 456 [gíria] É melhor que façam uma grande cena → É melhor que façam um grande escândalo
+- Cap. 456 [frase] não se esqueça de qual é a base de Qingzhou → não se esqueça de qual é a base de sustentação de Qingzhou
+- Cap. 456 [termo] irmão mais velho de discipulado do Doutor Sun → condiscípulo mais velho do Doutor Sun
+- Cap. 456 [termo] seu irmão mais velho de discipulado, Dong Haoran → seu condiscípulo mais velho, Dong Haoran
+- Cap. 456 [frase] Isso é um bom progresso. Você já descobriu toda a história primeiro → Bom avanço. Você já desvendou a história toda
+- Cap. 456 [gíria] Seu coração já estava cheio de intenção assassina → Seu coração já estava cheio de vontade de matar
+- Cap. 456 [frase] estava pensando de forma simples demais → estava subestimando-o demais
+- Cap. 456 [coerência] sua academia médica estaria acabada, e seu exército perderia seu corpo médico de campo de batalha → sua Academia de Medicina estaria acabada, e seu exército perderia seu corpo médico de campanha
+- Cap. 456 [frase] estabelecer uma academia de astronomia dentro da Academia Bowen → estabelecer uma Academia de Astronomia dentro da Academia Bowen
+- Cap. 456 [frase] ele poderia liberar o conhecimento astronômico → ele poderia divulgar o conhecimento astronômico
+- Cap. 456 [frase] limpar os médicos corruptos do território. Dong Haoran era o ponto-chave nesse evento → expurgar os médicos corruptos do território. Dong Haoran era a peça-chave nesse caso
+- Cap. 456 [frase] A Academia Bowen há muito perdeu o favor → A Academia Bowen há muito perdeu prestígio
+- Cap. 456 [coerência] pedindo que Confúcio fale por nós → pedindo que a família Kong fale por nós
+- Cap. 456 [termo] Por que a reforma do Estado nos proíbe, a nós letrados, de fazer os exames e entrar para o funcionalismo? → Por que a reforma do Estado vassalo nos impede, a nós letrados, de fazer os exames e ingressar na administração?
+- Cap. 456 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 457 [frase] cheiro de remédios de ervas → cheiro de ervas medicinais
+- Cap. 457 [termo] seu irmão mais novo de discipulado → seu condiscípulo mais novo
+- Cap. 457 [termo] meu irmão mais novo de discipulado → meu condiscípulo mais novo
+- Cap. 457 [termo] meu próprio irmão de discipulado → meu próprio condiscípulo
+- Cap. 457 [termo] regras do funcionalismo → regras da administração
+- Cap. 457 [gíria] mostraram uma unidade feroz → mostraram uma concordância fervorosa
+- Cap. 457 [gíria] Em cima do muro... covardes → Oportunistas... covardes
+- Cap. 457 [frase] avançaram para escoltar Dong Haoran para fora → avançaram para levar Dong Haoran para fora
+- Cap. 457 [gíria] Você realmente só sente remorso quando é tarde demais → Você só se arrepende quando já é tarde demais
+- Cap. 457 [frase] As quatro grandes famílias foram exterminadas → As Quatro Grandes Famílias foram exterminadas
+- Cap. 457 [frase] já fora um assassino impiedoso → já fora um matador impiedoso
+- Cap. 457 [frase] simples ameaças bastavam para manter Dong Haoran obediente → bastava uma ameaça para fazer Dong Haoran obedecer
+- Cap. 457 [frase] o negócio de sua clínica tinha aumentado três ou quatro vezes → o movimento de sua clínica tinha triplicado ou quadruplicado
+- Cap. 457 [frase] Diante da ajuda passada do Doutor Sun, que lhe salvara a vida, Dong Haoran ficou preso num dilema, o que acabou levando o Doutor Sun a tirar a própria vida → Preso entre a dívida de gratidão com Dong Haoran, que lhe salvara a vida, e a ordem de Xiao Ming, o Doutor Sun acabou tirando a própria vida
+- Cap. 457 [gíria] Dong Haoran sentiu a mente dormente → Dong Haoran ficou atordoado
+- Cap. 457 [frase] Então você ousa enfrentá-lo diretamente? → Então você ousa confrontá-lo cara a cara?
+- Cap. 457 [frase] precisava dar um exemplo aos arruaceiros → precisava fazer dos arruaceiros um exemplo
+- Cap. 457 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 458 [coerência] Enquanto os três letrados e Dong Haoran se confrontavam → Enquanto Dong Haoran se explicava
+- Cap. 458 [frase] Tentando fazer as pazes, disse cuidadosamente → Tentando se redimir, disse cuidadosamente
+- Cap. 458 [coerência] Dito isso, ele e Pang Yukun saíram → Dito isso, Xiao Ming e Pang Yukun saíram
+- Cap. 458 [frase] viemos pela vida de Dong Haoran → viemos defender a vida de Dong Haoran
+- Cap. 458 [gíria] com lavagem cerebral feita por Cui Hao → doutrinado por Cui Hao
+- Cap. 458 [frase] eram os verdadeiros seguidores do caminho certo → eram os verdadeiros defensores do caminho correto
+- Cap. 458 [frase] Você acha que a lei não punirá a multidão → Você acha que a lei não pune a multidão
+- Cap. 458 [gíria] não acreditava que Xie Ziyun fosse um dos durões → não acreditava que Xie Ziyun fosse um teimoso de verdade
+- Cap. 458 [frase] Qualquer um movido por interesse próprio não era durão → Quem é movido por interesse próprio não sustenta teimosia nenhuma
+- Cap. 458 [gíria] Seus olhos se moveram. “Humph → Ele teve uma ideia. “Humph
+- Cap. 458 [frase] reuniu coragem e deu um passo à frente de Xiao Ming → reuniu coragem e parou diante de Xiao Ming
+- Cap. 458 [gíria] Xie Ziyun ficou congelado → Xie Ziyun ficou paralisado
+- Cap. 458 [frase] Era o dia em que a lista do exame da reforma foi publicada → Era o dia em que a lista de inscritos do exame da reforma foi publicada
+- Cap. 458 [frase] Ele nos fez causar uma cena no escritório do governo, afirmando que a lei não puniria uma multidão → Ele nos fez fazer um escândalo no escritório do governo, afirmando que a lei não pune a multidão
+- Cap. 458 [frase] Ele se fez de bobo depois → Depois se fez de desentendido
+- Cap. 458 [gíria] que inteligente dividir para conquistar → que inteligente estratégia de dividir para conquistar
+- Cap. 458 [frase] soltou Dong Haoran para tirar deles a desculpa para problemas, depois fingiu dizer algumas palavras para dispensar Xie Ziyun → soltou Dong Haoran para tirar-lhes o pretexto para o tumulto, depois fingiu dizer algumas palavras para comprometer Xie Ziyun
+- Cap. 458 [gíria] mostrarei ao povo os verdadeiros rostos deles → mostrarei ao povo quem eles realmente são
+- Cap. 458 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 459 [frase] Os examinandos estavam furiosos → Os letrados estavam furiosos
+- Cap. 459 [frase] Todo o caos do mundo é por lucro → Todo o tumulto do mundo nasce do interesse
+- Cap. 459 [coerência] quando o principado estava em perigo → quando o Estado vassalo estava em perigo
+- Cap. 459 [gíria] hipócritas que são fracos por fora, mas pregam moralidade por dentro, basta jogar um osso e eles lutarão entre si, divididos e conquistados → hipócritas covardes por dentro, mas cheios de moralismo por fora, basta jogar um osso e eles lutarão entre si, dividindo-se sozinhos
+- Cap. 459 [coerência] Se o funcionalismo estiver cheio dessas pessoas, nosso principado logo → Se a administração estiver cheia dessas pessoas, nosso Estado vassalo logo
+- Cap. 459 [coerência] atacar o pensamento podre no principado → atacar a mentalidade retrógrada no Estado vassalo
+- Cap. 459 [gíria] claramente pretendendo jogá-los no oceano da ira pública → claramente pretendendo entregá-los à ira pública
+- Cap. 459 [frase] Os guardas habituais não apareceram hoje → Os guardas de costume não apareceram hoje
+- Cap. 459 [coerência] Em outros principados, seriam decapitados → Em outros Estados vassalos, seriam decapitados
+- Cap. 459 [gíria] permitindo que esses letrados ajam desenfreadamente → deixando esses letrados agirem sem freio
+- Cap. 459 [frase] declare nós, mercadores, como classe baixa → declare nós, mercadores, classe inferior
+- Cap. 459 [frase] Bem feito ser espancado até a morte! → Bem feito! Que morra espancado!
+- Cap. 459 [gíria] querem nos levar de volta aos tempos difíceis? Eu cuspo nisso! → querem nos levar de volta aos tempos difíceis? Nem pensar!
+- Cap. 459 [gíria] Quem quer ir acabar com ele? → Quem quer dar cabo dele?
+- Cap. 459 [frase] devemos nos unir sob a guilda → devemos nos unir em torno da guilda
+- Cap. 459 [coerência] Na residência do governador, Xiao Ming → Na residência do príncipe, Xiao Ming
+- Cap. 459 [frase] depois da classe confuciana profundamente enraizada, uma nova classe capitalista parecia estar emergindo → ao lado da classe confuciana profundamente enraizada, uma nova classe capitalista parecia estar emergindo
+- Cap. 459 [coerência] abrirá caminho para as cem escolas de pensamento em Qingzhou → abrirá caminho para as Cem Escolas de Pensamento em Qingzhou
+- Cap. 459 [frase] Ele tinha sido influenciado demais pela classe aristocrática e levara isso a sério demais → Ele tinha superestimado a classe aristocrática e levara isso a sério demais
+- Cap. 459 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 460 [coerência] domínio → feudo
+- Cap. 460 [frase] O líder era o chefe da equipe da aldeia → O líder era o chefe da aldeia
+- Cap. 460 [gíria] Comer do Príncipe Qi e depois se voltar contra ele → Viver às custas do Príncipe Qi e depois se voltar contra ele
+- Cap. 460 [frase] vocês nem têm simpatia? → vocês nem têm compaixão?
+- Cap. 460 [coerência] causar problemas no escritório do condado → causar problemas no escritório do governo
+- Cap. 460 [gíria] voltou como uma estátua de madeira → voltou atordoado, como uma estátua
+- Cap. 460 [gíria] Seu bastardinho! → Seu ingrato!
+- Cap. 460 [gíria] tomou uma decisão em seu coração → tomou uma decisão
+- Cap. 460 [frase] Quer se torne bem-sucedido ou morra na estrada → Quer vença na vida, quer morra na estrada
+- Cap. 460 [termo] nem sequer sou qualificado para entrar no sistema oficial → nem sequer sou qualificado para ingressar na administração
+- Cap. 460 [frase] desprezam os funcionários do feudo → desprezam os oficiais do feudo
+- Cap. 460 [frase] tornar-se funcionário no feudo ou na corte ainda era um caminho a seguir → ser oficial no feudo ou na corte ainda era um caminho válido
+- Cap. 460 [gíria] o que seu filho fizera cruzara seu limite → o que seu filho fizera passara dos limites
+- Cap. 460 [coerência] artesãos da oficina de vidro chegaram ao palácio → artesãos da Oficina de Vidro chegaram à residência do príncipe
+- Cap. 460 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 461 [frase] oficina de vidro → Oficina de Vidro
+- Cap. 461 [coerência] grupos do velho poder fora de seu domínio ainda não tinham lançado seu ataque final — ainda estavam escondidos → grupos do antigo poder fora de seu feudo ainda não tinham lançado seu ataque final — ainda aguardavam na sombra
+- Cap. 461 [frase] Uma ameaça massiva, em particular, vigiava sua terra → Uma ameaça enorme, em particular, espreitava seu feudo
+- Cap. 461 [frase] A ideia da realeza divina fazia os imperadores → A ideia do direito divino dos reis fazia os imperadores
+- Cap. 461 [frase] estabelecer uma academia de astronomia → estabelecer uma Academia de Astronomia
+- Cap. 461 [gíria] esperar o momento certo para liberar essa arma poderosa → esperar o momento certo para usar essa arma poderosa
+- Cap. 461 [frase] a corte imperial ainda era seu apoio → a corte imperial ainda era seu respaldo
+- Cap. 461 [coerência] escolas privadas em todo o domínio começaram a fechar, e todas as crianças que antes estudavam nelas inundaram o sistema de escolas públicas → escolas privadas em todo o feudo começaram a fechar, e todas as crianças que antes estudavam nelas migraram em massa para o sistema de escolas públicas
+- Cap. 461 [coerência] seleção de funcionários do domínio → seleção de oficiais do feudo
+- Cap. 461 [coerência] podiam fazer tanto os exames do domínio quanto os imperiais → podiam fazer tanto os exames do feudo quanto os imperiais
+- Cap. 461 [frase] ela tem duas seções → ela tem dois blocos
+- Cap. 461 [frase] setenta e duas salas de aula tradicionais, alinhadas com telhas verdes e tijolos vermelhos em fileiras ordenadas → setenta e duas salas de aula tradicionais, com telhas verdes e tijolos vermelhos, alinhadas em fileiras ordenadas
+- Cap. 461 [frase] um quadro-negro e uma plataforma de ensino → um quadro-negro e um estrado do professor
+- Cap. 461 [coerência] agora que as emoções no domínio estavam altas → agora que os ânimos no feudo estavam exaltados
+- Cap. 461 [frase] mas seu escritório deve se manter firme → mas sua repartição terá de aguentar a pressão
+- Cap. 461 [frase] Assim, podemos treinar pessoas úteis mais rápido → Assim, podemos formar gente útil mais rápido
+- Cap. 461 [frase] ideal moderno de educação holística → ideal moderno de educação integral
+- Cap. 461 [coerência] Em todo o domínio, esse número → Em todo o feudo, esse número
+- Cap. 461 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 462 [frase] outras escolas públicas no condado fora da cidade de Qingzhou → outras escolas públicas nos condados fora da cidade de Qingzhou
+- Cap. 462 [frase] a promoção de inverno do ano passado foi muito eficaz → a divulgação feita no inverno do ano passado foi muito eficaz
+- Cap. 462 [termo] se temos brotos de batata suficientes → se temos batatas-semente suficientes
+- Cap. 462 [coerência] Em seu domínio, as batatas → Em seu feudo, as batatas
+- Cap. 462 [termo] pedira a Kui Wu que cultivasse brotos de batata. Mas, como o estoque inicial era pequeno, ainda não havia muitos brotos disponíveis → pedira a Kui Wu que produzisse batatas-semente. Mas, como o estoque inicial era pequeno, ainda não havia muitas disponíveis
+- Cap. 462 [coerência] Se todo o domínio pudesse plantar → Se todo o feudo pudesse plantar
+- Cap. 462 [frase] essas batatas foram cuidadosamente manejadas por Kui Wu → essas batatas foram cuidadosamente cuidadas por Kui Wu
+- Cap. 462 [frase] os usaremos nas plantações de escravos → os usaremos nas plantações trabalhadas por escravos
+- Cap. 462 [frase] poderemos promovê-los ao povo → poderemos difundi-los entre o povo
+- Cap. 462 [frase] mal bastavam para as plantações de escravos → mal bastavam para as plantações trabalhadas por escravos
+- Cap. 462 [frase] fatiado e seco para fazer tiras de batata-doce → fatiado e seco, virando batata-doce seca em tiras
+- Cap. 462 [frase] a mente de Xiao Ming vagou para Ryukyu → os pensamentos de Xiao Ming foram para Ryukyu
+- Cap. 462 [coerência] fora do escritório do governador → fora do escritório do governo
+- Cap. 462 [coerência] estacionada no Castelo Zeeland → estacionada no Forte Zeelandia
+- Cap. 462 [coerência] monitorando o Castelo Zeeland → monitorando o Forte Zeelandia
+- Cap. 462 [coerência] chegou ao escritório do governador → chegou ao escritório do governo
+- Cap. 462 [frase] trabalhando juntos para armá-lo, correr para ajudar → trabalhando juntos para armar uma cilada para ele, correr para ajudar
+- Cap. 462 [frase] Depois de passar tanto tempo no topo → Depois de passar tanto tempo no poder
+- Cap. 462 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 463 [coerência] Então ele acrescentou: → Então Niu Ben acrescentou:
+- Cap. 463 [frase] reunissem inteligência → reunissem informações
+- Cap. 463 [gíria] Vocês provavelmente enfrentarão combate de arma contra arma → Vocês provavelmente enfrentarão troca de tiros entre mosqueteiros
+- Cap. 463 [frase] construir linhas de fortalezas através das pradarias → construir linhas fortificadas através das pradarias
+- Cap. 463 [frase] construiremos nossa primeira fortaleza em estrela → construiremos nossa primeira fortaleza em forma de estrela
+- Cap. 463 [coerência] Xiao Ming voltou ao palácio → Xiao Ming voltou à residência do príncipe
+- Cap. 463 [coerência] a inteligência dos Guardas Secretos chegou a Qingzhou. Wang Xuan apareceu no palácio imediatamente → as informações dos Guardas Secretos chegaram a Qingzhou. Wang Xuan apareceu na residência do príncipe imediatamente
+- Cap. 463 [coerência] mortos no Castelo Zeeland → mortos no Forte Zeelandia
+- Cap. 463 [coerência] planejam tomar o Castelo Zeeland também → planejam tomar o Forte Zeelandia também
+- Cap. 463 [gíria] O Japão é como um cão indomável → O Japão é como um cão que não se domestica
+- Cap. 463 [frase] essa campanha poderia legitimamente ser chamada de repressão a bandidos → essa campanha poderia legitimamente ser chamada de repressão à pirataria
+- Cap. 463 [gíria] esses dois eram de primeira linha → esses dois eram dos melhores
+- Cap. 463 [gíria] viu Rhodes, que parecia uma formiga numa panela quente → viu Rhodes andando de um lado para outro, aflito
+- Cap. 463 [coerência] ajude-nos a salvar o Castelo Zeeland. Somos aliados agora, por favor, empreste sua ajuda neste momento crítico! → ajude-nos a salvar o Forte Zeelandia. Somos aliados agora; por favor, ajude-nos neste momento crítico!
+- Cap. 463 [gíria] Rhodes estava uma bagunça → Rhodes estava um trapo
+- Cap. 463 [frase] mesmo armas avançadas eram inúteis quando muito superados em número → mesmo armas avançadas eram inúteis em grande inferioridade numérica
+- Cap. 463 [coerência] três mil mercenários atacaram o Castelo Zeeland → três mil mercenários atacaram o Forte Zeelandia
+- Cap. 463 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 464 [coerência] escritório do governador de Dengzhou → escritório do governo de Dengzhou
+- Cap. 464 [coerência] Castelo Zeeland → Forte Zeelandia
+- Cap. 464 [frase] Não causem nenhum atrito racial por algo tão mesquinho → Não causem nenhum atrito racial por bobagem
+- Cap. 464 [gíria] ele não conseguia manter a boca fechada → ele não conseguia segurar a língua
+- Cap. 464 [frase] Oficial Lu e Oficial Luo, agora que vocês estão em Dengzhou → Generais Lu e Luo, agora que vocês estão em Dengzhou
+- Cap. 464 [gíria] Yue Yun, você é o cara → Yue Yun, você é dos bons
+- Cap. 464 [frase] Mas, meio mês atrás, a fortaleza caiu → Mas, há meio mês, a fortaleza caiu
+- Cap. 464 [frase] Mais de 7.000 deles agora enchiam Michira, comendo e bebendo livremente → Mais de 7.000 deles agora lotavam Michira, comendo e bebendo à vontade
+- Cap. 464 [frase] os holandeses fossem colocados sob controle → os holandeses fossem subjugados
+- Cap. 464 [gíria] veremos como vocês, holandeses, escapam das minhas garras → veremos como vocês, holandeses, escapam das minhas mãos
+- Cap. 464 [gíria] frequentemente levava à fadiga de batalha → frequentemente levava à exaustão de combate
+- Cap. 464 [frase] membro do parlamento → membro do Parlamento
+- Cap. 464 [gíria] Mover 10.000 tropas era um empreendimento massivo → Mover 10.000 tropas era uma operação enorme
+- Cap. 464 [frase] desde que voltara de Dengzhou → desde a última vez em Dengzhou
+- Cap. 464 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 465 [gíria] Sobrinho respeitado, seu tio esteve esperando → Meu caro sobrinho, seu tio esteve esperando
+- Cap. 465 [frase] Ele já tinha visto o Príncipe Wei do navio, que também sorriu: → Do navio, ele já tinha visto o Príncipe Wei, que sorriu:
+- Cap. 465 [frase] Meu tio é poderoso. Seu sobrinho é quem deveria depender de você → O senhor é poderoso, tio. Quem deveria contar com o senhor sou eu
+- Cap. 465 [frase] ou então tornaria os dias do Príncipe Wei difíceis → ou então daria o troco ao Príncipe Wei
+- Cap. 465 [frase] ele não teve escolha senão acompanhar → ele não teve escolha senão aceitar
+- Cap. 465 [frase] Essa frota provavelmente resistiria até aos holandeses → Essa frota provavelmente faria frente até aos holandeses
+- Cap. 465 [gíria] deve ser mérito dos missionários → deve ser obra dos missionários
+- Cap. 465 [gíria] significava que dinheiro de prata estava vindo em sua direção → significava prata a caminho
+- Cap. 465 [gíria] Nos negócios, um é um, dois é dois → Negócio é negócio, contas são contas
+- Cap. 465 [gíria] Meu tio tem um bom ponto → O senhor tem razão, tio
+- Cap. 465 [frase] serão deduzidos dessa taxa → serão descontados desse valor
+- Cap. 465 [gíria] pelo menos daria ao Príncipe Wei algum conforto psicológico → pelo menos daria ao Príncipe Wei algum consolo
+- Cap. 465 [gíria] Xiao Ming assentiu pesadamente → Xiao Ming assentiu com firmeza
+- Cap. 465 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 466 [gíria] com uma expressão complicada → com uma expressão grave
+- Cap. 466 [frase] Xiao Ming está se tornando cada vez mais imprevisível → Xiao Ming está cada vez mais imprevisível
+- Cap. 466 [gíria] Um exército tão grande indo para o mar deve ser para conquista → Um exército tão grande indo para o mar só pode ser para conquistar território
+- Cap. 466 [gíria] só os holandeses podem se igualar a ele → só os holandeses fariam frente a ele
+- Cap. 466 [gíria] Xiao Ming é pelo menos um parente imperial e pode falar na corte → Xiao Ming é pelo menos um parente imperial e tem voz na corte
+- Cap. 466 [frase] enquanto Xiao Ming vivesse, ele tinha algumas preocupações → enquanto Xiao Ming vivesse, ele tinha receios
+- Cap. 466 [frase] grãos, itens de necessidade diária e outros materiais → grãos, artigos de uso diário e outros materiais
+- Cap. 466 [frase] ele estava cheio de confiança → ele estava confiante
+- Cap. 466 [coerência] Castelo Zeeland → Forte Zeelandia
+- Cap. 466 [gíria] como uma terra de fadas → como um cenário de conto de fadas
+- Cap. 466 [frase] ordenou aos sinaleiros que enviassem bandeiras → ordenou aos sinaleiros que fizessem sinais com bandeiras
+- Cap. 466 [gíria] Eles fizeram os soldados soarem a trompa de reunião → Eles fizeram os soldados soarem o toque de reunir
+- Cap. 466 [gíria] Xiao Ming soltou um suspiro pesado de alívio → Xiao Ming soltou um longo suspiro de alívio
+- Cap. 466 [frase] Saudações, honorável Alteza Príncipe Qi → Saudações, honrado Príncipe Qi
+- Cap. 466 [gíria] em língua de Da Yu quebrada → em língua de Da Yu precária
+- Cap. 466 [gíria] Obrigado por vir, Alteza Príncipe Qi. Vossa chegada prova que Vossa Alteza é um aliado qualificado. Talvez, a partir de hoje, possamos construir uma amizade firme → Obrigado por vir, Príncipe Qi. Vossa chegada prova que Vossa Alteza é um aliado de verdade. Talvez, a partir de hoje, possamos construir uma amizade sólida
+- Cap. 466 [gíria] Esta noite, Vossa Alteza passará uma bela noite aqui → Esta noite, Vossa Alteza terá uma boa noite aqui
+- Cap. 466 [gíria] mas rapidamente se distraíram com os soldados holandeses → mas rapidamente se voltaram para os soldados holandeses
+- Cap. 466 [gíria] Usar as armas deles deve ser aceitável → Podemos testar as armas deles, deve ser permitido
+- Cap. 466 [frase] Xiao Ming e Claire já tinham entrado na cidade e rapidamente seguiram → Xiao Ming e Claire já tinham entrado na cidade e os dois rapidamente os seguiram
+- Cap. 466 [frase] Na residência oficial, Claire levou → Na residência do comando, Claire levou
+- Cap. 466 [gíria] os piratas japoneses têm reforçado o forte recentemente → os piratas japoneses têm reforçado a guarnição do forte recentemente
+- Cap. 466 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 448: original diz “strings of currency notes”; adotado “cordões de moedas” (cordão de notas não faz sentido; unidade monetária em cordão é de moedas).
+- Dúvida Cap. 451: título “Duke for Perpetuating the Sage” mantido literal (“Duque para Perpetuar o Sábio”) por falta de forma canônica no glossário.
+- Dúvida Cap. 448/455: original alterna flintlock/matchlock nas encomendas; mantido “mosquetes de mecha” por coerência com caps. 447/454.
+- Dúvida Cap. 452: “School of Law” mantido “Escola de Direito” (não “Escola Legalista”), embora o contexto seja legalista.
+- Cap. 454 [coerência] O Príncipe Liang assistira → O Rei de Liang assistira
+- Cap. 457 [coerência] Nenhum outro principado age → Nenhum outro Estado vassalo age
+
+## Capítulos 467–486
+- Cap. 467 [coerência] Castelo Zeeland → Forte Zeelandia
+- Cap. 467 [frase] saíram da residência oficial → saíram da residência do comando
+- Cap. 467 [gíria] Você realmente me traz um grande problema → Você realmente me arranjou um grande problema
+- Cap. 467 [frase] Claire compartilhou os pensamentos de Xiao Ming e disse → Claire percebeu o que Xiao Ming pensava e disse
+- Cap. 467 [frase] evitar desdobrar tropas → evitar empregar tropas
+- Cap. 467 [frase] Você poderia realizar o desejo deles? → Poderia atender ao desejo deles?
+- Cap. 467 [gíria] Isso construirá confiança para nossas batalhas conjuntas → Isso criará confiança para nossas batalhas conjuntas
+- Cap. 467 [frase] Mas Xiao Ming não estava atrás → Mas Xiao Ming não estava atrasado
+- Cap. 467 [frase] eram o equipamento principal na Holanda atualmente → eram o equipamento principal atual da Holanda
+- Cap. 467 [frase] desembarcar a dez milhas fora da Fortaleza Michira → desembarcar a dez milhas da Fortaleza Michira
+- Cap. 467 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 468 [coerência] Castelo Zeeland → Forte Zeelandia
+- Cap. 468 [frase] estamos um pouco atrás em armas de fogo → estamos um pouco atrasados em armas de fogo
+- Cap. 468 [frase] Por sinceridade, Xiao Ming fez → Em sinal de sinceridade, Xiao Ming fez
+- Cap. 468 [gíria] tinham acumulado riqueza massiva → tinham acumulado uma riqueza enorme
+- Cap. 468 [frase] uma casa de câmbio abrangendo Da Yu → uma casa de câmbio com filiais por todo Da Yu
+- Cap. 468 [frase] construída sobre uma fundação de vastas reservas de prata → construída sobre uma base de vastas reservas de prata
+- Cap. 468 [gíria] Xiao Ming não pôde deixar de salivar → Xiao Ming não pôde deixar de cobiçá-lo
+- Cap. 468 [frase] dando a Claire uma resposta decepcionante → dando a Claire uma resposta que o decepcionou
+- Cap. 468 [frase] tecnologia de armas de fogo de nível mais alto → tecnologia de armas de fogo mais avançada
+- Cap. 468 [frase] estavam empatadas → estavam em pé de igualdade
+- Cap. 468 [frase] Isso deu a ambos os lados uma compreensão clara das armas um do outro → Isso fez os dois lados conhecerem bem as armas um do outro
+- Cap. 468 [frase] discutiram os arranjos de tropas → discutiram a disposição das tropas
+- Cap. 468 [frase] decidiram descansar localmente por dois dias → decidiram descansar ali por dois dias
+- Cap. 468 [frase] depois que o círculo de cerco foi completado → depois que o cerco foi fechado
+- Cap. 468 [frase] eles perceberam que problemas tinham vindo → eles perceberam que o problema chegara
+- Cap. 468 [frase] construir capital de guerra → acumular recursos para a guerra
+- Cap. 468 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 469 [coerência] Castelo Zeeland → Forte Zeelandia
+- Cap. 469 [gíria] Makino Haruaki me enviou palavra → Makino Haruaki me mandou aviso
+- Cap. 469 [frase] eles precisavam depender dos números → eles precisavam contar com a superioridade numérica
+- Cap. 469 [frase] Muitos piratas foram explodidos para fora de seus navios, para o mar → Muitos piratas foram lançados dos navios ao mar
+- Cap. 469 [gíria] significando um preço mais alto para tomar a Fortaleza Michira → significando um custo maior para tomar a Fortaleza Michira
+- Cap. 469 [frase] liderar mais navios de guerra de volta e entregar a notícia → trazer mais navios de guerra e levar a notícia
+- Cap. 469 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 470 [coerência] bastião → fortaleza
+- Cap. 470 [coerência] portão do castelo → portão da fortaleza
+- Cap. 470 [coerência] removido os canhões do castelo → retirado os canhões da fortaleza
+- Cap. 470 [termo] uma luta entre armas quentes e frias, agora Xiao Ming enfrentava uma batalha entre armas quentes dos dois lados → uma luta entre armas de fogo e armas brancas, agora Xiao Ming enfrentava uma batalha com armas de fogo dos dois lados
+- Cap. 470 [frase] em formação apertada → em formação cerrada
+- Cap. 470 [frase] os dois lados fechavam a distância → os dois lados encurtavam a distância
+- Cap. 470 [frase] só podiam atirar efetivamente a cinquenta metros → só podiam atirar com eficácia a cinquenta metros
+- Cap. 470 [gíria] Xiao Ming teve vontade de derrubar Claire → Xiao Ming teve vontade de partir para cima de Claire
+- Cap. 470 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 471 [coerência] os príncipes de Chu e Wei estejam → o Rei de Chu e o Príncipe Wei estejam
+- Cap. 471 [frase] gritou: "Carga!" → gritou: "Avante!"
+- Cap. 471 [frase] Com seu rugido, uma carga soou pelas fileiras → Com seu rugido, o toque de carga soou pelas fileiras
+- Cap. 471 [frase] fixaram baionetas e carregaram coletivamente contra os wokou → fixaram baionetas e avançaram em massa contra os wokou
+- Cap. 471 [frase] os soldados de Da Yu carregando como uma enchente → os soldados de Da Yu avançando como uma torrente
+- Cap. 471 [gíria] erguiam suas facas de massacre contra eles → erguiam suas lâminas assassinas contra eles
+- Cap. 471 [gíria] Não deviam se romper ao menor toque? → Não deviam desmoronar ao primeiro choque?
+- Cap. 471 [gíria] Xiao Ming sentiu um peso sair de seu coração → Xiao Ming sentiu um peso sair do peito
+- Cap. 471 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 472 [coerência] Castelo Zeeland → Forte Zeelandia
+- Cap. 472 [coerência] o bastião de Michira → a Fortaleza Michira
+- Cap. 472 [coerência] incluindo os príncipes de Chu e Wei → incluindo o Rei de Chu e o Príncipe Wei
+- Cap. 472 [coerência] o comércio da Coreia e dos wokou → o comércio de Goryeo e dos wokou
+- Cap. 472 [frase] Envie também quatro mil tropas para apoiar Claire → Envie também quatro mil soldados para apoiar Claire
+- Cap. 472 [frase] aquartele permanentemente duas mil tropas → aquartele permanentemente dois mil soldados
+- Cap. 472 [gíria] faria mais europeus entenderem isso e guardarem sua arrogância → faria mais europeus entenderem isso e deixarem a arrogância de lado
+- Cap. 472 [gíria] Mas aqui, ele não perderia esse banquete → Mas aqui, ele não ficaria de fora desse banquete
+- Cap. 472 [termo] por oficiais médicos holandeses → por médicos militares holandeses
+- Cap. 472 [gíria] A boca de Luo Xin salivou → Luo Xin ficou com água na boca
+- Cap. 472 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 473 [coerência] Castelo Zeeland → Forte Zeelandia
+- Cap. 473 [frase] O som das ondas era o tom principal da noite na ilha → O som das ondas era o som predominante da noite na ilha
+- Cap. 473 [gíria] ele escolheu suavizar ainda mais as relações com o Príncipe Qi → ele escolheu melhorar ainda mais as relações com o Príncipe Qi
+- Cap. 473 [gíria] A boca de Lu Fei se abriu amplamente → Lu Fei ficou de boca aberta
+- Cap. 473 [frase] Meu liderar um grande exército até aqui não é suficiente → Eu ter trazido um grande exército até aqui não basta
+- Cap. 473 [frase] os holandeses estavam realizando educação de escravidão em Ryukyu → os holandeses faziam doutrinação escravista em Ryukyu
+- Cap. 473 [frase] Ele fungou suavemente e apagou → Ele soltou um bufo e apagou
+- Cap. 473 [gíria] Se não fosse por considerar o quadro geral → Se não fosse por considerar o panorama geral
+- Cap. 473 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 474 [gíria] A qualidade deste açúcar branco é um tanto pobre → A qualidade deste açúcar branco é um tanto ruim
+- Cap. 474 [gíria] "Pobre?" Claire olhou → "Ruim?" Claire olhou
+- Cap. 474 [gíria] O rosto de Claire caiu → Claire murchou
+- Cap. 474 [frase] seguiu com uma expressão derrotada → seguiu com ar derrotado
+- Cap. 474 [frase] Os pensamentos de Lu Fei combinavam com os de Xiao Ming → Os pensamentos de Lu Fei coincidiam com os de Xiao Ming
+- Cap. 474 [gíria] encontrar maneiras de ganhar dinheiro com o mar → encontrar maneiras de lucrar com o mar
+- Cap. 474 [frase] um porto de águas profundas de classe mundial → um porto de águas profundas de padrão mundial
+- Cap. 474 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 475 [coerência] Castelo Zeeland → Forte Zeelandia
+- Cap. 475 [coerência] controlar a Coreia → controlar Goryeo
+- Cap. 475 [frase] aquartelaria duas mil tropas na Fortaleza Michira e duas mil tropas no Castelo Zeeland → aquartelaria dois mil soldados na Fortaleza Michira e dois mil no Forte Zeelandia
+- Cap. 475 [frase] a companhia comercial holandesa transbordaria as mercadorias → a companhia comercial holandesa reembarcaria as mercadorias
+- Cap. 475 [gíria] preguiçoso demais para → sem paciência para
+- Cap. 475 [gíria] Xiao Ming estava apenas contando uma piada ruim → Xiao Ming estava apenas contando uma piada sem graça
+- Cap. 475 [frase] preferia provar-se pela ação do que pelas palavras → preferia provar com ações do que com palavras
+- Cap. 475 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 476 [coerência] Príncipe de Chu → Rei de Chu
+- Cap. 476 [coerência] gradualmente Zeeland se estreitou em um horizonte vago → gradualmente o Forte Zeelandia foi encolhendo até virar uma silhueta vaga no horizonte
+- Cap. 476 [frase] deixar quatro mil tropas aqui → deixar quatro mil soldados aqui
+- Cap. 476 [frase] enjoados de tanto derivar no mar → enjoados da travessia pelo mar
+- Cap. 476 [gíria] ele expusera completamente suas cartas com o Japão → ele abrira o jogo de vez com o Japão
+- Cap. 476 [frase] um grande número de navios de batalha precisaria ser comissionado → um grande número de navios de batalha precisaria entrar em serviço
+- Cap. 476 [frase] você também pode absorver alguns tripulantes deles → você também pode aproveitar alguns deles como tripulantes
+- Cap. 476 [frase] também para agendamento unificado → também para coordenação unificada
+- Cap. 476 [termo] casas de comércio e escritórios de assuntos estrangeiros → casas de comércio e escritórios de comércio exterior
+- Cap. 476 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 477 [coerência] gabinete do governo → escritório do governo
+- Cap. 477 [coerência] Ministro-Chefe do estado enfeudado → Ministro-Chefe do Estado vassalo
+- Cap. 477 [coerência] rebaixou o Segundo Príncipe para Bazhou → rebaixou o Segundo Príncipe para Bashan
+- Cap. 477 [gíria] o Japão sozinho poderia amarrar a maior parte de suas tropas → o Japão sozinho poderia prender a maior parte de suas tropas
+- Cap. 477 [frase] nenhum oficial nos círculos oficiais de Dengzhou → nenhum funcionário nos meios oficiais de Dengzhou
+- Cap. 477 [frase] Embora seu status principesco não esteja garantido → Embora seu título de príncipe não esteja garantido
+- Cap. 477 [gíria] Xiao Ming ficou chocado em seu coração → Xiao Ming ficou chocado
+- Cap. 477 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 478 [coerência] estado enfeudado → Estado vassalo
+- Cap. 478 [coerência] em Zeeland → no Forte Zeelandia
+- Cap. 478 [frase] restaurar máquinas mágicas dos livros → recriar as máquinas maravilhosas dos livros
+- Cap. 478 [gíria] eu era apenas uma rã em um poço → eu era apenas uma rã no fundo do poço
+- Cap. 478 [frase] enquanto admirava a água da primavera → enquanto admirava o rio na primavera
+- Cap. 478 [termo] publicados pelo escritório do jornal → publicados pela redação do jornal
+- Cap. 478 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 479 [coerência] O que mais o Chanceler Fei disse? → O que mais o Grande Chanceler Fei disse?
+- Cap. 479 [coerência] a relação entre o Príncipe de Chu e os holandeses → a relação entre o Rei de Chu e os holandeses
+- Cap. 479 [coerência] aquartei tropas em Zeeland → aquartei tropas no Forte Zeelandia
+- Cap. 479 [coerência] evadir impostos em meu território enfeudado → sonegar impostos em meu Estado vassalo
+- Cap. 479 [gíria] como formigas em uma panela quente agora → como formigas em chapa quente agora
+- Cap. 479 [frase] Vossa Alteza, nós, oficiais, trouxemos o ácido sulfuroso → Vossa Alteza, trouxemos o ácido sulfuroso
+- Cap. 479 [gíria] batendo nos peitos em garantia → batendo no peito em sinal de garantia
+- Cap. 479 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 480 [coerência] gabinete do governo → escritório do governo
+- Cap. 480 [coerência] estado enfeudado → Estado vassalo
+- Cap. 480 [gíria] Só um fantasma acreditaria na promessa de um mercador → Só um tolo acreditaria na promessa de um mercador
+- Cap. 480 [frase] outros mercadores como seus apêndices → outros mercadores como associados
+- Cap. 480 [gíria] o prato do comércio marítimo era enorme, e a Câmara de Comércio de Qingzhou não podia comer tudo. Neste momento, mercadores eram necessários para comer algumas migalhas, enquanto eles comeriam as partes mais abundantes → o bolo do comércio marítimo era enorme, e a Câmara de Comércio de Qingzhou não podia ficar com tudo. Era preciso deixar os mercadores ficarem com as migalhas, enquanto eles ficavam com as fatias mais generosas
+- Cap. 480 [frase] agora precisamos recuperá-lo → agora precisamos retomar esse espaço
+- Cap. 480 [gíria] o rosto de Xiao Ming imediatamente ficou verde → Xiao Ming imediatamente fechou a cara
+- Cap. 480 [gíria] Somos nós que fazemos algo do nada → Nós lucramos sem pôr prata nossa
+- Cap. 480 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 481 [coerência] gabinete do governo → escritório do governo
+- Cap. 481 [gíria] as duas carruagens com as quais a família Cao começou → os dois pilares com os quais a família Cao começou
+- Cap. 481 [gíria] eram sem dúvida um rude despertar para ele → eram sem dúvida um balde de água fria para ele
+- Cap. 481 [gíria] Ele deu um polegar para cima a Li Kaiyuan → Ele fez sinal de positivo para Li Kaiyuan
+- Cap. 481 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 482 [coerência] Chanceler Fei → Grande Chanceler Fei
+- Cap. 482 [coerência] estado enfeudado → Estado vassalo
+- Cap. 482 [frase] garantir que minha consorte imperial, o Chanceler Fei e outros sejam trazidos de volta → garantir que minha mãe, a consorte imperial, o Grande Chanceler Fei e os outros sejam trazidos de volta
+- Cap. 482 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 483 [coerência] estado enfeudado → Estado vassalo
+- Cap. 483 [coerência] gabinete do governo → escritório do governo
+- Cap. 483 [gíria] É preciso ser forte para bater o ferro → Para forjar o ferro, é preciso estar forte
+- Cap. 483 [coerência] construir lentamente seu próprio território enfeudado → construir lentamente seu próprio Estado vassalo
+- Cap. 483 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 484 [gíria] os supervisores das oficinas no distrito industrial não foram educados → os supervisores das oficinas no distrito industrial não fizeram cerimônia
+- Cap. 484 [gíria] Zhu Wuliu estava tão animado que seu cabelo ficou em pé → Zhu Wuliu estava radiante de animação
+- Cap. 484 [gíria] especialmente Lu Luo, cuja boca estava salivando → especialmente Lu Luo, que já estava com água na boca
+- Cap. 484 [frase] primeiro alimentou a boca de Fei Yue'er → primeiro pôs um na boca de Fei Yue'er
+- Cap. 484 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 485 [coerência] Seu território enfeudado fica a oeste de Dengzhou → Seu Estado vassalo fica a oeste de Dengzhou
+- Cap. 485 [coerência] desenvolver seu estado enfeudado a esse ponto → desenvolver seu Estado vassalo a esse ponto
+- Cap. 485 [frase] Na atmosfera quase estagnada, Sakai elaborou nervosamente → No clima tenso, Sakai relatou nervosamente
+- Cap. 485 [frase] considerando que vocês ainda têm alguma utilidade, cada um pode deixar um dedo → considerando que vocês ainda têm alguma utilidade, cada um deixará um dedo aqui
+- Cap. 485 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 486 [coerência] força de trabalho do estado enfeudado → força de trabalho do Estado vassalo
+- Cap. 486 [coerência] capacetes de aço eram um assunto para o departamento de máquinas militares → capacetes de aço eram um assunto para o Departamento de Maquinaria Militar
+- Cap. 486 [frase] O ar estagnado de repente fluiu, e uma explosão de riso de repente soou → O clima tenso de repente se dissipou, e uma explosão de riso soou
+- Cap. 486 [frase] O açúcar pegajoso envolvendo a polpa fez todos comerem muito docemente → O açúcar pegajoso envolvendo a polpa fez todos comerem com gosto
+- Cap. 486 [gíria] Diz-se que três mulheres fazem um drama → Diz-se que três mulheres juntas viram um espetáculo
+- Cap. 486 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 474: original salta uma fala no diálogo sobre o açúcar (resposta ausente na fonte); mantida a sequência da tradução, sem inventar fala.
+- Dúvida Cap. 475: conversões tonelada/tael incompatíveis já registradas em LIVRO-DE-VALORES/INCONSISTENCIAS; mantidas ambas, sem harmonizar.
+- Dúvida Cap. 483: depósitos aproximados da fonte não fecham exato (353 + ~5×299 ≈ 1.848 vs. total dito 2.000); mantidos os valores da fonte por serem aproximados.
+- Dúvida Cap. 471: “Hall of Heroes” sem forma canônica localizada no glossário; mantido “Salão dos Heróis”.
+
+## Capítulos 487–506
+- Cap. 487 [frase] ela também poderia impartir seu conhecimento → ela também poderia transmitir seu conhecimento
+- Cap. 487 [frase] Vendo que Lu Luo e Ziyuan podiam cada uma se sustentar por Xiao Ming → Vendo que Lu Luo e Ziyuan conseguiam cada uma dar conta de suas tarefas para Xiao Ming
+- Cap. 487 [coerência] assuntos políticos e o exército do território enfeudado → assuntos políticos e o exército do Estado vassalo
+- Cap. 487 [frase] semelhantes a casacas de rabo de andorinha → semelhantes a fraques
+- Cap. 487 [frase] para compensar a imagem externa atual do exército → para melhorar a imagem externa atual do exército
+- Cap. 487 [gíria] "Sua garota tola, você esqueceu → "Sua boba, você esqueceu
+- Cap. 487 [frase] "Vossa Alteza é muito educado. → "Vossa Alteza é muito gentil.
+- Cap. 487 [frase] "Embora seja isso que eu diga, ainda sinto → "Mesmo assim, ainda sinto
+- Cap. 487 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 488 [frase] ele não sofrera nenhum agravo → ele não sofrera maus-tratos
+- Cap. 488 [frase] ele imediatamente desceu da cama → ele imediatamente se levantou da cama
+- Cap. 488 [frase] Na mesa havia restos não terminados → Na mesa havia sobras de comida
+- Cap. 488 [frase] como eu poderia receber tão grande graça? → como eu poderia receber tamanho favor?
+- Cap. 488 [frase] Mas seu coração é bastante impiedoso → Mas você é bem impiedoso
+- Cap. 488 [gíria] "Aquela garota tola." → "Aquela boba."
+- Cap. 488 [frase] Imploro a Vossa Alteza que investigue claramente e me liberte → Imploro a Vossa Alteza que apure a verdade e me liberte
+- Cap. 488 [frase] usar o resto da minha vida para compensar Lu Luo → usar o resto da minha vida para reparar o mal que fiz a Lu Luo
+- Cap. 488 [frase] você esteve se misturando entre os piratas japoneses → você conviveu com os piratas japoneses
+- Cap. 488 [frase] encontre um sustento e viva uma vida pé no chão → encontre um sustento e viva uma vida honesta e tranquila
+- Cap. 488 [frase] o deixou momentaneamente sem resposta → o deixou momentaneamente sem reação
+- Cap. 488 [frase] não quero carregar o crime de colaborar com os japoneses → não quero carregar a pecha de colaborador dos japoneses
+- Cap. 488 [frase] "Espero que Vossa Alteza me esclareça." → "Peço que Vossa Alteza me diga o que fazer."
+- Cap. 488 [frase] a maneira de lidar com piratas é piratas → a maneira de lidar com piratas é usar piratas
+- Cap. 488 [frase] A testa de Meng Youliang irrompeu em pequenas gotas de suor → A testa de Meng Youliang se cobriu de gotinhas de suor
+- Cap. 488 [frase] É precisamente porque é difícil que seu valor pode ser provado → É justamente por ser difícil que você poderá provar seu valor
+- Cap. 488 [termo] O que quero que você faça é, na verdade, corso. Você viajou no mar com os piratas japoneses por tantos anos, já ouviu falar de corso? → O que quero que você faça é, na verdade, agir como corsário. Você viajou no mar com os piratas japoneses por tantos anos, já ouviu falar de corsários?
+- Cap. 488 [termo] De fato ouvi falar de corso. → De fato ouvi falar de corsários.
+- Cap. 488 [frase] o número de seus navios de batalha navais não seria capaz de contender → o número de seus navios de guerra não seria capaz de rivalizar
+- Cap. 488 [gíria] em um mundo de cão come cão onde não havia regras internacionais → em um mundo de salve-se quem puder, onde não havia regras internacionais
+- Cap. 488 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 489 [frase] o rosto de Meng Youliang tremulava na luz oscilante da vela → o rosto de Meng Youliang era iluminado pela luz oscilante da vela
+- Cap. 489 [gíria] então seria uma ruptura limpa → então seria um corte definitivo
+- Cap. 489 [frase] "Você não me culpa, culpa?" → "Você não me culpa, não é?"
+- Cap. 489 [gíria] O mais suave também pode ser o mais forte. → Quem parece mais frágil também pode ser o mais forte.
+- Cap. 489 [termo] mas o corso agora tinha de ser colocado na agenda → mas a atividade corsária agora tinha de entrar na pauta
+- Cap. 489 [termo] o começo do programa de corso do Império Da Yu → o começo do programa de corsários do Império Da Yu
+- Cap. 489 [termo] Ele permitia corso legítimo. → Ele permitia a atividade corsária legítima.
+- Cap. 489 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 490 [termo] planejava o esquema de corso → planejava o plano de corsários
+- Cap. 490 [gíria] quer que saiamos do passo e embotemos a arrogância dos bárbaros → quer que saiamos do passo e baixemos a crista dos bárbaros
+- Cap. 490 [frase] desta vez só precisamos saber quando parar. Não podemos lutar até a morte com os bárbaros; apenas aproveitem a vantagem e recuem. → desta vez só precisamos não exagerar. Não podemos lutar até a morte com os bárbaros; basta levar vantagem e recuar.
+- Cap. 490 [coerência] são todos do território enfeudado do Rei de Zhao → são todos do Estado vassalo do Rei de Zhao
+- Cap. 490 [frase] Pigarrendo, a expressão de Lei Ming → Pigarreando, a expressão de Lei Ming
+- Cap. 490 [frase] Então eles partiram da alfândega para executar → Então eles saíram pelo passo para executar
+- Cap. 490 [gíria] receberiam terra se capturassem um centímetro dela no futuro → receberiam terra se conquistassem um palmo que fosse no futuro
+- Cap. 490 [termo] disse um comandante de miríade. → disse um comandante de dez mil homens.
+- Cap. 490 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 491 [termo] perguntou um comandante de miríade. → perguntou um comandante de dez mil homens.
+- Cap. 491 [frase] poderemos aproveitar o empréstimo de tropas ao Rei de Liang para destruir → poderemos aproveitar que o Rei de Liang pediu tropas emprestadas para destruir
+- Cap. 491 [frase] os olhos de Gurtai estavam cheios de tirania → os olhos de Gurtai estavam cheios de crueldade
+- Cap. 491 [frase] ele não só limpou seu nome do crime da Batalha de Cangzhou → ele não só se livrou da culpa pela Batalha de Cangzhou
+- Cap. 491 [termo] observavam os movimentos dos bárbaros com seus telescópios monoculares → observavam os movimentos dos bárbaros com suas lunetas
+- Cap. 491 [frase] Frequentemente enviavam pessoas para bater no passo e xingar → Frequentemente enviavam pessoas para golpear os portões do passo e xingar
+- Cap. 491 [frase] jogando um jogo de fintas e realidades com Lei Ming → jogando com Lei Ming um jogo de fintas e ataques reais
+- Cap. 491 [coerência] como senhor do estado enfeudado → como senhor do Estado vassalo
+- Cap. 491 [coerência] abundantes no território enfeudado do Príncipe Yong → abundantes no Estado vassalo do Príncipe Yong
+- Cap. 491 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 491: batedores mortos ditos 300 no relato, contra cerca de 100 corpos no cap. 490 (ambos na fonte); mantidos os dois valores, sem harmonizar, pois pode haver outras equipes além da emboscada mostrada.
+- Cap. 492 [gíria] Imediatamente, o rosto de Xiao Ming ficou verde. → Imediatamente, Xiao Ming fechou a cara.
+- Cap. 492 [frase] O rosto de Xiao Ming mostrava um sorriso profundo. → O rosto de Xiao Ming mostrava um sorriso largo.
+- Cap. 492 [coerência] "Reportando a Sua Alteza Real, agora é meio-dia" → "Respondendo a Vossa Alteza, agora é meio-dia"
+- Cap. 492 [frase] Ela também olhou a tira de metal em movimento no relógio de pêndulo. Aquelas tiras de metal estavam girando. Ela perguntou: "Vossa Alteza, como se vê o tempo neste relógio de pêndulo?" → Ela também olhou os ponteiros de metal em movimento no relógio de pêndulo. Eles estavam girando. Ela perguntou: "Vossa Alteza, como se leem as horas neste relógio de pêndulo?"
+- Cap. 492 [frase] E aquele relógio de pêndulo atual era seu anúncio físico. → E aquele relógio de pêndulo era sua peça de divulgação.
+- Cap. 492 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 493 [gíria] A boca de Li Kaiyuan se esticou até as orelhas. → Li Kaiyuan sorriu de orelha a orelha.
+- Cap. 493 [gíria] querendo fazer algum negócio sem custo → querendo lucrar sem gastar nada
+- Cap. 493 [frase] Após aprender a ver o pêndulo com outros, eles olharam para a direção do relógio de pêndulo → Após aprender com outros a ler as horas, eles olharam para o relógio de pêndulo
+- Cap. 493 [coerência] fora do estado enfeudado do Príncipe Qi → fora do Estado vassalo do Príncipe Qi
+- Cap. 493 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 494 [frase] a expressão do mercador se tornou cada vez mais fascinante → a expressão do mercador se tornou cada vez mais extasiada
+- Cap. 494 [gíria] O mercador levantou o polegar. → O mercador fez sinal de positivo.
+- Cap. 494 [gíria] tinham vastas fortunas, cada um gordo e rico → tinham vastas fortunas, todos nadando em dinheiro
+- Cap. 494 [coerência] chamou a atenção do gabinete do governo → chamou a atenção do escritório do governo
+- Cap. 494 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 495 [gíria] os mercadores quase quebraram o limiar da Câmara de Comércio → os mercadores quase derrubaram a porta da Câmara de Comércio
+- Cap. 495 [frase] Li Kaiyuan disse com rosto choroso: "Vossa Alteza, por favor não me difame. → Li Kaiyuan disse com cara de choro: "Vossa Alteza, por favor não me calunie.
+- Cap. 495 [frase] esta Câmara de Comércio do açúcar branco está tendo um lucro líquido → com esse açúcar branco, a Câmara de Comércio está tendo lucro líquido
+- Cap. 495 [frase] Os olhos de Li Kaiyuan giraram, e ele de repente sorriu. → Os olhos de Li Kaiyuan se moveram de um lado para outro, e ele de repente sorriu.
+- Cap. 495 [coerência] e o gabinete do governo administraria → e o escritório do governo administraria
+- Cap. 495 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 495 [coerência] estado enfeudado (5×) → Estado vassalo
+- Cap. 495 [coerência] território enfeudado (4×) → Estado vassalo
+- Cap. 496 [frase] Um estrondo de ruído veio, e ele olhou para fora da porta. → Veio um barulho lá de fora, e ele olhou para a porta.
+- Cap. 496 [frase] mudou a desvantagem dos mosquetes de pederneira serem difíceis de carregar → resolveu o problema da dificuldade de carregar os mosquetes de pederneira
+- Cap. 496 [frase] sinalizou rapidamente com uma bandeira: um anel. → sinalizou rapidamente com uma bandeira: atingira o anel de um ponto.
+- Cap. 496 [frase] o rosto de Song Changping pareceu um pouco antinatural → Song Changping ficou um pouco sem jeito
+- Cap. 496 [coerência] a capacidade de produção do território enfeudado → a capacidade de produção do Estado vassalo
+- Cap. 496 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 497 [gíria] o que o fez se sentir um pouco azedo → o que o fez se sentir desvalorizado
+- Cap. 497 [frase] Chen Qi recitou como um inventário doméstico. → Chen Qi recitou de cor, como quem lista os bens de casa.
+- Cap. 497 [coerência] ordenando a Sua Alteza Real, o Príncipe Herdeiro, supervisionar → ordenando a Sua Alteza, o Príncipe Herdeiro, supervisionar
+- Cap. 497 [coerência] memoriais de estados enfeudados devem passar → memoriais de Estados vassalos devem passar
+- Cap. 497 [frase] o rosto de Wang Xi ficou um tanto feio → Wang Xi fechou a cara
+- Cap. 497 [frase] ameaçando Vossa Majestade e Sua Alteza Real, o Príncipe Herdeiro → ameaçando Vossa Majestade e Sua Alteza, o Príncipe Herdeiro
+- Cap. 497 [frase] Temo que seja um falso pretexto dos bárbaros, e sua verdadeira intenção seja construir seu próprio poder militar. → Temo que os bárbaros sejam só um pretexto, e a verdadeira intenção dele seja fortalecer o próprio poder militar.
+- Cap. 497 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 498 [frase] "Meu pai enviar você para o meu lado realmente faz algum sentido." → "Meu pai ter enviado você para ficar ao meu lado realmente fez sentido."
+- Cap. 498 [frase] seu exército é capaz tanto de conquista quanto de combate → seu exército é forte tanto em campanha quanto em combate
+- Cap. 498 [frase] que capital Xiao Ming tem para lutar contra a corte imperial? → com que forças Xiao Ming poderia enfrentar a corte imperial?
+- Cap. 498 [gíria] 'sob uma grande recompensa, sempre há homens corajosos' → 'com recompensa generosa, sempre aparecem valentes'
+- Cap. 498 [coerência] e os Guardas Imperiais forem todos equipados → e a Guarda Imperial for toda equipada
+- Cap. 498 [coerência] contanto que Sua Alteza Real, o Príncipe Herdeiro, ascenda ao trono e restaure o tributo anual, eles ajudarão Sua Alteza Real, o Príncipe Herdeiro, a conquistar o mundo → contanto que Sua Alteza, o Príncipe Herdeiro, ascenda ao trono e restaure o tributo anual, eles ajudarão Sua Alteza, o Príncipe Herdeiro, a conquistar o mundo
+- Cap. 498 [frase] O rosto da Imperatriz Zhao de repente ficou extremamente feio. → A Imperatriz Zhao de repente fechou a cara.
+- Cap. 498 [gíria] você e o Príncipe Herdeiro devem apenas rezar por si mesmos → você e o Príncipe Herdeiro terão de se virar sozinhos
+- Cap. 498 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 498: pergunta sobre quem mais sabe do método fica sem resposta na fonte (salto direto para a ordem seguinte); mantida a sequência, sem inventar fala.
+- Cap. 499 [frase] Logicamente, eu, como Imperatriz, deveria ter sido quem cuidava dele, mas neste momento, o Imperador Xiao Wenxuan emitira um decreto imperial para se recuperar no Pavilhão Bishui, o que me fez, a Imperatriz, perder a face, e por causa disso, os rumores do palácio aumentaram. → Logicamente, ela, como Imperatriz, deveria ter sido quem cuidava dele, mas o Imperador Xiao Wenxuan emitira um decreto imperial para se recuperar no Pavilhão Bishui, o que fez a Imperatriz perder prestígio, e por causa disso os rumores do palácio aumentaram.
+- Cap. 499 [frase] Entre eles, o rumor que mais me irritava era que a doença grave do Imperador desta vez estava diretamente relacionada a mim. Pensando nisso, uma onda de raiva surgiu em meu coração. → Entre eles, o rumor que mais a irritava era que a doença grave do Imperador desta vez estava diretamente relacionada a ela. Pensando nisso, uma onda de raiva surgiu em seu coração.
+- Cap. 499 [frase] Mesmo se eu estiver velha e desbotada → Mesmo se eu estiver velha e sem viço
+- Cap. 499 [coerência] algo estava errado com o ninho de pássaro, porque só aquele ninho de pássaro de sangue não vinha → algo estava errado com o ninho de andorinha, porque só aquele ninho de andorinha de sangue não vinha
+- Cap. 499 [frase] A expressão da Imperatriz Zhao ficou cada vez mais feia. → A Imperatriz Zhao fechou cada vez mais a cara.
+- Cap. 499 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 499: frase isolada sobre planejar o resto da vida surge sem referente claro também na fonte; mantida.
+- Cap. 499 [gíria] Então foi você, filho sem piedade filial! → Então foi você, filho desnaturado!
+- Cap. 500 [frase] Este veneno é um veneno crônico que destruirá lentamente o corpo → Este é um veneno de ação lenta, que destruirá o corpo aos poucos
+- Cap. 500 [frase] Seu filho o cortou em carne moída e o deu aos cães → Seu filho o picou como carne moída e o deu aos cães
+- Cap. 500 [gíria] não culpe seu filho por ser sem piedade filial → não culpe seu filho por ser desnaturado
+- Cap. 500 [frase] Agora que a situação geral está decidida → Agora que a situação já está definida
+- Cap. 500 [frase] deem a eles apenas chá grosseiro e comida simples → deem a eles apenas chá ordinário e comida simples
+- Cap. 500 [coerência] "Sua Alteza Real, fique tranquilo. → "Vossa Alteza, fique tranquilo.
+- Cap. 500 [gíria] é apenas um amigo de tempo bom → é apenas um amigo das horas boas
+- Cap. 500 [coerência] substituir o general encarregado dos Guardas Imperiais → substituir o general encarregado da Guarda Imperial
+- Cap. 500 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 500: fonte repete, no meio do capítulo, bloco já narrado no fim do cap. 498; tradução omite a repetição e a omissão foi mantida.
+- Cap. 501 [coerência] Este serviço secreto realmente existe. → Os Guardas Secretos realmente existem.
+- Cap. 501 [gíria] Verdadeiramente um cão traidor que muda de lealdade com o vento. → Um vira-casaca que muda de lado conforme o vento.
+- Cap. 501 [termo] Li San levantou sua arma de fogo de cano curto e mirou em Du Heng. → Li San levantou sua pistola de cano curto e mirou em Du Heng.
+- Cap. 501 [frase] "É para expurgar os oficiais corruptos e remover os ministros perversos!" → "É para limpar a corte dos oficiais corruptos e dos ministros perversos!"
+- Cap. 501 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 501 [coerência] Sua Alteza Real, o Príncipe Herdeiro (8×) → Sua Alteza, o Príncipe Herdeiro
+- Cap. 501 [frase] aspas de fala longa quebradas entre parágrafos → aspas de continuação nos parágrafos seguintes
+- Cap. 502 [gíria] Você e Yang Zhen andam no escuro. → Você e Yang Zhen agem nas sombras.
+- Cap. 502 [frase] O ânimo de Du Heng foi instantaneamente elevado. → Du Heng se animou de imediato.
+- Cap. 502 [gíria] Como posso virar a maré? → Como posso reverter a situação?
+- Cap. 502 [frase] o Décimo Terceiro Príncipe, que ainda estava em cueiros → o Décimo Terceiro Príncipe, que ainda era um bebê de colo
+- Cap. 502 [coerência] escrita por Sua Majestade a Sua Alteza Real, o Príncipe Qi → escrita por Sua Majestade a Sua Alteza, o Príncipe Qi
+- Cap. 502 [frase] Um brilho de luz pareceu brilhar nos olhos de Du Heng. → Os olhos de Du Heng brilharam.
+- Cap. 502 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 502: tempo de resistência dito duas horas e, logo depois, meio shichen (1 hora) na fonte; mantidos os dois, sem harmonizar.
+- Cap. 503 [frase] ainda agiremos aventurosamente amanhã de manhã → ainda agiremos amanhã de manhã, arriscando tudo
+- Cap. 503 [coerência] buscar refúgio com Sua Alteza Real, o Príncipe Qi → buscar refúgio com Sua Alteza, o Príncipe Qi
+- Cap. 503 [frase] A carruagem gradualmente recuou com solavancos. → A carruagem se afastou aos solavancos.
+- Cap. 503 [coerência] a polícia secreta tinha um plano de resgate separado → os Guardas Secretos tinham um plano de resgate separado
+- Cap. 503 [gíria] Yang Zhen agora estava amarrado firmemente com cinco cordas. → Yang Zhen agora estava amarrado de pés e mãos.
+- Cap. 503 [frase] sua vida agora está apenas pendurada por sopa e remédio → sua vida agora se mantém só à base de caldos e remédios
+- Cap. 503 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 504 [gíria] Chang'an estava tão quieta que uma agulha caindo podia ser ouvida. → Chang'an estava tão quieta que dava para ouvir uma agulha cair.
+- Cap. 504 [coerência] Após a polícia secreta entrar em Chang'an → Depois que os Guardas Secretos entraram em Chang'an
+- Cap. 504 [coerência] com o apoio de Sua Alteza Real, o Príncipe Qi → com o apoio de Sua Alteza, o Príncipe Qi
+- Cap. 504 [frase] Tenho que agitar o caos na cidade de Chang'an → Tenho que semear o caos na cidade de Chang'an
+- Cap. 504 [gíria] também estavam como formigas em uma panela quente → também estavam como formigas em chapa quente
+- Cap. 504 [frase] Nossas concubinas imperiais também estão no palácio. Mesmo se seguirmos caminhos separados, devemos levá-las conosco, afinal, esta é a família materna de nossa concubina imperial. → Nossas mães, as consortes imperiais, também estão no palácio. Mesmo se seguirmos caminhos separados, devemos levá-las conosco, afinal, são nossa família materna.
+- Cap. 504 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 505 [coerência] "Sua Alteza Real, algo terrível aconteceu! → "Vossa Alteza, algo terrível aconteceu!
+- Cap. 505 [coerência] Justo quando os guardas secretos rebeldes correram diante delas → Justo quando os guardas imperiais rebeldes correram diante delas
+- Cap. 505 [termo] ela de repente tirou uma arma de fogo de cano curto de sua manga → ela de repente tirou uma pistola de cano curto de sua manga
+- Cap. 505 [frase] o guarda imperial correndo na frente caiu em resposta → o guarda imperial que vinha na frente caiu na hora
+- Cap. 505 [termo] que ainda segurava a arma de fogo de cano curto → que ainda segurava a pistola de cano curto
+- Cap. 505 [coerência] o pessoal de Sua Alteza Real, o Príncipe Qi, está na cidade → o pessoal de Sua Alteza, o Príncipe Qi, está na cidade
+- Cap. 505 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 506 [gíria] Contanto que as montanhas verdes permaneçam, não haverá medo de faltar lenha. → Enquanto houver vida, haverá esperança.
+- Cap. 506 [frase] os outros reis vassalos de sobrenomes diferentes também têm seus próprios motivos ocultos → os outros reis vassalos de outros sobrenomes também têm seus próprios motivos ocultos
+- Cap. 506 [frase] não há reis vassalos de sobrenomes diferentes, mas ainda temos o Príncipe Yong → mesmo sem reis vassalos de outros sobrenomes, ainda temos o Príncipe Yong
+- Cap. 506 [gíria] será insultado pelo mundo como sem piedade filial → será insultado pelo mundo como filho desnaturado
+- Cap. 506 [frase] o chamavam de governante confuso, fraco e incompetente → o chamavam de governante obtuso, fraco e incompetente
+- Cap. 506 [termo] Luo Quan imediatamente pegou seu telescópio monocular para observar → Luo Quan imediatamente pegou sua luneta para observar
+- Cap. 506 [frase] pareceram ter um entendimento e seguiram → pareceram agir em entendimento tácito e seguiram
+- Cap. 506 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 506: salto na fonte entre a fala da Consorte Zhen e o sangue cuspido (reação sem causa narrada); mantida a sequência.
+- Dúvida Cap. 506: comparação raposa velha/raposinha aplicada ao mesmo personagem na fonte; mantida.
+
+## Capítulos 507–526
+
+- Cap. 507 [frase] suas forças seriam incapazes de romper a muralha da cidade por um tempo → as forças atacantes não conseguiriam romper a muralha da cidade por um tempo
+- Cap. 507 [gíria] Justo quando os dois estavam como formigas em uma panela quente → Justo quando os dois estavam inquietos, sem conseguir parar
+- Cap. 507 [frase] seguiram em direção ao Pavilhão Bishui ao longo do portão da cidade explodido → seguiram em direção ao Pavilhão Bishui pelo portão da cidade explodido
+- Cap. 507 [termo] Eles quase todos seguravam armas de fogo de cano curto → Quase todos seguravam pistolas de cano curto
+- Cap. 507 [termo] pegou seu telescópio monocular → pegou sua luneta
+- Cap. 507 [coerência] Vossa Majestade, se você não sair agora → Vossa Majestade, se não sair agora
+- Cap. 507 [frase] dando-lhe um comportamento um tanto estranho → dando-lhe um ar um tanto estranho
+- Cap. 507 [frase] como também pegaram emprestadas cinquenta mil tropas dos bárbaros → como também receberam por empréstimo cinquenta mil soldados dos bárbaros
+- Cap. 507 [frase] ajudar o Imperador a supervisionar o país → ajudar o Imperador a reger o país
+- Cap. 507 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 508 [frase] observando a Cavalaria de Ferro Xuanjia correr desenfreada pela cidade de Chang'an → observando a Cavalaria de Ferro Xuanjia avançar desenfreadamente pela cidade de Chang'an
+- Cap. 508 [frase] Cidadãos de olhos afiados que viram → Cidadãos de olhos atentos que viram
+- Cap. 508 [frase] enquanto alguns cidadãos pareciam cinzentos → enquanto alguns cidadãos estavam lívidos
+- Cap. 508 [frase] Em vez disso, arrastaria para baixo o plano de resgate cuidadosamente preparado do Príncipe Qi → Em vez disso, comprometeria o plano de resgate cuidadosamente preparado do Príncipe Qi
+- Cap. 508 [frase] vocês ainda estão se empurrando → vocês ainda ficam empurrando a decisão um para o outro
+- Cap. 508 [frase] como pode haver tanto sentimentalismo! → que sentimentalismo é esse!
+- Cap. 508 [frase] mas ainda valorizava seu patrocínio naquela época → mas ainda valorizava o apoio que recebera dele naquela época
+- Cap. 508 [gíria] Ver sua alavanca, a Consorte Zhen, prestes a escapar → Ver sua moeda de troca, a Consorte Zhen, prestes a escapar
+- Cap. 508 [frase] cuspiu uma grande boca cheia de sangue → cuspiu uma grande quantidade de sangue
+- Cap. 508 [frase] contou-lhe sobre o envenenamento depois que ele foi envenenado, e também lhe contou o tempo que o veneno levaria para fazer efeito → contou-lhe, depois do envenenamento, que ele fora envenenado, e também quando o veneno faria efeito
+- Cap. 508 [frase] a frequência aumentada de seus vômitos de sangue hoje provou ainda mais esse ponto → o aumento da frequência com que vomitava sangue hoje provou ainda mais esse ponto
+- Dúvida Cap. 508: salto na fonte entre a pergunta sobre o Imperador e a reação de Luo Quan (resposta ausente); mantida a sequência.
+- Cap. 508 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 509 [frase] cuspiu uma grande boca cheia de sangue no corpo do Príncipe Herdeiro → cuspiu uma grande quantidade de sangue sobre o Príncipe Herdeiro
+- Cap. 509 [frase] Ele não escapou não só porque estava profundamente envenenado e sem salvação, mas mais por autorreprovação → Ele não fugira não só porque estava profundamente envenenado e sem salvação, mas sobretudo por autorreprovação
+- Cap. 509 [frase] usou toda a sua força para balançar sua espada contra o Príncipe Herdeiro → usou toda a sua força para desferir um golpe de espada contra o Príncipe Herdeiro
+- Cap. 509 [frase] Em grande alarme, ele imediatamente se esquivou → Muito alarmado, ele imediatamente se esquivou
+- Cap. 509 [frase] caindo continuamente sob rodadas de fogo dos mosqueteiros → caindo continuamente sob as salvas dos mosqueteiros
+- Cap. 509 [termo] acenda o farol de sinalização → acenda a fogueira de sinalização
+- Cap. 509 [termo] ficou radiante quando viu o farol de sinalização → ficou radiante quando viu a fogueira de sinalização
+- Cap. 509 [termo] O Príncipe Herdeiro acendeu o farol de sinalização → O Príncipe Herdeiro acendeu a fogueira de sinalização
+- Cap. 509 [frase] Imediatamente invadam o palácio imperial e reúnam todos os rebeldes → Invadam imediatamente o palácio imperial e capturem todos os rebeldes
+- Cap. 509 [frase] Xiao Wenxuan apertou seu aperto na mão de Luo Quan → Xiao Wenxuan apertou ainda mais a mão de Luo Quan
+- Cap. 509 [gíria] só o Príncipe Qi pode virar a maré → só o Príncipe Qi pode reverter a situação
+- Cap. 509 [frase] Luo Quan assentiu pesadamente → Luo Quan assentiu com gravidade
+- Cap. 509 [frase] Concubinas, príncipes e princesas estavam em desordem → Concubinas, príncipes e princesas estavam em pânico
+- Cap. 509 [frase] o exército de Luo Quan estava misturado com mosqueteiros, soldados privados e alguns soldados da Guarda Esquerda e Direita da cidade → o exército de Luo Quan era uma mistura de mosqueteiros, soldados privados e alguns soldados da Guarda da Esquerda e da Direita da cidade
+- Cap. 509 [termo] Fei Ji e outros ministros pró-guerra → Fei Ji e outros ministros da facção da guerra
+- Cap. 509 [frase] O plano está progredindo suavemente agora → O plano está correndo bem agora
+- Cap. 509 [frase] O verdadeiro método de fuga é por navio → A verdadeira rota de fuga é por navio
+- Cap. 509 [frase] também foi o último movimento sábio → também foi a última decisão sábia
+- Cap. 509 [coerência] Os reis vassalos de sobrenomes diferentes esperaram → Os reis vassalos de outros sobrenomes esperaram
+- Dúvida Cap. 509: balões descritos como de hidrogênio no cap. 507 e de ar quente neste capítulo na fonte; mantidos conforme cada capítulo.
+- Cap. 509 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 510 [frase] ele estivera planejando a famosa rota de retirada dia e noite → ele estivera planejando a rota de retirada dia e noite
+- Cap. 510 [frase] O Rei de Zhao riu com o coração ao ouvir isso → O Rei de Zhao gargalhou ao ouvir isso
+- Cap. 510 [frase] todos podemos montar para dentro e para fora do palácio imperial → todos podemos entrar e sair do palácio imperial a cavalo
+- Cap. 510 [frase] este Rei perdoará seus pecados → este Rei perdoará suas faltas
+- Cap. 510 [coerência] Parabéns, Sua Alteza Real, seus muitos anos de conspiração finalmente chegaram a fruição hoje → Parabéns, Vossa Alteza, seus muitos anos de conspiração finalmente deram frutos hoje
+- Cap. 510 [gíria] "Você gostaria." Os olhos da Imperatriz Zhao → “Nem sonhe.” Os olhos da Imperatriz Zhao
+- Cap. 510 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 511 [frase] a Imperatriz Zhao, que estava prestes a derrubar o bebê → a Imperatriz Zhao, que estava prestes a soltar o bebê
+- Cap. 511 [frase] O general juntou as mãos em reconhecimento → O general juntou as mãos em saudação
+- Cap. 511 [frase] Isso era uma etiqueta real inquebrável → Isso era um protocolo real inviolável
+- Cap. 511 [frase] o funeral de Xiao Wenxuan poderia ser concluído suavemente → o funeral de Xiao Wenxuan poderia ser realizado sem problemas
+- Cap. 511 [termo] ainda está no Estudo Imperial → ainda está no Gabinete Imperial
+- Cap. 511 [frase] Antes, ele era externamente complacente, mas internamente desleal à corte. Agora, é provavelmente apenas uma questão de tempo antes que ele declare independência → Antes, eram externamente obedientes, mas internamente desleais à corte. Agora, provavelmente é só questão de tempo até declararem independência
+- Cap. 511 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 512 [frase] o porão do navio tinha comida ampla, suficiente para sustentá-los a bordo → o porão do navio tinha comida de sobra para sustentá-los a bordo
+- Cap. 512 [frase] talvez pudesse dizer uma boa palavra por eles ao Príncipe Qi → talvez pudesse interceder por eles junto ao Príncipe Qi
+- Cap. 512 [termo] estes são os cavaleiros de couraça do Exército de Qingzhou, provavelmente enviados por Sua Alteza Real, o Príncipe Qi → esta é a cavalaria couraçada do Exército de Qingzhou, provavelmente enviada por Sua Alteza, o Príncipe Qi
+- Cap. 512 [termo] esses oficiais eram basicamente todos oficiais pró-guerra de Chang'an → esses oficiais eram basicamente todos da facção da guerra de Chang'an
+- Cap. 512 [frase] Muitos oficiais haviam contribuído sua força para ele na corte → Muitos oficiais haviam dado seu apoio a ele na corte
+- Cap. 512 [frase] e o Rei de Zhao ajudou e encorajou o mal → e o Rei de Zhao foi cúmplice do mal
+- Cap. 512 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 513 [frase] seus rostos estavam rosados e cheios, indicando que a vida ali era boa → seus rostos estavam corados e viçosos, indicando que a vida ali era boa
+- Cap. 513 [frase] havia também vendedores ambulantes carregando varas → havia também vendedores ambulantes com varas de carga nos ombros
+- Cap. 513 [frase] como se fossem uma inundação ou uma besta selvagem → como se vissem uma fera selvagem
+- Cap. 513 [frase] Luo Quan e Fei Ji ainda estavam atordoados pelas vistas de Qingzhou → Luo Quan e Fei Ji ainda estavam atordoados pelo que tinham visto em Qingzhou
+- Cap. 513 [coerência] Agora que a família imperial faleceu, uma nação não pode ficar sem um monarca por um dia → Agora que Sua Majestade faleceu, uma nação não pode ficar sem um monarca por um dia
+- Cap. 513 [frase] Mesmo se ele produzisse o testamento agora → Mesmo se ele apresentasse o testamento agora
+- Cap. 513 [gíria] o Rei de Zhao deve ter emprestado tropas dos bárbaros, reconhecendo ladrões como seu pai → o Rei de Zhao deve ter tomado tropas emprestadas dos bárbaros, tratando bandidos como pai
+- Cap. 513 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 514 [frase] ambos com sorrisos impotentes em seus rostos → ambos com sorrisos resignados nos rostos
+- Cap. 514 [frase] vocês dois devem fazer este testamento conhecido aos oficiais do feudo → vocês dois devem divulgar este testamento aos oficiais do feudo
+- Cap. 514 [coerência] Esses antigos oficiais do rei anterior seguiram Fei Ji → Esses antigos oficiais do falecido Imperador seguiram Fei Ji
+- Cap. 514 [termo] foram ao Restaurante da Família Wei → foram à Taverna da Família Wei
+- Cap. 514 [gíria] isso é verdadeiramente uma chuva oportuna → isso é verdadeiramente uma ajuda providencial
+- Cap. 514 [frase] todos mostraram alegria selvagem → todos mostraram alegria desenfreada
+- Cap. 514 [frase] O império do Império Da Yu naturalmente não pode cair → O império de Da Yu naturalmente não pode cair
+- Cap. 514 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 515 [frase] para ganhar o terreno moral elevado → para garantir a vantagem moral
+- Cap. 515 [frase] Grãos são o sangue vital do exército → Grãos são a força vital do exército
+- Cap. 515 [frase] Se necessário, use ofensa como defesa → Se necessário, ataque como forma de defesa
+- Cap. 515 [frase] Sou grato além das palavras → minha gratidão não tem palavras
+- Cap. 515 [frase] Sobrinho, como está este presente? → Sobrinho, o que achou deste presente?
+- Cap. 515 [coerência] Sua Alteza Real, a Princesa, é de fato → Sua Alteza, a Princesa, é de fato
+- Cap. 515 [gíria] se sua vida de cachorro pode ser poupada → se sua vida miserável pode ser poupada
+- Cap. 515 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 516 [frase] as mães de nascimento daqueles príncipes e princesas não tinham origem significativa → as mães biológicas daqueles príncipes e princesas não vinham de famílias influentes
+- Cap. 516 [gíria] Como diz o ditado, 'muitas mãos tornam o trabalho leve' → Como diz o ditado, ‘a união faz a força’
+- Cap. 516 [frase] Xiao Ming abriu e escaneou → Xiao Ming abriu e leu rapidamente
+- Cap. 516 [frase] Ele silenciosamente respirou aliviado e deslizou o édito imperial para sua manga → Ele respirou aliviado em silêncio e guardou o édito imperial na manga
+- Cap. 516 [frase] A questão deste testamento deve temporariamente só ser espalhada entre os oficiais do feudo → A questão deste testamento, por ora, só deve circular entre os oficiais do feudo
+- Cap. 516 [frase] Se falharem, só poderão tirar suas vestes oficiais → Se falharem, terão de deixar os cargos
+- Cap. 516 [frase] Este é um bom método, e também pode acumular oficiais → Este é um bom método, e também pode formar uma reserva de oficiais
+- Cap. 516 [coerência] Pai Rei, a cidade de Chang'an agora está estável → Pai, a cidade de Chang'an agora está estável
+- Cap. 516 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 517 [frase] Um bando de pessoas covardes e sem espinha que reconhecem ladrões como seus pais → Um bando de covardes sem caráter, que tratam bandidos como pai
+- Cap. 517 [frase] vocês desconsideram propriedade, retidão, integridade e vergonha → vocês desconsideram decoro, retidão, integridade e vergonha
+- Cap. 517 [frase] O sorriso do Rei de Zhao gradualmente solidificou naquele momento → O sorriso do Rei de Zhao foi congelando naquele momento
+- Cap. 517 [frase] Guardas, agarrem este homem e cortem-no até a morte → Guardas, agarrem este homem e matem-no a golpes
+- Cap. 517 [coerência] Este Sun Li realmente ousou ofender Sua Alteza Real, o Rei de Zhao → Este Sun Li realmente ousou ofender Sua Alteza, o Rei de Zhao
+- Cap. 517 [gíria] Oficiais menores como esses são mais adequados para 'matar a galinha para assustar os macacos'. Não há necessidade de levá-los ao coração → Oficiais menores como esses servem bem para punir um e servir de exemplo aos outros. Não há necessidade de levá-los a sério
+- Cap. 517 [frase] o tesouro, grãos e armas de Chang'an foram todos contabilizados e limpos → o tesouro, os grãos e as armas de Chang'an foram todos inventariados e conferidos
+- Cap. 517 [coerência] Sua Alteza Real, o Herdeiro Aparente, não deve ser impaciente → Vossa Alteza não deve ser impaciente
+- Cap. 517 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 517 [coerência] Pai Rei → Pai (4x)
+- Cap. 518 [frase] Zhao Yuanliang imediatamente entrou em suor frio → Zhao Yuanliang imediatamente começou a suar frio
+- Cap. 518 [frase] Realmente a dói pelo último desejo do Pai Rei → Isso realmente a magoa, por causa do último desejo de nosso pai
+- Cap. 518 [frase] eles não virão a Chang'an para atender ao funeral do falecido Imperador → eles não virão a Chang'an para comparecer ao funeral do falecido Imperador
+- Dúvida Cap. 518: fonte diz seis meses, mas nascimento há dois meses nos capítulos anteriores; mantido o valor coerente de dois meses.
+- Cap. 518 [frase] Ele parece não estar disposto a se aliar a Vossa Alteza para abordar conjuntamente a crise atual → Ele parece não estar disposto a se aliar a Vossa Alteza para enfrentar juntos a crise atual
+- Cap. 518 [termo] O Rei de Ruyang e o Rei de Huainan também não estavam dispostos a ficar de fora → O Rei de Ruyang e o Príncipe de Huainan também não estavam dispostos a ficar de fora
+- Dúvida Cap. 518: funeral/entronização marcados para amanhã/depois de amanhã no cap. 517 e realizados três dias depois/no dia seguinte neste capítulo na fonte; mantidos.
+- Cap. 518 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 518 [coerência] Pai Rei → Pai (2x)
+- Cap. 519 [frase] Um som persistente de cordas de cítara, carregando um toque de melancolia, derivou para o salão principal → Um som persistente de cordas de cítara, com um toque de melancolia, chegou ao salão principal
+- Cap. 519 [frase] o Pai Imperador foi posto para descansar no túmulo imperial → o Pai Imperador foi sepultado no túmulo imperial
+- Cap. 519 [frase] estudar conhecimento governamental para se adaptar → estudar conhecimentos de administração para se adaptar
+- Cap. 519 [frase] o que um monarca mais temia era um único partido dominando a corte → o que um monarca mais temia era uma única facção dominando a corte
+- Cap. 519 [gíria] só posso aceitá-la sem humildade → só posso aceitá-la sem falsa modéstia
+- Cap. 519 [frase] Xiao Ming riu com o coração → Xiao Ming gargalhou
+- Cap. 519 [frase] Agora, após um círculo, aquela batata quente ainda pousou em suas mãos → Agora, depois de tantas voltas, aquela batata quente ainda caiu em suas mãos
+- Cap. 519 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 520 [frase] General, por que você se diminui após décadas de batalhas? → General, por que o senhor se subestima após décadas de batalhas?
+- Cap. 520 [frase] o Batalhão de Armas de Fogo de Chang'an ou a Guarda Jinwu que mais tarde desertaria para Qingzhou olharia para ele por liderança → o Batalhão de Armas de Fogo de Chang'an ou a Guarda Jinwu que mais tarde passasse para Qingzhou buscaria sua liderança
+- Cap. 520 [frase] ele decidiu não empunhar poder militar mais → ele decidiu não deter mais poder militar
+- Cap. 520 [frase] E com as qualificações de Niu Ben, ele era suficiente para suprimir aqueles soldados de Chang'an → E o prestígio de Niu Ben bastava para impor respeito àqueles soldados de Chang'an
+- Cap. 520 [frase] Táticas de onda humana eram suficientes → Táticas de maré humana eram suficientes
+- Cap. 520 [frase] embora a máquina a vapor esteja performando bem agora → embora a máquina a vapor esteja funcionando bem agora
+- Cap. 520 [gíria] Aquele Lin Wentao finalmente vira a luz → Aquele Lin Wentao finalmente entendera
+- Cap. 520 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 521 [frase] tivessem usado máquinas a vapor para alimentar os artesãos no corte de raiamento dois dias atrás → tivessem usado máquinas a vapor para acionar o corte do raiamento dois dias atrás
+- Cap. 521 [frase] Cada vez que a faca de gancho entrava e saía do cano da arma, ela puxava uma marca rasa → Cada vez que a faca de gancho entrava e saía do cano da arma, deixava um sulco raso
+- Cap. 521 [frase] mas se rejeitos fossem fatorados, provavelmente seriam setecentos ou oitocentos → mas, descontados os rejeitos, provavelmente seriam setecentos ou oitocentos
+- Cap. 521 [termo] seu plano de equipamento ainda era baseado em armas de alma lisa → seu plano de equipamento ainda era baseado em mosquetes de alma lisa
+- Cap. 521 [frase] discutir a questão dos escravos e urgir Song Changping a aumentar a produção → discutir a questão dos escravos e pressionar Song Changping a aumentar a produção
+- Cap. 521 [coerência] fez seus guardas acompanhantes carregarem os mosquetes de pederneira de volta → fez seus guardas acompanhantes carregarem os fuzis raiados de volta
+- Dúvida Cap. 521: seis facas de gancho a vapor num trecho e trinta facas acionadas a vapor em outro, na fonte; mantidos ambos.
+- Cap. 521 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 522 [frase] responsáveis por guardar a segurança de Qingzhou → responsáveis por zelar pela segurança de Qingzhou
+- Cap. 522 [frase] o Batalhão de Armas de Fogo de Chang'an parecia fora do lugar → o Batalhão de Armas de Fogo de Chang'an parecia deslocado
+- Cap. 522 [frase] O treinamento do Exército de Qingzhou é provavelmente além da capacidade do Batalhão de Armas de Fogo de alcançar → O treinamento do Exército de Qingzhou provavelmente está além do que o Batalhão de Armas de Fogo consegue alcançar
+- Cap. 522 [frase] Um usa um mecanismo de pederneira, o outro uma mecha para inflamar → Um usa mecanismo de pederneira, o outro, mecha para inflamar a pólvora
+- Cap. 522 [frase] Comparado à conversa suave de Luo Xin → Comparado à lábia de Luo Xin
+- Cap. 522 [frase] Além disso, uma vez que um estado de guerra fosse entrado, seria impossível não lutar até a morte → Além disso, uma vez iniciada a guerra, seria impossível não lutar até a morte
+- Cap. 522 [frase] enquanto armas de fogo ainda eram o mainstream no mundo atual → enquanto as armas de fogo ainda eram predominantes no mundo atual
+- Dúvida Cap. 522: quinze mil mais o Batalhão somam vinte mil, mas os remanescentes de Chang'an no quartel são três mil na fonte; mantidos ambos os valores.
+- Cap. 522 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 523 [frase] Após indagar sobre o desdobramento militar → Após indagar sobre a disposição das tropas
+- Cap. 523 [gíria] Dessa forma, com três reis de pé, mesmo se o Rei de Zhao vier com cavalaria bárbara → Dessa forma, com os três reis formando um tripé, mesmo se o Rei de Zhao vier com cavalaria bárbara
+- Cap. 523 [frase] Mi Wenyi falara diretamente ao seu coração → Mi Wenyi tocara exatamente no ponto
+- Cap. 523 [gíria] ele pensara na ideia de que era melhor um monge pobre morrer do que um companheiro taoista → ele pensara que era melhor que morresse o outro, e não ele
+- Cap. 523 [frase] para fazer todas as famílias poderosas abandonarem qualquer pensamento do Príncipe Qi → para fazer todas as famílias poderosas abandonarem qualquer ilusão sobre o Príncipe Qi
+- Cap. 523 [frase] enviarei adicionais dez mil cavaleiros para ajudar → enviarei mais dez mil cavaleiros para ajudar
+- Cap. 523 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 523 [termo] Tio Real → Tio Imperial (10x)
+- Cap. 524 [termo] Tio Real, acredito que devemos continuar enviando enviados → Tio Imperial, acredito que devemos continuar enviando enviados
+- Cap. 524 [frase] O Secretário-Chefe Mi e meu sobrinho virtuoso ambos falam com sentido → O Secretário-Chefe Mi e meu sobrinho virtuoso têm razão
+- Cap. 524 [frase] O Príncipe Wei se sentiu um pouco azedo → O Príncipe Wei ficou com um pouco de inveja
+- Cap. 524 [frase] Isso é um fosso natural, e ninguém pode fazer nada sobre ele → Isso é uma barreira natural, e ninguém pode fazer nada contra ele
+- Cap. 524 [gíria] Isso poderia ser alavanca que podemos usar contra o Príncipe Qi → Isso poderia ser um instrumento de pressão contra o Príncipe Qi
+- Cap. 524 [frase] podemos muito bem fazer uma questão de Tongzhou → podemos muito bem usar Tongzhou como pressão
+- Cap. 524 [frase] Com isso, o Príncipe Wei riu com o coração → Com isso, o Príncipe Wei gargalhou
+- Cap. 524 [gíria] outro que reconhece ladrões como seu pai → outro que trata bandidos como pai
+- Cap. 524 [frase] isso me compra tempo para conquistar o território de Wei → isso me dá tempo para conquistar o território de Wei
+- Cap. 524 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 525 [frase] então como os guardas secretos coletores de inteligência, eles naturalmente tinham que explorar Pengzhou primeiro → então, como encarregados da inteligência, os guardas secretos naturalmente tinham que reconhecer Pengzhou primeiro
+- Cap. 525 [frase] Aqueles dois rios agora servem como fossos naturais para a cidade de Pengzhou → Aqueles dois rios agora servem como barreiras naturais para a cidade de Pengzhou
+- Cap. 525 [frase] seria equivalente a rasgar a porta de entrada para o território de Wei → seria equivalente a abrir à força a porta de entrada para o território de Wei
+- Cap. 525 [frase] permitindo-lhe manobrar livremente e facilmente mudar de defesa para ofensa → permitindo-lhe manobrar livremente e passar facilmente da defesa ao ataque
+- Cap. 525 [frase] Você deve compilar toda esta inteligência em um livro → Você deve reunir todas essas informações num relatório
+- Cap. 525 [frase] O povo comum fala altamente de Vossa Alteza → O povo comum fala muito bem de Vossa Alteza
+- Cap. 525 [gíria] esta cidade de Pengzhou parece uma noz difícil de quebrar → esta cidade de Pengzhou parece um osso duro de roer
+- Cap. 525 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 526 [frase] A cidade de Pengzhou na mesa de areia era construída pela água → A cidade de Pengzhou na mesa de areia ficava às margens da água
+- Cap. 526 [frase] mais cidades eram construídas pela água → mais cidades ficavam às margens da água
+- Cap. 526 [frase] fornecer vinte mil mosquetes de mecha e trezentos canhões como taxas de aluguel → fornecer vinte mil mosquetes de mecha e trezentos canhões como taxa pelo uso do porto
+- Cap. 526 [gíria] O Príncipe Wei realmente faz uma barganha dura → O Príncipe Wei realmente sabe exigir caro
+- Cap. 526 [frase] O tom arrogante do estudioso de meia-idade fez Xiao Ming inflamar → O tom arrogante do estudioso de meia-idade enfureceu Xiao Ming
+- Cap. 526 [gíria] fazendo-o perceber a vastidão do céu e da terra → fazendo-o perceber com quem estava lidando
+- Cap. 526 [frase] agora as verdadeiras cores do Príncipe Wei o decepcionaram completamente → agora a verdadeira face do Príncipe Wei o decepcionara completamente
+- Cap. 526 [frase] Se negócios domésticos no Império Da Yu são difíceis, então faça negócios estrangeiros → Se o comércio interno no Império Da Yu está difícil, faça comércio exterior
+- Cap. 526 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 526 [coerência] Sua Alteza Real → Sua Alteza (4x)
+
+## Capítulos 527–546
+- Cap. 527 [frase] A expressão de Lu Fei na proa do navio estava confortável → A expressão de Lu Fei na proa do navio era de satisfação
+- Cap. 527 [gíria] todos eles olhando para sua autoridade de comando com olhos vermelhos → todos eles cobiçando sua autoridade de comando
+- Cap. 527 [frase] você a mantenha você mesmo → fique com ela
+- Cap. 527 [frase] declarou Xiao Ming em voz alta aos soldados comuns, mas adoráveis → declarou Xiao Ming em voz alta aos soldados rasos, mas queridos
+- Cap. 527 [coerência] Nossa glória é lealdade! → Minha honra é a lealdade! (2x)
+- Cap. 527 [frase] dividir o império igualmente no futuro → dividir o império ao meio no futuro
+- Cap. 527 [frase] consomem uma quantidade enorme do governo → consomem recursos enormes do governo
+- Cap. 527 [gíria] grandes pessoas não se incomodam com detalhes menores → quem busca grandes feitos não se prende a detalhes menores
+- Cap. 527 [frase] as mercadorias de Vossa Alteza também terão um lugar para vender, não terão? → as mercadorias de Vossa Alteza também terão onde ser vendidas, não terão?
+- Cap. 527 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 527: fonte atribui pergunta e resposta do diálogo inicial ao mesmo personagem; mantido como na fonte.
+- Cap. 528 [coerência] o Rei de Ruyang e o Rei de Huainan → o Rei de Ruyang e o Príncipe de Huainan
+- Cap. 528 [termo] invadir terras reais → invadir terras imperiais
+- Cap. 528 [frase] o comércio entre eles permaneceria inafetado e continuaria normalmente → o comércio entre eles não seria afetado e continuaria normalmente
+- Cap. 528 [gíria] a atitude de ignorância-é-felicidade do Príncipe Wei → a atitude do Príncipe Wei, de preferir não saber
+- Cap. 528 [frase] não deixaremos Vossa Alteza sofrer uma perda também → não deixaremos Vossa Alteza sair no prejuízo
+- Cap. 528 [frase] Ser capaz de jogar ambos os lados era muito mais importante → Ser capaz de jogar com os dois lados era muito mais importante
+- Cap. 528 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 528 [coerência] residência real → residência do príncipe
+- Cap. 529 [termo] A atual Era da Exploração → A atual Era das Explorações
+- Cap. 529 [frase] Fei Ji pareceu tomar como garantido → Fei Ji pareceu achar aquilo natural
+- Cap. 529 [gíria] Depois de tudo dito e feito, o conceito → No fim das contas, o conceito
+- Cap. 529 [frase] um precursor deles trabalhando em tandem → sinal de que agiriam em conjunto
+- Cap. 529 [frase] Fei Ji pareceu nublado → Fei Ji ficou perplexo
+- Cap. 529 [gíria] mesmo se eu tiver que perder a face → mesmo que eu tenha de passar vergonha
+- Cap. 529 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 529 [coerência] residência real → residência do príncipe
+- Cap. 530 [termo] A Grande Concha girava ao redor dela → A Ursa Maior girava ao redor dela
+- Cap. 530 [frase] Isso severamente estimulou outros estudantes → Isso serviu de forte alerta aos outros estudantes
+- Cap. 530 [gíria] não mais ousando apenas se arrastar na academia → não mais ousando apenas empurrar os estudos com a barriga na academia
+- Cap. 530 [frase] as palavras de Yan Zhengyi fizeram Xiao Ming muito confortável → as palavras de Yan Zhengyi agradaram muito a Xiao Ming
+- Cap. 530 [frase] Xiao Ming guardou seu sorriso → Xiao Ming conteve o sorriso
+- Cap. 530 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 530: faixa etária de dezesseis a sessenta anos na fonte, mas um dos sete tem sessenta e cinco; mantidos ambos.
+- Cap. 531 [frase] Sob a lua, como geada e neve, os sete olharam → Sob a lua, branca como geada e neve, os sete olharam
+- Cap. 531 [gíria] aquela velha raposa realmente pressionou pelo lado → aquela velha raposa realmente pressionara por vias indiretas
+- Cap. 531 [gíria] É só um passo errado, e então cada passo é errado → Um passo em falso, e todos os seguintes também
+- Cap. 531 [frase] aura imperial que faria o mundo inteiro se submeter num acesso de fúria → aura imperial que fizesse o mundo inteiro se submeter de uma vez
+- Cap. 531 [frase] estimo que aqueles dois me seguiriam todos os dias → aposto que aqueles dois me seguiriam todos os dias
+- Cap. 531 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 532 [gíria] desta vez devo travar uma batalha bonita → desta vez devo travar uma batalha brilhante
+- Cap. 532 [frase] eles imediatamente entenderam que o que estava vindo, de fato viera → eles imediatamente entenderam que o temido finalmente chegara
+- Cap. 532 [gíria] Esses três mil nem são suficientes para encher nossos dentes → Esses três mil não dão nem para tapar o buraco de um dente nosso
+- Cap. 532 [frase] todos os inimigos invasores não seriam alimentados aos peixes? → todos os inimigos invasores não serviriam de comida aos peixes?
+- Cap. 532 [frase] A retidão do Secretário-Chefe Mi! → Que retidão, Secretário-Chefe Mi!
+- Cap. 532 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 533 [gíria] Para atacar uma cidade, primeiro ataque o coração → Para tomar uma cidade, primeiro abale o moral
+- Cap. 533 [termo] tornava-se o fosso natural da cidade de Pengzhou → tornava-se a barreira natural da cidade de Pengzhou
+- Cap. 533 [frase] Aqueles três navios de guerra eram bastante irritantes em sua mente agora → Aqueles três navios de guerra eram uma pedra no sapato dele agora
+- Cap. 533 [frase] ainda poderiam assustar alguns a ponto de se molharem → ainda poderiam fazer alguns se molharem de medo
+- Cap. 533 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 533: fonte omite a fala do jovem soldado à qual a resposta seguinte se refere; mantido sem inventar fala.
+- Cap. 534 [coerência] Sua Alteza Real, o Príncipe Qi → Sua Alteza, o Príncipe Qi
+- Cap. 534 [frase] Só um pouquinho fora, que pena → Passou raspando, que pena
+- Cap. 534 [termo] eram pequenas contas redondas → eram pequenos grãos de metralha
+- Cap. 534 [termo] aquelas contas redondas negras → aqueles grãos negros de metralha
+- Cap. 534 [frase] cadáveres incompletos jaziam por toda parte → corpos mutilados jaziam por toda parte
+- Cap. 534 [frase] tinham sentimentos mistos → tinham sentimentos contraditórios
+- Cap. 534 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 535 [frase] mas prosseguir firmemente → mas avançar com firmeza
+- Cap. 535 [frase] podemos lentamente corroer a cidade de Pengzhou → podemos tomar a cidade de Pengzhou aos poucos
+- Cap. 535 [frase] suas bombas de cal devem ser disparadas com todas as forças, e a metralha também → suas bombas de cal devem ser usadas sem economia, e a metralha também
+- Cap. 535 [gíria] o portão da cidade de Pengzhou virou uma colmeia → o portão da cidade de Pengzhou ficou crivado como uma peneira
+- Cap. 535 [gíria] Mi Wenyi sacudiu a manga e saiu → Mi Wenyi virou as costas e saiu
+- Cap. 535 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 535: fonte fala em três navios espalhados, mas correntes ligando dois galeões; mantido.
+- Cap. 536 [termo] tiros sólidos → balas sólidas (4x)
+- Cap. 536 [termo] Tiro sólido após tiro sólido → Bala sólida após bala sólida
+- Cap. 536 [coerência] eles eram do serviço secreto → eles eram dos guardas secretos
+- Cap. 536 [coerência] o sinal do serviço secreto → o sinal dos guardas secretos
+- Cap. 536 [coerência] indicava que o serviço secreto devia ter alcançado → indicava que os guardas secretos deviam ter alcançado
+- Cap. 536 [frase] cobriram os olhos e gritaram em lotes → cobriram os olhos e gritaram em massa
+- Cap. 536 [gíria] seu ladrão cachorro → seu cão imundo
+- Cap. 536 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 537 [frase] A visibilidade obscurecida é inconveniente para o avanço dos mosqueteiros → A pouca visibilidade atrapalha o avanço dos mosqueteiros
+- Cap. 537 [frase] aquele Batalhão de Armas de Fogo era atualmente uma existência especial em Qingzhou → aquele Batalhão de Armas de Fogo ocupava atualmente uma posição especial em Qingzhou
+- Cap. 537 [frase] Luo Hong também era uma pessoa que entendia o quadro maior → Luo Hong também era uma pessoa que enxergava o conjunto
+- Cap. 537 [gíria] Os corações das pessoas estão em caos, água derramada não pode ser recuperada. Contanto que as montanhas verdes permaneçam, não há medo de faltar lenha → Os ânimos estão em caos e o que está feito, está feito. Enquanto houver vida, há esperança
+- Cap. 537 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 538 [coerência] Os agentes secretos na cidade já haviam se encontrado → Os guardas secretos na cidade já haviam se encontrado
+- Cap. 538 [coerência] Segundo a inteligência fornecida pelos agentes secretos → Segundo a inteligência fornecida pelos guardas secretos
+- Cap. 538 [gíria] certamente não queria perder a face diante de Xiao Ming → certamente não queria passar vergonha diante de Xiao Ming
+- Cap. 538 [frase] Sob a busca em tapete, os emboscadores → Sob a varredura minuciosa, os emboscadores
+- Cap. 538 [frase] Niu Ben sempre governara o exército com extrema rigorosidade → Niu Ben sempre comandara o exército com extrema rigidez
+- Cap. 538 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 538: fonte alterna avanço de norte a sul e de sul a norte no mesmo dia; mantido.
+- Cap. 539 [gíria] Ele não queria morder mais do que podia mastigar → Ele não queria dar um passo maior que a perna
+- Cap. 539 [gíria] Um imperador, um conjunto de ministros → Cada imperador tem seus ministros
+- Cap. 539 [frase] corrigir um erro é ser verdadeiramente bom → reconhecer e corrigir o erro já é grande virtude
+- Cap. 539 [frase] A captura suave da cidade de Pengzhou → A captura da cidade de Pengzhou sem grandes percalços
+- Cap. 539 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 540 [frase] O progresso suave da batalha → O avanço sem percalços da batalha
+- Cap. 540 [frase] será uma planície plana → será terreno plano
+- Cap. 540 [termo] fazer alianças horizontais e verticais → fazer alianças verticais e horizontais
+- Cap. 540 [gíria] isso é aumentar o moral dos outros e diminuir nosso próprio prestígio → isso é exaltar o inimigo e rebaixar os nossos
+- Cap. 540 [frase] como um rei vassalo altamente favorecido → como um rei vassalo tão favorecido
+- Cap. 540 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 541 [coerência] Nossa glória é a lealdade! → Minha honra é a lealdade!
+- Cap. 541 [termo] Era das Grandes Navegações → Era das Explorações (2x)
+- Cap. 541 [gíria] Agora, as luvas foram completamente retiradas → Agora, não há mais panos quentes
+- Cap. 541 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 542 [termo] Departamento de Minerais → Departamento de Mineração (2x)
+- Cap. 542 [frase] No ano contemporâneo de 1856, o inglês Bessemer → Em 1856, o inglês Bessemer
+- Cap. 542 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 543 [frase] táticas de onda humana dos exércitos de armas brancas → táticas de maré humana dos exércitos de armas brancas
+- Cap. 543 [coerência] nosso agente secreto em Bozhou → nosso guarda secreto em Bozhou
+- Cap. 543 [gíria] Isso só pode tratar o sintoma, não a causa raiz → Isso só trata o sintoma, não a causa
+- Cap. 543 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 544 [gíria] ambos reconhecem ladrões como seus pais → ambos tratam bandidos como pai
+- Cap. 544 [gíria] todos me veem como um espinho em seu caminho → todos me veem como uma pedra no sapato
+- Cap. 544 [gíria] Um grande homem pode se curvar e se estender → Um grande homem sabe recuar e avançar conforme a ocasião
+- Cap. 544 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 545 [frase] Eu apoio a moção → Apoio a proposta
+- Cap. 545 [frase] A grande benevolência é impiedosa → A maior benevolência pode parecer impiedosa
+- Cap. 545 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 545: frota parte com vinte e quatro navios, mas vinte são avistados no píer na fonte; mantidos ambos.
+- Cap. 546 [frase] estava localizada numa planície plana → estava localizada numa planície
+- Cap. 546 [frase] combinar armas quentes e brancas → combinar armas de fogo e armas brancas
+- Cap. 546 [gíria] o Exército de Dengzhou avançou como bambu quebrado → o Exército de Dengzhou avançou sem encontrar resistência
+- Cap. 546 [coerência] aspas retas nos diálogos → aspas curvas
+
+## Capítulos 547–566
+- Cap. 547 [frase] o fogo de julho recua → o calor de julho começa a ceder
+- Cap. 547 [frase] linha de produção de fabricação de aço Bessemer também estava firmemente em construção → linha de produção de aço Bessemer também avançava em ritmo constante
+- Cap. 547 [frase] nem a regularização do exército podiam ser comparadas a esses exércitos → nem o nível de organização do exército se comparavam aos desses exércitos
+- Cap. 547 [termo] jornal de Qingzhou → Diário de Qingzhou
+- Cap. 547 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 548 [frase] oficialismo (experiência/males/feudo/corrupto) → burocracia
+- Cap. 548 [frase] o enviado enviado pelos holandeses → o enviado dos holandeses
+- Cap. 548 [gíria] venda mais em volume → compense no volume
+- Cap. 548 [frase] absorver rapidamente novos membros → admitir rapidamente novos membros
+- Cap. 548 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 549 [frase] servir nos militares (2x) → prestar serviço militar
+- Cap. 549 [termo] escritório do jornal / publicados no jornal → redação do Diário de Qingzhou / publicar no jornal
+- Cap. 549 [frase] criados civis e militares da casa → assessores civis e militares
+- Cap. 549 [gíria] sacudiu sua grande manga e saiu → virou as costas e saiu
+- Cap. 549 [gíria] não derramará lágrimas até ver o caixão, não voltará atrás até bater numa parede de tijolos → só acredita vendo com os próprios olhos e não volta atrás nem batendo de frente com a realidade
+- Cap. 549 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 550 [frase] a inteligência do Príncipe Qi fosse tão aguçada → a rede de inteligência do Príncipe Qi fosse tão eficiente
+- Cap. 550 [frase] ir ao Rei de Liang fazer lobby → ir persuadir o Rei de Liang
+- Cap. 550 [frase] o território de Wei cairia em condenação eterna → o território de Wei estaria condenado
+- Cap. 550 [gíria] briga de casal na cama que se reconcilia à beira da cama → briga de casal, que discute à noite e se reconcilia pela manhã
+- Cap. 550 [frase] seu coração, desobedientemente, bateu violentamente → seu coração disparou, contra sua vontade
+- Cap. 550 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 551 [coerência] serviço secreto → guardas secretos
+- Cap. 551 [frase] o coração do Rei de Yan finalmente entrou em desordem → o Rei de Yan ficou profundamente abalado
+- Cap. 551 [gíria] criar um tigre para problemas futuros → criar um tigre que um dia nos devorará
+- Cap. 551 [gíria] um homem que não age por si mesmo será condenado pelo céu e pela terra → quem não cuida dos próprios interesses é condenado pelo céu e pela terra
+- Cap. 551 [frase] o rosto alternava entre branco e preto → o rosto ora empalidecia, ora escurecia de raiva
+- Cap. 551 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 551: fonte diz “vocês dois, saiam”, mas três pessoas emergem; mantido como na fonte.
+- Cap. 552 [gíria] avançavam como bambu partido → avançavam sem encontrar resistência
+- Cap. 552 [frase] a brilhante previsão de Vossa Alteza! → Vossa Alteza previu tudo com brilhantismo!
+- Cap. 552 [frase] realmente terão dificuldade em falar → realmente ficarão sem ter o que dizer
+- Cap. 552 [frase] digerir a terra e a população conquistadas → assimilar o território e a população conquistados
+- Cap. 552 [frase] na história contemporânea, dinastias sucessivas perderam → na história que ele conhecia, dinastias sucessivas perderam
+- Cap. 552 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 553 [frase] o tempo entrou rapidamente em agosto → o tempo passou rápido e agosto chegou
+- Cap. 553 [termo] aço fundido → aço líquido
+- Cap. 553 [termo] orifício de vazamento do aço → furo de sangria do aço
+- Cap. 553 [gíria] termos alcançados sob a mesa de negociação → termos acertados nos bastidores da negociação
+- Cap. 553 [frase] pessoas de cabeça clara → pessoas sensatas
+- Cap. 553 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 554 [gíria] mentir de olhos bem abertos → mentir na cara dura
+- Cap. 554 [frase] poupar a face de Xiao Qi e Zheng Hao → preservar as aparências diante de Xiao Qi e Zheng Hao
+- Cap. 554 [frase] não digo tomar duas cidades, e se eu tomasse → nem falo de tomar duas cidades; e se eu tomasse
+- Cap. 554 [frase] depender apenas de habilidades verbais não vencerá a guerra → só com palavras não se vence uma guerra
+- Cap. 554 [frase] entreter os três → receber os três
+- Cap. 554 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 555 [gíria] um item de comércio → uma moeda de troca
+- Cap. 555 [termo] táticas de onda humana → táticas de maré humana
+- Cap. 555 [gíria] quebrar essa noz dura → roer esse osso duro
+- Cap. 555 [gíria] você não tolera areia no olho, e eu também não tolero areia no meu olho → você não deixa passar nada, e eu também não
+- Cap. 555 [frase] canhões foram dispersados pela artilharia → canhões foram postos fora de ação pela artilharia
+- Cap. 555 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 556 [coerência] serviço secreto → guardas secretos
+- Cap. 556 [coerência] soldados reunidos às pressas não eram páreo para o exército de Pengzhou → não eram páreo para o Exército da Expedição ao Sul
+- Cap. 556 [frase] portões de cidade não eram diferentes de recortes de papel → portões de cidade eram como papel
+- Cap. 556 [termo] ordem/corneta de carga → ordem/corneta de ataque
+- Cap. 556 [gíria] como se pastoreassem patos → como um bando de patos
+- Cap. 556 [frase] Bai Mu carregou primeiro → Bai Mu atacou primeiro
+- Cap. 556 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 556: fonte repete “exército de Pengzhou” duas vezes; primeira ocorrência mantida (vitória anterior), segunda corrigida pelo contexto do cerco.
+- Cap. 557 [gíria] teimoso e inflexível como uma pedra em uma latrina → teimoso como uma mula
+- Cap. 557 [frase] vocês não trouxeram isso sobre si mesmos? → vocês não procuraram isso?
+- Cap. 557 [frase] eficácia de combate dos atuais exércitos feudais → capacidade de combate dos atuais exércitos dos reis vassalos
+- Cap. 557 [frase] já eram um crescimento canceroso → já eram um câncer
+- Cap. 557 [gíria] este acordo já estava lhe dando face → este acordo já era uma concessão honrosa para ele
+- Cap. 557 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 558 [gíria] se for afeiçoado à guerra, perecerá → se amar a guerra, perecerá
+- Cap. 558 [frase] ar de um patife que desafiava qualquer um a ter medo → ar de quem não tinha nada a perder
+- Cap. 558 [frase] atrasar o tempo é ainda mais benéfico → ganhar tempo é ainda mais benéfico
+- Cap. 558 [frase] a munição armazenada no armazém não resta muita → resta pouca munição no armazém
+- Cap. 558 [frase] locais de despejo para suas mercadorias / terão ideias sobre este lugar → mercados para desovar suas mercadorias / vão mirar este lugar
+- Cap. 558 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 559 [frase] a inteligência do Conde Claire é bastante afiada → a rede de inteligência do Conde Claire é bem eficiente
+- Cap. 559 [gíria] é uma bênção ser ignorante → a ignorância é uma bênção
+- Cap. 559 [frase] locais de despejo para mercadorias → mercados para desovar mercadorias
+- Cap. 559 [frase] fogos de sinalização ardendo → incêndios ardendo
+- Cap. 559 [frase] os tiros estavam caóticos → os tiros ecoavam por toda parte
+- Cap. 559 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 560 [frase] a pessoa que parecia um general líder → o oficial que os comandava
+- Cap. 560 [frase] Sua Alteza é tão brilhante / um passo mais tarde → Sua Alteza foi tão previdente / um pouco mais tarde
+- Cap. 560 [termo] publicar este assunto no jornal → publicar este assunto no Diário de Qingzhou
+- Cap. 560 [termo] Era das Grandes Navegações → Era das Explorações
+- Cap. 560 [frase] grande benevolência é implacável / compaixão feminina → a maior benevolência pode parecer impiedosa / compaixão indevida
+- Cap. 560 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 561 [frase] a manchete da primeira página do Diário de Qingzhou rugiu → a manchete gritava
+- Cap. 561 [termo] jornal de Qingzhou (2x) → Diário de Qingzhou
+- Cap. 561 [coerência] Vossa Alteza Real, Princesa → Vossa Alteza
+- Cap. 561 [frase] mas ganhei um favor → mas conquistei a gratidão deles
+- Cap. 561 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 562 [frase] conquistar os corações do povo / unido como um só → conquistar o apoio do povo / mais coeso do que nunca
+- Cap. 562 [frase] dividendos originais da guerra em ativos negativos → ganhos esperados da guerra em prejuízo
+- Cap. 562 [frase] Xiao Ming voltou a si → Xiao Ming percebeu
+- Cap. 562 [frase] Fei Ji também balançou a cabeça repetidamente → Fei Ji também balançava a cabeça, incrédulo
+- Cap. 562 [frase] não está apenas acrescentando ao caos? → não está só piorando as coisas?
+- Cap. 562 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 563 [frase] obedecer a algumas regras teimosas → obedecer a regras tão rígidas
+- Cap. 563 [frase] continuar gerenciando esses membros do clã imperial → continuar sustentando esses membros do clã imperial
+- Cap. 563 [coerência] os dois entraram no Grande Acampamento Militar de Qingzhou → os três entraram no Grande Acampamento Militar de Qingzhou
+- Cap. 563 [frase] corridas de 5 quilômetros, tiros de 100 metros → corridas de 5 quilômetros, corridas de 100 metros
+- Cap. 563 [gíria] você não comeu porco, mas já viu os porcos correrem → quem nunca comeu porco já viu porco correr
+- Cap. 563 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 563: fonte diz que “os dois” entram, mas a inspeção seguinte é dos três; adotado “os três” pela coerência interna.
+- Cap. 564 [frase] esta era uma regra férrea → esta era uma lei de ferro
+- Cap. 564 [frase] um peão no coração do Príncipe Wei → um peão nas mãos do Príncipe Wei
+- Cap. 564 [gíria] cortar as ervas daninhas e remover as raízes → arrancar o mal pela raiz
+- Cap. 564 [gíria] ser avestruzes enterrando a cabeça na areia → fingir que não viam nada
+- Cap. 564 [coerência] serviço secreto / conquistar os corações do povo → guardas secretos / conquistar o apoio do povo
+- Cap. 564 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 565 [termo] convenções de sofrimento → assembleias de denúncias
+- Cap. 565 [termo] convenções de sofrimento / slogans de propaganda → assembleias de denúncias / cartazes de propaganda
+- Cap. 565 [frase] uma população excedente assim → uma população tão grande
+- Cap. 565 [coerência] não estabeleci um limite (fala de mercador) → não houve limite
+- Cap. 565 [frase] ele estava preguiçoso demais para gerenciar esse assunto → ele não tinha vontade de se meter nisso agora
+- Cap. 565 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 565: 50.000 taéis em títulos em prata/notas sem discriminar compradores, diante do limite individual de 10.000; mantido como na fonte (já registrado em INCONSISTENCIAS.md).
+- Cap. 566 [frase] não deixar o ritmo de Xiao Ming parar / o ritmo não podia parar → não deixar o avanço de Xiao Ming parar / o avanço não podia parar
+- Cap. 566 [coerência] incorporá-lo ao território do estado → incorporá-lo ao território do feudo
+- Cap. 566 [frase] pagar dinheiro de proteção → pagar taxa de proteção
+- Cap. 566 [gíria] Hu Hai experimentara muitas tempestades → Hu Hai enfrentara muitas tempestades
+- Cap. 566 [frase] se quer saber, vamos simplesmente bombardear → se quer minha opinião, vamos bombardear
+- Cap. 566 [coerência] aspas retas nos diálogos → aspas curvas
+
+## Capítulos 567–586
+- Cap. 567 [coerência] fornecer comida para o estado → fornecer alimentos para o feudo
+- Cap. 567 [frase] “Assassinato!” / soldados enxamearam do cais → “Matou um de nós!” / vieram em massa pelo cais
+- Cap. 567 [gíria] correr desenfreado pelos mares → agir sem freio pelos mares
+- Cap. 567 [frase] guerra naval não era apenas ter mais pessoas / soldados defensivos enxameariam → não se resumia a ter mais gente / soldados de defesa lotariam os conveses
+- Cap. 567 [termo] sinalizador de bandeiras → sinaleiro
+- Cap. 567 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 568 [frase] corpos reduzidos a polpa / voando numa fileira, além de qualquer salvação → reduzidos a pasta / voando em sequência, sem chance de salvação
+- Cap. 568 [gíria] agarrando a palhas → agarrando-se a uma tábua de salvação
+- Cap. 568 [frase] o plebeu guia (2×) → o plebeu que os guiava
+- Cap. 568 [gíria] como um cata-vento, sobrevivendo nas frestas → como uma biruta, sobrevivendo nas brechas
+- Cap. 568 [coerência] território do estado → território do feudo
+- Cap. 568 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 569 [termo] passo principal/passo (todas as ocorrências) → passagem principal/passagem
+- Cap. 569 [frase] pedras eram ciano / edifícios dentro do topo da muralha → azul-esverdeadas / por cima da muralha
+- Cap. 569 [gíria] não tinham capital para ser arrogantes → não tinham com que bancar os arrogantes
+- Cap. 569 [frase] caroço no pescoço de um verme / caroço semicircular → protuberância (2×)
+- Cap. 569 [frase] estiveram desconectados / cuidado com truques → estiveram sem contato / cuidado com uma armadilha
+- Cap. 569 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 570 [gíria] sofrerá seu envenenamento → voltará a sofrer nas mãos deles
+- Cap. 570 [frase] guardar contra / esclareceram os materiais de tributo / esclarecer o plano → proteger contra / acertaram os itens do tributo / acertar o plano
+- Cap. 570 [frase] acabara de encontrar o conceito / a Via Real não é cedo demais → acabara de se deparar com o conceito / não é cedo demais para a Via Real
+- Cap. 570 [gíria] plebeus como terra / erudito nacional → plebeus como escória / grande talento do reino
+- Cap. 570 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 571 [coerência] Vossa Alteza em terceira pessoa (4×) → Sua Alteza
+- Cap. 571 [termo] Ministro-Chefe Pang mantido como canônico do estágio (não Administrador-Chefe)
+- Cap. 571 [coerência] problema de comida/grãos/construção do estado → do feudo (3×)
+- Cap. 571 [termo] Era das Explorações → Era das Grandes Navegações
+- Cap. 571 [frase] olhos giraram / enxameando para pegá-las / tomou de volta com a mão vazia → olhos brilharam / avançando / arrancou-a da mão dela
+- Cap. 571 [gíria] grande ferramenta para resolver a fome / sentiu-se engasgada → grande arma contra a fome / engasgou-se
+- Cap. 571 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 572 [termo] oficina têxtil (todas) → fábrica têxtil
+- Cap. 572 [frase] tecido tecido / “Isso é certamente real” → tecido produzido / “É verdade”
+- Cap. 572 [coerência] agricultura/educação do estado, assuntos do estado → do feudo, da governança
+- Cap. 572 [frase] Vossa Alteza deveria ser interferido → se deixaria interferir
+- Cap. 572 [frase] mãos dos implementadores / China contemporânea defendeu / seguirá o ritmo dos tempos → de quem o executa / a China defende / acompanhará os tempos
+- Cap. 572 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 573 [coerência] identificação com o estado → com o feudo
+- Cap. 573 [frase] plumas de fumaça / rosto cheio de amargura → colunas de fumaça / expressão amargurada
+- Cap. 573 [frase] “Isso não é nada” / ansioso demais por sucesso rápido → “Não tem importância” / pressa demais
+- Cap. 573 [termo] versão aprimorada da pólvora negra → substituto superior da pólvora negra
+- Cap. 573 [frase] alcançado em um passo / nível constrangedor → de uma só vez / patamar medíocre
+- Cap. 573 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 574 [gíria] aumentou aos saltos / “Você realmente pensa o que eu penso” → a passos largos / “Você leu meus pensamentos”
+- Cap. 574 [termo] orifício de vazamento → orifício de sangria
+- Cap. 574 [frase] máquina para todos os fins → máquina multiuso
+- Cap. 574 [frase] liberada para trabalhos posteriores / turbina de pás de ventilador → liberada para as etapas seguintes / pás em forma de turbina
+- Cap. 574 [frase] experimentos-piloto da atual máquina / especialização universitária adequada → aplicações-piloto atuais / curso universitário completo
+- Cap. 574 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 575 [coerência] exército do estado → exército do feudo
+- Cap. 575 [termo] 20.000 condutores de carros → 20.000 soldados de carros de guerra
+- Cap. 575 [gíria] deter tropas pesadas / voltar a cultivar / força nem para amarrar uma galinha → manter grandes exércitos / voltar para a roça / nem para segurar uma galinha
+- Cap. 575 [frase] pertencia a um exército moderno / dobrar cobertores e assuntos internos / implicando que → já era um exército moderno / arrumação do alojamento / dando a entender que
+- Cap. 575 [frase] “Mal” / generais excelentes sem antecedentes / faccionalismo → “Mais ou menos” / oficiais promissores sem origem em família militar / facções internas
+- Cap. 575 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 576 [gíria] o poder político cresce do cano de uma arma → nasce do cano de um fuzil
+- Cap. 576 [frase] atualizar as indústrias / atualizar a tecnologia → modernizar as indústrias / elevar o nível tecnológico
+- Cap. 576 [coerência] assuntos/instituição/supervisão/oficiais do estado → do feudo (todas)
+- Cap. 576 [termo] ministro(s)/assistentes do gabinete → Grande(s) Conselheiro(s) do Gabinete
+- Cap. 576 [termo] Guarda Secreta / memorial de impeachment → Guardas Secretos / memorial de denúncia
+- Cap. 576 [frase] luta interna nos dias de semana / artes liberais e ciências / suportem o trabalho duro / corações afundaram / a oficialidade → disputas no dia a dia / humanas e exatas / segurem as pontas / corações gelaram / a vida oficial
+- Cap. 576 [coerência] aspas retas e simples nos diálogos → aspas curvas
+- Cap. 577 [termo] nove assistentes do gabinete → nove Grandes Conselheiros do Gabinete
+- Cap. 577 [coerência] celeiros/território/todo o estado, Guarda Secreta/inteligência → feudo, Guardas Secretos/informações
+- Cap. 577 [gíria] pegar um ladrão, pegue o rei / virar a mão / vestido de noiva para outra / covardes sem espinha → capturar os bandidos, capture o chefe / virar a palma da mão / trabalhando para outro colher os frutos / sem coluna
+- Cap. 577 [frase] atolado com / num movimento rápido / não tinham recuo → preso no impasse com / de uma só vez / não tinham para onde recuar
+- Cap. 577 [frase] ter comprometido / enganador demais / criados domésticos / exército forte de 400.000 → ter cedido / foi longe demais / criados armados / exército de 400.000 homens
+- Cap. 577 [coerência] aspas retas e simples nos diálogos → aspas curvas
+- Cap. 578 [termo] armadilhas para cavalos / telescópio / governador de Chuzhou / Vossa Alteza Real → fossos para cavalos / telescópio monocular / prefeito de Chuzhou / Vossa Alteza
+- Cap. 578 [frase] rosto ficou verde / não tem posição suficiente / “Cavalheiros” → empalideceu / não tem prestígio suficiente / “Senhores”
+- Cap. 578 [gíria] de costas para a parede / morder a bala → com as costas contra a parede / engolir em seco e obedecer
+- Cap. 578 [frase] parede humana (2×) / prender os exércitos / insuficientes para ofensa / estrada de 700 metros / nitidamente formados → muralha humana / imobilizar / para o ataque / trecho de 700 metros / alinhados com precisão
+- Cap. 578 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 578: efetivo dito como 30.000 de cavalaria “mais a guarnição local e 100.000 soldados” sem fechar se os 100.000 incluem a guarnição; mantido como na fonte (totais já registrados em INCONSISTENCIAS/LIVRO-DE-VALORES).
+- Cap. 579 [termo] Vossa Alteza Real, cuidado com truques → Vossa Alteza, cuidado com uma armadilha
+- Cap. 579 [frase] carregou/carregando/carregar (todas) → investiu/avançando/avançar
+- Cap. 579 [gíria] coração afundou pela metade / bolinhos caindo numa panela / “Caímos nisso!” → coração gelou / bolinhos na água fervente / “Caímos na armadilha!”
+- Cap. 579 [frase] fazermos mérito / as falhas em Pengzhou e Huaizhou → nos cobrirmos de glória / as derrotas
+- Cap. 579 [frase] pastoreando como patos/pastorear cavalos, rosto vermelho depois verde, coisas boas, tão despreocupante, falha da batalha inicial, rosto cinzento → tangendo/reunir, alternou entre vermelho e lívido, valiosos, não dá trabalho nenhum, derrota no primeiro combate, lívido
+- Cap. 579 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 580 [termo] governador/Governador Chen/Governador Ye, Vossa Alteza Real → prefeito/Prefeito Chen/Prefeito Ye, Vossa Alteza
+- Cap. 580 [frase] tomar crédito e avançar imprudentemente, colocar isso em mim / virar a maré / segurar a cidade → buscar mérito sem cautela, jogar a culpa em mim / reverter a situação / defender a cidade
+- Cap. 580 [frase] telescópio / um grama da arrogância / lutavam de maneira imprudente → telescópio monocular / um pingo / sem medo da morte
+- Cap. 580 [frase] enfiou 130.000 homens / provisões insustentáveis e alocadas / desdobramento descarado / ataque em pinça → concentrou / não se sustentarão e teriam de vir / movimentação ostensiva / ataque em tenaz
+- Cap. 580 [gíria] uma noz dura de quebrar → um osso duro de roer
+- Cap. 580 [frase] problemas domésticos / que percepções / adquirir o capital → problemas internos / que análise / reunir recursos
+- Cap. 580 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 581 [coerência] Sua/Vossa Alteza Real (todas) → Sua/Vossa Alteza
+- Cap. 581 [frase] ataque de dentro para fora / exército forte de 100.000 → ataque simultâneo de dentro e de fora / exército de 100.000 homens
+- Cap. 581 [gíria] elevando o moral dos outros e diminuindo nosso prestígio → enaltecendo o inimigo e rebaixando os nossos
+- Cap. 581 [frase] falando tão gabosamente / sobrinho digno, falou mal / zombaria indetectável / “Isso é excelente” → com tanta arrogância / meu sobrinho, apenas se exaltou / quase imperceptível / “Ótimo”
+- Cap. 581 [frase] cofres de prata e ouro / olhos eram profundos / ainda não tinha entendido → baús / olhar era profundo / ainda não tinha se decidido
+- Cap. 581 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 582 [frase] se tornou bandido / intimidados pelos portugueses → virou bandido / oprimidos
+- Cap. 582 [frase] “Dissemos o que precisava ser dito” → “Avisamos o que havia para avisar”
+- Cap. 582 [gíria] inteligente, mas só em pequenos modos → esperto, mas só nas pequenas coisas
+- Cap. 582 [frase] içados para baixo / “é ruim!” / rosto branco cinzento → baixados ao cais / “más notícias!” / lívido
+- Cap. 582 [frase] não temos recuo / foram deixados abaixo / “Carreguem!” / de costas para a parede → para onde recuar / ficaram diante / “Avancem!” / com as costas contra a parede
+- Cap. 582 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 583 [frase] canhões sendo desviados / rosto de branco para preto → sendo atingidos / de pálido a sombrio
+- Cap. 583 [frase] “Boom” (2×) / carreguem, carregando, cargas de baioneta → “Estrondo” / avancem, investindo, investidas
+- Cap. 583 [frase] coordenação altamente habilidosa / corpo mais frio que lâminas de inverno / desintegrados / tinham reservas sobre → combinação muito eficaz / gelado até os ossos / dispersados / guardavam ressentimento contra
+- Cap. 583 [frase] progresso finalmente estava sendo feito → finalmente havia progresso
+- Cap. 583 [termo] Governador → Prefeito
+- Cap. 583 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 584 [frase] de costas para a parede / ataque em pinça → com as costas contra a parede / em tenaz
+- Cap. 584 [coerência] problemas financeiros do estado, Guarda Secreta, fornecer inteligência, famílias no estado → do feudo, Guardas Secretos, informações, do feudo
+- Cap. 584 [termo] Governador (todas), Vossa Alteza Real (2×) → Prefeito, Vossa Alteza
+- Cap. 584 [frase] resistência decente / preservar suas fundações / assumir um novo mestre / levantar provisões / principais infratores → digna do nome / suas bases / arranjar um novo mestre / arrecadar provisões / principais culpados
+- Cap. 584 [frase] meio século de idade / mero servo cão / rosto verde depois branco / criados domésticos / rei tolo / sem mérito, sem falta → uns cinquenta anos / mero cão / alternou entre lívido e pálido / criados armados / príncipe tolo / sem mérito, sem culpa
+- Cap. 584 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 585 [termo] Princesa / Governador Niu / selo real (3×) → Princesa Consorte / Comandante Niu / selo principesco
+- Cap. 585 [coerência] seu estado, problemas financeiros do estado → seu feudo, do feudo
+- Cap. 585 [frase] assentiu pesadamente / famintos até a loucura / arrastando os pés / dispersaram como pássaros e feras → com firmeza / mortos de fome / enrolando pelo caminho / como pássaros assustados
+- Cap. 585 [frase] conduzir uma guerra psicológica / ferver mingau (2×) / voz carregava longe → travar / cozinhar, foi cozido / ecoava longe
+- Cap. 585 [frase] pontada de simpatia / correram para fora em direção à cidade / insatisfeitos em seus corações → ficaram abalados / saíram correndo da cidade / guardavam insatisfação
+- Cap. 585 [coerência] aspas retas nos diálogos → aspas curvas
+- Cap. 586 [frase] atmosfera assassina clareou / um truque → tensão se dissipou / um ardil
+- Cap. 586 [termo] selo real (todas) → selo principesco
+- Cap. 586 [frase] deve estar em caos / é hora de um cerco → deve estar em pânico / é hora de atacar
+- Cap. 586 [frase] mesmo se fossem mortos, levaria vários dias / uma refeição completa / conforme a demanda → mesmo matando todos, levaria dias / encher a barriga / conforme exigido
+- Cap. 586 [coerência] aspas retas nos diálogos → aspas curvas
+- Dúvida Cap. 575: “charioteers” sem forma canônica localizada; adotado “soldados de carros de guerra” pela composição do exército (infantaria/cavalaria/terceiro ramo), sem fundir com artilheiros.
+- Dúvida Caps. 578–579, 586: fonte omite fala de transição em três pontos (antes da reação no 578, pergunta ao recruta no 579, “também...” do capitão no 586); mantido sem inventar diálogo.
+
+## Capítulos 587–606
+- Cap. 587 [gíria] Minha palavra é meu vínculo → Minha palavra é garantia
+- Cap. 587 [frase] Como o Príncipe Wei, Xiao Han também pertencia → Assim como o Príncipe Wei, Xiao Han também pertencia
+- Cap. 587 [frase] inevitavelmente estará cheio de exércitos rebeldes e bandidos → inevitavelmente estará cheio de tropas desgarradas e bandidos
+- Cap. 587 [termo] sinalizou aos oficiais de justiça para deter → sinalizou aos guardas para deter
+- Cap. 587 [termo] aspas retas → aspas curvas
+- Cap. 588 [frase] No entanto, meu confiscar sua propriedade é apenas retomar o que elas desviaram do povo comum. → No entanto, ao confiscar a propriedade delas, estou apenas retomando o que desviaram do povo comum.
+- Cap. 588 [frase] se tornar um governante sábio por uma geração → se tornar um governante sábio de sua geração
+- Cap. 588 [frase] As famílias poderosas do povo comum ao longo da história foram todas oportunistas. → As famílias poderosas, ao longo da história, sempre foram oportunistas.
+- Cap. 588 [frase] Vossa Alteza não é mais o fraco Vossa Alteza daquela época → Vossa Alteza já não é aquele Vossa Alteza fraco de então
+- Cap. 588 [gíria] mudar para um método de fervura lenta → mudar para cozinhá-las em fogo baixo
+- Cap. 588 [frase] Se Wei puder alcançar governo suave e harmonia → Se Wei puder alcançar uma governança tranquila e harmoniosa
+- Cap. 588 [gíria] rapidamente pacificar as seis direções e ascender ao trono → pacificar rapidamente todas as regiões e ascender ao trono
+- Cap. 588 [gíria] O Ancião Fei Ji faz jus ao seu nome. → O Ancião Fei Ji faz jus à sua reputação.
+- Cap. 588 [termo] aspas retas → aspas curvas
+- Cap. 589 [gíria] conquistaram cidades tão facilmente quanto tirar algo de um bolso → conquistaram cidades com a maior facilidade
+- Cap. 589 [gíria] Ele teve de olhar para as armas de fogo com novos olhos. → Ele teve de passar a ver as armas de fogo com outros olhos.
+- Cap. 589 [frase] depois que Lin Wentao enviou algo, ele não pôde se mover. → depois que Lin Wentao enviou algo, ele não conseguiu sair de lá.
+- Cap. 589 [frase] Pang Yukun correu do campo. → Pang Yukun veio correndo do campo.
+- Cap. 589 [frase] um galho era inserido na cabeça de cada mu → um galho era fincado no início de cada mu
+- Cap. 589 [frase] Fei Ji, independentemente de sua imagem, correu → Fei Ji, sem se importar com a imagem, correu
+- Cap. 589 [frase] ambos sorrindo impotentes → ambos sorrindo sem jeito
+- Cap. 589 [frase] Fei Ji, enquanto isso, circulou a semeadora de grãos. → Fei Ji, enquanto isso, deu a volta ao redor da semeadora de grãos.
+- Cap. 589 [termo] Isso não é um louche? → Isso não é um louche (semeadora chinesa antiga)?
+- Cap. 589 [termo] aspas retas → aspas curvas
+- Cap. 590 [frase] os olhos se estreitando num sorriso → os olhos se estreitando de tanto sorrir
+- Cap. 590 [frase] os corações do povo ainda estão instáveis → os ânimos do povo ainda estão instáveis
+- Cap. 590 [gíria] "A profunda consideração de Vossa Alteza, esse é de fato um método" → "Vossa Alteza pensou em tudo; é de fato um bom método"
+- Cap. 590 [termo] é a terra fora do Passo Shanhaiguan → são as terras além de Shanhaiguan
+- Cap. 590 [termo] "A terra fora do Passo Shanhaiguan?" → "As terras além de Shanhaiguan?"
+- Cap. 590 [gíria] Quando um jarro de água está cheio, ele transborda. → É como um jarro cheio: acaba transbordando.
+- Cap. 590 [coerência] inteligência da Guarda Secreta continuamente chegava → informações dos Guardas Secretos chegavam continuamente
+- Cap. 590 [coerência] inteligência da Guarda Secreta na cidade → informações dos Guardas Secretos na cidade
+- Cap. 590 [gíria] Agora que o tigre caiu nas planícies, ele deve receber algumas oportunidades → Agora que o tigre caiu na planície, ele deve receber algumas oportunidades
+- Cap. 590 [frase] não podemos intimidá-los → não podemos deixá-los sem a parte deles
+- Cap. 590 [termo] algum dinheiro de assentamento em Qingzhou → algum dinheiro para se estabelecer em Qingzhou
+- Cap. 590 [gíria] esse pedaço suculento de carne é para eles → esse filé é para eles
+- Cap. 590 [gíria] o estado verdadeiramente acertara a sorte grande → o estado tinha realmente tirado a sorte grande
+- Cap. 590 [termo] aspas retas → aspas curvas
+- Cap. 591 [frase] ele pretendia dar algum do crédito a Luo Hong → ele pretendia dar parte do crédito a Luo Hong
+- Cap. 591 [frase] evitar ser ganancioso demais por crédito → evitar parecer ávido demais por crédito
+- Cap. 591 [frase] uma cidade reputada tão próspera quanto a capital do Império Da Yu e Chang'an → uma cidade reputada tão próspera quanto Chang'an, capital do Império Da Yu
+- Cap. 591 [frase] recebeu ordens de correr para a cidade de Jinling → recebeu ordens de ir às pressas para a cidade de Jinling
+- Cap. 591 [frase] apontaram para a muralha da cidade, parecendo doloridos → apontaram para a muralha da cidade, com expressão de dor
+- Cap. 591 [frase] nos tempos contemporâneos, a cidade de Jinling também era → nos tempos modernos, Jinling também era
+- Cap. 591 [frase] não assediamos o povo comum → não molestamos o povo comum
+- Cap. 591 [frase] gradualmente retornou ao seu estado anterior → gradualmente voltou à vida de antes
+- Cap. 591 [gíria] Como poderiam não ter ferido um único fio de cabelo? → Como poderiam não ter tocado num fio de cabelo de ninguém?
+- Cap. 591 [gíria] Outros oficiais ecoaram, → Outros oficiais fizeram coro,
+- Cap. 591 [coerência] 'Palácio Imperial Itinerante' → ‘Palácio Itinerante Imperial’
+- Cap. 591 [coerência] Ye Qingyun liderou Xiao Ming à mansão do Príncipe Wei. → Ye Qingyun conduziu Xiao Ming à residência do Príncipe Wei.
+- Cap. 591 [coerência] a placa desta mansão do príncipe foi removida → a placa desta residência principesca foi removida
+- Cap. 591 [coerência] Xiao Ming olhou para a mansão do Príncipe Wei. Na frente da mansão havia → Xiao Ming olhou para a residência do Príncipe Wei. Na frente dela havia
+- Cap. 591 [coerência] ao opulento salão principal da mansão do príncipe. A estrada de jade branco se bifurcava → ao opulento salão principal da residência. O caminho de jade branco se bifurcava
+- Cap. 591 [frase] uma estrada de jade branco também levava → um caminho de jade branco também levava
+- Cap. 591 [coerência] "Esta mansão do Príncipe Wei é verdadeiramente magnífica!" → "Esta residência do Príncipe Wei é verdadeiramente magnífica!"
+- Cap. 591 [coerência] a mansão do príncipe de Vossa Alteza é muito menor → a residência principesca de Vossa Alteza é muito menor
+- Cap. 591 [coerência] a magnificência da mansão do Príncipe Wei → a magnificência da residência do Príncipe Wei
+- Cap. 591 [frase] Os olhos de Xiao Ming se moveram. → O olhar de Xiao Ming mudou.
+- Cap. 591 [frase] Temo que ela enterraria grandes ambições. → Temo que ela sufocaria grandes ambições.
+- Cap. 591 [gíria] "O Filho do Céu guarda o portão da nação, e o monarca morre pelo país. → "O Filho do Céu guarda as fronteiras do país; o monarca morre pelo Estado.
+- Cap. 591 [frase] neste distrito de prazer do Rio Qinhuai", Xiao Ming zombou. → neste bairro dos prazeres às margens do Rio Qinhuai", disse Xiao Ming com escárnio.
+- Cap. 591 [termo] aspas retas → aspas curvas
+- Cap. 592 [gíria] "O Filho do Céu guarda o portão da nação, e o monarca morre pelo país!" → "O Filho do Céu guarda as fronteiras do país; o monarca morre pelo Estado!"
+- Cap. 592 [frase] farão de você um governante sábio por uma geração → farão de Vossa Alteza um governante sábio de sua geração
+- Cap. 592 [coerência] seguiu Ye Qingyun até a mansão do Príncipe Wei → seguiu Ye Qingyun até a residência do Príncipe Wei
+- Cap. 592 [coerência] da própria mansão do príncipe dele, a mansão do Príncipe Wei era → da própria residência principesca dele, a do Príncipe Wei era
+- Cap. 592 [coerência] um rio que cortava a mansão → um rio que cortava a residência
+- Cap. 592 [coerência] ouvi dizer que a mansão do Príncipe Wei era → ouvi dizer que a residência do Príncipe Wei era
+- Cap. 592 [coerência] deixaram a mansão do Príncipe Wei → deixaram a residência do Príncipe Wei
+- Cap. 592 [gíria] "Vossa Alteza, acertamos a sorte grande!" → "Vossa Alteza, tiramos a sorte grande!"
+- Cap. 592 [gíria] Vossa Alteza será como um tigre com asas. → Vossa Alteza será como um tigre que ganhou asas.
+- Cap. 592 [frase] fui derrotado por sua mão! → fui derrotado por suas mãos!
+- Cap. 592 [frase] Dinastias feudais eram de fato assim cruéis. → As dinastias feudais eram, de fato, cruéis assim.
+- Cap. 592 [termo] aspas retas → aspas curvas
+- Cap. 593 [frase] você é impiedoso o suficiente! → você é bem impiedoso!
+- Cap. 593 [frase] "Sobrinho digno, você é o único → "Meu bom sobrinho, você é o único
+- Cap. 593 [gíria] ele parecia um velho no crepúsculo → ele parecia um velho no entardecer da vida
+- Cap. 593 [frase] Deixe-o manter seu último pedaço de dignidade → Deixe-o manter o último resquício de dignidade
+- Cap. 593 [coerência] Desde que o Doutor Sun morreu, o desenvolvimento da academia médica → Desde que o Oficial Médico Sun morreu, o desenvolvimento da Academia Médica
+- Cap. 593 [coerência] não havia ninguém na academia capaz → não havia ninguém na Academia capaz
+- Cap. 593 [coerência] para liderar a academia médica durante esse tempo → para liderar a Academia Médica
+- Cap. 593 [coerência] Quando revistei a mansão do Príncipe Wei → Quando revistei a residência do Príncipe Wei
+- Cap. 593 [frase] Xiao Ming mostrou uma expressão impotente. → Xiao Ming fez uma expressão de resignação.
+- Cap. 593 [termo] O que ele escreveu não era outro senão "Qianjin Yaofang", → O que ele escreveu não era outro senão "Qianjin Yaofang" (Receitas que Valem Mil Peças de Ouro),
+- Cap. 593 [frase] até mostrando um olhar de ansiedade → chegando a mostrar um olhar ávido
+- Cap. 593 [coerência] colocar livros médicos na academia médica → colocar livros médicos na Academia Médica
+- Cap. 593 [frase] "Vossa Alteza, Príncipe Qi, se deu a muito trabalho." → "Vossa Alteza, o Príncipe Qi, deu-se a muito trabalho."
+- Cap. 593 [frase] conheci a Consorte Zhen de Vossa Alteza Real, o Príncipe Qi, e até tomei seu pulso. → conheci a mãe de Vossa Alteza, a Consorte Zhen, e até lhe tomei o pulso.
+- Cap. 593 [termo] aspas retas → aspas curvas
+- Cap. 594 [frase] significa quebrar essa escravidão → significa quebrar essa amarra
+- Cap. 594 [coerência] já estabeleci uma academia médica em Qingzhou → já estabeleci uma Academia Médica em Qingzhou
+- Cap. 594 [coerência] Se o Ancião Huang presidir a academia médica → Se o Ancião Huang presidir a Academia Médica
+- Cap. 594 [frase] era meramente um fragmento de um Qianjin Yaofang → era meramente um fragmento do Qianjin Yaofang
+- Cap. 594 [frase] obras-primas que haviam sido transmitidas pelos tempos modernos → obras-primas transmitidas até os tempos modernos
+- Cap. 594 [termo] obras-primas como Bencao Gangmu e Wenyi Lun. → obras-primas como Bencao Gangmu (Compêndio de Matéria Médica) e Wenyi Lun (Tratado sobre Pestilências).
+- Cap. 594 [frase] ele também retirou os soldados guardas → ele também retirou os soldados de guarda
+- Cap. 594 [coerência] Xiao Ming chegou à mansão do Príncipe Wei → Xiao Ming chegou à residência do Príncipe Wei
+- Cap. 594 [coerência] Essa academia médica é de fato adequada para mim! → Essa Academia Médica é de fato adequada para mim!
+- Cap. 594 [coerência] a academia médica finalmente entraria no caminho certo → a Academia Médica finalmente entraria nos trilhos
+- Cap. 594 [frase] incomodarei Vossa Alteza para cuidar bem de mim → conto com os bons cuidados de Vossa Alteza
+- Cap. 594 [frase] um lugar desenfreado com piratas → um lugar infestado de piratas
+- Cap. 594 [termo] aspas retas → aspas curvas
+- Cap. 595 [coerência] tendo-o visto muitas vezes na academia naval → tendo-o visto muitas vezes na Academia Naval
+- Cap. 595 [frase] uma visita de um país de classificação inferior nos tempos modernos → uma visita de um país de menor hierarquia, nos tempos modernos,
+- Cap. 595 [frase] deveria fazê-lo disposto em seu coração → deveria fazê-lo colaborar de bom grado
+- Cap. 595 [termo] O Reino de Sanzan foi enfeudado pelo Império Da Yu ao longo de sua história. → O Reino de Sanzan sempre recebeu investidura do Império Da Yu ao longo de sua história.
+- Cap. 595 [frase] permitimos que piratas japoneses desenfreassem aqui → permitimos que piratas japoneses agissem sem freio aqui
+- Cap. 595 [frase] O Rei de Sanzan vestiu uma expressão de profunda gratidão → O Rei de Sanzan assumiu uma expressão de profunda gratidão
+- Cap. 595 [frase] Minha visita pessoal é para tranquilizar a mente do Rei de Sanzan. → Minha visita pessoal é para tranquilizar o Rei de Sanzan.
+- Cap. 595 [frase] Tendo derivado no mar por vários dias → Depois de vários dias à deriva no mar
+- Cap. 595 [frase] prosseguiu para o Reino de Sanzan sob a proteção de soldados → seguiu para a capital de Sanzan sob a proteção de soldados
+- Cap. 595 [coerência] Os três se sentaram, imediatamente atraídos → Os quatro se sentaram, imediatamente atraídos
+- Cap. 595 [termo] logo dois chefs foram trazidos. Ele ordenou que os chefs provassem → logo dois cozinheiros foram trazidos. Ele ordenou que os cozinheiros provassem
+- Cap. 595 [frase] A mulher líder, com o rosto velado em gaze branca, enfrentou Xiao Ming → A dançarina principal, com o rosto velado por gaze branca, ficou diante de Xiao Ming
+- Cap. 595 [gíria] "Depois de três anos no exército, até uma porca parece uma beleza subindo em árvore." → "Depois de três anos no exército, até uma porca parece uma beldade."
+- Cap. 595 [frase] se deveria fornecer uma saída para esses soldados → se deveria dar uma válvula de escape a esses soldados
+- Cap. 595 [frase] não estava interessado na mulher líder → não estava interessado na dançarina principal
+- Cap. 595 [termo] aspas retas → aspas curvas
+- Cap. 595 [frase] Ele sentiu que não precisava fazer ares de um império celestial superior → Ele sentiu que não precisava bancar o império celestial superior
+- Cap. 596 [gíria] um par feito no céu, isso também é uma coisa bela → um par perfeito; isso também é uma bela coisa
+- Cap. 596 [frase] Depois de alguns drinques, Liu Chen se abriu → Depois de algumas taças, Liu Chen se soltou
+- Cap. 596 [frase] aquele tubarão, de três ou quatro metros, saiu carregando → aquele tubarão, de três ou quatro metros, avançou de repente
+- Cap. 596 [frase] não deixariam coisas tão boas irem para o desperdício → não deixariam coisas tão boas se desperdiçarem
+- Cap. 596 [frase] fugiu para o Japão com seus soldados restantes em fuga → fugiu para o Japão com o restante de suas tropas derrotadas
+- Cap. 596 [frase] só concordou em enviar uma porção de piratas para ajudá-lo → só concordou em enviar parte dos piratas para ajudá-lo
+- Cap. 596 [gíria] "quando sob o teto de alguém, tem-se de abaixar a cabeça" → "quem está sob o teto alheio tem de baixar a cabeça"
+- Cap. 596 [frase] Naquele momento, a melhor maneira era dar-lhes mais problemas reabastecendo. → Naquele momento, o melhor era não atrapalhar.
+- Cap. 596 [frase] os soldados no forte em estrela estavam todos nitidamente vestidos → os soldados no forte em estrela estavam todos devidamente equipados
+- Cap. 596 [coerência] 200 navios de guerra sem canhões não são nada mais que alvos → 200 navios piratas sem canhões não são nada mais que alvos
+- Cap. 596 [termo] aspas retas → aspas curvas
+- Cap. 596 [dúvida] original truncado sobre "dar mais problemas"; adotado "não atrapalhar" pelo contexto de se refugiar no forte.
+- Cap. 597 [frase] manipulados por duas ou três pessoas para carregar contra os navios → manipulados por duas ou três pessoas para avançar contra os navios
+- Cap. 597 [frase] Se eles fossem grudados por tais navios incendiários → Se um navio desses se prendesse a um dos nossos
+- Cap. 597 [termo] manobra de cruzar o T → manobra de cortar o T
+- Cap. 597 [frase] o plano deles era carregar diretamente para o cais → o plano deles era avançar direto para o cais
+- Cap. 597 [frase] Você deve ter nos vendido ao Príncipe Qi para reivindicar crédito → Você deve ter nos vendido ao Príncipe Qi para ganhar crédito
+- Cap. 597 [frase] dois soldados japoneses responderam agarrando Hu Hai → dois soldados japoneses agarraram Hu Hai
+- Cap. 597 [frase] enquanto ele sacava sua katana → enquanto Sakai sacava sua katana
+- Cap. 597 [frase] ele ainda direcionou sua frota para carregar em direção aos navios → ele ainda ordenou que sua frota avançasse em direção aos navios
+- Cap. 597 [gíria] seus movimentos no navio também caíram em seus olhos → seus movimentos no navio também não escaparam aos olhos dele
+- Cap. 597 [frase] os navios de guerra de Liu Chen foram divididos em três rotas → os navios de guerra de Liu Chen foram divididos em três grupos
+- Cap. 597 [frase] eliminar as forças viáveis do Japão → eliminar as forças efetivas do Japão
+- Cap. 597 [termo] aspas retas → aspas curvas
+- Cap. 598 [frase] formando uma forma de "T" no mar → formando um "T" no mar
+- Cap. 598 [frase] Antes do engajamento, as duas frotas formaram uma forma de "T" → Antes do confronto, as duas frotas formaram um "T"
+- Cap. 598 [frase] "Comece. Resolva esses piratas o mais rápido possível!" → "Comece. Acabe com esses piratas o mais rápido possível!"
+- Cap. 598 [frase] o primeiro lote de trinta e poucos navios de guerra carregou adiante como guerreiros → o primeiro lote de trinta e poucos navios avançou como guerreiros
+- Cap. 598 [gíria] o rosto de Sakai estava como cera amarela → o rosto de Sakai estava amarelo como cera
+- Cap. 598 [frase] suas pernas enfraqueceram e ele diretamente sentou no chão → suas pernas fraquejaram e ele se sentou no convés
+- Cap. 598 [frase] Hu Hai só podia assistir entorpecido seus subordinados → Hu Hai só podia olhar, atordoado, para seus subordinados
+- Cap. 598 [gíria] se ele não pudesse comer a carne entregue à sua boca → se não conseguisse abater a presa entregue de bandeja
+- Cap. 598 [valor] metralha negra caiu, e os 200 navios, incapazes de resistir no caos, foram afundados um a um → metralha negra caiu, e os navios, incapazes de resistir no caos, foram afundados um a um
+- Cap. 598 [frase] "General, Hu Hai também está nela!" → "General, Hu Hai também está lá!"
+- Cap. 598 [frase] A diferença entre navios de guerra à vela e navios de guerra comuns → A diferença entre navios artilhados à vela e navios de guerra comuns
+- Cap. 598 [frase] Quando os navios de guerra chegaram ao local alvo → Quando os navios de guerra chegaram ao local
+- Cap. 598 [gíria] Hu Hai era como uma pilha de lama naquele momento, tão assustado que perdera sua espinha dorsal → Hu Hai era como um monte de lama naquele momento, tão assustado que perdera toda a firmeza
+- Cap. 598 [frase] se Sakai fosse capturado, ele o entregaria a ele e ele o recompensaria generosamente → quem capturasse Sakai e o entregasse a ele seria recompensado generosamente
+- Cap. 598 [termo] aspas retas → aspas curvas
+- Cap. 599 [coerência] tanto a Guarda Secreta quanto Yue Yun → tanto os Guardas Secretos quanto Yue Yun
+- Cap. 599 [frase] Os olhos de Xiao Ming se moveram. → O olhar de Xiao Ming mudou.
+- Cap. 599 [frase] eu estava ansioso demais para reivindicar crédito → eu estava ansioso demais para ganhar crédito
+- Cap. 599 [frase] ele vinha de um fundo de pesca → ele vinha de uma família de pescadores
+- Cap. 599 [gíria] Liu Chen ainda era uma mão capaz em batalha → Liu Chen ainda era um homem capaz em batalha
+- Cap. 599 [frase] todos os piratas japoneses capturados devem ser recrutados para trabalho forçado → todos os piratas japoneses capturados devem ser condenados a trabalho forçado
+- Cap. 599 [frase] você poderia entregar Hu Hai a mim para disposição pessoal? → poderia entregar Hu Hai a mim, para eu mesmo dispor dele?
+- Cap. 599 [gíria] Minha vingança finalmente foi cobrada → Minha vingança finalmente se consumou
+- Cap. 599 [gíria] Você ainda não viu através da peça do Rei de Sanzan. → Você ainda não percebeu o truque do Rei de Sanzan.
+- Cap. 599 [gíria] já está dando a ele face suficiente → já lhe dá prestígio suficiente
+- Cap. 599 [frase] O navio derivou no mar por quatro dias. → O navio navegou por quatro dias.
+- Cap. 599 [frase] Xiao Ming não ficou muito tempo no mar desta vez → Xiao Ming não ficou muito tempo em Dengzhou desta vez
+- Cap. 599 [termo] aspas retas → aspas curvas
+- Cap. 600 [frase] a expressão de Xiao Ming era fria como água → a expressão de Xiao Ming era gélida
+- Cap. 600 [coerência] o Governador Niu pessoalmente foi à cidade de Yunzhou → o Comandante Niu Ben foi pessoalmente à cidade de Yunzhou
+- Cap. 600 [termo] ganhar controle do poder real do Império Da Yu → assumir o poder imperial do Império Da Yu
+- Cap. 600 [frase] eles não eram monolíticos e abrigavam grande suspeita → eles não formavam um bloco monolítico e nutriam grande desconfiança
+- Cap. 600 [coerência] Nesta gloriosa Era das Explorações → Nesta gloriosa Era das Grandes Navegações
+- Cap. 600 [coerência] precisamente por causa da Era das Explorações → precisamente por causa da Era das Grandes Navegações
+- Cap. 600 [frase] pegue uma porção das armaduras e armas capturadas de Wei → separe parte das armaduras e armas capturadas de Wei
+- Cap. 600 [coerência] dê os canhões destinados ao Príncipe Chu ao Rei de Shu → dê os canhões destinados ao Rei de Chu ao Rei de Shu
+- Cap. 600 [frase] mesmo se ele pagasse uma porção do custo → mesmo se ele arcasse com parte do custo
+- Cap. 600 [frase] seria quem ganharia os benefícios práticos mais → seria quem ganharia os maiores benefícios práticos
+- Cap. 600 [gíria] o Japão pudesse amarrar as forças dos bárbaros → o Japão pudesse prender as forças dos bárbaros
+- Cap. 600 [frase] ele decidiu se mudar para a Academia Bowen amanhã para ensinar-lhes algumas línguas simples de comunicação → ele decidiu ir à Academia Bowen amanhã para ensinar-lhes noções básicas de línguas para comunicação
+- Cap. 600 [frase] Sua barriga está desconfortável? → Está com dor na barriga?
+- Cap. 600 [termo] aspas retas → aspas curvas
+- Cap. 601 [gíria] destinada a se tornar a imperatriz, reinando sobre tudo sob o céu → destinada a se tornar imperatriz de tudo sob o céu
+- Cap. 601 [frase] acompanhou Fei Yue'er de volta ao aposento de dormir → acompanhou Fei Yue'er de volta aos aposentos
+- Cap. 601 [frase] No aposento de dormir, Xiao Ming → Nos aposentos, Xiao Ming
+- Cap. 601 [frase] não importa quão dominados por homens os tempos antigos fossem → por mais patriarcais que fossem os tempos antigos
+- Cap. 601 [coerência] tinha tanto sangue imperial quanto da família Fei Ji → tinha tanto sangue imperial quanto da família Fei
+- Cap. 601 [frase] Vossa Alteza é verdadeiramente esquecido quando se trata de pessoas importantes. → Vossa Alteza esquece logo as pessoas importantes.
+- Cap. 601 [frase] ele certamente teria alguns pensamentos → ele certamente ficaria apreensivo
+- Cap. 601 [frase] ele provavelmente não será grande coisa no futuro → ele provavelmente não chegará a grande coisa no futuro
+- Cap. 601 [gíria] com um príncipe adulto bem debaixo do nariz de Xiao Ming → com um príncipe adulto bem diante dos olhos de Xiao Ming
+- Cap. 601 [gíria] eles certamente manteriam um olho atento nesse príncipe → eles certamente vigiariam esse príncipe de perto
+- Cap. 601 [coerência] descansarem no Restaurante da Família Wei → descansarem na Taverna da Família Wei
+- Cap. 601 [coerência] "Ministro Assistente Wang, por favor tome sua decisão. → "Vice-Ministro Wang, por favor tome sua decisão.
+- Cap. 601 [gíria] Coisas que foram comidas saem da boca? Ministro Assistente Wang, Príncipe Herdeiro, → Quem já comeu devolve o que comeu? Vice-Ministro Wang, Príncipe Herdeiro,
+- Cap. 601 [gíria] Se o Rei de Yan fosse apunhalá-los pelas costas → Se o Rei de Yan os atacasse pelas costas
+- Cap. 601 [termo] aspas retas → aspas curvas
+- Cap. 602 [frase] ele deveria arrastar até a guerra em Shu terminar → ele deveria protelar até a guerra em Shu terminar
+- Cap. 602 [frase] ele ordenara a conscrição de artesãos de todo o país para forjar → ele ordenara o recrutamento forçado de artesãos de todo o país para forjar
+- Cap. 602 [gíria] a família imperial era uma glória desvanecida → a família imperial era uma glória passada
+- Cap. 602 [coerência] "Ministro Assistente Wang, não pense que → "Vice-Ministro Wang, não pense que
+- Cap. 602 [gíria] Mas agora que você está arrastando os pés, → Mas agora que você está enrolando,
+- Cap. 602 [coerência] atacar o Príncipe Yong e tomar Jizhou → atacar o Príncipe de Yong e tomar Jizhou
+- Cap. 602 [gíria] pessoas astutas ao redor do Rei de Zhao que os viram através num olhar → pessoas astutas ao redor do Rei de Zhao que enxergaram suas intenções de imediato
+- Cap. 602 [coerência] "Então, Ministro Assistente Wang, por que você não nos diz → "Então, Vice-Ministro Wang, por que você não nos diz
+- Cap. 602 [coerência] o Rei de Zhao enviou o Ministro Assistente Wang a Qingzhou, certamente não foi para entretenimento e um tempo frívolo, foi? → o Rei de Zhao enviou o Vice-Ministro Wang a Qingzhou, certamente não foi para se divertir em lugares de prazer, foi?
+- Cap. 602 [coerência] O Ministro Assistente Wang não iria a tais lugares? → O Vice-Ministro Wang não iria a tais lugares?
+- Cap. 602 [frase] os outros dois nunca olharam para cima para ele → os outros dois nunca o respeitaram
+- Cap. 602 [frase] Forçando sua raiva para trás, Wang Xi → Contendo a raiva, Wang Xi
+- Cap. 602 [frase] "O significado do Rei de Zhao é que, → "A ideia do Rei de Zhao é que,
+- Cap. 602 [gíria] "Quando dois lutam, um terceiro fica com os despojos. O Rei de Zhao está verdadeiramente jogando um bom jogo" → "Quando dois brigam, o terceiro lucra. O Rei de Zhao sabe mesmo jogar"
+- Cap. 602 [gíria] o Príncipe Qi não derramará lágrimas até ver o caixão → o Príncipe Qi não cede até ver o caixão
+- Cap. 602 [frase] este eunuco vai picar você com minhas próprias mãos → este eunuco vai despedaçar você com as próprias mãos
+- Cap. 602 [frase] capaz tanto de ofensa quanto de defesa → capaz tanto de atacar quanto de se defender
+- Cap. 602 [gíria] conquistar o mundo seria uma conclusão inevitável → conquistar o mundo seria questão de tempo
+- Cap. 602 [termo] aspas retas → aspas curvas
+- Cap. 603 [coerência] seu cristal da ciência também tinha informações → seu Cristal da Ciência também tinha informações
+- Cap. 603 [frase] ele estava muito ciente do conceito de propriedade → ele conhecia bem as regras do decoro
+- Cap. 603 [gíria] Como você pode agora virar as mesas? → Como pode agora inverter os papéis?
+- Cap. 603 [gíria] Zheng Hao ecoou: → Zheng Hao fez coro:
+- Cap. 603 [termo] Sem a última vontade do falecido imperador → Sem o testamento do falecido imperador
+- Cap. 603 [frase] O Império Da Yu não era o único entre eles que entendia esquemas e truques. → A família imperial também entendia de esquemas e truques.
+- Cap. 603 [termo] aspas retas → aspas curvas
+- Cap. 604 [coerência] "Ministro Assistente Wang, não esqueça → "Vice-Ministro Wang, não esqueça
+- Cap. 604 [frase] Diante da situação maior, ele calmamente disse → Diante do quadro geral, ele disse calmamente
+- Cap. 604 [frase] o Rei de Zhao entrara na capital e comandava o mundo → o Rei de Zhao entrara na capital e comandava o império
+- Cap. 604 [frase] seu propósito ao conter Xiao Ming era apenas um: Xiao Ming era a família imperial. → seu propósito era apenas um: conter Xiao Ming, membro da família imperial.
+- Cap. 604 [frase] o Rei de Shu é irmão pleno do Décimo Terceiro Príncipe → o Rei de Shu é irmão de pai e mãe do Décimo Terceiro Príncipe
+- Cap. 604 [termo] A tática de onda humana não era mais tão aterrorizante → A tática das ondas humanas já não era tão aterrorizante
+- Cap. 604 [coerência] Restaurante da Família Wei. → Taverna da Família Wei.
+- Cap. 604 [gíria] Xiao Ming estava meramente jogando junto então → Xiao Ming estava apenas contemporizando então
+- Cap. 604 [gíria] destruí-lo enquanto suas asas ainda estão não desenvolvidas → destruí-lo antes que suas asas cresçam
+- Cap. 604 [termo] aspas retas → aspas curvas
+- Cap. 605 [coerência] derivavam para o Restaurante da Família Wei → chegavam à Taverna da Família Wei
+- Cap. 605 [frase] Como sua busca por espiões de Wei me concerne? → O que sua busca por espiões de Wei tem a ver comigo?
+- Cap. 605 [frase] sacaram suas espadas e carregaram em direção ao portão → sacaram suas espadas e avançaram em direção ao portão
+- Cap. 605 [frase] Desta vez eles foram afastados, → Desta vez foram barrados,
+- Cap. 605 [frase] Xiao Ming zombou duas vezes e enviou os guardas → Xiao Ming riu com escárnio e mandou os guardas
+- Cap. 605 [frase] ele era um príncipe muito limpo → ele era um príncipe sem máculas
+- Cap. 605 [frase] "Este irmão tolo ouviu falar do Rei de Sanzan. → "Este seu irmão já ouviu falar do Rei de Sanzan.
+- Cap. 605 [frase] eram um édito imperial, não para ser desafiado → eram um édito imperial, que não se ousava desobedecer
+- Cap. 605 [termo] aspas retas → aspas curvas
+- Cap. 606 [gíria] Quem o fez ser aquele com a língua de ouro agora? → Quem mandava agora era ele.
+- Cap. 606 [frase] As duas famílias lutaram uma batalha sobre as cidades imperiais → As duas famílias travaram uma batalha pelas cidades imperiais
+- Cap. 606 [frase] permitir que Vossa Alteza estenda sua linhagem → permitir que Vossa Alteza perpetue sua linhagem
+- Cap. 606 [gíria] "Sempre prefiro roer ossos duros primeiro. → "Sempre prefiro enfrentar o osso duro primeiro.
+- Cap. 606 [frase] Se o Rei de Chu comprometesse com os franceses → Se o Rei de Chu fizesse um acordo com os franceses
+- Cap. 606 [frase] o Quarto Príncipe está tendo um tempo muito difícil em Yan → o Quarto Príncipe está passando maus bocados em Yan
+- Cap. 606 [gíria] Ele agora está vivendo sob tetos de outros, em grande aflição → Ele agora vive de favor, em grande aflição
+- Cap. 606 [frase] O Quarto Príncipe agora desenvolveu outras intenções. → O Quarto Príncipe agora mudou de ideia.
+- Cap. 606 [frase] mas o Rei de Yan não é bom, e nem ele é. → mas Yan é uma pedra no caminho, e ele também.
+- Cap. 606 [frase] O significado de Wang Xuan era muito simples: → A ideia de Wang Xuan era muito simples:
+- Cap. 606 [frase] "Entendo seu significado", disse Xiao Ming. → "Entendo sua ideia", disse Xiao Ming.
+- Cap. 606 [gíria] servir como um espinho no lado do Rei de Chu → servir como um espinho no flanco do Rei de Chu
+- Cap. 606 [gíria] naturalmente seria cereja no bolo → seria perfeito
+- Cap. 606 [frase] Essa é a inteligência restante. → Aqui está o restante das informações.
+- Cap. 606 [termo] aspas retas → aspas curvas
+## Capítulos 607–626
+- Cap. 607 [coerência] Guarda Secreta → Guardas Secretos
+- Cap. 607 [frase] a inteligência era entregue / olhada grosseira na inteligência / Guardando a inteligência → as informações eram entregues / olhada rápida nas informações / Guardando as informações
+- Cap. 607 [gíria] pareciam estar em termos muito ruins → pareciam estar em péssimos termos
+- Cap. 607 [frase] só podia ser dito ser seu próprio fazer → só podia ser culpa deles mesmos
+- Cap. 607 [gíria] ele verdadeiramente não era seu próprio mestre → ele, de fato, não era senhor de si mesmo
+- Cap. 607 [frase] agora é hora de retificar meu nome → agora é hora de assumir meu título legítimo
+- Cap. 607 [termo] última vontade e testamento / última vontade do falecido imperador → testamento / testamento do falecido imperador
+- Cap. 607 [termo] aspas retas → aspas curvas
+- Cap. 608 [frase] estavam sendo suprimidos pelo Rei de Zhao → estavam sendo acuados pelo Rei de Zhao
+- Cap. 608 [frase] a questão concernente ao Príncipe de Huainan → o assunto referente ao Príncipe de Huainan
+- Cap. 608 [frase] coaquecendo / Depois de resfriar esse método → aquecendo juntos / Depois de resfriar a mistura
+- Cap. 608 [coerência] Guarda Secreta → Guardas Secretos
+- Cap. 608 [coerência] Departamento de Maquinário Militar → Departamento de Maquinaria Militar
+- Cap. 608 [frase] Isso média apenas vinte tiros por fuzil → Isso dá em média apenas vinte tiros por fuzil
+- Cap. 608 [frase] sua recusa resoluta em comprometer → sua recusa resoluta em fazer concessões
+- Cap. 608 [frase] O custo e a velocidade de produção serão muito mais rápidos → O custo cairá muito e a produção será muito mais rápida
+- Cap. 608 [termo] aspas retas → aspas curvas
+- Cap. 609 [coerência] Departamento de Maquinário Militar → Departamento de Maquinaria Militar
+- Cap. 609 [frase] suportar os requisitos de força de canhões → suportar as exigências de resistência dos canhões
+- Cap. 609 [frase] eram principalmente mirados nos bárbaros → destinavam-se principalmente aos bárbaros
+- Cap. 609 [frase] Escaneando a caixa de madeira → Examinando a caixa de madeira
+- Cap. 609 [frase] A inteligência de Wang Xuan declarou → As informações de Wang Xuan diziam
+- Cap. 609 [frase] A emergência de tais métodos industriais → O surgimento de tais métodos industriais
+- Cap. 609 [frase] Esse encorajamento de crença → Essa força da convicção
+- Cap. 609 [termo] aspas retas → aspas curvas
+- Cap. 610 [frase] a primeira coisa que ele atacou foi isso → a primeira coisa de que ele cuidou foi isso
+- Cap. 610 [gíria] ele não pôde dormir um piscar → ele não pregou o olho
+- Cap. 610 [frase] A pessoa da estatura de Fei Ji era um velho → Ao lado de Fei Ji estava um velho
+- Cap. 610 [frase] políticas concernentes ao tratamento → políticas sobre o tratamento
+- Cap. 610 [gíria] imediatamente jogaram suas armas → imediatamente depuseram as armas
+- Cap. 610 [frase] usando Tong Hongchang para deter outras famílias → usando Tong Hongchang para intimidar outras famílias
+- Cap. 610 [frase] Fei Ji estava muito claro → Fei Ji tinha isso muito claro
+- Cap. 610 [frase] enviar palavra / ascendeu às muralhas → mandar aviso / subiu às muralhas
+- Cap. 610 [frase] Sua passagem ostensiva → Essa passagem ostentosa
+- Cap. 610 [termo] aspas retas → aspas curvas
+- Cap. 611 [frase] o estacionamento de tropas em Zeeland → o aquartelamento de tropas em Zeeland
+- Cap. 611 [gíria] teremos de repartir mais um pedaço do nosso bolo → teremos de dividir o bolo com mais um
+- Cap. 611 [frase] procissão maciça composta de milhares de pessoas → comitiva imensa, de milhares de pessoas
+- Cap. 611 [coerência] escritório do governo de Qingzhou → escritório governamental de Qingzhou
+- Cap. 611 [termo] aspas retas → aspas curvas
+- Cap. 612 [gíria] a família Wang era meramente um peixe pequeno → a família Wang não era nada
+- Cap. 612 [frase] relatórios de inteligência / A inteligência de Li San → relatórios de informações / As informações de Li San
+- Cap. 612 [gíria] isso era meramente seu pensamento ilusório → isso era mero desejo dele
+- Cap. 612 [gíria] preocupação de estar cercado por lobos → preocupação com inimigos por todos os lados
+- Cap. 612 [termo] aspas retas → aspas curvas
+- Cap. 613 [gíria] fora severamente ensinada / severamente ensinado → recebera uma dura lição
+- Cap. 613 [coerência] Era das Explorações → Era das Grandes Navegações
+- Cap. 613 [coerência] escritório do governo de Qingzhou → escritório governamental de Qingzhou
+- Cap. 613 [gíria] pode virar a maré → pode reverter a situação
+- Cap. 613 [termo] aspas retas → aspas curvas
+- Cap. 614 [frase] rajadas de bela música orquestral → sons de bela música orquestral
+- Cap. 614 [frase] sua ambição inchou ainda mais → sua ambição cresceu ainda mais
+- Cap. 614 [gíria] fizera Li Chu Yuan perder a face → fizera Li Chu Yuan passar vergonha
+- Cap. 614 [termo] um despacho urgente de Qingzhou → uma mensagem urgente de Qingzhou
+- Cap. 614 [termo] aspas retas → aspas curvas
+- Cap. 615 [gíria] dar a Xiao Ming um momento difícil → criar dificuldades para Xiao Ming
+- Cap. 615 [frase] uma batalha decisiva, como um moedor → uma batalha decisiva de atrito
+- Cap. 615 [frase] Segundo a inteligência fornecida por Wang Xuan → Segundo as informações fornecidas por Wang Xuan
+- Cap. 615 [frase] os couraceiros de Qingzhou estavam fundidos → os couraceiros de Qingzhou haviam se unido
+- Cap. 615 [termo] aspas retas → aspas curvas
+- Cap. 616 [frase] forças aliadas dos três reis sob a cidade de Yunzhou → forças aliadas dos três reis diante de Yunzhou
+- Cap. 616 [frase] o tesouro de Yong tornara-se extremamente difícil → a situação do tesouro de Yong ficara extremamente difícil
+- Cap. 616 [frase] o assunto do Príncipe de Huainan a ser mantido pendente → o assunto pendente do Príncipe de Huainan
+- Cap. 616 [gíria] essa Consorte Nobre Imperial não será um prejuízo → essa Consorte Nobre Imperial não será mau negócio
+- Cap. 616 [termo] aspas retas → aspas curvas
+- Cap. 617 [coerência] escritório do governo de Qingzhou → escritório governamental de Qingzhou
+- Cap. 617 [frase] acampara sob a cidade de Yunzhou → acampara diante da cidade de Yunzhou
+- Cap. 617 [gíria] os explodiremos em polpa → os reduziremos a polpa
+- Cap. 617 [termo] aspas retas → aspas curvas
+- Cap. 618 [coerência] apoiavam-se em Bingzhou → apoiavam-se em Kaizhou (terreno Yunzhou–Kaizhou e linha de suprimento posterior; Bingzhou é o alvo de Yong)
+- Cap. 618 [frase] Enquanto Niu Ben empregava para a batalha → Enquanto Niu Ben fazia o desdobramento para a batalha
+- Cap. 618 [gíria] trouxeram todas as suas fortunas familiares → trouxeram tudo o que tinham
+- Cap. 618 [termo] aspas retas → aspas curvas
+- Cap. 619 [gíria] Os olhos de Zhao Ang estavam fixos em seu nariz → Zhao Ang manteve os olhos baixos
+- Cap. 619 [coerência] ao chegar a Bingzhou → ao chegar a Kaizhou (acampamento aliado)
+- Cap. 619 [frase] Rumble / Boom (onomatopeia em inglês) → Bum
+- Cap. 619 [termo] aspas retas → aspas curvas
+- Cap. 620 [gíria] O general Zhao está falando sem sentir a dor → Para o general Zhao é fácil falar
+- Cap. 620 [gíria] o Segundo Príncipe também ecoou → o Segundo Príncipe também fez coro
+- Cap. 620 [gíria] assistisse confortavelmente das laterais → ficasse só assistindo
+- Cap. 620 [gíria] expostas sob o nariz da cidade de Yunzhou → expostas diante de Yunzhou
+- Cap. 620 [termo] aspas retas → aspas curvas
+- Cap. 621 [frase] Sob recompensas tão pesadas → Com recompensas tão grandes
+- Cap. 621 [frase] suas vidas seriam bem alimentadas e prósperas → teriam comida farta e prosperidade
+- Cap. 621 [coerência] escritório do governo / Salão do Conselho → escritório governamental / Salão de Deliberação Política
+- Cap. 621 [termo] aspas retas → aspas curvas
+- Cap. 622 [coerência] propriedade principesca → residência principesca
+- Cap. 622 [coerência] escritório do governo → escritório governamental
+- Cap. 622 [termo] A última vontade do falecido imperador → O testamento do falecido imperador
+- Cap. 622 [frase] devem fazer mais trabalho factual → devem trabalhar de verdade
+- Cap. 622 [termo] aspas retas → aspas curvas
+- Cap. 623 [gíria] uma pessoa capaz de virar a maré → uma pessoa capaz de reverter a situação
+- Cap. 623 [coerência] propriedade principesca → residência principesca
+- Cap. 623 [frase] ele simplesmente seria repartido → ele simplesmente seria despedaçado
+- Cap. 623 [termo] aspas retas → aspas curvas
+- Cap. 624 [frase] era sua destemor → era seu destemor
+- Cap. 624 [gíria] atacaria Yan para ventilar sua raiva → atacaria Yan para desafogar sua raiva
+- Cap. 624 [frase] agora existe só no nome → agora só existe no nome
+- Cap. 624 [termo] aspas retas → aspas curvas
+- Cap. 625 [frase] a barragem contínua de poder de fogo → o fogo contínuo
+- Cap. 625 [frase] diante de probabilidades desesperadoras → diante de chances mínimas
+- Cap. 625 [frase] Sob recompensa pesada → Com recompensa tão grande
+- Cap. 625 [termo] aspas retas → aspas curvas
+- Cap. 626 [frase] Bang (onomatopeia em inglês) → Bum
+- Cap. 626 [gíria] não poderia mudar a maré da batalha → não poderia reverter a batalha
+- Cap. 626 [frase] Na ordem caótica → Na desordem
+- Cap. 626 [coerência] Exército de Armadura Negra → Cavalaria de Ferro Xuanjia
+- Cap. 626 [termo] aspas retas → aspas curvas
+
+## Capítulos 627–646
+- Cap. 627 [termo] Formação quadrada oca → Formação de quadrado oco
+- Cap. 627 [frase] Ao alto comando, as colunas originais rapidamente se transformaram numa formação quadrada oca após outra. → Ao comando gritado, as colunas originais rapidamente se transformaram num quadrado oco após outro.
+- Cap. 627 [coerência] Exército de Armadura Negra → Cavalaria de Ferro Xuanjia
+- Cap. 627 [frase] As probabilidades eram esmagadoramente contra eles → As chances estavam esmagadoramente contra eles
+- Cap. 627 [gíria] o Estado não perdera uma polegada de terra → o Estado não perdera um palmo de terra
+- Cap. 627 [gíria] É como uma velha comendo arsênico; estão cansados de viver. → É como uma velha comendo arsênico: cansaram de viver.
+- Cap. 627 [frase] lutar nosso caminho de volta a Chang'an → abrir caminho lutando de volta a Chang'an
+- Cap. 627 [frase] Com as forças de elite dos três reis partidas → Com as forças de elite dos três reis desaparecidas
+- Cap. 627 [frase] Pang Yukun e Fei Ji estavam na vanguarda → Pang Yukun e Fei Ji estavam à frente
+- Cap. 627 [gíria] Aqueles que não são de nossa espécie certamente têm corações diferentes. → Quem não é dos nossos certamente tem intenções diferentes.
+- Cap. 627 [frase] rosto cinzento como farinha → rosto pálido como farinha
+- Cap. 627 [termo] aspas retas → aspas curvas
+- Cap. 628 [coerência] Guardas da Pena Negra mais de elite → Guardas de Ferro de Pena Negra mais elite
+- Cap. 628 [coerência] Guardas da Pena Negra → Guardas de Ferro de Pena Negra
+- Cap. 628 [frase] esses cento e setenta mil soldados haviam partido todos → esses cento e setenta mil soldados haviam desaparecido todos
+- Cap. 628 [termo] mansão principesca → mansão do rei
+- Cap. 628 [gíria] Nunca pensei que passaria o dia todo lutando contra cobras, só para ser picado por uma agora. → Nunca pensei que passaria a vida caçando cobras e acabaria picado por uma.
+- Cap. 628 [frase] para atender aos assuntos políticos → para tratar dos assuntos políticos
+- Cap. 628 [frase] ela estava apenas fazendo um espetáculo → ela estava apenas encenando
+- Cap. 628 [frase] Todos os quarenta mil partiram. → Todos os quarenta mil desapareceram.
+- Cap. 628 [frase] os cortesãos no salão usavam várias expressões → os cortesãos no salão exibiam expressões variadas
+- Cap. 628 [frase] seguir o Rei de Zhao não duraria muito → seguir o Rei de Zhao não teria futuro
+- Cap. 628 [frase] então esta batalha da cidade de Yunzhou foi inevitável → então o resultado desta batalha da cidade de Yunzhou foi inevitável
+- Cap. 628 [frase] Dispensem a corte. → Corte encerrada.
+- Cap. 628 [gíria] Viva nosso Imperador, viva, viva por muito tempo! → Vida longa ao Imperador, vida longa, vida longa!
+- Cap. 628 [frase] não ousava respirar profundamente → não ousava respirar fundo
+- Cap. 628 [frase] qualquer um que o tocasse sofreria → quem o provocasse sofreria
+- Cap. 628 [frase] pergunto-me que percepções o Secretário Ge tem? → o que pensa o Secretário Ge?
+- Cap. 628 [frase] Ge Yiren apertou os olhos para Yu Zhiyong → Ge Yiren semicerrou os olhos para Yu Zhiyong
+- Cap. 628 [coerência] gabinete → Gabinete
+- Cap. 628 [gíria] quem gostaria de descartar seus mantos oficiais naquele momento? → quem gostaria de abandonar o cargo naquele momento?
+- Cap. 628 [termo] aspas retas → aspas curvas
+- Cap. 629 [gíria] uma pessoa não pode se enforcar numa única árvore → não se deve apostar tudo numa só árvore
+- Cap. 629 [frase] para não arrastarmos nossas famílias para baixo → para não prejudicarmos nossas famílias
+- Cap. 629 [gíria] o infortúnio vem da fala desprotegida → a desgraça vem da boca
+- Cap. 629 [frase] como poderiam então ventilar sua raiva em nós? → como poderiam então descontar sua raiva em nós?
+- Cap. 629 [frase] tentar paralisar temporariamente Xiao Ming → tentar deixar Xiao Ming de guarda baixa por ora
+- Cap. 629 [gíria] podemos aguardar nosso tempo → podemos ganhar tempo
+- Cap. 629 [termo] aspas retas → aspas curvas
+- Cap. 630 [termo] propriedade principesca → residência do príncipe
+- Cap. 630 [frase] os olhos de Cui Xue'er se curvaram em luas crescentes → os olhos de Cui Xue'er se curvaram como luas crescentes
+- Cap. 630 [gíria] ela não se importava menos com tais assuntos → ela não dava a mínima para tais assuntos
+- Cap. 630 [frase] os olhos do Príncipe de Huainan se moveram, e ele foi ao ponto → o Príncipe de Huainan lançou-lhe um olhar e foi ao ponto
+- Cap. 630 [frase] você não sofrerá nenhuma queixa no palácio → você não sofrerá nenhuma injustiça no palácio
+- Cap. 630 [gíria] O Rei de Yan já está no fim da corda → O Rei de Yan já está no fim da linha
+- Cap. 630 [gíria] também é crédito que Sua Majestade Imperial está nos dando de graça → também é um mérito que Sua Majestade Imperial está nos dando de bandeja
+- Cap. 630 [frase] Liang agora é uma concha vazia → Liang agora é uma casca vazia
+- Cap. 630 [frase] Você faz Qi Guangyi continuar cooperando → Faça Qi Guangyi continuar cooperando
+- Cap. 630 [frase] Ele já sabia da lealdade do Príncipe Yong → Ele já sabia da submissão do Príncipe Yong
+- Cap. 630 [termo] aspas retas → aspas curvas
+- Cap. 631 [coerência] forças aliadas dos três príncipes → forças aliadas dos três reis
+- Cap. 631 [coerência] oficiais do feudo → oficiais do seu Estado
+- Cap. 631 [frase] alguns oficiais treinados pela Academia Bowen que eram inconsistentes → alguns oficiais formados pela Academia Bowen que eram vacilantes
+- Cap. 631 [termo] aspas retas → aspas curvas
+- Cap. 631 [dúvida] “historiadores militares” mantido: original diz “military historians”, sem sentido no contexto; alternativa “famílias/clãs militares” seria suposição.
+- Cap. 632 [coerência] Princesa Taiping → Princesa Pingyang
+- Cap. 632 [termo] gabinete do governo → repartição do governo
+- Cap. 632 [frase] supermercadores aparecessem → megamercadores aparecessem
+- Cap. 632 [frase] O envenenamento da mentalidade do pequeno agricultor não podia ser mudado → A mentalidade tacanha do pequeno agricultor não podia ser mudada
+- Cap. 632 [frase] Durante este tempo vivendo em Qingzhou, quais são suas percepções? → Neste tempo em Qingzhou, o que acharam daqui?
+- Cap. 632 [termo] aspas retas → aspas curvas
+- Cap. 633 [coerência] forças aliadas dos três príncipes → forças aliadas dos três reis
+- Cap. 633 [gíria] o resto podia ser tratado conforme o livro → o resto podia ser tratado conforme as regras
+- Cap. 633 [gíria] Como outro pode dormir tranquilamente ao lado da própria cama? → Como deixar outro dormir ao lado da própria cama?
+- Cap. 633 [gíria] estou apenas seguindo a corrente → estou apenas aproveitando a deixa
+- Cap. 633 [gíria] decretou um casamento feito no céu → decretou a união de um par perfeito
+- Cap. 633 [frase] Ele é redundante. → Ele é dispensável.
+- Cap. 633 [termo] aspas retas → aspas curvas
+- Cap. 634 [coerência] Os Guardas da Pena Negra → Os Guardas de Ferro de Pena Negra
+- Cap. 634 [termo] mansão principesca temporária → mansão temporária do rei
+- Cap. 634 [frase] Agora, ele ainda será arruinado um a um. → Ainda assim, agora ele será destruído.
+- Cap. 634 [coerência] Sua Alteza não está tranquila com nenhum príncipe vassalo → Sua Majestade Imperial não está tranquila com nenhum príncipe vassalo
+- Cap. 634 [frase] sobrevivido nas fendas entre vários príncipes vassalos → sobrevivido nas brechas entre vários príncipes vassalos
+- Cap. 634 [termo] aspas retas → aspas curvas
+- Cap. 635 [coerência] dois dos três príncipes do norte → dois dos três reis do norte
+- Cap. 635 [coerência] exército aliado dos três príncipes → exército aliado dos três reis
+- Cap. 635 [frase] revelar a natureza especulativa das famílias poderosas → revelar a natureza oportunista das famílias poderosas
+- Cap. 635 [frase] a umidade da terra encharcada o assaltaram → a umidade da terra encharcada o envolveram
+- Cap. 635 [frase] simplesmente dizendo, tornando Li Chu Yuan um refém → ou seja, tornando Li Chu Yuan um refém
+- Cap. 635 [gíria] O Rei de Shu está no fim da corda → O Rei de Shu está no fim da linha
+- Cap. 635 [termo] aspas retas → aspas curvas
+- Cap. 636 [coerência] forças aliadas dos três príncipes → forças aliadas dos três reis
+- Cap. 636 [gíria] esses 20.000 homens serão a última palha que quebrará suas costas → esses 20.000 homens serão a gota que fará o copo transbordar
+- Cap. 636 [frase] Qian Dafu e Xiao Ming encenaram uma dupla. → Qian Dafu e Xiao Ming fizeram uma encenação em dupla.
+- Cap. 636 [frase] se entregasse a assuntos frívolos → se entregasse a prazeres frívolos
+- Cap. 636 [termo] aspas retas → aspas curvas
+- Cap. 637 [valor] ele planejava estabelecer mais dois escritórios de jornal em Qingzhou e abrir dois deles para mercadores → ele planejava estabelecer mais quatro escritórios de jornal em Qingzhou e abrir dois deles para mercadores
+- Cap. 637 [termo] O gabinete do governo estabeleceu → A repartição do governo estabeleceu
+- Cap. 637 [termo] guardas principescos → guardas do príncipe
+- Cap. 637 [termo] aspas retas → aspas curvas
+- Cap. 638 [termo] mansão principesca temporária → mansão temporária do rei
+- Cap. 638 [coerência] forças aliadas dos três príncipes → forças aliadas dos três reis
+- Cap. 638 [termo] retentores de famílias poderosas → guardas das famílias poderosas
+- Cap. 638 [termo] retentores das famílias poderosas → guardas das famílias poderosas
+- Cap. 638 [termo] aspas retas → aspas curvas
+- Cap. 639 [coerência] Sua Alteza Real → Vossa Alteza
+- Cap. 639 [gíria] somos todos formigas na mesma corda → estamos todos no mesmo barco
+- Cap. 639 [gíria] Você está jogando um bom jogo, mas como poderíamos conspirar com alguém como você! → Você fez bem as contas, mas como poderíamos conspirar com alguém como você!
+- Cap. 639 [termo] aspas retas → aspas curvas
+- Cap. 640 [frase] a batalha originalmente tranquila foi virada novamente pelo aparecimento de Cui Cheng → a batalha, que ia bem, foi revertida pelo aparecimento de Cui Cheng
+- Cap. 640 [frase] Mas o que o saudou foram soldados do exército de Huainan cobrindo todo o seu corpo. → Mas o que o aguardava eram soldados do exército de Huainan cercando-o por todos os lados.
+- Cap. 640 [termo] aspas retas → aspas curvas
+- Cap. 641 [coerência] forças aliadas dos três príncipes → forças aliadas dos três reis
+- Cap. 641 [coerência] Ministro-Chefe Pang, Ancião Fei Ji → Ministro-Chefe Pang, Grande Conselheiro Fei Ji
+- Cap. 641 [frase] implementando uma estratégia de defender-se dos inimigos além do portão da nação → implementando a estratégia de rechaçar o inimigo além das fronteiras
+- Cap. 641 [termo] aspas retas → aspas curvas
+- Cap. 642 [frase] Bang, bang, bang → Bum, bum, bum
+- Cap. 642 [frase] avançando como formigas de exército → avançando como um enxame de formigas
+- Cap. 642 [gíria] naquele traidor que reconhece um ladrão como pai → naquele traidor que chama ladrão de pai
+- Cap. 642 [termo] aspas retas → aspas curvas
+- Cap. 643 [frase] Boom, boom, boom → Bum, bum, bum
+- Cap. 643 [coerência] Departamento de Maquinário Militar → Departamento de Maquinaria Militar
+- Cap. 643 [gíria] Que horas são agora? Se o Passo Juyong cair → Que momento é este? Se o Passo Juyong cair
+- Cap. 643 [termo] aspas retas → aspas curvas
+- Cap. 644 [gíria] Não sai marfim da boca de um cachorro, que 'gravetos queimados' o quê! → Só sai besteira dessa boca, que “gravetos queimados” o quê!
+- Cap. 644 [frase] Boom, boom, boom → Bum, bum, bum
+- Cap. 644 [termo] aspas retas → aspas curvas
+- Cap. 645 [frase] Nesse caso, este subordinado presumirá. → Nesse caso, este subordinado assumirá o comando.
+- Cap. 645 [termo] aspas retas → aspas curvas
+- Cap. 646 [frase] e a maré da batalha havia se revertido → e o rumo da batalha havia se revertido
+- Cap. 646 [termo] aspas retas → aspas curvas
+
+## Capítulos 647–666
+- Cap. 647 [frase] Boom, boom, boom → Bum, bum, bum
+- Cap. 647 [frase] seu moral subindo, composto e sem pressa → seu moral subindo, calmos e sem pressa
+- Cap. 647 [frase] Esse golpe basicamente aleijou os mosqueteiros → Esse golpe praticamente dizimou os mosqueteiros
+- Cap. 647 [frase] haviam perdido um décimo ou dois décimos de suas forças → haviam perdido um ou dois décimos de suas forças
+- Cap. 647 [coerência] Ministro Assistente Wang → Vice-Ministro Wang
+- Cap. 647 [frase] A maré havia mudado, e ele estava impotente para revertê-la → A situação havia se invertido, e ele estava impotente para revertê-la
+- Cap. 647 [frase] Pensando na exasperação do Rei de Zhao → Pensando na fúria do Rei de Zhao
+- Cap. 647 [termo] aspas retas → aspas curvas
+- Cap. 648 [frase] Enquanto Chang'an permanecesse não tomada → Enquanto Chang'an não fosse tomada
+- Cap. 648 [frase] mostrou um toque de sorriso → mostrou um leve sorriso
+- Cap. 648 [frase] enquanto olhava memoriais → enquanto lia memoriais
+- Cap. 648 [frase] apresentando uma cena florescente → apresentando um cenário de prosperidade
+- Cap. 648 [frase] Nos tempos contemporâneos, reformas → Nos tempos modernos, reformas
+- Cap. 648 [frase] empurrasse forçosamente a reforma durante sua vida → impusesse a reforma à força durante sua vida
+- Cap. 648 [frase] não conseguiu completar reformas sob humilhação → não conseguiu completar reformas em meio à humilhação
+- Cap. 648 [frase] queria reformar essas doenças para que essa empresa → queria corrigir essas mazelas para que essa empresa
+- Cap. 648 [gíria] mas oficiais de duas pernas estão por toda parte para serem pegos → mas oficiais de duas pernas há aos montes
+- Cap. 648 [gíria] simplesmente correndo de cabeça para o problema → simplesmente se metendo em encrenca de cabeça
+- Cap. 648 [frase] Certamente porei um fim a essa tendência doentia → Certamente porei um fim a essa prática viciosa
+- Cap. 648 [coerência] o comandante dos guardas secretos Wang Xuan → o Comandante dos Guardas Secretos Wang Xuan
+- Cap. 648 [gíria] se tornou um corvo irritante agora → se tornou um corvo de mau agouro agora
+- Cap. 648 [termo] aspas retas → aspas curvas
+- Cap. 649 [frase] segundo as divisões contemporâneas → segundo as divisões atuais
+- Cap. 649 [frase] tirar lições da história contemporânea → tirar lições da história moderna
+- Cap. 649 [gíria] essa é a asa de borboleta da história → esse é o efeito borboleta da história
+- Cap. 649 [frase] a guerra no norte deve terminar mais cedo → a guerra no norte precisa terminar quanto antes
+- Cap. 649 [frase] Há alguma outra inteligência importante além desta? → Há alguma outra informação importante além desta?
+- Cap. 649 [frase] Tendo sido solidamente derrotado pelos holandeses → Tendo sido derrotado fragorosamente pelos holandeses
+- Cap. 649 [gíria] se agarrar aos franceses como a uma última palha → se agarrar aos franceses como a uma tábua de salvação
+- Cap. 649 [frase] eliminar a ameaça do Rei de Chu a tempo → eliminar a ameaça do Rei de Chu o quanto antes
+- Cap. 649 [frase] imediatamente não lhe deixaram tempo para cuidar do Rei de Chu → não lhe deixaram tempo para lidar com o Rei de Chu
+- Cap. 649 [frase] o que amarrava ainda mais suas mãos → o que limitava ainda mais sua liberdade de ação
+- Cap. 649 [frase] e então Wang Xuan escolheu partir → e então Wang Xuan se retirou
+- Cap. 649 [frase] supervisionar diversos assuntos domésticos → supervisionar diversos assuntos internos
+- Cap. 649 [frase] Você e Wang Xuan têm um bom entendimento → Você e Wang Xuan se entendem bem
+- Cap. 649 [gíria] você só confia nessa sua boca para se exibir → você só sabe usar essa boca para se gabar
+- Cap. 649 [frase] ele era bastante proeminente em Qingzhou por um tempo → ele se tornara uma figura de destaque em Qingzhou
+- Cap. 649 [frase] O movimento de Xiao Ming congelou → Xiao Ming ficou imóvel
+- Cap. 649 [frase] Por sua experiência nas gerações posteriores → Pela experiência que trazia do futuro
+- Cap. 649 [frase] Nos tempos contemporâneos, da Dinastia Han à Dinastia Qing → Na história, da Dinastia Han à Dinastia Qing
+- Cap. 649 [frase] o povo comum e até mesmo os cavalheiros são iguais perante a lei → o povo comum e até mesmo os nobres são iguais perante a lei
+- Cap. 649 [frase] veja que tipo de filosofia legal essa Sociedade Legalista está promovendo → veja que ideias legalistas essa Sociedade Legalista está promovendo
+- Cap. 649 [termo] aspas retas → aspas curvas
+- Cap. 649 [frase] “De olho no Rei de Chu” → “Fique de olho no Rei de Chu”
+- Cap. 650 [frase] Xiao Ming caiu em contemplação → Xiao Ming mergulhou em reflexão
+- Cap. 650 [frase] nutria um toque de cautela em relação a todos eles → mantinha certa cautela em relação a todos eles
+- Cap. 650 [frase] Essa psicologia contraditória o fez experimentar imediatamente o que significava ser um lobo solitário → Esse estado de espírito contraditório o fez sentir imediatamente a solidão do trono
+- Cap. 650 [frase] inevitavelmente golpearia burocratas e figuras poderosas → inevitavelmente atacaria burocratas e figuras poderosas
+- Cap. 650 [frase] ele também mantinha uma leve reserva → ele também mantinha certa reserva
+- Cap. 650 [frase] Ele tinha de estar em guarda → Ele tinha de ficar alerta
+- Cap. 650 [frase] a tendência de cem escolas de pensamento disputando estava revivendo → o florescimento das cem escolas de pensamento estava revivendo
+- Cap. 650 [frase] ele precisava guiá-las de maneira oportuna → ele precisava orientá-las a tempo
+- Cap. 650 [frase] perdeu o entusiasmo por revisar memoriais → perdeu a vontade de revisar memoriais
+- Cap. 650 [frase] os pensamentos das pessoas antigas com uma mentalidade moderna → a mentalidade dos antigos com uma mentalidade moderna
+- Cap. 650 [frase] teve um pressentimento ominoso → teve um mau pressentimento
+- Cap. 650 [frase] Ministro Yu, para quê se incomodar? → Ministro Yu, para que insistir nisso?
+- Cap. 650 [gíria] e permitir que os mercadores ganhem poder → e dar rédea solta aos mercadores para ganharem poder
+- Cap. 650 [frase] dissolvendo instantaneamente seus esforços de muitos dias → anulando instantaneamente seus esforços de muitos dias
+- Cap. 650 [frase] suas túnicas oficiais eram naturalmente mais importantes → seus cargos oficiais eram naturalmente mais importantes
+- Cap. 650 [frase] Esses ministros são simplesmente ultrajantes → Esses ministros são simplesmente revoltantes
+- Cap. 650 [frase] já estão tentando coagi-lo como fizeram com o falecido imperador → já estão tentando pressioná-lo como faziam com o falecido imperador
+- Cap. 650 [gíria] Ele não passa sem alguma têmpera → Ele precisa ser lapidado um pouco
+- Cap. 650 [termo] largou a escritura budista em sua mão → largou o sutra budista em sua mão
+- Cap. 650 [frase] é a continuação da linhagem do Imperador → é a continuidade da linhagem imperial
+- Cap. 650 [frase] a base emocional era ainda menor → o vínculo emocional era ainda menor
+- Cap. 650 [frase] Xiao Ming manteve uma postura composta → Xiao Ming manteve uma postura serena
+- Cap. 650 [frase] elas são, afinal, suas pessoas → elas são, afinal, suas
+- Cap. 650 [frase] o status dessas duas garotas é, no fim, um tanto baixo → a origem dessas duas garotas é, no fim, um tanto humilde
+- Cap. 650 [frase] Guiren já era o escalão mais baixo entre as concubinas → Guiren já era o posto mais baixo entre as concubinas
+- Cap. 650 [termo] aspas retas → aspas curvas
+- Cap. 651 [coerência] Sua Majestade Imperial está absolutamente certa → Vossa Majestade está absolutamente certa
+- Cap. 651 [frase] para que ela não se sinta desconfortável → para que ela não se sinta incomodada
+- Cap. 651 [frase] e se os seis palácios poderão ser harmoniosos no futuro, isso dependerá da Imperatriz → e a harmonia futura dos seis palácios dependerá da Imperatriz
+- Cap. 651 [frase] alimentava os peixes no lago sobre a ponte de pedra → alimentava os peixes do lago, sobre a ponte de pedra
+- Cap. 651 [frase] Agora que a cozinha era proficiente em saltear, Xiao Ming naturalmente introduziu vários pratos modernos nela → Agora que a cozinha dominava a técnica de saltear, Xiao Ming naturalmente apresentou vários pratos modernos à cozinha
+- Cap. 651 [frase] as refeições diárias de Fei Yue'er absolutamente não seriam repetitivas → as refeições diárias de Fei Yue'er nunca se repetiam
+- Cap. 651 [frase] tratara com respeito e cuidado meticuloso → tratara com respeito e cuidado atencioso
+- Cap. 651 [frase] sua admiração por Xiao Ming se tornava mais forte → sua admiração por Xiao Ming crescia
+- Cap. 651 [frase] Fei Yue'er repetiu, com um sorriso brincando em seus lábios → Um sorriso surgiu nos lábios de Fei Yue'er
+- Cap. 651 [frase] São verdadeiramente assistentes capazes → São verdadeiramente auxiliares capazes
+- Cap. 651 [frase] experimentar o horror da etiqueta feudal → sentir o horror dos costumes feudais
+- Cap. 651 [frase] reduzia as mulheres antigas a meros apêndices dos homens → reduzia as mulheres antigas a meros acessórios dos homens
+- Cap. 651 [frase] vendo Xiao Ming um tanto atordoado → vendo Xiao Ming um tanto distraído
+- Cap. 651 [frase] você realmente não está nem um pouco desconfortável? → você realmente não está nem um pouco incomodada?
+- Cap. 651 [frase] Por que esta esposa deveria estar desconfortável? → Por que esta esposa deveria estar incomodada?
+- Cap. 651 [coerência] os livros que Vossa Alteza forneceu → os livros que Vossa Majestade forneceu
+- Cap. 651 [frase] Entender sua experiência de leitura de seus livros era mais confiável → Saber como ela havia lido seus livros era mais confiável
+- Cap. 651 [frase] essas ideias não estão em conformidade com a situação atual → essas ideias não se adequam à situação atual
+- Cap. 651 [frase] Se Vossa Majestade Imperial deseja se recuperar e se restabelecer → Se Vossa Majestade Imperial deseja a recuperação do país
+- Cap. 651 [frase] parece que você não apenas folheou, mas leu profundamente esses livros → parece que você não apenas folheou os livros, mas os leu a fundo
+- Cap. 651 [gíria] Esta imperatriz fez papel de tola → Esta imperatriz falou demais
+- Cap. 651 [frase] Contanto que você possa entender meus esforços meticulosos → Contanto que você possa entender o meu empenho
+- Cap. 651 [frase] às vezes ele não tinha tópicos em comum com as pessoas antigas → às vezes ele não tinha assunto em comum com as pessoas antigas
+- Cap. 651 [frase] ele realmente teria alguém em quem confiar → ele realmente teria alguém com quem desabafar
+- Cap. 651 [frase] Então eu também cheguei a uma compreensão → Então eu também cheguei à mesma conclusão
+- Cap. 651 [frase] as políticas que promoverei no futuro → as políticas que eu promover no futuro
+- Cap. 651 [frase] O rosto de Fei Yue'er carregava um leve sorriso → O rosto de Fei Yue'er trazia um leve sorriso
+- Cap. 651 [frase] uma era responsável pelo teatro, e a outra pelos têxteis → uma era responsável pelo teatro, e a outra pela indústria têxtil
+- Cap. 651 [frase] as duas agora estavam tão ocupadas que raramente eram vistas → as duas agora estavam tão ocupadas que raramente eram encontradas
+- Cap. 651 [frase] Saudações, Vossa Majestade Imperial, Imperatriz → Saudações a Vossa Majestade Imperial e à Imperatriz
+- Cap. 651 [termo] aspas retas → aspas curvas
+- Cap. 652 [frase] Somos de status humilde → Somos de origem humilde
+- Cap. 652 [frase] a distinção entre alto e baixo se tornara cada vez mais intransponível → a distinção entre superiores e inferiores se tornara cada vez mais intransponível
+- Cap. 652 [frase] Xiao Ming sorriu impotente e disse → Xiao Ming sorriu sem jeito e disse
+- Cap. 652 [frase] Garanto à Imperatriz, este assunto é absolutamente verdadeiro → Garanto a vocês: o que a Imperatriz disse é absolutamente verdade
+- Cap. 652 [frase] tinham nutrido tais esperanças extravagantes, mas nunca esperaram que um dia essa esperança extravagante se tornasse realidade → tinham nutrido esperanças ousadas, mas nunca esperaram que um dia essa esperança ousada se tornasse realidade
+- Cap. 652 [coerência] foram alegremente para o Palácio Ciming → foram alegremente para o Salão Ciming
+- Cap. 652 [coerência] pode virar uma tabuinha → pode virar uma tabuleta
+- Cap. 652 [coerência] Não vou virar a tabuinha de ninguém → Não vou virar a tabuleta de ninguém
+- Cap. 652 [frase] o decreto imperial enfeudando Cui Xue'er como Consorte Nobre Imperial → o decreto imperial nomeando Cui Xue'er Consorte Nobre Imperial
+- Cap. 652 [coerência] entrou no palácio itinerante e residiu temporariamente no Pavilhão Chunhua do palácio itinerante → entrou no Palácio Itinerante Imperial e residiu temporariamente no Pavilhão Chunhua do Palácio Itinerante Imperial
+- Cap. 652 [frase] sentiu um peso sair de sua mente → sentiu um peso sair de seus ombros
+- Cap. 652 [frase] o Príncipe de Huainan teve um desempenho muito ativo → o Príncipe de Huainan empenhou-se muito
+- Cap. 652 [frase] por conquistar uma beleza desta vez → por ter conquistado uma beldade desta vez
+- Cap. 652 [frase] para prestar suas homenagens à Imperatriz Viúva → para prestar suas reverências à Imperatriz Viúva
+- Cap. 652 [frase] para prestar suas homenagens a Fei Yue'er → para prestar suas reverências a Fei Yue'er
+- Cap. 652 [coerência] Ele acabara de retornar do salão do conselho → Ele acabara de retornar do Salão de Deliberação Política
+- Cap. 652 [frase] disse Xiao Ming suavemente → disse Xiao Ming prontamente
+- Cap. 652 [frase] disse Xiao Ming sem emoção → disse Xiao Ming sem entusiasmo
+- Cap. 652 [frase] ele agora tinha um grupo de talentos básicos → ele agora tinha um grupo de técnicos de base
+- Cap. 652 [gíria] Vossa Majestade Imperial tem previsão divina → Vossa Majestade Imperial é clarividente
+- Cap. 652 [frase] depois do nascimento da espoleta de percussão veio o nascimento do dispositivo de percussão → depois do surgimento da espoleta de percussão veio o surgimento do dispositivo de percussão
+- Cap. 652 [frase] para atualizar mosquetes de pederneira para as armas de percussão mais rudimentares → para converter mosquetes de pederneira nas armas de percussão mais rudimentares
+- Cap. 652 [frase] apenas treze países no mundo podiam produzir balas e estojos mesmo nos tempos contemporâneos → apenas treze países no mundo podiam produzir balas e projéteis mesmo nos dias atuais
+- Cap. 652 [frase] Era evidente que a produção de balas e estojos exigia → Era evidente que a produção de balas e projéteis exigia
+- Cap. 652 [frase] isso ainda era um enorme passo à frente para ele → isso ainda era um enorme avanço para ele
+- Cap. 652 [frase] um peso finalmente saíra de seu coração → um peso finalmente saíra de seus ombros
+- Cap. 652 [frase] é um tanto instável e propenso a explosão → é um tanto instável e propenso a explodir
+- Cap. 652 [frase] Lu Tong gradualmente ganhou uma compreensão clara do que era uma espoleta de percussão → Lu Tong gradualmente passou a compreender claramente o que era uma espoleta de percussão
+- Cap. 652 [termo] aspas retas → aspas curvas
+- Cap. 653 [frase] o padrão atual de armas de fogo de Qingzhou → o nível atual das armas de fogo de Qingzhou
+- Cap. 653 [frase] pequenos lotes de fuzis raiados → pequenas quantidades de fuzis raiados
+- Cap. 653 [frase] qualquer progresso era necessário neste momento → todo progresso era bem-vindo neste momento
+- Cap. 653 [frase] em vez de cada um fazer suas próprias coisas → em vez de cada um trabalhar isolado
+- Cap. 653 [frase] este subordinado anotou → este subordinado entendeu
+- Cap. 653 [frase] não é mais capaz de lutar conosco a céu aberto → não é mais capaz de nos enfrentar em campo aberto
+- Cap. 653 [frase] devemos tomar a iniciativa de lidar completamente com o Rei de Zhao → devemos tomar a iniciativa e acabar de vez com o Rei de Zhao
+- Cap. 653 [frase] esses bárbaros pretendem lucrar com a situação → esses bárbaros pretendem tirar proveito da situação
+- Cap. 653 [gíria] A velocidade é essencial na guerra → Na guerra, a rapidez é decisiva
+- Cap. 653 [frase] o Império Da Yu estará resolvido → o Império Da Yu estará pacificado
+- Cap. 653 [frase] pudessem cavalgar para Chang'an → pudessem entrar a cavalo em Chang'an
+- Cap. 653 [frase] reunirem soldados para se prepararem para avançar → reunirem os soldados para se prepararem para partir
+- Cap. 653 [frase] Niu Ben imediatamente submeteu as muralhas e o portão do Passo Hulao a um bombardeio de artilharia impiedoso → Niu Ben imediatamente bombardeou impiedosamente as muralhas e o portão do Passo Hulao
+- Cap. 653 [frase] o Rei de Zhao comprometerá quase todas as forças de elite de Zhao → o Rei de Zhao empenhara quase todas as forças de elite de Zhao
+- Cap. 653 [frase] quando Chang'an foi rompida → quando Chang'an caiu
+- Cap. 653 [frase] O general do Passo Hulao nunca vira tal formação → O general do Passo Hulao nunca vira tal demonstração de força
+- Cap. 653 [frase] Sendo capaz de implorar misericórdia ao Rei de Zhao, o comandante do Passo Hulao naturalmente também podia implorar misericórdia a Niu Ben → Se pudera implorar misericórdia ao Rei de Zhao, o comandante do Passo Hulao naturalmente também podia implorá-la a Niu Ben
+- Cap. 653 [frase] Na quarta salva de fogo de canhão → Na quarta salva de artilharia
+- Cap. 653 [frase] Chen Guodong, você é bastante oportunista → Chen Guodong, você é um oportunista e tanto
+- Cap. 653 [frase] Luo Hong estava familiarizado com o general do Passo Hulao → Luo Hong conhecia bem o general do Passo Hulao
+- Cap. 653 [frase] imediatamente assumiu um comportamento subserviente → imediatamente assumiu uma postura subserviente
+- Cap. 653 [frase] embora este subordinado servisse no acampamento de Zhao → embora este subordinado servisse no exército de Zhao
+- Cap. 653 [gíria] ele era um homem muito adaptável → ele era um verdadeiro camaleão
+- Cap. 653 [frase] quantas pessoas e quantas tropas há na Cidade de Luoyang? → quantos habitantes e quantos soldados há na Cidade de Luoyang?
+- Cap. 653 [frase] o povo comum da Cidade de Luoyang fosse conduzido para dentro do Passo Tong → o povo comum da Cidade de Luoyang fosse levado para além do Passo Tong
+- Cap. 653 [frase] Qualquer pessoa comum que se recusou a sair foi tragicamente morta → Quem se recusou a sair foi tragicamente morto
+- Cap. 653 [frase] o Rei de Zhao espalhou a notícia de que → o Rei de Zhao fez espalhar que
+- Cap. 653 [frase] conduzirá todo o povo comum de volta a Zhao → levará todo o povo de volta para Zhao
+- Cap. 653 [frase] Como este sujeito é diferente de Dong Zhuo? → Em que esse sujeito difere de Dong Zhuo?
+- Cap. 653 [frase] Chen Guodong usava uma expressão pesarosa → Chen Guodong trazia uma expressão pesarosa
+- Cap. 653 [gíria] Você certamente fala bem → Você tem boa lábia
+- Cap. 653 [frase] não se pode sacrificar o bem maior por um pequeno ato de benevolência → não se pode sacrificar o bem maior por uma pequena benevolência
+- Cap. 653 [frase] Menos bobagem! → Chega de bobagem!
+- Cap. 653 [frase] disse Niu Ben pensativamente, já tendo formado um plano em sua mente → disse Niu Ben, que já tinha um plano em mente
+- Cap. 653 [termo] aspas retas → aspas curvas
+- Cap. 654 [frase] isso se devesse meramente à duplicidade de Chen Guodong → isso se devesse meramente ao jogo duplo de Chen Guodong
+- Cap. 654 [frase] agora eram como cães vadios → agora eram como cães sem dono
+- Cap. 654 [frase] A guerra era um assunto sério para o Estado → A guerra era um assunto de Estado da maior gravidade
+- Cap. 654 [frase] e um evento inesperado ocorresse → e algo inesperado acontecesse
+- Cap. 654 [frase] prendendo-os como bestas enjauladas → prendendo-os como feras enjauladas
+- Cap. 654 [frase] Fazendo os soldados do exército de Qingzhou vestirem a armadura tradicional do Império Da Yu → Depois de fazer os soldados do exército de Qingzhou vestirem as armaduras tradicionais do Império Da Yu
+- Cap. 654 [frase] o Rei de Zhao estava fazendo uma luta moribunda → o Rei de Zhao estava em agonia, lutando desesperadamente
+- Cap. 654 [frase] cometeria atos tão insanos neste momento → cometeria atos tão desatinados neste momento
+- Cap. 654 [frase] apenas distritos civis queimados e ruas devastadas → apenas bairros residenciais queimados e ruas devastadas
+- Cap. 654 [frase] e agora se tornou isto! → e agora está assim!
+- Cap. 654 [frase] O antigo lugar de prosperidade agora se tornou isto → O antigo lugar de prosperidade agora está assim
+- Cap. 654 [frase] enquanto Dengzhou é escassamente povoada → enquanto Dengzhou é pouco povoada
+- Cap. 654 [frase] realocar alguns deles também seria uma opção → reassentar parte deles também seria uma opção
+- Cap. 654 [frase] Só precisamos obedecer aos comandos de Sua Majestade Imperial → Só precisamos obedecer às ordens de Sua Majestade Imperial
+- Cap. 654 [frase] eles tinham todas as vantagens em tempo, terreno e apoio popular → eles tinham todas as vantagens de momento, terreno e apoio popular
+- Cap. 654 [frase] enquanto Niu Ben liderou o exército subsequente atrás → enquanto Niu Ben liderou o restante do exército atrás
+- Cap. 654 [frase] Sua estratégia desta vez era fazer Chen Guodong enganar para abrir o portão da cidade do Passo Tong → Sua estratégia desta vez era fazer Chen Guodong ludibriar a guarnição para que abrisse o portão do Passo Tong
+- Cap. 654 [frase] as tropas subsequentes atacariam rapidamente → as tropas de retaguarda atacariam rapidamente
+- Cap. 654 [frase] Chen Guodong e Ye Qingyun chegaram sob o Passo Tong → Chen Guodong e Ye Qingyun chegaram diante do Passo Tong
+- Cap. 654 [frase] se Chen Guodong ousasse fazer truques → se Chen Guodong ousasse tentar algum truque
+- Cap. 654 [frase] uma figura que parecia um general defensor apareceu na muralha → a figura de um general da guarnição apareceu na muralha
+- Cap. 654 [frase] Sun Lirong, um confidente de confiança do Rei de Zhao → Sun Lirong, um homem de confiança do Rei de Zhao
+- Cap. 654 [frase] Ele disse bajuladoramente → Ele disse, bajulando
+- Cap. 654 [frase] deixe este irmão mais novo entrar → deixe este seu irmão entrar
+- Cap. 654 [frase] para evitar que espiões se misturem no Passo Tong → para evitar que espiões se infiltrem no Passo Tong
+- Cap. 654 [frase] Para ser franco com você, Irmão Sun → Sendo franco, Irmão Sun
+- Cap. 654 [frase] Este irmão mais novo resistiu por um dia, mas simplesmente não conseguiu resistir → Este seu irmão resistiu por um dia, mas simplesmente não conseguiu segurar a posição
+- Cap. 654 [frase] afirmou Chen Guodong honestamente → respondeu Chen Guodong com franqueza
+- Cap. 654 [frase] começou a amaldiçoar o Rei de Zhao interiormente → começou a amaldiçoar o Rei de Zhao em pensamento
+- Cap. 654 [frase] ele rangeu os dentes de ódio → ele cerrou os dentes de ódio
+- Cap. 654 [frase] Sun Lirong disse languidamente → Sun Lirong disse com displicência
+- Cap. 654 [frase] O segundo plano era atacar com força → O segundo plano era atacar à força
+- Cap. 654 [frase] deu a Ye Qingyun um olhar tranquilizador → deu a Ye Qingyun um olhar de quem pede calma
+- Cap. 654 [frase] este irmão mais novo não se importa → este seu irmão não se importa
+- Cap. 654 [frase] conhecida por frequentemente desviar o pagamento militar → conhecida por frequentemente desviar o soldo dos soldados
+- Cap. 654 [frase] também para tentar Sun Lirong a abrir o passo → também para seduzir Sun Lirong a abrir o passo
+- Cap. 654 [frase] escoltasse o povo comum de Luoyang para Zhao → conduzisse o povo comum de Luoyang para Zhao
+- Cap. 654 [frase] era melhor coletar mais prata antes de voltar → era melhor juntar mais prata antes de voltar
+- Cap. 654 [frase] Seus olhos se moveram. Sun Lirong disse → Seus olhos se estreitaram, calculistas. Sun Lirong disse
+- Cap. 654 [frase] Mais de um milhão de taéis pelo menos → Pelo menos mais de um milhão de taéis
+- Cap. 654 [termo] aspas retas → aspas curvas
+- Cap. 655 [frase] pensava em como apreender essa prata → pensava em como tomar essa prata para si
+- Cap. 655 [frase] Chen Guodong ainda usava um sorriso bajulador, enquanto um brilho frio cintilava nos olhos de Ye Qingyun → Chen Guodong ainda mantinha um sorriso bajulador, enquanto um brilho frio passou pelos olhos de Ye Qingyun
+- Cap. 655 [frase] suas habilidades de combate corpo a corpo nunca ficaram para trás → suas habilidades de combate corpo a corpo nunca foram negligenciadas
+- Cap. 655 [frase] o temperamento da guerra os tornara experientes → a têmpera da guerra os tornara experientes
+- Cap. 655 [frase] Cada movimento era desprovido de floreios inúteis → Cada movimento era sem floreios inúteis
+- Cap. 655 [frase] eles foram empurrados para trás repetidamente → eles foram forçados a recuar passo a passo
+- Cap. 655 [frase] Ye Qingyun acendeu um sinalizador → Ye Qingyun acendeu um sinal luminoso
+- Cap. 655 [frase] Niu Ben viu os fogos de artifício da direção do Passo Tong → Niu Ben viu o sinal luminoso na direção do Passo Tong
+- Cap. 655 [frase] Vocês dois liderem a cavalaria para reforçar imediatamente! → Vocês dois liderem a cavalaria como reforço, imediatamente!
+- Cap. 655 [frase] Niu Ben então liderou o exército principal para seguir de perto atrás → Niu Ben então liderou o exército principal para segui-los de perto
+- Cap. 655 [frase] Ye Qingyun controlara com sucesso o portão da cidade → Ye Qingyun já controlava o portão da cidade
+- Cap. 655 [frase] Eles já foram derrotados → Eles já foram dispersados
+- Cap. 655 [frase] não havia razão para não conseguir capturá-lo → não havia como não tomá-lo
+- Cap. 655 [frase] para eliminar ainda mais o exército de Zhao restante no passo → para eliminar o restante do exército de Zhao no passo
+- Cap. 655 [frase] Espero que vocês dois possam emprestar seu total apoio → Espero que vocês dois deem total apoio
+- Cap. 655 [frase] agora tinham o Exército da Expedição ao Oeste em alta estima → agora tinham o Exército da Expedição ao Oeste em alta conta
+- Cap. 655 [frase] Apenas dê as ordens, General → É só dar as ordens, General
+- Cap. 655 [frase] o fator mais importante foi o problema com a guarnição do Passo Tong → o fator mais importante foi a fraqueza da guarnição do Passo Tong
+- Cap. 655 [frase] o Passo Tong podia guarnecer pelo menos cem mil soldados → o Passo Tong podia abrigar uma guarnição de pelo menos cem mil soldados
+- Cap. 655 [frase] reuniu seus generais para formular um plano → reuniu seus generais para traçar um plano
+- Cap. 655 [frase] liderassem a cavalaria diretamente para Chang'an primeiro → levassem a cavalaria direto a Chang'an, na frente
+- Cap. 655 [frase] eles deveriam aproveitar a oportunidade para assediar → eles deveriam aproveitar para hostilizar o inimigo
+- Cap. 655 [frase] ainda não conseguissem ver a situação claramente → ainda não conseguissem enxergar a situação com clareza
+- Cap. 655 [gíria] seria a gota final que quebraria as costas do Rei de Zhao → seria a gota d'água que faria o copo transbordar para o Rei de Zhao
+- Cap. 655 [frase] a atmosfera pacífica em Chang'an gradualmente se tornara um tanto sinistra → o clima de paz em Chang'an gradualmente se tornara um tanto sombrio
+- Cap. 655 [coerência] Pai Rei → Pai Imperial
+- Cap. 655 [frase] o exército de Qi está se aproximando ferozmente → o exército de Qi está avançando com ímpeto
+- Cap. 655 [frase] Chang'an não é um lugar para ficar por muito tempo → Chang'an não é lugar para permanecer
+- Cap. 655 [frase] Por que não saqueamos a riqueza e levamos o povo comum de volta? → Por que não saqueamos as riquezas e levamos o povo conosco?
+- Cap. 655 [frase] acariciava as cerâmicas requintadas no estudo com paixão → acariciava com fascínio as peças de cerâmica requintadas do estudo
+- Cap. 655 [frase] porcelanas de forno oficial → porcelanas dos fornos oficiais
+- Cap. 655 [frase] por que eu estaria em tal estado lamentável agora! → por que eu estaria em tal situação lamentável agora!
+- Cap. 655 [frase] Zhao Yuanliang naturalmente transferiu completamente a culpa pela derrota no Passo Juyong → Zhao Yuanliang naturalmente jogou toda a culpa pela derrota no Passo Juyong nos outros
+- Cap. 655 [frase] ele era ganancioso pela vida e temia a morte → ele era apegado à vida e temia a morte
+- Cap. 655 [frase] Sua viagem anterior a Qingzhou lhe deixou apreensão persistente → Sua viagem anterior a Qingzhou lhe deixara um medo persistente
+- Cap. 655 [frase] Mas Wang Xi estar preso está bem → Mas Wang Xi pode continuar preso
+- Cap. 655 [frase] Você tem alguma lógica aí → Você tem razão
+- Cap. 655 [frase] para expiar seus pecados com serviço meritório → para se redimir com serviços meritórios
+- Cap. 655 [frase] Zhao Yuanliang respirou um pouco aliviado → Zhao Yuanliang soltou um suspiro de alívio
+- Cap. 655 [frase] Este não é um lugar para ficar por muito tempo, afinal → Este não é lugar para permanecer, afinal
+- Cap. 655 [frase] um vislumbre de esperança ainda persistia em seu coração → um fio de esperança ainda persistia em seu coração
+- Cap. 655 [frase] realoque à força o povo comum para Yuanzhou → transfira à força o povo comum para Yuanzhou
+- Cap. 655 [frase] havia apenas seu próprio poder real → havia apenas seu próprio poder régio
+- Cap. 655 [frase] Zhao Yuanliang se alegrou interiormente → Zhao Yuanliang exultou por dentro
+- Cap. 655 [frase] em seu próprio estado feudal → em seu próprio feudo
+- Cap. 655 [frase] Zhao Yuanliang riu simultaneamente → Zhao Yuanliang também riu
+- Cap. 655 [frase] o triunfo dele e do Rei de Zhao chegou a um fim abrupto no dia seguinte → o triunfo dele e do Rei de Zhao terminou abruptamente no dia seguinte
+- Cap. 655 [termo] aspas retas → aspas curvas
+- Cap. 656 [coerência] exércitos privados → exércitos particulares
+- Cap. 656 [coerência] exército privado → exército particular
+- Cap. 656 [coerência] Pai Rei → Pai Imperial
+- Cap. 656 [coerência] nossos membros do clã nos Guardas Imperiais → nossos membros do clã na Guarda Imperial
+- Cap. 656 [coerência] Os Guardas Imperiais do Rei de Zhao → A Guarda Imperial do Rei de Zhao
+- Cap. 656 [coerência] outra unidade dos Guardas Imperiais entrou na cidade → outra unidade da Guarda Imperial entrou na cidade
+- Cap. 656 [coerência] também há cinquenta mil Guardas Imperiais na cidade. Esses Guardas Imperiais se rebelaram → também há cinquenta mil homens da Guarda Imperial na cidade. Essa Guarda Imperial se rebelara
+- Cap. 656 [coerência] acampamento dos Guardas Imperiais → acampamento da Guarda Imperial
+- Cap. 656 [coerência] notícias da rendição dos Guardas Imperiais → notícias da rendição da Guarda Imperial
+- Cap. 656 [gíria] O Rei de Zhao agora está no fim da corda → O Rei de Zhao agora está no fim da linha
+- Cap. 656 [frase] Se ainda permanecermos à margem neste momento → Se ainda ficarmos de fora neste momento
+- Cap. 656 [frase] Chang'an é a fundação de nossas famílias poderosas → Chang'an é a base de nossas famílias poderosas
+- Cap. 656 [frase] você e eu seremos como cães sem lar → você e eu seremos como cães sem dono
+- Cap. 656 [frase] para instigar um levante → para promover um levante
+- Cap. 656 [frase] Por que Sun Lirong não enviou ninguém para entregar notícias? → Por que Sun Lirong não enviou ninguém para trazer notícias?
+- Cap. 656 [frase] e os mosqueteiros chegariam sequencialmente → e os mosqueteiros chegariam em seguida
+- Cap. 656 [frase] Reúna imediatamente o exército e massacre a cidade → Reúna imediatamente o exército para massacrar a cidade
+- Cap. 656 [frase] suas facas de açougueiro → suas lâminas
+- Cap. 656 [frase] se transformou num inferno Shura → se transformou num inferno de Shura
+- Cap. 656 [frase] sinais de fumaça subiram de toda a Cidade de Chang'an → colunas de fumaça subiram de toda a Cidade de Chang'an
+- Cap. 656 [frase] A anormalidade na Cidade de Chang'an → A movimentação anormal na Cidade de Chang'an
+- Cap. 656 [frase] As plumas de fumaça subindo os deixaram muito perplexos → As colunas de fumaça que subiam os deixaram muito perplexos
+- Cap. 656 [frase] convergiram para formar a música de fundo da Cidade de Chang'an → convergiram para formar a trilha sonora da Cidade de Chang'an
+- Cap. 656 [frase] A barbaridade da natureza humana foi totalmente exibida pelos soldados → A barbárie humana se manifestou por completo nos soldados
+- Cap. 656 [frase] irromperam de um bairro civil e mergulharam em outro → irromperam de um bairro residencial e invadiram outro
+- Cap. 656 [frase] foram derrubados pelos soldados do exército de Zhao → foram abatidos pelos soldados do exército de Zhao
+- Cap. 656 [frase] continuava seu massacre em direção à Cidade Sul → continuava seu massacre em direção à zona sul da cidade
+- Cap. 656 [frase] enviou uma porção de seu exército particular para a Cidade Norte → enviou uma porção de seu exército particular para a zona norte da cidade
+- Cap. 656 [frase] estava cheio de indignação justa → estava cheio de justa indignação
+- Cap. 656 [frase] foram firmemente empurrados para trás após uma rodada de luta → foram empurrados para trás após um primeiro embate
+- Cap. 656 [frase] diminuíam a cada batalha → diminuíam a cada embate
+- Cap. 656 [frase] cavalaria vestida em couraças branco-prateadas → cavalaria vestida com couraças prateadas
+- Cap. 656 [frase] foi cortado pelo meio pela cavalaria de Qingzhou, como água encontrando pedra dura → foi partido ao meio pela cavalaria de Qingzhou, como água contra pedra dura
+- Cap. 656 [frase] extremamente habilidosos em lidar com cavalos → extremamente habilidosos na montaria
+- Cap. 656 [frase] instantaneamente se tornaram cordeiros para serem abatidos → instantaneamente se tornaram cordeiros para o abate
+- Cap. 656 [frase] foram conduzidos pela cavalaria e fugiram em direção à Cidade Sul → foram empurrados pela cavalaria e fugiram em direção à zona sul da cidade
+- Cap. 656 [frase] Depois que a cavalaria estabeleceu um ponto de apoio → Depois que a cavalaria firmou posição
+- Cap. 656 [frase] Um peso saiu do coração de Ge Yiren → Um peso saiu dos ombros de Ge Yiren
+- Cap. 656 [frase] Ge Yiren diretamente afirmou seu nome → Ge Yiren disse diretamente seu nome
+- Cap. 656 [frase] Você é o Ge Yiren que nos enviou a inteligência? → Você é o Ge Yiren que nos enviou as informações?
+- Cap. 656 [gíria] este Ge Yiren era uma velha raposa astuta → este Ge Yiren era uma velha raposa
+- Cap. 656 [frase] A expressão de Qi Guangyi suavizou → A expressão de Qi Guangyi se abrandou
+- Cap. 656 [frase] General Qi, não sou sem talento → General Qi, não me falta talento
+- Cap. 656 [frase] certamente pedirei mérito para o Senhor Ge → certamente pedirei uma recompensa para o Senhor Ge
+- Cap. 656 [frase] Eu, seu velho servo, detenho prestígio considerável → Eu, seu velho servo, tenho prestígio considerável
+- Cap. 656 [frase] posso reunir mais alguns ajudantes para o General → posso reunir mais alguns reforços para o General
+- Cap. 656 [frase] estavam ansiosas para mudar de lealdade e ganhar mérito → estavam ansiosas para mudar de lado e acumular méritos
+- Cap. 656 [frase] Conceder a essas pessoas algum mérito não era grande coisa → Conceder a essas pessoas algum mérito não era problema
+- Cap. 656 [frase] Ele ordenou que seus homens cercassem o portão da cidade → Ele ordenou que seus homens guardassem o portão da cidade
+- Cap. 656 [termo] aspas retas → aspas curvas
+- Cap. 657 [gíria] O Rei de Zhao agora é como uma tartaruga numa jarra → O Rei de Zhao agora está encurralado como uma tartaruga num pote
+- Cap. 657 [frase] levando à destituição generalizada → levando à miséria generalizada
+- Cap. 657 [frase] Por seu poder real, o Rei de Zhao enlouquecera → Por seu poder régio, o Rei de Zhao enlouquecera
+- Cap. 657 [coerência] liderando seus exércitos privados para agir como agentes internos → liderando seus exércitos particulares para agir por dentro
+- Cap. 657 [frase] Ele é uma besta! → Ele é uma fera!
+- Cap. 657 [frase] poderiam retornar aos seus próprios estados feudais → poderiam retornar aos seus próprios feudos
+- Cap. 657 [frase] Eles carregavam pães achatados e ofereciam água limpa → Eles carregavam pães e ofereciam água limpa
+- Cap. 657 [frase] o povo comum é a fundação do mundo → o povo comum é o alicerce do mundo
+- Cap. 657 [frase] teremos soldados e comida onde quer que vamos → teremos soldados e comida onde quer que formos
+- Cap. 657 [frase] Parece que isso realmente não é falso → Parece que isso é realmente verdade
+- Cap. 657 [frase] esta agitação civil que varrera todo o Império Da Yu → esta turbulência que varrera todo o Império Da Yu
+- Cap. 657 [frase] Eles prepararam artilharia e mosquetes para enterrar as forças do Rei de Zhao → Eles prepararam artilharia e mosquetes para aniquilar as forças do Rei de Zhao
+- Cap. 657 [frase] disse Luo Xin, abaixando seu telescópio a quinhentos metros de distância → disse Luo Xin, baixando o telescópio, a quinhentos metros de distância
+- Cap. 657 [coerência] no comando do assalto à cidade → no comando do assalto ao palácio interno
+- Cap. 657 [gíria] Precisamos ser educados com o Rei de Zhao? → Precisamos ter cerimônia com o Rei de Zhao?
+- Cap. 657 [frase] a torre do portão principal desmoronou diretamente → a torre do portão principal desmoronou de vez
+- Cap. 657 [frase] Quando uma área desmoronada de cem metros apareceu diante dele → Quando uma brecha de cem metros se abriu diante dele
+- Cap. 657 [frase] Luo Hong sempre comandava seus soldados para completar uma salva → Luo Hong sempre ordenava uma salva
+- Cap. 657 [frase] das técnicas regulares de combate com baioneta → das técnicas padronizadas de combate com baioneta
+- Cap. 657 [frase] Com sua vantagem em contínua expansão, Luo Hong liderou com sucesso seus soldados para capturar o palácio interno → Com sua vantagem crescente, Luo Hong conseguiu capturar o palácio interno com seus soldados
+- Cap. 657 [termo] aspas retas → aspas curvas
+- Cap. 656 [coerência] Avenida do Pássaro Vermelhão → Avenida Zhuque
+- Cap. 658 [frase] O sangue se reunia em riachos, e o ar estava cheio de um espesso cheiro de sangue → O sangue corria em riachos, e o ar estava cheio de um forte cheiro de sangue
+- Cap. 658 [frase] irrompeu no Salão Chengqing como um deus do massacre → irrompeu no Salão Chengqing como um deus da matança
+- Cap. 658 [frase] agarrou-o da cadeira do dragão e o jogou para baixo → arrancou-o do trono do dragão e o atirou ao chão
+- Cap. 658 [frase] um toque de desolação de repente entrou em sua voz → um tom de desolação de repente surgiu em sua voz
+- Cap. 658 [frase] a tristeza no coração de Luo Hong se tornou mais espessa → a angústia no coração de Luo Hong se aprofundou
+- Cap. 658 [frase] assuntos importantes estavam em mãos, então ele não ousou demorar → havia assuntos urgentes, então ele não ousou demorar
+- Cap. 658 [frase] Sem que eles soubessem, um toque de pés de galinha aparecera em seu belo rosto → Sem que percebessem, rugas haviam aparecido em seu belo rosto
+- Cap. 658 [frase] Ela olhou vagamente para Luo Hong → Ela olhou para Luo Hong com olhar vazio
+- Cap. 658 [frase] as flutuações emocionais da Imperatriz Zhao se tornaram ainda mais aparentes → as emoções da Imperatriz Zhao se tornaram ainda mais evidentes
+- Cap. 658 [frase] Sou eu quem permitiu que o Império Da Yu se tornasse isto → Fui eu quem permitiu que o Império Da Yu chegasse a isto
+- Cap. 658 [gíria] Como diz o ditado, 'sem destruição, não pode haver construção' → Como diz o ditado, 'sem destruição, não há construção'
+- Cap. 658 [gíria] Uma montanha não pode conter dois tigres, e o mundo não pode ter dois mestres → Uma montanha não comporta dois tigres, e o mundo não pode ter dois soberanos
+- Cap. 658 [gíria] Vossa Majestade, pense três vezes → Vossa Majestade, pense bem
+- Cap. 658 [frase] O Imperador não levantará a mão contra o Décimo Terceiro Príncipe → O Imperador não fará mal ao Décimo Terceiro Príncipe
+- Cap. 658 [frase] Rebelião é um crime que implica toda a família → Rebelião é um crime que envolve toda a família
+- Cap. 658 [frase] O corpo da Imperatriz Zhao instantaneamente congelou → O corpo da Imperatriz Zhao paralisou
+- Cap. 658 [frase] Os olhos de Luo Hong se moveram → Os olhos de Luo Hong brilharam
+- Cap. 658 [frase] Não havia mais pessoas para capturar no palácio → Não havia mais ninguém a capturar no palácio
+- Cap. 658 [frase] Não é conveniente para mim lidar com eles → Não cabe a mim decidir sobre eles
+- Cap. 658 [frase] tais assuntos não eram algo em que ele pudesse estar envolvido → tais assuntos não eram da alçada dele
+- Cap. 658 [frase] Apenas dê suas ordens, General → É só dar as ordens, General
+- Cap. 658 [frase] O Estado de Zhao agora existe apenas no nome → O Estado de Zhao agora existe só no nome
+- Cap. 658 [frase] O Imperador quer que avancemos com nossa vitória → O Imperador quer que aproveitemos a vitória para avançar
+- Cap. 658 [frase] decidi deixar você liderar independentemente o exército → decidi deixar você liderar o exército por conta própria
+- Cap. 658 [frase] Obrigado por sua orientação, General → Obrigado pela confiança, General
+- Cap. 658 [frase] Seu pai é meu amigo próximo, então é justo que eu cuide de vocês, irmãos → Seu pai é meu amigo íntimo, então é natural que eu cuide de vocês, irmãos
+- Cap. 658 [frase] não serei capaz de cobri-lo diante do Imperador → não serei capaz de protegê-lo diante do Imperador
+- Cap. 658 [frase] ele refocalizou seu olhar no mapa diante dele → ele voltou o olhar para o mapa diante dele
+- Cap. 658 [frase] o Estado de Zhao agora era deles para tomar → o Estado de Zhao agora estava ao alcance deles
+- Cap. 658 [frase] o propósito desta retirada era focar em lidar com o Império Da Yu → o propósito desta retirada era concentrar-se em enfrentar o Império Da Yu
+- Cap. 658 [frase] Esta era uma raça muito selvagem, e o mais importante, cada pessoa nesta raça era um soldado → Era um povo muito selvagem e, o mais importante, cada pessoa desse povo era um soldado
+- Cap. 658 [termo] aspas retas → aspas curvas
+- Cap. 659 [coerência] via estação de correio ontem → via estação de correios ontem
+- Cap. 659 [gíria] a notícia da captura do Rei de Zhao imediatamente agitou mil ondas → a notícia da captura do Rei de Zhao imediatamente causou grande agitação
+- Cap. 659 [frase] o Império Da Yu alcançara uma unificação superficial → o Império Da Yu alcançara a unificação, ao menos na superfície
+- Cap. 659 [coerência] o Príncipe de Yong → o Príncipe Yong
+- Cap. 659 [coerência] e o Rei de Shu → e o Príncipe de Shu
+- Cap. 659 [frase] o exército lá fora consumiu muito → o exército em campanha consumiu muitos recursos
+- Cap. 659 [termo] ele recrutara trezentos e noventa mil homens fortes para transportar grãos → ele recrutara trezentos e noventa mil carregadores para transportar grãos
+- Cap. 659 [termo] e esses homens fortes também precisavam de comida e suprimentos → e esses carregadores também precisavam de comida e suprimentos
+- Cap. 659 [frase] Sem homens fortes em casa → Sem os homens em casa
+- Cap. 659 [frase] e as terras reais a oeste de Yunzhou → e as terras da coroa a oeste de Yunzhou
+- Cap. 659 [coerência] o saque e a guerra pelos três príncipes fizeram o povo comum nestas áreas se deslocar → o saque e a guerra dos três reis deixaram o povo comum nestas áreas desabrigado
+- Cap. 659 [frase] Os governadores prefeiturais servindo em várias prefeituras e condados, pelo contrário, submeteram memoriais a ele, solicitando fundos e provisões para aliviar as vítimas do desastre → Os prefeitos em exercício nas várias prefeituras e condados, pelo contrário, enviaram memoriais a ele, solicitando fundos e provisões para socorrer as vítimas
+- Cap. 659 [frase] agora que o escopo do governo se expandira para todo o norte, era realmente como água fluindo para o mar → agora que o âmbito do governo se expandira para todo o norte, era realmente como água despejada no mar
+- Cap. 659 [frase] Xiao Ming pronunciou duas palavras → Xiao Ming disse apenas
+- Cap. 659 [frase] retornarem aos seus respectivos estados feudais, caso contrário meu tesouro imperial será drenado por eles → retornarem aos seus respectivos feudos, caso contrário meu tesouro imperial será esvaziado por eles
+- Cap. 659 [frase] Todos os oficiais mostraram sorrisos impotentes ao ouvir isso → Todos os oficiais mostraram sorrisos sem jeito ao ouvir isso
+- Cap. 659 [frase] foram muito ativos na guerra → empenharam-se muito na guerra
+- Cap. 659 [gíria] seu território agora era pobre como sujeira → seu território agora era pobre de dar dó
+- Cap. 659 [frase] O Príncipe de Huainan não estava extorquindo-os de propósito. O estado de Huainan era originalmente um estado feudal de segunda classe com talento e recursos financeiros limitados → O Príncipe de Huainan não estava extorquindo a corte de propósito. Huainan era originalmente um feudo de segunda categoria, com quadros e recursos financeiros limitados
+- Cap. 659 [frase] a cadeia comercial no norte estava quebrada → a rede comercial no norte fora rompida
+- Cap. 659 [frase] a manutenção dos lucros da Câmara de Comércio dependia → a sustentação dos lucros da Câmara de Comércio dependia
+- Cap. 659 [frase] O número de grandes e pequenos oficiais necessários → O número de oficiais de todos os escalões necessários
+- Cap. 659 [frase] para gerenciar esses lugares para mim e restaurar os meios de subsistência do povo → para administrar esses lugares por mim e restaurar a vida do povo
+- Cap. 659 [frase] o Império Da Yu tem defesa suficiente, mas ofensiva insuficiente → o Império Da Yu tem força defensiva suficiente, mas ofensiva insuficiente
+- Cap. 659 [frase] mas esses oficiais e famílias poderosas podem ser confiáveis? → mas esses oficiais e famílias poderosas são confiáveis?
+- Cap. 659 [frase] aqueles estrategistas todos gritaram por rendição → aqueles estrategistas todos defenderam a rendição
+- Cap. 659 [frase] esses oficiais deviam ser selecionados e escolhidos, tentando manter os oficiais excelentes e enviar os corruptos para casa → esses oficiais deviam ser triados, mantendo os bons oficiais e mandando os corruptos de volta para casa
+- Cap. 659 [frase] tive alguma compreensão dos oficiais em várias partes do Império Da Yu → conheci bem os oficiais de várias partes do Império Da Yu
+- Cap. 659 [frase] disse Fei Ji ativamente → disse Fei Ji, oferecendo-se
+- Cap. 659 [frase] O Ancião Fei sempre esteve desinteressado → O Ancião Fei sempre se manteve alheio
+- Cap. 659 [frase] Pang Yukun estava cauteloso em seu coração → Pang Yukun ficou em alerta
+- Cap. 659 [frase] ele temia que Fei Ji novamente reunisse um grande número de oficiais para si → ele temia que Fei Ji novamente angariasse um grande número de oficiais para si
+- Cap. 659 [frase] Estou disposto a compartilhar o fardo com o Ancião Fei → Estou disposto a dividir o fardo com o Ancião Fei
+- Cap. 659 [frase] Os olhos de Xiao Ming varreram para frente e para trás entre os dois → O olhar de Xiao Ming passou de um para o outro
+- Cap. 659 [frase] será conjuntamente redigido por vocês dois → será elaborado em conjunto por vocês dois
+- Cap. 659 [frase] Sentindo o impacto desta rebelião dos senhores feudais, decidi aprender com as reformas do poderoso Qin → Diante do impacto desta rebelião dos senhores feudais, decidi aprender com as reformas do Estado de Qin
+- Cap. 659 [termo] aspas retas → aspas curvas
+- Cap. 660 [frase] O propósito original da Academia Bowen era fornecer talentos para o antigo estado feudal → O propósito original da Academia Bowen era formar talentos para o antigo feudo
+- Cap. 660 [frase] tornando-a ampla, mas sem foco → tornando-a abrangente, mas dispersa
+- Cap. 660 [frase] o Império Da Yu atualmente carece de governança eficaz sobre a Academia Bowen → o Império Da Yu atualmente carece de controle eficaz sobre a Academia Bowen
+- Cap. 660 [frase] Fei Ji e outros não tinham opinião → Fei Ji e outros não tinham o que dizer
+- Cap. 660 [frase] meu estado feudal era pequeno, e menos talentos eram necessários, então a Academia Bowen ser um pouco casual não importava → meu feudo era pequeno, e menos talentos eram necessários, então a Academia Bowen funcionar de modo informal não importava
+- Cap. 660 [frase] este assunto deve ser colocado na agenda. Este é o segundo item da reforma → este assunto deve entrar na pauta. Este é o segundo ponto da reforma
+- Cap. 660 [frase] mas precisava fazer algumas perguntas para esclarecimento → mas precisava fazer algumas perguntas para se esclarecer
+- Cap. 660 [frase] em vez disso, focaria em vários conhecimentos únicos → em vez disso, focaria nos diversos conhecimentos especializados
+- Cap. 660 [frase] O oficial principal deste Ministério da Educação será chamado de 'Comissário Acadêmico' → O dirigente máximo deste Ministério da Educação será chamado de 'Comissário Acadêmico'
+- Cap. 660 [frase] abolir os estados feudais e estabelecer províncias → abolir os feudos e estabelecer províncias
+- Cap. 660 [frase] assim como a conquista dos seis estados pelo Imperador Qin Shi Huang, o povo comum nestes lugares ainda retinha seus hábitos do período do estado feudal → assim como na conquista dos seis reinos por Qin Shi Huang, o povo comum nestes lugares ainda retinha seus costumes do tempo dos feudos
+- Cap. 660 [frase] O antigo território de Yan estabeleceria a Província de Bozhou, com Bozhou como seu centro governando as dez prefeituras de Yan → O antigo território de Yan se tornaria a Província de Bozhou, centrada em Bozhou e administrando as dez prefeituras de Yan
+- Cap. 660 [frase] os passos de reforma de Xiao Ming eram simplesmente grandiosos demais → os passos de reforma de Xiao Ming eram simplesmente ousados demais
+- Cap. 660 [frase] Sei que Vossa Majestade está ansioso pela reforma, mas o norte ainda não está estável. Se avançarmos precipitadamente → Sei que Vossa Majestade está ansiosa por reformar, mas o norte ainda não está estável. Se a impusermos precipitadamente
+- Cap. 660 [frase] vocês, meus amados ministros, nutrem dúvidas sobre a reforma → vocês, meus ministros, nutrem dúvidas sobre a reforma
+- Cap. 660 [gíria] Para vocês, ver é crer para provar que a reforma está correta → Para vocês, só vendo para crer que a reforma está correta
+- Cap. 660 [frase] O sucesso ou fracasso dependerá unicamente da ascensão e queda da Província de Qingzhou → O sucesso ou fracasso será julgado pelo destino da Província de Qingzhou
+- Cap. 660 [frase] porque o Império Da Yu não fora esmagado por civilizações avançadas, os oficiais atualmente careciam de entusiasmo pela reforma → porque o Império Da Yu não fora esmagado por uma civilização avançada, os oficiais atualmente não tinham entusiasmo pela reforma
+- Cap. 660 [frase] a Europa não teria buscado reforma e emergido da Idade Média → a Europa não teria buscado reforma e saído da Idade Média
+- Cap. 660 [frase] por que nações contemporâneas constantemente criam conflitos internacionais e escolhem inimigos imaginários → por que as nações modernas constantemente criam conflitos internacionais e escolhem inimigos imaginados
+- Cap. 660 [frase] definitivamente se reformaria e o imitaria com todas as suas forças → definitivamente se reformaria e o imitaria com todo o empenho
+- Cap. 660 [frase] isso daria àqueles oficiais que se opunham à reforma uma compreensão clara → isso daria àqueles oficiais que se opunham à reforma uma noção clara
+- Cap. 660 [coerência] Vossa Majestade é sábio → Vossa Majestade é sábia
+- Cap. 660 [frase] Desta vez, seu plano foi implementado com sucesso → Desta vez, seu plano fora aprovado
+- Cap. 660 [frase] semelhante aos passos da reforma e abertura contemporâneas: primeiro, delinear uma porção da região para um projeto-piloto → semelhante aos passos da reforma e abertura modernas: primeiro, delimitar uma parte da região para um projeto-piloto
+- Cap. 660 [frase] era propícia à supervisão focada, e ao mesmo tempo, este lugar tinha de ter a base para a reforma → era propícia à supervisão concentrada e, ao mesmo tempo, este lugar tinha de ter a base necessária para a reforma
+- Cap. 660 [frase] seu antigo estado feudal era o mais adequado → seu antigo feudo era o mais adequado
+- Cap. 660 [frase] Reportem quaisquer assuntos cedo, caso contrário, enrolem a tela e encerrem a corte → Quem tiver assuntos a apresentar, que o faça; caso contrário, encerra-se a corte
+- Cap. 660 [frase] o Imperador lançara coisas incríveis demais → o Imperador apresentara propostas espantosas demais
+- Cap. 660 [coerência] saíram pela porta lateral do salão do conselho → saíram pela porta lateral do Salão de Deliberação Política
+- Cap. 660 [termo] aspas retas → aspas curvas
+- Cap. 660 [frase] O antigo Estado de Wei seria estabelecido como Província de Jinling, com a Província de Jinling governando as treze antigas prefeituras do território de Wei, e então prefeituras governando condados → O antigo Estado de Wei se tornaria a Província de Jinling, administrando as treze antigas prefeituras do território de Wei, com as prefeituras administrando os condados
+- Cap. 660 [frase] Os oficiais comemoraram: “Vida longa!” → Os oficiais aclamaram: “Longa vida a Vossa Majestade!”
+- Cap. 661 [frase] Ondas de calor rolantes rugiam através da oficina de aço → Ondas de calor rugiam pela oficina de aço
+- Cap. 661 [frase] para fornecer um caminho de corrida para os vagões de mina → para fornecer um caminho de rolamento para os vagões de mina
+- Cap. 661 [gíria] estivesse na verdade jogando um jogo duplo → estivesse na verdade fazendo jogo duplo
+- Cap. 661 [frase] A coisa mais impotente era que ele estava disposto, mas sem poder agora → O mais frustrante era que ele queria agir, mas não podia agora
+- Cap. 661 [frase] saquear a riqueza do Rei de Chu através do comércio comercial → drenar a riqueza do Rei de Chu através do comércio
+- Cap. 661 [frase] não seria tarde demais para ele promovê-las a outros lugares → não seria tarde demais para ele estender o modelo a outros lugares
+- Cap. 661 [coerência] Departamento de Maquinaria → Departamento de Engenharia
+- Cap. 661 [frase] Disperse as formalidades → Dispensadas as formalidades
+- Cap. 661 [frase] A linha de produção para trilhos de locomotiva a vapor foi colocada atrás → A linha de produção para trilhos de locomotiva a vapor ficou para depois
+- Cap. 661 [frase] Xiao Ming disse. Agora que ele propusera reformas → Xiao Ming refletiu. Agora que ele propusera reformas
+- Cap. 661 [frase] se deixasse esses caras descobrirem por si mesmos, eles provavelmente tomariam muitos desvios → se deixasse esses sujeitos se virarem sozinhos, eles provavelmente cometeriam muitos desvios
+- Cap. 661 [frase] Estes cinco anos de autossuficiência deram a Lin Wentao e outros → Estes cinco anos de aprendizado por conta própria deram a Lin Wentao e outros
+- Cap. 661 [frase] Lan Li diretamente levou Xiao Ming ao prédio adjacente da oficina de produção original → Lan Li levou Xiao Ming direto ao prédio anexo à oficina de produção original
+- Cap. 661 [frase] Abaixo do conversor havia sulcos para aço fundido, e o aço fundido fluía através desses sulcos → Abaixo do conversor havia canais para o aço fundido, e o aço fundido fluía por esses canais
+- Cap. 661 [frase] Na verdade, a essência dos trilhos ferroviários eram vigas em I → Na verdade, no fundo, os trilhos ferroviários eram vigas em I
+- Cap. 661 [frase] relatou Lan Li verdadeiramente a Xiao Ming → relatou Lan Li com franqueza a Xiao Ming
+- Cap. 661 [frase] uma importante base de carvão na contemporânea Província de Shandong → uma importante base de carvão na atual Província de Shandong
+- Cap. 661 [frase] O Condado de Laiwu era um lugar insignificante no Império Da Yu, escassamente povoado → O Condado de Laiwu era um lugar insignificante no Império Da Yu, pouco povoado
+- Cap. 661 [frase] Agora, este tesouro finalmente fora desenterrado → Agora, este tesouro finalmente fora descoberto
+- Cap. 661 [frase] o que poderia apoiá-lo totalmente no estabelecimento de uma mina moderna → o que poderia sustentar plenamente a instalação de uma mina moderna
+- Cap. 661 [frase] Seu sobrinho, Qian Gui, está realmente superando seus mais velhos → Seu sobrinho, Qian Gui, está realmente superando os mais velhos
+- Cap. 661 [frase] Qian Gui é ousado e pode suportar dificuldades → Qian Gui é ousado e aguenta o sofrimento
+- Cap. 661 [gíria] Nesse aspecto, eu, seu velho servo, também admito a derrota → Nesse aspecto, eu, seu velho servo, também reconheço que ele me supera
+- Cap. 661 [frase] em alguns anos, darei sua posição a ele → em alguns anos, darei o seu cargo a ele
+- Cap. 661 [frase] Xiao Ming naturalmente não estava falando da posição de eunuco, mas sim de tornar Qian Gui o oficial principal encarregado de minas e prospecção → Xiao Ming naturalmente não estava falando do cargo de eunuco, mas sim de tornar Qian Gui o principal responsável por minas e prospecção
+- Cap. 661 [frase] conectando as minas e empresas das seis prefeituras em uma área contínua → conectando as minas e os empreendimentos das seis prefeituras numa rede contínua
+- Cap. 661 [frase] Na mente de Xiao Ming, um projeto já se formara → Na mente de Xiao Ming, um plano já se formara
+- Cap. 661 [gíria] Para enriquecer, construa estradas primeiro → Para enriquecer, primeiro construa estradas
+- Cap. 661 [frase] Contanto que isso decolasse, a superação geral dos países ocidentais seria muito acelerada → Contanto que isso saísse do papel, a superação dos países ocidentais em geral seria muito acelerada
+- Cap. 661 [frase] A presença dos franceses no Império Da Yu o deixava sutilmente inquieto → A presença dos franceses no Império Da Yu o deixava um tanto inquieto
+- Cap. 661 [frase] era a razão de seu continuamente crescente senso de crise → era a razão de seu crescente senso de urgência
+- Cap. 661 [frase] sua indústria e comércio estavam apenas tropeçando → sua indústria e seu comércio avançavam aos tropeços
+- Cap. 661 [termo] aspas retas → aspas curvas
+- Cap. 661 [frase] Laiwu, nos tempos contemporâneos, era conhecida como uma “Cidade do Aço” → Laiwu, na época moderna, era conhecida como uma “Cidade do Aço”
+- Cap. 662 [frase] Boom, boom, boom → Bum, bum, bum
+- Cap. 662 [frase] combater o saque pirata de navios mercantes → combater a pilhagem de navios mercantes por piratas
+- Cap. 662 [frase] isso já era uma ocorrência rara → isso já era um fato raro
+- Cap. 662 [frase] ele comandou o navio de guerra em direção ao Reino de Sanzan → ele rumou com o navio de guerra em direção ao Reino de Sanzan
+- Cap. 662 [frase] é basicamente impossível ver qualquer coisa além de cinquenta metros → é praticamente impossível enxergar além de cinquenta metros
+- Cap. 662 [frase] Diga aos soldados para ficarem alertas e vigilantes → Diga aos soldados para ficarem atentos e vigilantes
+- Cap. 662 [frase] Fiquem alertas! → Fiquem atentos!
+- Cap. 662 [termo] convés de canhões → convés de artilharia
+- Cap. 662 [frase] eles entendiam profundamente que o oceano era como uma criança → eles sabiam muito bem que o oceano era como uma criança
+- Cap. 662 [frase] ele realizava seus deveres de rotina de acordo com os regulamentos → ele realizava suas tarefas de rotina conforme o regulamento
+- Cap. 662 [frase] As teorias de fantasmas e deuses não eram tão facilmente erradicadas, e nesta sinistra densa neblina → As crenças em fantasmas e deuses não eram tão facilmente erradicadas, e nesta neblina densa e sinistra
+- Cap. 662 [frase] um soldado no vigia do mastro de repente gritou → um soldado no posto de vigia do mastro de repente gritou
+- Cap. 662 [frase] Enquanto sua voz caía, o rugido de canhões veio da sombra escura → Mal sua voz se calou, o rugido de canhões veio da sombra escura
+- Cap. 662 [frase] o navio de guerra instantaneamente se tornou uma bagunça → o navio de guerra instantaneamente virou uma bagunça
+- Cap. 662 [frase] apenas sua marinha estava equipada com canhões → só a marinha deles estava equipada com canhões
+- Cap. 662 [frase] Esta rodada de disparos deixara o navio de guerra em estado muito lamentável, com serragem voando por toda parte → Esta salva deixara o navio de guerra em estado lamentável, com lascas de madeira voando por toda parte
+- Cap. 662 [frase] uma rodada de fogo de canhão soou do fundo do convés de artilharia → uma salva de canhão soou da parte inferior do convés de artilharia
+- Cap. 662 [frase] a sombra escura cada vez mais próxima pareceu cair em silêncio. Um vislumbre de esperança surgiu → a sombra escura cada vez mais próxima pareceu silenciar. Um fio de esperança surgiu
+- Cap. 662 [frase] repreender furiosamente qualquer capitão míope que os atacara erroneamente → xingar furiosamente o capitão cego que os atacara por engano
+- Cap. 662 [frase] Xie Yuan diretamente empurrou Ding Chang para o convés → Xie Yuan empurrou Ding Chang direto para o convés
+- Cap. 662 [frase] Xie Yuan suportou a dor da serragem atingindo-o → Xie Yuan aguentou a dor das lascas atingindo-o
+- Cap. 662 [frase] Água começou a infiltrar nas áreas do convés de artilharia atingidas por balas de canhão → Água começou a entrar pelas áreas do convés de artilharia atingidas por balas de canhão
+- Cap. 662 [frase] a bandeira pendurada no navio de guerra tinha um padrão Union Jack → a bandeira hasteada no navio de guerra tinha o desenho da Union Jack
+- Cap. 662 [frase] soldados vestindo casacos vermelhos de cauda de andorinha, sapatos de couro pretos, polainas brancas enroladas em suas panturrilhas, e chapéus pretos → soldados vestindo casacas vermelhas de abas, sapatos de couro pretos, polainas brancas nas panturrilhas e chapéus pretos
+- Cap. 662 [frase] Esta cena um tanto atordoou Xie Yuan. Ele vira algumas informações apresentando vários países do mundo → Esta cena deixou Xie Yuan atônito. Ele vira algumas informações sobre vários países do mundo
+- Cap. 662 [frase] O coração de Xie Yuan afundou → O coração de Xie Yuan apertou
+- Cap. 662 [frase] Justo quando ele estava momentaneamente atordoado → Justo quando ele estava momentaneamente distraído
+- Cap. 662 [frase] Tendo confirmado que a outra parte vinha com hostilidade → Tendo confirmado que o outro lado vinha com intenções hostis
+- Cap. 662 [frase] ordenou que os soldados se deitassem e se cobrissem → ordenou que os soldados se abaixassem e buscassem cobertura
+- Cap. 662 [frase] balas de mosquete de pederneira atingiram o navio de guerra, fazendo sons crepitantes → balas de mosquete de pederneira atingiram o navio de guerra, produzindo estalidos
+- Cap. 662 [gíria] Malditos, estão intimidando seu pai! → Malditos, estão mexendo comigo!
+- Cap. 662 [frase] Bata neles com força! → Atirem com tudo!
+- Cap. 662 [frase] e o Dreadnought revidou da mesma forma → e o Dreadnought revidou à altura
+- Cap. 662 [frase] Xie Yuan olhou atentamente para o mar circundante, mas depois de esperar um tempo, o navio de guerra britânico ainda não estava em lugar nenhum → Xie Yuan perscrutou o mar ao redor, mas depois de esperar um tempo, o navio de guerra britânico continuava sem ser visto
+- Cap. 662 [frase] As sobrancelhas de Xie Yuan franziram profundamente → A testa de Xie Yuan franziu
+- Cap. 662 [frase] imediatamente ordenou retornar ao porto → imediatamente ordenou o retorno ao porto
+- Cap. 662 [termo] aspas retas → aspas curvas
+- Cap. 662 [frase] Yue Yun às vezes falava sobre sua experiência durante sua expedição ao sul quando bebia → Yue Yun às vezes contava sua experiência durante sua expedição ao sul quando bebia
+- Cap. 662 [frase] Embora ele falasse com risos → Embora ele falasse rindo
+- Cap. 663 [frase] parece que as notícias que obtivemos dos mercadores holandeses estavam corretas → parece que as informações que obtivemos dos mercadores holandeses estavam corretas
+- Cap. 663 [frase] A atitude de Wilson em relação ao homem de meia-idade era um tanto humilde → A postura de Wilson diante do homem de meia-idade era um tanto submissa
+- Cap. 663 [frase] este lugar deveria ter sido tão ignorante quanto outros povos indígenas em outros continentes → este lugar deveria ser tão atrasado quanto os povos nativos de outros continentes
+- Cap. 663 [frase] haveria navios de guerra aqui que podem competir com nossa Grã-Bretanha? Parece que não ganhamos vantagem na troca de fogo agora mesmo → haveria navios de guerra aqui capazes de rivalizar com a nossa Grã-Bretanha? Parece que não levamos vantagem na troca de tiros de há pouco
+- Cap. 663 [frase] Meu Senhor Conde → Senhor Conde
+- Cap. 663 [frase] possui uma frota, e sua escala não é pequena → possui uma frota, e seu tamanho não é pequeno
+- Cap. 663 [frase] Encontrar-se em densa neblina, com identificação errada levando a ferimento acidental, é uma ocorrência muito normal → Encontrar-se sob neblina densa e ferir por engano devido a identificação errada é algo bem normal
+- Cap. 663 [frase] e o imperador vaidoso não o perseguirá mais → e o imperador vaidoso não levará o caso adiante
+- Cap. 663 [gíria] Estes nativos são muito arrogantes e gostam de salvar a face → Estes nativos são muito arrogantes e gostam de manter as aparências
+- Cap. 663 [frase] Os holandeses e franceses já deram um passo à frente → Os holandeses e franceses já saíram na frente
+- Cap. 663 [frase] sempre foram favorecidos pelos aristocratas europeus → sempre foram apreciados pela aristocracia europeia
+- Cap. 663 [frase] As vendas crescentes de mercadorias trouxeram lucros abundantes → As vendas aquecidas de mercadorias trouxeram lucros abundantes
+- Cap. 663 [gíria] o Império Britânico, sofrendo de doença dos olhos vermelhos → o Império Britânico, roído de inveja
+- Cap. 663 [frase] um Império Da Yu forte não estava em conformidade com seus interesses → um Império Da Yu forte não convinha aos seus interesses
+- Cap. 663 [frase] eles interiormente esperavam que houvesse um país → eles, no fundo, esperavam que houvesse um país
+- Cap. 663 [frase] este era o valor comum dos países europeus → este era o valor compartilhado pelos países europeus
+- Cap. 663 [frase] entender sua força como senhor supremo marítimo → entender sua força como potência naval dominante
+- Cap. 663 [gíria] Sua diplomacia era meramente uma estratégia de cenoura e vara. Depois, eles dariam ao Império Da Yu um pequeno doce → Sua diplomacia era meramente uma estratégia da cenoura e do porrete. Depois, eles dariam ao Império Da Yu um pequeno agrado
+- Cap. 663 [frase] Carey mostrou um sorriso → Carey sorriu
+- Cap. 663 [frase] Xie Yuan trouxe o surrado navio de guerra Dreadnought para ancorar no porto militar de Dengzhou. Não muito depois de se engajar com o navio de guerra britânico → Xie Yuan levou o avariado navio de guerra Dreadnought a ancorar no porto militar de Dengzhou. Não muito depois de travar combate com o navio de guerra britânico
+- Cap. 663 [frase] Desta vez, sendo excessivamente sensível, ele quase ordenou um bombardeio → Desta vez, por excesso de cautela, ele quase ordenou um bombardeio
+- Cap. 663 [frase] o vigia viu claramente a tempo que era seu próprio navio de guerra → o vigia percebeu a tempo que era seu próprio navio de guerra
+- Cap. 663 [frase] A aparência miserável do Dreadnought rapidamente atraiu a atenção → O estado lamentável do Dreadnought rapidamente atraiu a atenção
+- Cap. 663 [frase] Vão, vão, vão → Saiam, saiam, saiam
+- Cap. 663 [frase] Yue Yun, que nunca gostava de sofrer perdas → Yue Yun, que nunca aceitava sair perdendo
+- Cap. 663 [frase] ele só podia levar seu imediato diretamente ao escritório naval no porto militar → ele só podia levar seu imediato diretamente ao comando naval no porto militar
+- Cap. 663 [frase] O relato de Xie Yuan quase fez o cabelo de Yue Yun ficar em pé → O relato de Xie Yuan quase fez o cabelo de Yue Yun arrepiar
+- Cap. 663 [gíria] Se o Imperador soubesse disso, onde eu colocaria minha face? → Se o Imperador soubesse disso, onde eu enfiaria a cara?
+- Cap. 663 [frase] não ousei disparar indiscriminadamente → não ousei disparar sem pensar
+- Cap. 663 [frase] e a memória ainda estava fresca, então ele instintivamente nutria hostilidade em relação aos britânicos → e a lembrança ainda estava viva, então ele nutria hostilidade instintiva em relação aos britânicos
+- Cap. 663 [frase] navios de guerra britânicos eram de fato difíceis de lidar → navios de guerra britânicos eram de fato difíceis de enfrentar
+- Cap. 663 [frase] a Marinha Britânica era rica em experiência de combate → a Marinha Britânica tinha vasta experiência de combate
+- Cap. 663 [frase] esta área marítima estava bem diante dos portões do Império Da Yu → esta área marítima estava bem diante das portas do Império Da Yu
+- Cap. 663 [frase] A cabeça de Xie Yuan se retraiu → Xie Yuan encolheu a cabeça
+- Cap. 663 [frase] jogarei todos aqueles demônios de cabelo vermelho nas minas como trabalhadores → jogarei todos aqueles demônios ruivos nas minas como trabalhadores
+- Cap. 663 [frase] Yue Yun olhou para Xie Yuan novamente → Yue Yun fulminou Xie Yuan com o olhar
+- Cap. 663 [termo] Yue Yun pegou uma caneta e escreveu um memorial → Yue Yun pegou o pincel e escreveu um memorial
+- Cap. 663 [coerência] à estação de correio para ser entregue a Qingzhou → à estação de correios para ser entregue a Qingzhou
+- Cap. 663 [coerência] chegou ao estudo imperial do palácio temporário de Qingzhou → chegou ao estudo imperial do Palácio Itinerante Imperial de Qingzhou
+- Cap. 663 [frase] Xiao Ming franziu a testa, e um fogo se acendeu em seu coração → Xiao Ming franziu a testa, e a ira se acendeu em seu peito
+- Cap. 663 [frase] mas também adeptos de fomentar representantes que acreditavam ser seus próprios capangas → mas também adeptos de cultivar fantoches que se julgavam seus capangas
+- Cap. 663 [frase] Na Grã-Bretanha contemporânea, o Japão uma vez foi fortemente apoiado para combater a Rússia → Na história moderna, o Japão foi fortemente apoiado pela Grã-Bretanha para conter a Rússia
+- Cap. 663 [frase] os britânicos sempre se referiam a si mesmos como anglo-saxões → os britânicos sempre se diziam anglo-saxões
+- Cap. 663 [termo] aspas retas → aspas curvas
+- Cap. 664 [frase] Deitado torto em seu assento, Xiao Ming apertou ligeiramente os olhos para a luz do sol fluindo pela janela → Reclinado de lado em sua cadeira, Xiao Ming semicerrou os olhos diante da luz do sol que entrava pela janela
+- Cap. 664 [frase] e o país beneficiário mais provável seria o Japão → e o país que mais provavelmente se beneficiaria seria o Japão
+- Cap. 664 [frase] Nos tempos contemporâneos, como antigo Império Britânico, antes do colapso de suas colônias mundiais, a Grã-Bretanha deliberadamente deixou para trás um monte de perigos ocultos de conflito regional ao redor do mundo → Na história moderna, o antigo Império Britânico, antes do colapso de suas colônias pelo mundo, deliberadamente deixou para trás uma série de focos ocultos de conflito regional ao redor do mundo
+- Cap. 664 [frase] a Índia contemporânea: o plano para Índia e Paquistão governarem separadamente era originalmente bom, mas a Grã-Bretanha insistiu em deixar para trás a região da Caxemira → a Índia moderna: o plano para Índia e Paquistão se governarem separadamente era originalmente bom, mas a Grã-Bretanha insistiu em deixar a Caxemira como problema
+- Cap. 664 [frase] traçou a Linha McMahon no sul do Tibete, China → traçou a Linha McMahon no sul do Tibete chinês
+- Cap. 664 [frase] Esta é a origem da atual disputa de fronteira sino-indiana → Esta é a origem da atual disputa fronteiriça sino-indiana
+- Cap. 664 [frase] os dois países ganharam independência separadamente → os dois países conquistaram a independência separadamente
+- Cap. 664 [frase] Para evitar a ascensão de uma poderosa grande potência no continente europeu que pudesse competir com ela → Para evitar a ascensão de uma grande potência no continente europeu que pudesse rivalizar com ela
+- Cap. 664 [frase] Embora as contradições inerentes entre países da Europa continental fossem o fator principal, a instigação da Grã-Bretanha também era inseparável da situação → Embora as contradições internas entre países da Europa continental fossem o fator principal, a instigação da Grã-Bretanha também contribuía
+- Cap. 664 [frase] Xiao Ming caiu em profundo pensamento → Xiao Ming mergulhou em reflexão
+- Cap. 664 [frase] que preferia apaziguar amigos estrangeiros a seus próprios servos → que preferia agradar aos estrangeiros à custa dos próprios servos
+- Cap. 664 [frase] acabar com a intimidação desenfreada do Ocidente no mundo → acabar com a prepotência desenfreada do Ocidente pelo mundo
+- Cap. 664 [frase] e Goryeo e Japão estavam observando cobiçosamente → e Goryeo e Japão estavam de olho, cobiçosos
+- Cap. 664 [frase] era impossível para ele engolir sua raiva. Então ele pegou sua caneta → era impossível para ele engolir a raiva. Então ele pegou o pincel
+- Cap. 664 [frase] Uma vez que o referido navio de guerra britânico seja descoberto, deve ser imediatamente afundado → Uma vez descoberto o mencionado navio de guerra britânico, seja ele afundado imediatamente
+- Cap. 664 [coerência] entregá-lo à estação de correio → entregá-lo à estação de correios
+- Cap. 664 [frase] A maioria do exército fora retirada para esta guerra → A maior parte do exército fora mobilizada para esta guerra
+- Cap. 664 [coerência] foi em direção ao salão do conselho → foi em direção ao Salão de Deliberação Política
+- Cap. 664 [coerência] Ao chegar ao salão do conselho → Ao chegar ao Salão de Deliberação Política
+- Cap. 664 [frase] O General Niu Ben trabalhou duro. Segurar o Passo Juyong e conquistar Chang'an são ambos grandes méritos. Desta vez, certamente o recompensarei pesadamente → O General Niu Ben fez um grande trabalho. Defender o Passo Juyong e conquistar Chang'an são ambos grandes méritos. Desta vez, certamente o recompensarei generosamente
+- Cap. 664 [frase] desta vez meus méritos e deméritos são cinquenta-cinquenta → desta vez meus méritos e deméritos se equilibram
+- Cap. 664 [frase] Xiao Ming ficou momentaneamente atordoado → Xiao Ming ficou momentaneamente surpreso
+- Cap. 664 [frase] ele estava preocupado com seus méritos ofuscando seu senhor → ele estava preocupado com a possibilidade de seus méritos ofuscarem o soberano
+- Cap. 664 [frase] o atual Niu Ben perdera sua vantagem afiada → o atual Niu Ben perdera o fio da ambição
+- Cap. 664 [frase] Niu Ben deliberadamente cometeu alguns erros menores desta vez para alcançar o propósito de não continuar a ser oficialmente enfeudado → Niu Ben deliberadamente cometeu alguns erros menores desta vez para evitar continuar recebendo títulos
+- Cap. 664 [frase] Afinal, o atual Niu Ben estava quase além de mais enfeudamento → Afinal, o atual Niu Ben estava quase sem títulos mais altos a receber
+- Cap. 664 [frase] Claramente, seu significado era para Xiao Ming equilibrar os méritos e deméritos desta vez e não enfeudar ainda mais Niu Ben → Claramente, ele queria que Xiao Ming compensasse os méritos com os deméritos desta vez e não concedesse mais títulos a Niu Ben
+- Cap. 664 [frase] para silenciar a conversa ociosa dos oficiais → para calar os comentários dos oficiais
+- Cap. 664 [frase] Niu Ben respirou aliviado em seu coração → Niu Ben soltou um suspiro de alívio
+- Cap. 664 [frase] Reportando a Vossa Majestade → Informo a Vossa Majestade
+- Cap. 664 [gíria] Você não está fazendo o povo do mundo apontar dedos para o Imperador? → Você não está fazendo o povo do mundo apontar o dedo para o Imperador?
+- Cap. 664 [frase] Piedade filial e integridade eram a fundação para ministros e monarcas ao longo da história. O tratamento de Niu Ben deste assunto era de fato um tanto inadequado → A piedade filial e a integridade eram o alicerce de ministros e monarcas ao longo da história. A maneira como Niu Ben lidara com o assunto era de fato um tanto inadequada
+- Cap. 664 [frase] a Imperatriz Zhao não pode ser punida com o mesmo crime que o Rei de Zhao → a Imperatriz Zhao não pode ser punida pelo mesmo crime que o Rei de Zhao
+- Cap. 664 [frase] Enquanto ele chegava, estivera pensando sobre o problema da Imperatriz Zhao → Desde que chegara, Xiao Ming estivera pensando sobre o problema da Imperatriz Zhao
+- Cap. 664 [frase] ele naturalmente entendia a importância da piedade filial e integridade → ele naturalmente entendia a importância da piedade filial e da integridade
+- Cap. 664 [frase] Só posso rebaixá-la e o Décimo Terceiro Príncipe a plebeus → Só posso rebaixá-la, junto com o Décimo Terceiro Príncipe, à condição de plebeus
+- Cap. 664 [frase] a Imperatriz Zhao e o Décimo Terceiro Príncipe não podem ter permissão para deixar Qingzhou, para que indivíduos inescrupulosos não os explorem no futuro → a Imperatriz Zhao e o Décimo Terceiro Príncipe não podem ser autorizados a deixar Qingzhou, para que pessoas inescrupulosas não os usem no futuro
+- Cap. 664 [frase] Entendo seus pensamentos. Portanto, planejo executar o Rei de Zhao e seu filho no Mercado Leste como advertência para outros → Entendo o que você quer dizer. Portanto, planejo executar o Rei de Zhao e seu filho no Mercado Leste como advertência aos demais
+- Cap. 664 [gíria] Ele aparentemente casualmente disse → Ele disse, como quem não quer nada
+- Cap. 664 [coerência] mostrar isso ao príncipe herdeiro de Chu → mostrar isso ao Príncipe Herdeiro de Chu
+- Cap. 664 [coerência] recuperar o poder militar do Príncipe de Yong? → recuperar o poder militar do Príncipe Yong?
+- Cap. 664 [termo] aspas retas → aspas curvas
+- Cap. 664 [frase] a Grã-Bretanha há muito persegue uma política de “isolamento esplêndido” → a Grã-Bretanha há muito adota uma política de “esplêndido isolamento”
+- Cap. 664 [frase] Pang Yukun falou francamente: “Vossa Majestade está se preparando para lidar com a Imperatriz Zhao e o Décimo Terceiro Príncipe?” → Pang Yukun falou com franqueza: “Vossa Majestade pretende decidir o destino da Imperatriz Zhao e do Décimo Terceiro Príncipe?”
+- Cap. 665 [coerência] salão do conselho → Salão de Deliberação Política
+- Cap. 665 [frase] oficiais veteranos dos estados feudais → oficiais veteranos dos feudos
+- Cap. 665 [frase] Enquanto as palavras de Pang Yukun caíam → Mal as palavras de Pang Yukun foram ditas
+- Cap. 665 [coerência] Príncipe de Yong → Príncipe Yong
+- Cap. 665 [frase] foram indispensáveis para esta vitória tranquila → foram indispensáveis para esta vitória sem sobressaltos
+- Cap. 665 [frase] A maioria deles era direta por natureza, e para eles, o Príncipe Yong fora meritório e sem falhas desta vez → A maioria deles era franca por natureza, e para eles o Príncipe Yong só tivera méritos, sem falhas, desta vez
+- Cap. 665 [frase] esta era uma regra de ferro estabelecida por Xiao Ming para o exército → esta era uma regra férrea estabelecida por Xiao Ming para o exército
+- Cap. 665 [gíria] sei que você é devotado ao país, mas às vezes a pressa desperdiça. O assunto do Príncipe Yong é um assunto real, e eu o resolverei de maneira real → sei que você é dedicado ao país, mas a pressa é inimiga da perfeição. O assunto do Príncipe Yong é assunto da família imperial, e eu o resolverei à maneira da família imperial
+- Cap. 665 [frase] Tendo contornado a questão → Contornada a questão
+- Cap. 665 [coerência] Vi os méritos de todos vocês nesta expedição ocidental. Já redigi uma lista de elogios, e pessoalmente a anunciarei durante a sessão da corte matinal em alguns dias → Vi os méritos de todos vocês nesta Expedição ao Oeste. Já redigi uma lista de recompensas, e pessoalmente a anunciarei durante a sessão matinal da corte, em alguns dias
+- Cap. 665 [frase] mas as palavras de Xiao Ming imediatamente tranquilizaram suas mentes → mas as palavras de Xiao Ming imediatamente os tranquilizaram
+- Cap. 665 [frase] batedores bárbaros até atiraram uma carta para dentro de Shanhaiguan durante a noite → batedores bárbaros até lançaram uma carta para dentro de Shanhaiguan durante a noite
+- Cap. 665 [frase] precisamente para focar em lidar com o Império Da Yu. Afinal, capturamos rapidamente o Rei de Liang e o Rei de Zhao um após o outro, o que interrompeu completamente seus planos → precisamente para se concentrar em enfrentar o Império Da Yu. Afinal, derrotamos rapidamente o Rei de Liang e o Rei de Zhao, um após o outro, o que frustrou completamente seus planos
+- Cap. 665 [frase] Niu Ben parecia achar difícil falar, dizendo com dificuldade → Niu Ben parecia constrangido, dizendo com dificuldade
+- Cap. 665 [frase] Niu Ben tirou um pedaço de pano coberto de escrita de seu peito → Niu Ben tirou do peito uma tira de pano escrita
+- Cap. 665 [frase] isso era o que seu Khan exigiu que fosse entregue a Vossa Majestade → isso era o que o Khan deles exigira que fosse entregue a Vossa Majestade
+- Cap. 665 [frase] seu peito instantaneamente surgiu com raiva, quase explodindo → seu peito encheu-se de ira instantaneamente, quase explodindo
+- Cap. 665 [frase] Estas criaturas vis bárbaras, semelhantes a bestas, certamente as reduzirei a cinzas! → Essas criaturas vis, semelhantes a feras, esses bárbaros, certamente os reduzirei a cinzas!
+- Cap. 665 [frase] Da Yu, uma nação desprezível → Da Yu, uma nação vil
+- Cap. 665 [frase] Esconder-se atrás de seus portões de cidade e passos estratégicos dificilmente é um ato heroico → Esconder-se atrás de seus portões de cidade e passos estratégicos está longe de ser heroico
+- Cap. 665 [frase] Por que não se chamam 'Imperador Filho' para este Khan, para que a guerra não irrompa e eu tire suas vidas de cão! → Por que não se reconhecem como filhos deste Khan, antes que a guerra irrompa e eu tire suas vidas de cão!
+- Cap. 665 [frase] estou disposto a liderar tropas com o General Niu Ben para suprimir esses estrangeiros bárbaros → estou disposto a liderar tropas com o General Niu Ben para reprimir esses bárbaros estrangeiros
+- Cap. 665 [frase] Em seu coração, o status de Xiao Ming era especial. Qualquer um que ousasse insultar Xiao Ming diante dele, ele lutaria até a morte → Em seu coração, a posição de Xiao Ming era especial. Contra qualquer um que ousasse insultar Xiao Ming diante dele, ele lutaria até a morte
+- Cap. 665 [frase] Este é um truque astuto dos bárbaros, destinado a me enfurecer e me fazer atacar precipitadamente as pradarias. O antigo Imperador também encontrou tais truques mesquinhos. Faz décadas, e esses bárbaros ainda não melhoraram → Este é um ardil dos bárbaros, destinado a me enfurecer e me fazer atacar as pradarias precipitadamente. O falecido Imperador também enfrentou tais truques baixos. Faz décadas, e esses bárbaros ainda não aprenderam nada
+- Cap. 665 [frase] Seus humildes servos são incompetentes → Vossos humildes servos são incompetentes
+- Cap. 665 [gíria] ele sabia que impulsividade era o diabo → ele sabia que a impulsividade era má conselheira
+- Cap. 665 [frase] Apenas inimigos inseguros recorreriam a meios tão desprezíveis → Só inimigos acuados recorreriam a meios tão desprezíveis
+- Cap. 665 [frase] Todos vocês, amados ministros, não se culpem → Meus ministros, não se culpem
+- Cap. 665 [gíria] Se beneficia a nação, deve-se sacrificar a vida; como se pode evitá-lo por fortuna ou infortúnio? → Se for pelo bem da nação, deve-se dar a vida; como evitá-lo por medo da sorte ou do azar?
+- Cap. 665 [frase] O que é esta pequena queixa para mim? Só espero que todos vocês, meus amados ministros, possam trabalhar comigo para revitalizar o Império Da Yu e devolver a humilhação de hoje no futuro → O que é esta pequena afronta para mim? Só espero que todos vocês, meus ministros, possam trabalhar comigo para revitalizar o Império Da Yu e retribuir no futuro a humilhação de hoje
+- Cap. 665 [frase] Enquanto falava, Xiao Ming exalava uma aura de grandeza → Enquanto falava, Xiao Ming irradiava grandeza
+- Cap. 665 [frase] Pang Yukun mostrou um olhar de vergonha ao ver isso → Pang Yukun mostrou-se envergonhado ao ver isso
+- Cap. 665 [frase] Pang Yukun se prostrou e chorou alto → Pang Yukun se prostrou e chorou em voz alta
+- Cap. 665 [frase] e nas nomeações oficiais, usei principalmente meu próprio povo → e nas nomeações, usei sobretudo gente minha
+- Cap. 665 [gíria] Por todas essas coisas, mereço morrer dez mil vezes → Por todas essas coisas, mereço morrer mil vezes
+- Cap. 665 [frase] um sentimento há muito esquecido surgiu dentro dele. Não era isso o que ele uma vez perseguira? No entanto, agora, seus olhos estavam cegos pelo interesse próprio, ignorando completamente suas aspirações originais → um sentimento há muito esquecido despertou nele. Não era isso o que ele um dia buscara? No entanto, agora, seus olhos estavam cegos pelo interesse próprio, ignorando completamente seus ideais originais
+- Cap. 665 [frase] também abaixaram suas cabeças de vergonha → também baixaram a cabeça de vergonha
+- Cap. 665 [frase] Xiao Ming ficou momentaneamente atordoado → Xiao Ming ficou momentaneamente surpreso
+- Cap. 665 [frase] Sua intenção original em confiar pesadamente em Fei Ji não era contrabalançar Pang Yukun → Sua intenção original ao apoiar-se fortemente em Fei Ji não era servir de contrapeso a Pang Yukun
+- Cap. 665 [frase] o desempenho de Pang Yukun cada vez mais o decepcionava, razão pela qual ele tinha um plano de reserva. Afinal, o que ele menos queria ver era seus próprios oficiais cultivados acabarem sendo assimilados → a conduta de Pang Yukun cada vez mais o decepcionava, razão pela qual ele tinha um plano alternativo. Afinal, o que ele menos queria ver era os oficiais que formara acabarem assimilados pelo sistema
+- Cap. 665 [gíria] Ninguém é perfeito; quem pode estar sem falhas? Cometer um erro é humano, reformar-se é divino → Ninguém é perfeito; quem pode estar sem falhas? Errar é humano; corrigir-se é o que importa
+- Cap. 665 [frase] Sua única frase hoje fazendo Pang Yukun de repente despertar estava além de sua expectativa → Que uma única frase sua hoje fizesse Pang Yukun despertar de repente estava além do que ele esperava
+- Cap. 665 [frase] Se Pang Yukun, os oficiais e os generais reunissem seus corações com ele → Se Pang Yukun, os oficiais e os generais voltassem a estar unidos a ele de coração
+- Cap. 665 [frase] depois que o Partido dos Eunucos caiu, a facção Donglin que chegou ao poder foi igualmente problemática → depois que a facção dos eunucos caiu, a facção Donglin que chegou ao poder foi igualmente problemática
+- Cap. 665 [frase] Seu objetivo final ainda era fazer cada ministro desempenhar seus deveres, e não haver disputas de facção na corte imperial → Seu objetivo final ainda era que cada ministro cumprisse seus deveres e não houvesse disputas entre facções na corte imperial
+- Cap. 665 [frase] Vossa Majestade, por meio disto faço uma promessa militar. Se eu alguma vez novamente, por meu próprio ganho egoísta, interromper as reformas de Vossa Majestade, pessoalmente tirarei este traje oficial e voltarei para casa para cultivar → Vossa Majestade, faço aqui um juramento militar. Se eu alguma vez, por interesse próprio, atrapalhar as reformas de Vossa Majestade, pessoalmente tirarei este manto oficial e voltarei para casa para lavrar a terra
+- Cap. 665 [termo] aspas retas → aspas curvas
+- Cap. 665 [frase] ele estava disposto a passar por fogo e água → ele estava disposto a enfrentar fogo e água
+- Cap. 665 [frase] continuar a me ajudar com todas as suas forças no futuro → continuar a me ajudar com todo o empenho no futuro
+- Cap. 666 [frase] É minha culpa não recompensar méritos, mas vocês não devem esquecer sua intenção original → Não recompensar os méritos é falha minha, mas vocês não devem esquecer seu propósito original
+- Cap. 666 [coerência] salão do conselho → Salão de Deliberação Política
+- Cap. 666 [frase] Inesperadamente, houve outro ganho → Inesperadamente, houve um ganho inesperado
+- Cap. 666 [frase] ele já passara da idade de acreditar em alguém depois de apenas algumas frases. Como Pang Yukun lideraria este grupo de oficiais e o seguiria acabaria dependendo de suas ações reais → ele já passara da idade de acreditar em alguém só por algumas frases. Se Pang Yukun lideraria este grupo de oficiais e o seguiria, só as ações concretas diriam
+- Cap. 666 [frase] carta humilhante → carta insultuosa
+- Cap. 666 [frase] A humilhação de hoje encheu seu coração de desolação e raiva. O povo Han, gentil e industrioso, por milhares de anos, fora tão dócil quanto ovelhas, mas fora repetidamente intimidado por tribos estrangeiras → A humilhação de hoje encheu seu coração de amargura e ira. O povo Han, pacífico e trabalhador, por milhares de anos fora tão dócil quanto ovelhas, mas fora repetidamente humilhado por tribos estrangeiras
+- Cap. 666 [frase] Não, ele criaria este cordeiro num leão que pudesse devorar lobos. Para alcançar isso, o Império Da Yu devia fomentar um espírito marcial, e até mesmo mover-se em direção ao militarismo → Não, ele transformaria esse cordeiro num leão capaz de devorar lobos. Para alcançar isso, o Império Da Yu devia cultivar um espírito marcial, e até avançar rumo ao militarismo
+- Cap. 666 [termo] os países ocidentais durante a Era das Explorações praticamente não eram diferentes do militarismo. Militarismo refere-se à adoração da força e expansão militar, tomando agressão armada e expansão como fundação de uma nação → os países ocidentais durante a Era dos Descobrimentos praticamente não diferiam do militarismo. Militarismo refere-se ao culto à força e à expansão militar, tomando a agressão armada e a expansão como fundamento da nação
+- Cap. 666 [frase] o Império Da Yu também tinha uma nação verdadeiramente militarista diante dele → o Império Da Yu também tinha diante de si uma nação verdadeiramente militarista
+- Cap. 666 [frase] em tal ambiente cheio de bandidos → em tal ambiente cheio de predadores
+- Cap. 666 [frase] foram ambos devidamente acomodados. Ordenei que guardas guardassem estritamente o pátio → foram ambos devidamente instalados. Ordenei que guardas vigiassem rigorosamente o pátio
+- Cap. 666 [frase] serão fornecidas pelo gabinete prefeitural → serão fornecidas pelo gabinete da prefeitura
+- Cap. 666 [frase] Fei Ji já tivera um pressentimento. Isso significava que a Imperatriz Zhao e o Décimo Terceiro Príncipe estavam virtualmente sob prisão perpétua, mas este era sem dúvida o melhor resultado para eles → Fei Ji já pressentira isso. Isso significava que a Imperatriz Zhao e o Décimo Terceiro Príncipe estavam, na prática, sob prisão perpétua, mas este era sem dúvida o melhor desfecho para eles
+- Cap. 666 [frase] são culpados de crimes hediondos → são culpados de crimes atrozes
+- Cap. 666 [frase] Os olhos de Fei Ji cintilaram → O olhar de Fei Ji vacilou
+- Cap. 666 [frase] Sua instrução para Fei Ji supervisionar a execução do Rei de Zhao não era sem razão → Sua ordem para Fei Ji supervisionar a execução do Rei de Zhao não era sem motivo
+- Cap. 666 [frase] Fei Ji se tornara a voz representativa das famílias poderosas → Fei Ji se tornara o porta-voz das famílias poderosas
+- Cap. 666 [frase] Embora Fei Ji falasse pelas famílias poderosas para evitar exacerbar conflitos entre o povo comum, ele tinha de advertir Fei Ji, para que ele não conspirasse completamente com elas → Embora Fei Ji falasse pelas famílias poderosas para evitar agravar os conflitos com o povo comum, ele tinha de advertir Fei Ji, para que não se aliasse de vez a elas
+- Cap. 666 [frase] Esta supervisão da execução do Rei de Zhao era um lembrete para Fei Ji → Esta supervisão da execução do Rei de Zhao era um aviso para Fei Ji
+- Cap. 666 [frase] deixando-a virar cinzas, mas guardou as palavras em seu coração → deixando-a virar cinzas, mas guardando as palavras no coração
+- Cap. 666 [frase] A humilhação de hoje era a força motriz para seus esforços futuros → A humilhação de hoje era a força motriz de seus esforços futuros
+- Cap. 666 [frase] instantaneamente se tornando um tópico quente de discussão entre o povo comum → instantaneamente se tornando o assunto mais comentado entre o povo comum
+- Cap. 666 [frase] Na Sala 1 do quarto andar do Restaurante da Família Wei, Li Chuyuan desfrutava da comida fornecida pelo restaurante. Comparado a quando ele veio pela primeira vez à Província de Qingzhou, ele ganhara uma quantidade significativa de peso → No Salão nº 1 do quarto andar do Restaurante da Família Wei, Li Chuyuan saboreava a comida do restaurante. Comparado a quando viera pela primeira vez à Província de Qingzhou, ele engordara bastante
+- Cap. 666 [frase] Atendendo-o estava seu mordomo → Servia-o seu mordomo
+- Cap. 666 [frase] O Ancião Fei mandou dizer, pedindo a Vossa Alteza para também observar naquele dia → O Ancião Fei mandou avisar, pedindo que Vossa Alteza também comparecesse naquele dia
+- Cap. 666 [frase] provocando brincalhonamente a mulher em seus braços → provocando, brincalhão, a mulher em seus braços
+- Cap. 666 [gíria] Não é nada mais que 'matar a galinha para assustar o macaco' → Não é nada mais que 'matar a galinha para assustar os macacos'
+- Cap. 666 [frase] Vossa Alteza brinca. O Rei de Zhao não é uma galinha, e Vossa Alteza não é um macaco. Já que o Ancião Fei pessoalmente enviou alguém, Vossa Alteza ainda deve ir, para não desagradar o Imperador. Afinal, a pessoa que realmente quer que Sua Alteza veja é o Imperador → Vossa Alteza está brincando. O Rei de Zhao não é uma galinha, e Vossa Alteza não é um macaco. Já que o Ancião Fei pessoalmente enviou alguém, Vossa Alteza deve ir mesmo assim, para não desagradar o Imperador. Afinal, quem realmente quer que Vossa Alteza assista é o Imperador
+- Cap. 666 [frase] A mão de Li Chuyuan segurando a taça de vinho de repente ficou branca nas juntas. Ele fez a mulher em seus braços sair → A mão de Li Chuyuan que segurava a taça de vinho de repente ficou com as juntas brancas. Ele dispensou a mulher em seus braços
+- Cap. 666 [frase] você o chama de 'Imperador' tão prontamente → você o chama de 'Imperador' com tanta facilidade
+- Cap. 666 [frase] responsável por coletar inteligência sobre a Província de Qingzhou → responsável por coletar informações sobre a Província de Qingzhou
+- Cap. 666 [gíria] Quando se está sob o teto de outra pessoa, tem-se de abaixar a cabeça. Se nosso Estado de Chu tivesse a capacidade de varrer o mundo → Quem está sob o teto alheio tem de baixar a cabeça. Se nosso Estado de Chu tivesse a capacidade de dominar o mundo
+- Cap. 666 [frase] este conhecimento de armas de fogo meramente veio de missionários ocidentais. Agora que os franceses enviaram um grande número de missionários a Lin'an, não demorará muito para termos essas coisas também → este conhecimento de armas de fogo veio simplesmente de missionários ocidentais. Agora que os franceses enviaram um grande número de missionários a Lin'an, não demorará para termos essas coisas também
+- Cap. 666 [frase] Este Richard sabe tudo, de astronomia a geografia → Este Richard sabe de tudo, de astronomia a geografia
+- Cap. 666 [frase] Se não pudermos proteger a terra do Estado de Chu → Se não pudermos proteger o território de Chu
+- Cap. 666 [frase] Li Chuyuan suspirou suavemente e disse → Li Chuyuan suspirou de leve e disse
+- Cap. 666 [frase] Olhe para os itens neste quarto de hóspedes; cada um é engenhosamente trabalhado → Olhe para os objetos neste quarto; cada um é primorosamente feito
+- Cap. 666 [frase] simplesmente uma iguaria na terra. Não é à toa que o Restaurante da Família Wei pode ganhar tanto todos os dias → simplesmente uma iguaria dos céus. Não é à toa que o Restaurante da Família Wei pode faturar tanto todos os dias
+- Cap. 666 [frase] este não é o momento de se entregar aos prazeres do paladar. Embora Vossa Alteza seja um refém, você deve assumir a pesada responsabilidade de revitalizar o Estado de Chu → este não é o momento de se entregar aos prazeres da mesa. Embora Vossa Alteza seja um refém, deve arcar com a pesada responsabilidade de revitalizar o Estado de Chu
+- Cap. 666 [termo] aspas retas → aspas curvas
+- Cap. 666 [frase] Uma risada calorosa irrompeu dos lábios de Xiao Ming → Uma risada franca escapou dos lábios de Xiao Ming
+- Cap. 666 [gíria] ele de fato adotara uma abordagem de “ferver o sapo lentamente” para a questão das famílias poderosas → ele de fato adotara uma estratégia de cozinhar o sapo em fogo baixo para a questão das famílias poderosas
+- Cap. 666 [frase] Li Chuyuan bateu desanimado na mesa → Li Chuyuan bateu na mesa, desanimado
+- Cap. 666 [frase] “Suspiro, estou na Província de Qingzhou há pelo menos dois ou três meses agora → “Ai, estou na Província de Qingzhou há pelo menos dois ou três meses
+- Cap. 666 [frase] “Bom, com suas palavras, estou aliviado.” → “Ótimo, com essas palavras, fico tranquilo.”
+- Cap. 649 [dúvida] nível industrial do Ocidente “muito mais alto que o seu” mantido; opção: manter antecedente Rei de Chu; motivo: original ambíguo e leitura coerente com o contexto
+- Cap. 652 [dúvida] “mercury sulfate” na fabricação de espoletas mantido como fulminato de mercúrio; opção: valor/termo coerente; motivo: já registrado em INCONSISTENCIAS.md, sem motivo novo
+- Cap. 656 [dúvida] efetivos de Chang'an 30.000 confiáveis × 60.000 + 50.000 = 110.000 mantidos; opção: escopos separados; motivo: já registrado em INCONSISTENCIAS.md
+- Cap. 665 [dúvida] “Son Emperor” vertido como reconhecer-se filhos do Khan; opção: sentido de subordinação; motivo: forma literal sem sentido em pt-BR
+- Cap. 666 [dúvida] Restaurante da Família Wei mantido; opção: normalização mais recente do glossário; motivo: uso anterior alternava com Taverna da Família Wei
+
+## Capítulos 667–686
+- Cap. 667 [termo] aspas retas → aspas curvas
+- Cap. 667 [frase] lembrando-o de conhecer seu lugar → lembrando-o de saber o seu lugar
+- Cap. 667 [gíria] afinal, esta lâmina não está caindo sobre mim → afinal, a lâmina não pende sobre mim
+- Cap. 667 [frase] cada um deles é generoso, e há muitos membros da família → cada um deles gasta sem medida, e as famílias são numerosas
+- Cap. 667 [frase] o Imperador nos deu uma soma de prata e mandou nós, parentes imperiais, embora → o Imperador nos deu uma soma de prata e dispensou nós, parentes imperiais
+- Cap. 667 [frase] ela já se preparara uma vez que as reformas mostrassem seus primeiros sinais → ela já estava preparada para quando as reformas dessem os primeiros sinais
+- Cap. 667 [frase] ele só podia se dirigir a ela como “Vossa Alteza” → ele só podia chamá-la de “Alteza Imperial”
+- Cap. 667 [termo] “Vossa Alteza certamente não veio → “Alteza Imperial certamente não veio
+- Cap. 667 [frase] Isso não sugeriria que sou indelicado? → Isso não daria a impressão de que sou mesquinho?
+- Cap. 667 [gíria] Aquela 'lagoa de trovão' naturalmente não pode ser cruzada, caso contrário, pode-se cair e ser despedaçado. É mais seguro para nós caminharmos firmemente na margem → Aquele limite proibido, naturalmente, não pode ser cruzado; quem o cruza pode cair e se despedaçar. É mais seguro pisarmos firme na margem
+- Cap. 668 [termo] aspas retas → aspas curvas
+- Cap. 668 [termo] “Vossa Alteza está enganada → “Alteza Imperial está enganada
+- Cap. 668 [termo] “Vossa Alteza, diga-lhes → “Alteza Imperial, diga-lhes
+- Cap. 668 [gíria] também lhes darei uma boa conversa em nome de Vossa Majestade → também lhes darei uma boa bronca em nome de Vossa Majestade
+- Cap. 668 [frase] parentes imperiais eram estritamente guardados → parentes imperiais eram vigiados rigorosamente
+- Cap. 668 [frase] Os ministros no salão do conselho engasgaram → Os ministros no salão do conselho prenderam a respiração
+- Cap. 668 [frase] Ele estava muito claro que, ao liberar esta besta do capital → Ele tinha plena consciência de que, ao soltar esta fera do capital
+- Cap. 669 [termo] aspas retas → aspas curvas
+- Cap. 669 [frase] controlar as linhas vitais da nação → controlar os setores vitais da nação
+- Cap. 669 [frase] No país onde ele viveu nos tempos contemporâneos → No país onde ele vivera em sua época
+- Cap. 669 [frase] prover para a família imperial sem compensação → sustentar a família imperial sem contrapartida
+- Cap. 669 [frase] manuseio impróprio inevitavelmente levaria → um mau tratamento da questão inevitavelmente levaria
+- Cap. 669 [gíria] o tratamento de uma “tigela de ferro de arroz” (emprego garantido) → um “emprego de ferro” (garantido)
+- Cap. 669 [gíria] esta “tigela de ferro de arroz” duraria → esse “emprego de ferro” duraria
+- Cap. 669 [frase] Indivíduos incorruptíveis e inúteis podiam ser expulsos → Os incorrigíveis e inúteis podiam ser expulsos
+- Cap. 669 [frase] Os cem oficiais comemoraram: “Vida longa!” → Os oficiais bradaram: “Vida longa!”
+- Cap. 669 [frase] Xiao Ming manteve Fei Ji e Pang Yukun para trás → Xiao Ming reteve Fei Ji e Pang Yukun
+- Cap. 669 [frase] A coisa mais tabu na reforma era oficiais fingindo conformidade e decretos não saindo do palácio imperial → O maior tabu numa reforma era oficiais fingirem cumprir e os decretos não saírem do palácio imperial
+- Cap. 670 [termo] aspas retas → aspas curvas
+- Cap. 670 [gíria] Não tolerarei nem um grão de poeira em meus olhos → Não suporto areia nos olhos
+- Cap. 670 [frase] Quanto ao que acontece a seguir, vocês dois pesem por si mesmos → Quanto ao que vem a seguir, reflitam vocês dois
+- Cap. 670 [frase] Durante a expedição ocidental, eu não podia me mover → Durante a campanha no oeste, eu estava de mãos atadas
+- Cap. 670 [termo] erradicar as más práticas no oficialato do Império Da Yu → erradicar as más práticas no funcionalismo do Império Da Yu
+- Cap. 670 [termo] entrar no oficialato → entrar no funcionalismo
+- Cap. 670 [frase] O ato duplo que ele e o Imperador realizaram ainda teve seu efeito → A encenação a dois dele com o Imperador ainda surtira efeito
+- Cap. 670 [frase] apresentou proeminentemente o conteúdo → destacou em manchete o conteúdo
+- Cap. 670 [frase] você deve defender nós, parentes imperiais! → a senhora precisa nos defender, a nós, parentes imperiais!
+- Cap. 670 [frase] O Duque de Song, fortemente embriagado, arrastou: → O Duque de Song, muito embriagado, balbuciou:
+- Cap. 670 [frase] usando sua embriaguez como desculpa, arrastou: → usando a embriaguez como desculpa, balbuciou:
+- Cap. 671 [termo] aspas retas → aspas curvas
+- Cap. 671 [frase] A Princesa Pingyang estava fumegando → A Princesa Pingyang estava furiosa
+- Cap. 671 [frase] Este Duque de Song está agindo arrogante com sua idade → Este Duque de Song está se valendo da idade para ser arrogante
+- Cap. 671 [termo] é um monarca de restauração → é um monarca restaurador
+- Cap. 671 [gíria] “Vilão cão! Se não fosse por você constantemente importunar o Imperador → “Cão vil! Se você não ficasse soprando no ouvido do Imperador
+- Cap. 671 [frase] buscar tecnologia atualmente alcançável → buscar tecnologia realizável hoje
+- Cap. 671 [frase] o que causou a história a começar a mudar → o que fez a história começar a mudar
+- Cap. 671 [frase] “Bang!” Xiao Ming bateu na mesa → “Pá!” Xiao Ming bateu na mesa
+- Cap. 671 [frase] que tipo de problema este Duque de Song pode agitar → que confusão este Duque de Song consegue arranjar
+- Cap. 671 [gíria] ele agora tinha uma desculpa para “matar a galinha para assustar o macaco” → ele agora tinha um pretexto para punir um e servir de exemplo aos outros
+- Cap. 672 [termo] aspas retas → aspas curvas
+- Cap. 672 [frase] a brandura de coração de um monarca em relação a indivíduos é indelicadeza para com o mundo inteiro → a brandura de um monarca para com indivíduos é crueldade para com o mundo inteiro
+- Cap. 672 [frase] E sua indelicadeza às vezes era uma grande bondade → E sua dureza às vezes era uma grande bondade
+- Cap. 672 [frase] eles não ousavam falar sua raiva → eles não ousavam expressar sua raiva
+- Cap. 672 [frase] Vocês dois devem não poupar esforços na implementação deste decreto do salão do conselho → Vocês dois não devem poupar esforços para implementar este decreto
+- Cap. 672 [frase] ele não comprometeria com os dois neste assunto → ele não cederia aos dois neste assunto
+- Cap. 672 [frase] Estes assuntos são meramente verbais e não me cansarão → Será só falar, e isso não me cansará
+- Cap. 672 [frase] exige que vocês dois inspecionem o povo comum em tempo hábil → exige que vocês dois acompanhem de perto, e em tempo hábil, a situação do povo comum
+- Cap. 672 [gíria] “quando a viga superior não está reta, a viga inferior é torta” → “se o de cima não é reto, o de baixo entorta”
+- Cap. 672 [frase] O que ele submeteu não era outro senão os atuais problemas do exame imperial → O que ele apresentou tratava justamente dos defeitos atuais do exame imperial
+- Cap. 672 [frase] “Disperse as formalidades!” → “Dispense as formalidades!”
+- Cap. 672 [frase] abolir o mau hábito do exame imperial apenas testar os Quatro Livros e Cinco Clássicos → abolir o vício de o exame imperial avaliar só os Quatro Livros e Cinco Clássicos
+- Cap. 672 [termo] aspas simples retas → aspas simples curvas
+- Cap. 673 [termo] aspas retas → aspas curvas
+- Cap. 673 [frase] Com um “bang”, a placa → Com um estrondo, a placa
+- Cap. 673 [frase] produziam talentos mais únicos → formavam talentos mais especializados
+- Cap. 673 [gíria] tentarei espremer alguma prata para você usar → tentarei arranjar alguma prata para você
+- Cap. 673 [termo] a incapacidade de produzir canetas-tinteiro absorventes de tinta. Atualmente, ele só podia produzir canetas-tinteiro semelhantes a penas, que precisavam ser mergulhadas em tinta → a impossibilidade de produzir canetas-tinteiro com reservatório. Por ora, só podia produzir canetas-tinteiro de mergulho, semelhantes a penas, que precisavam ser molhadas na tinta
+- Cap. 673 [termo] os corredores do yamen vigorosamente deram ao Duque de Song cinquenta golpes pesados → os agentes do yamen aplicaram vigorosamente ao Duque de Song os cinquenta golpes pesados
+- Cap. 673 [gíria] Xiao Ming estava “matando a galinha para assustar o macaco” → Xiao Ming estava punindo um para servir de exemplo aos outros
+- Cap. 673 [frase] Esta também era uma estratégia de duas frentes → Era também uma estratégia de duplo objetivo
+- Cap. 674 [termo] aspas retas → aspas curvas
+- Cap. 674 [termo] permanecer no oficialato → permanecer no funcionalismo
+- Cap. 674 [termo] tinham de usar rastreadores para puxar os navios de guerra para frente → tinham de usar sirgadores para puxar os navios de guerra
+- Cap. 674 [frase] Este Terceiro Príncipe provavelmente está aqui como persuasor → Este Terceiro Príncipe provavelmente veio para persuadi-lo a se render
+- Cap. 674 [frase] poderiam perder suas próprias fundações → poderiam perder suas próprias bases
+- Cap. 674 [frase] ninguém ousava dizê-lo em seu rosto → ninguém ousava dizê-lo na cara dele
+- Cap. 674 [frase] eles não queriam convidar problemas neste momento → eles não queriam arranjar problema neste momento
+- Cap. 674 [frase] Ele e o Rei de Shu eram irmãos plenos → Ele e o Rei de Shu eram irmãos de pai e mãe
+- Cap. 674 [frase] “Seu tolo irmão mais novo já preparou um banquete → “Este irmão tolo já preparou um banquete
+- Cap. 674 [frase] seu tolo irmão mais novo sabe disso → este irmão tolo sabe disso
+- Cap. 674 [frase] uma mesa de pratos já estava posta na mesa de pedra → um banquete já estava posto sobre a mesa de pedra
+- Cap. 675 [termo] aspas retas → aspas curvas
+- Cap. 675 [frase] eu, seu tolo irmão mais novo, não me rendi → eu, este irmão tolo, não me rendi
+- Cap. 675 [frase] Esta mesa de comida está esfriando. Seu tolo irmão mais novo deveria compartilhar algumas bebidas com o Irmão Mais Velho → A comida está esfriando. Este irmão tolo deveria tomar algumas taças com o Irmão Mais Velho
+- Cap. 675 [frase] Seu tolo irmão mais novo voltará já → Este irmão tolo volta já
+- Cap. 675 [frase] ele estava hesitando se ordenar aos navios de guerra bombardear → ele hesitava em ordenar aos navios de guerra que bombardeassem
+- Cap. 675 [frase] preparando-se para conduzir um tiro de advertência à Cidade de Yizhou → preparando-se para disparar um tiro de advertência contra a Cidade de Yizhou
+- Cap. 675 [termo] as balas do navio de guerra diretamente atingiram a muralha → os projéteis dos navios de guerra atingiram diretamente a muralha
+- Cap. 675 [termo] ainda banqueteando na residência imperial ficaram ansiosas → ainda em banquete na residência do Rei de Shu ficaram ansiosas
+- Cap. 675 [termo] um servo da residência imperial de repente entrou → um servo da residência do Rei de Shu de repente entrou
+- Cap. 675 [termo] está na residência real, sendo vigiado → está na residência do Rei de Shu, sendo vigiado
+- Cap. 675 [termo] indo em direção ao pátio traseiro da residência real → indo em direção ao pátio traseiro da residência do Rei de Shu
+- Cap. 675 [frase] As famílias poderosas, cheias de ímpeto imponente, não ousaram ser paradas pelos guardas reais por um momento → As famílias poderosas avançaram com ímpeto imponente, e os guardas reais não ousaram detê-las
+- Cap. 675 [frase] ele foi diretamente à Cidade Norte, onde o Rei de Shu estava → ele foi diretamente à muralha norte, onde o Rei de Shu estava
+- Cap. 675 [gíria] apenas aqueles que conhecem os tempos são heróis. Agir só prejudicará mais pessoas inocentes → só quem reconhece o momento é herói. Resistir só prejudicará mais inocentes
+- Cap. 675 [dúvida] “North City” vertido como muralha norte; opção: local de defesa pelo contexto; motivo: “Cidade Norte” sem sentido e original ambíguo
+- Cap. 676 [termo] aspas retas → aspas curvas
+- Cap. 676 [termo] Xiaohuan de repente correu → Xiao Huan de repente correu
+- Cap. 676 [termo] mais soldados sofrendo de queimadura por frio → mais soldados sofrendo de congelamento
+- Cap. 676 [termo] aspas simples retas → aspas simples curvas
+- Cap. 676 [gíria] ‘quando a viga superior não está reta, a viga inferior é torta’ → ‘se o de cima não é reto, o de baixo entorta’
+- Cap. 676 [termo] tanto o Passo Shanhai quanto o Passo Juyong → tanto Shanhaiguan quanto o Passo Juyong
+- Cap. 676 [termo] Ele caminhou diretamente com Xiaohuan → Ele caminhou diretamente com Xiao Huan
+- Cap. 677 [termo] aspas retas → aspas curvas
+- Cap. 677 [frase] Os olhos de Fei Ji estavam vermelhos nas bordas → Os olhos de Fei Ji estavam marejados
+- Cap. 677 [gíria] Uma mistura de vara e cenoura, Fei Ji estava um tanto atordoado → Com essa mistura de rigor e benevolência, Fei Ji ficou um tanto atordoado
+- Cap. 677 [termo] “Querido sogro, você se saiu bem → “Caro consogro, você se saiu bem
+- Cap. 677 [termo] chamando-o de “querido sogro” → chamando-o de “caro consogro”
+- Cap. 677 [termo] A frase “querido sogro” era um ditado comum → A expressão “caro consogro” era comum entre o povo
+- Cap. 677 [termo] O caractere 'Yi' refere-se → O caractere ‘Yi’ refere-se
+- Cap. 677 [termo] Ele não podia mais ser vacilante no oficialato → Ele não podia mais ser vacilante no funcionalismo
+- Cap. 678 [termo] aspas retas → aspas curvas
+- Cap. 678 [frase] Como está sua investigação sobre o Dreadnought sendo bombardeado progredindo? → Como está progredindo sua investigação sobre o bombardeio ao Dreadnought?
+- Cap. 678 [frase] No dia seguinte ao Dreadnought ser bombardeado → No dia seguinte ao bombardeio ao Dreadnought
+- Cap. 678 [frase] os britânicos foram para terra diretamente encontrar Yamada Nobunaga → os britânicos desembarcaram e foram direto encontrar Yamada Nobunaga
+- Cap. 678 [frase] a taxa de seu desdobramento seria muito rápida → sua difusão seria muito rápida
+- Cap. 679 [termo] aspas retas → aspas curvas
+- Cap. 679 [termo] cultivar um grupo de oficiais médicos refinados era muito importante → formar um grupo de médicos militares bem preparados era muito importante
+- Cap. 679 [termo] “Naturalmente, através de inspeção, escuta, questionamento e tomada de pulso.” → “Naturalmente, pela observação, auscultação, interrogatório e palpação do pulso.”
+- Cap. 679 [termo] não preciso de inspeção, escuta, questionamento ou tomada de pulso → não preciso de observação, auscultação, interrogatório nem palpação do pulso
+- Cap. 679 [termo] Sem inspeção, escuta, questionamento ou tomada de pulso, como Vossa Majestade poderia possivelmente saber? → Sem observação, auscultação, interrogatório nem palpação do pulso, como Vossa Majestade poderia saber?
+- Cap. 679 [frase] Ele meio-acreditando testou a temperatura corporal → Meio incrédulo, ele mediu a temperatura corporal
+- Cap. 679 [termo] academia médica → Academia Médica de Qingzhou
+- Cap. 680 [termo] aspas retas → aspas curvas
+- Cap. 680 [termo] academia médica → Academia Médica de Qingzhou
+- Cap. 680 [termo] armas de mecha → mosquetes de mecha
+- Cap. 680 [gíria] Os bárbaros sempre foram um espinho no lado do Império Da Yu → Os bárbaros sempre foram um espinho no flanco do Império Da Yu
+- Cap. 680 [frase] destinada a contra-atacar cargas de cavalaria → destinada a conter cargas de cavalaria
+- Cap. 681 [termo] aspas retas → aspas curvas
+- Cap. 681 [termo] Academia Bowen → Universidade de Qingzhou
+- Cap. 681 [termo] armas de fogo de espoleta de percussão → armas de percussão
+- Cap. 682 [termo] aspas retas → aspas curvas
+- Cap. 682 [gíria] Peça-lhe para puxar alguns fios → Peça-lhe para mexer os pauzinhos
+- Cap. 682 [gíria] todos estão quebrando suas cabeças para se juntar ao exército → todos estão se matando para entrar no exército
+- Cap. 682 [gíria] havia monges demais e mingau de menos (compradores demais, mercadorias de menos) → havia gente demais para mercadoria de menos
+- Cap. 683 [termo] aspas retas → aspas curvas
+- Cap. 683 [termo] aspas simples retas → aspas simples curvas
+- Cap. 683 [frase] Os olhos de Ding Wu dartaram ao redor → Os olhos de Ding Wu se moveram inquietos
+- Cap. 683 [gíria] e agora você está se dando um tapa no rosto → e agora você se contradiz
+- Cap. 683 [frase] ele poderia usá-la para retificar gigantes como a família Cao → ele poderia usá-la para pôr na linha gigantes como a família Cao
+- Cap. 684 [termo] aspas retas → aspas curvas
+- Cap. 684 [termo] aspas simples retas → aspas simples curvas
+- Cap. 684 [dúvida] “dois outros caminhos” com um só caminho nomeado mantido; opção: fidelidade à fonte; motivo: original também só nomeia entrar em oficinas
+- Cap. 684 [gíria] afinal, servir um monarca era como acompanhar um tigre → afinal, servir a um monarca era como acompanhar um tigre
+- Cap. 685 [termo] aspas retas → aspas curvas
+- Cap. 685 [termo] ele aprendera na Academia Bowen → ele aprendera na Universidade de Qingzhou
+- Cap. 685 [termo] aboliu os tradicionais corredores do yamen prefeitural → aboliu os tradicionais agentes do yamen da prefeitura
+- Cap. 685 [termo] todos os desdobramentos militares serão decididos → todas as movimentações militares serão decididas
+- Cap. 685 [frase] ele meramente visava simplicidade, generosidade e suficiência → ele visava apenas simplicidade, amplitude e suficiência
+- Cap. 686 [termo] aspas retas → aspas curvas
+- Cap. 686 [frase] ele viveu à altura das expectativas adquirindo → ele correspondeu às expectativas ao adquirir
+- Cap. 686 [gíria] boas notícias nunca viajam longe, mas más notícias se espalham rapidamente → notícia boa não se espalha, mas notícia ruim corre rápido
+- Cap. 686 [gíria] este Rei de Chu nada mais é que um gafanhoto no outono; ele não estará pulando por muito mais tempo → este Rei de Chu é um gafanhoto no outono: não vai pular por muito mais tempo
+
+## Capítulos 687–706
+- Cap. 687 [termo] aspas retas → aspas curvas
+- Cap. 687 [frase] Ele ouvira pedaços sobre a Europa → Ele ouvira apenas fragmentos sobre a Europa
+- Cap. 687 [frase] há muito tempo há conversas de máquinas a vapor na Grã-Bretanha → há muito tempo já se fala de máquinas a vapor na Grã-Bretanha
+- Cap. 687 [frase] Fosse os holandeses, os espanhóis, ou nós franceses → Fossem os holandeses, os espanhóis ou nós, franceses
+- Cap. 687 [frase] ele agora estava empurrando reformas apesar de toda oposição → ele agora impulsionava as reformas apesar de toda a oposição
+- Cap. 687 [frase] mas agora a lacuna entre eles estava aumentando → mas agora o fosso entre eles só aumentava
+- Cap. 687 [frase] a expressão de Richard de repente virou sombria → a expressão de Richard de repente ficou sombria
+- Cap. 687 [frase] Tendo colocado uma marca de verificação no memorial → Tendo posto um visto no memorial
+- Cap. 687 [termo] cavalaria e soldados de carro, significando que → cavalaria e tropas de carros de guerra, de modo que
+- Cap. 687 [frase] Xiao Ming escaneou seu conteúdo → Xiao Ming percorreu seu conteúdo com os olhos
+- Cap. 687 [frase] Xiao Ming sem hesitação colocou uma marca de verificação no memorial → Xiao Ming, sem hesitar, pôs um visto no memorial
+- Cap. 688 [termo] aspas retas → aspas curvas
+- Cap. 688 [frase] eram queimar braseiros de carvão → eram acender braseiros de carvão
+- Cap. 688 [termo] enviá-lo ao oficial correio → enviá-lo ao oficial mensageiro
+- Cap. 688 [frase] para manter o Príncipe de Huainan engajado e lutando por ele → para manter o Príncipe de Huainan empenhado em lutar por ele
+- Cap. 688 [frase] era desenvolver indústria e recuperar → era desenvolver a indústria e recuperar as forças
+- Cap. 688 [frase] mas depois de um breve pensamento, ele se aliviou → mas, pensando melhor, relaxou
+- Cap. 688 [frase] Porque no palácio, quem era favorecido e quem era influente, eles provavelmente não sofriam muito desprezo de outras criadas do palácio em dias normais → Porque, no palácio, importava quem era favorecido e quem tinha influência; sem isso, sofriam o desprezo das outras criadas do palácio no dia a dia
+- Cap. 688 [frase] “Eu, sua concubina, saúdo Vossa Majestade” → “Esta concubina saúda Vossa Majestade”
+- Cap. 688 [frase] Xiao Ming se acostumara a uma vida autocentrada → Xiao Ming se acostumara a uma vida em que tudo girava em torno dele
+- Cap. 688 [frase] o calor repentino do Imperador em direção a uma concubina era meramente para equilibrar o poder atrás daquela concubina → o afeto repentino do Imperador por uma concubina servia apenas para equilibrar o poder por trás dela
+- Cap. 688 [frase] agora ele finalmente podia dar uma explicação à Imperatriz Viúva → agora ele finalmente podia prestar contas à Imperatriz Viúva
+- Cap. 688 [termo] ele tomou algumas xícaras de vinho branco → ele tomou algumas taças de vinho branco
+- Cap. 688 [frase] ele deve ter iniciado. O coração de cada homem abrigava uma besta → ele devia ter tomado a iniciativa. No coração de cada homem morava uma fera
+- Cap. 688 [gíria] poderia muito bem virar um ato bestial → podia muito bem se transformar num ato de fera
+- Cap. 689 [termo] aspas retas → aspas curvas
+- Cap. 689 [frase] mas o vento forte permaneceu feroz. O frio no vento parecia facas → mas o vento forte continuava feroz. O frio cortava como facas
+- Cap. 689 [frase] dar uma caminhada à Academia Feminina → ir visitar a Academia Feminina
+- Cap. 689 [frase] “Como pode ser isso? Você não deveria estar se movendo livremente por pelo menos um mês, quanto mais quão frio está lá fora” → “De jeito nenhum. Você não deve circular livremente por pelo menos um mês, ainda mais com esse frio lá fora”
+- Cap. 689 [termo] recuperou um navio modelo / navio modelo puramente de madeira → pegou uma maquete de navio / maquete puramente de madeira
+- Cap. 689 [termo] gabinete prefeitural → gabinete da prefeitura
+- Cap. 689 [frase] Fei Yue'er imediatamente enviou por ela → Fei Yue'er mandou chamá-la de imediato
+- Cap. 689 [frase] a aparência destas duas coisas era natural → o surgimento dessas duas coisas era natural
+- Cap. 689 [frase] liderada por Xiaohuan → conduzida por Xiaohuan
+- Cap. 689 [frase] suas aparências também eram um tanto semelhantes → os traços dos dois também eram um tanto parecidos
+- Cap. 689 [frase] uma gênia acadêmica feminina de aparência comum → uma jovem gênio dos estudos, de aparência comum
+- Cap. 689 [gíria] Como soa isso? → Que tal?
+- Cap. 689 [termo] navios de guerra navais alcançara cinquenta e dois → navios de guerra da marinha chegara a cinquenta e dois
+- Cap. 689 [frase] também comandando navios de guerra a vela, não possuía uma vantagem → também só com navios de guerra a vela, não tinha vantagem
+- Cap. 689 [frase] reservara a posição de navios de guerra a vapor para a marinha → reservara à marinha o lugar dos navios de guerra a vapor
+- Cap. 689 [frase] Fei Yue'er disse claramente → Fei Yue'er disse com firmeza
+- Cap. 690 [termo] aspas retas → aspas curvas
+- Cap. 690 [frase] “Permita esta plebeia tentar” → “Permita que esta plebeia tente”
+- Cap. 690 [frase] está apoiando nós, mulheres fracas → apoia a nós, mulheres fracas
+- Cap. 690 [frase] manterei um olho mais próximo na Academia Feminina → ficarei de olho mais de perto na Academia Feminina
+- Cap. 690 [frase] bebê gorducho, semelhante a jade, em panos → bebê gorducho, como jade, enrolado nos cueiros
+- Cap. 690 [gíria] conquistar as estrelas e o mar em sua vida → conquistar as estrelas e os mares ainda em vida
+- Cap. 690 [termo] presentes de feriado a oficiais segundo regulamentos → presentes festivos aos oficiais, conforme o regulamento
+- Cap. 690 [frase] O número de oficiais diretamente aumentara de mais de três mil para mais de trinta mil → O número de oficiais saltara de mais de três mil para mais de trinta mil
+- Cap. 690 [frase] popularizar as reformas → difundir as reformas
+- Cap. 690 [gíria] você não pode engordar com uma mordida → não se engorda com uma só mordida
+- Cap. 690 [frase] mercadores holandeses enxamearam para lá → mercadores holandeses afluíram para lá
+- Cap. 690 [frase] delegação completa de poder; mantendo um olho próximo neles → transferência total de poder; sempre os vigiara de perto
+- Cap. 690 [frase] “Você é responsável por arranjar” → “Você fica encarregado de organizar isso”
+- Cap. 690 [frase] conjuntamente desmembrar este 'império sobre o qual o sol nunca se põe' → desmembrar juntos esse ‘império onde o sol nunca se põe’
+- Cap. 690 [frase] Assistindo Pang Yukun partir → Vendo Pang Yukun partir
+- Cap. 690 [termo] disparo de espoleta de percussão → ignição por espoleta de percussão
+- Cap. 690 [frase] experimentaram consumo maciço devido à guerra, acoplado a socorro pós-guerra → sofreram um desgaste enorme com a guerra, somado ao socorro pós-guerra
+- Cap. 690 [frase] Colocando os dados sombrios → Pondo de lado os dados sombrios
+- Cap. 690 [frase] Ele estava muito claro que a revolução industrial no Ocidente ocorreu na base de pilhar → Ele tinha plena clareza de que a revolução industrial no Ocidente se erguera sobre a pilhagem
+- Cap. 690 [frase] a fundação da prosperidade ocidental contava com a palavra “pilhagem” → a base da prosperidade ocidental resumia-se à palavra “pilhagem”
+- Cap. 691 [termo] aspas retas → aspas curvas
+- Cap. 691 [gíria] por que ele deveria ser um coração mole? → por que ele seria o bonzinho?
+- Cap. 691 [gíria] tingido com o branco de uma barriga de peixe → clareava com um clarão esbranquiçado
+- Cap. 691 [termo] armaduras de placas e armas aposentadas → armaduras de placas e armas fora de serviço
+- Cap. 691 [gíria] determinado, como se tivesse engolido um peso → irredutível, teimoso como quem engoliu chumbo
+- Cap. 691 [frase] não conseguiam guardá-la hermeticamente → não conseguiam vigiá-la sem brechas
+- Cap. 692 [termo] aspas retas → aspas curvas
+- Cap. 692 [frase] cinco estavam reunidos com arcos compostos → cinco traziam arcos compostos
+- Cap. 692 [frase] a voz de Gao Shan era selvagem e profunda → a voz de Gao Shan era rouca e grave
+- Cap. 692 [gíria] suas vidas eram tão baratas quanto grama → suas vidas valiam tão pouco quanto capim
+- Cap. 692 [frase] caído numa luta amarga → travados numa luta feroz
+- Cap. 692 [termo] habilidade de arquearia → pontaria com arco
+- Cap. 692 [frase] o rosto de Li Cheng-jae ficou cinzento → o rosto de Li Cheng-jae ficou lívido
+- Cap. 692 [frase] pedir ao gabinete da prefeitura os méritos do tio Gao → requerer ao gabinete da prefeitura o reconhecimento dos méritos do tio Gao
+- Cap. 693 [termo] aspas retas → aspas curvas
+- Cap. 693 [termo] esperando a inteligência de Wang Xuan → aguardando as informações de Wang Xuan
+- Cap. 693 [frase] Vai exigir mais esforço deles → vai dar mais trabalho (referente ambíguo no original; opção neutra)
+- Cap. 693 [termo] itens de valor estratégico eram embargados → itens de valor estratégico estavam sob embargo
+- Cap. 693 [termo] filiais dos guardas secretos → bases dos guardas secretos
+- Cap. 694 [termo] aspas retas → aspas curvas
+- Cap. 694 [frase] assinatura privada de um contrato por Claire → Claire assinara um contrato por conta própria
+- Cap. 694 [frase] espantado além da medida → ainda mais espantado
+- Cap. 694 [frase] Claire escolhera se comprometer → Claire escolhera ceder
+- Cap. 694 [frase] subserviência severa → subserviência profunda
+- Cap. 694 [frase] grande quantidade de tributo → muitos presentes de tributo
+- Cap. 694 [termo] requintados artesanatos de vidro → requintadas peças artesanais de vidro
+- Cap. 695 [termo] aspas retas → aspas curvas
+- Cap. 695 [gíria] deixá-lo perder a face → deixá-lo passar vergonha
+- Cap. 695 [frase] presentes retribuídos dez vezes mais → presentes retribuídos em dez vezes o valor
+- Cap. 695 [gíria] amarrá-lo ao navio de guerra holandês → atrelá-lo aos interesses holandeses
+- Cap. 695 [gíria] se exibir tomando emprestada a influência de outros → blefar valendo-se do prestígio alheio
+- Cap. 695 [frase] reverência em afirmação → reverência em assentimento
+- Cap. 696 [termo] aspas retas → aspas curvas
+- Cap. 696 [termo] poder duro / poder brando → poder militar / poder suave
+- Cap. 696 [gíria] Deixe-o continuar pulando por aí → Deixe-o continuar se agitando
+- Cap. 696 [gíria] que tipo de ondas essa família Cao quer fazer → que ondas essa família Cao quer levantar
+- Cap. 696 [frase] os globos oculares de Branden quase saltaram para fora → os olhos de Branden quase saltaram das órbitas
+- Cap. 696 [frase] era em grande parte consistente → era em grande parte igual
+- Cap. 697 [termo] aspas retas → aspas curvas
+- Cap. 697 [frase] relatou a causa e o efeito → relatou o ocorrido
+- Cap. 697 [frase] tinha preguiça demais para se envolver em atividades que envolvessem bajular forasteiros → não tinha paciência para bajular forasteiros
+- Cap. 697 [termo] levou inteligência / ao receber a inteligência → levou as informações / ao recebê-las
+- Cap. 697 [frase] Xiao Ming o lembrou. O plano da Ilha Juehua já fora proposto → Xiao Ming o lembrou do plano da Ilha Juehua, já proposto
+- Cap. 697 [frase] os grãos dos membros das tribos também morreram congelados → as plantações dos membros das tribos também congelaram
+- Cap. 697 [frase] quer nos prender para morrer nesta terra áspera → quer nos deixar morrer presos nesta terra áspera
+- Cap. 697 [gíria] treinaram soldados por mil dias, para uso num único momento → foram mil dias de treino para um só momento
+- Cap. 698 [termo] aspas retas → aspas curvas
+- Cap. 698 [coerência] muitos navios que foram a Goryeo voltaram de mãos vazias → muitos navios que foram ao Império Da Yu voltaram de mãos vazias
+- Cap. 698 [coerência] soldados que o acompanharam a Goryeo → soldados que o acompanharam ao Império Da Yu
+- Cap. 698 [gíria] Nós os ensanduicharemos de três lados → Nós os apertaremos de três lados
+- Cap. 698 [coerência] intimidados por piratas japoneses disfarçados de povo de Goryeo → atacados por gente de Goryeo disfarçada de piratas japoneses
+- Cap. 698 [gíria] jogou água fria nele → jogou um balde de água fria nele
+- Cap. 699 [termo] aspas retas → aspas curvas
+- Cap. 699 [gíria] fez um alvoroço no Grande Conselho → bateu o pé no Grande Conselho
+- Cap. 699 [gíria] cão maligno dos bárbaros / quebrar os dentes de cão deles → cão de guarda dos bárbaros / quebrar os dentes desse cão
+- Cap. 699 [termo] a inteligência afirmava → as informações diziam
+- Cap. 700 [termo] aspas retas → aspas curvas
+- Cap. 700 [frase] Explosões altas ecoaram → Estrondos de explosões ecoaram
+- Cap. 700 [gíria] “misericórdia não é para generais”. Anos de têmpera → “generais não conhecem misericórdia”. Anos de provações
+- Cap. 700 [gíria] bloquearam o porto como se embrulhassem bolinhos → bloquearam o porto, fechando-o como um bolinho recheado
+- Cap. 700 [frase] Quando sua voz caiu, os canhões → Com o grito, os canhões
+- Cap. 701 [termo] aspas retas → aspas curvas
+- Cap. 701 [frase] trovão de primavera rolando → trovão rolando na primavera
+- Cap. 701 [gíria] quem não gostaria de subir e pegar uma parte? → quem não quereria se servir de uma parte?
+- Cap. 701 [frase] “Boom, boom, boom...” → “Bum, bum, bum...”
+- Cap. 701 [termo] de acordo com a inteligência → segundo as informações
+- Cap. 701 [frase] portão se tornou uma colmeia de destruição → portão ficou crivado como uma colmeia
+- Cap. 702 [termo] aspas retas → aspas curvas
+- Cap. 702 [coerência] investiram em direção ao exército do Império Da Yu com baioneta fixa → investiram contra o inimigo com baioneta fixa
+- Cap. 702 [termo] inteligência fornecida por Wang Xuan → informações fornecidas por Wang Xuan
+- Cap. 703 [termo] aspas retas → aspas curvas
+- Cap. 703 [coerência] gabinete provincial (3×) → gabinete da prefeitura
+- Cap. 703 [termo] pesquisar novos ofícios → pesquisar novas técnicas
+- Cap. 704 [termo] aspas retas → aspas curvas
+- Cap. 704 [frase] O rosto do Rei de Goryeo mudou erraticamente → A expressão do Rei de Goryeo oscilou
+- Cap. 704 [frase] ataque surpresa para ganhar lucro → ataque surpresa para tirar vantagem
+- Cap. 704 [frase] Quando suas palavras caíram → Mal acabara de falar
+- Cap. 704 [gíria] mostramos a eles um pouco de cor → mostramos a eles do que somos capazes
+- Cap. 705 [termo] aspas retas → aspas curvas
+- Cap. 705 [gíria] como tartarugas num jarro → como tartarugas presas num pote
+- Cap. 705 [termo] sem esperança no oficialismo → sem esperança no funcionalismo
+- Cap. 705 [gíria] segurando uma barriga cheia de palavras → segurando tudo o que tinha para dizer
+- Cap. 706 [termo] aspas retas → aspas curvas
+- Cap. 706 [frase] a Europa bloqueara a borracha → a Europa monopolizara a borracha
+- Cap. 706 [coerência] sementes de borracha → sementes de seringueira
+- Cap. 706 [termo] problemas de comida e roupa → problemas de alimentação e vestuário
+
+## Capítulos 707–726
+- Cap. 707 [frase] despediram Branden sob uma chuva garoando → despediram Branden sob uma garoa
+- Cap. 707 [frase] estudar intensivamente algum conhecimento → estudar intensivamente alguns conteúdos
+- Cap. 707 [frase] agindo como professor no local → fazendo papel de professor ali mesmo
+- Cap. 707 [gíria] o mundo é vasto e tudo é terra real → sob o céu, tudo é terra do Imperador
+- Cap. 707 [frase] empurrar a árvore tecnológica da indústria para a frente → fazer avançar a árvore tecnológica da indústria
+- Cap. 707 [frase] classificando-se em segundo lugar no mundo → o segundo maior do mundo
+- Cap. 707 [frase] a terra é a fundação das famílias poderosas → a terra é a base das famílias poderosas
+- Cap. 707 [frase] Não posso confiá-lo a mercadores movidos pelo lucro → Não posso entregá-la a mercadores movidos pelo lucro
+- Cap. 707 [frase] famílias poderosas afluíram à Província de Qingzhou → famílias poderosas acorreram à Província de Qingzhou
+- Cap. 707 [termo] aspas retas → aspas curvas
+- Cap. 708 [frase] Apenas cultivando cada vez mais talentos → Apenas formando cada vez mais talentos
+- Cap. 708 [gíria] parecia estar "trapaceando" mais que a Europa contemporânea → parecia estar usando ainda mais "trapaça" que a Europa contemporânea
+- Cap. 708 [frase] Seu humilde servo, plebeu, saúda Vossa Majestade → Vossos humildes servos plebeus saúdam Vossa Majestade
+- Cap. 708 [frase] atualmente estamos perturbados com que tipo de energia usar → atualmente estamos em dúvida sobre que tipo de propulsão usar
+- Cap. 708 [frase] então disse proativamente → então tomou a iniciativa de dizer
+- Cap. 708 [frase] organizou suas palavras e disse → ordenou o que ia dizer e falou
+- Cap. 708 [frase] confiando no decreto de Vossa Majestade → amparada no decreto de Vossa Majestade
+- Cap. 708 [frase] Quando as palavras de Zhang Liang caíram → Mal Zhang Liang terminou de falar
+- Cap. 708 [gíria] Você é como uma garrafa meio vazia fazendo o maior barulho → Quem sabe pouco é quem mais fala
+- Cap. 708 [gíria] gengibre fica mais picante com a idade → gengibre velho é mais picante
+- Cap. 708 [frase] torna muito difícil propulsionar um grande navio de guerra → torna muito difícil impulsionar um grande navio de guerra
+- Cap. 708 [frase] ela gradualmente voltou a si → ela gradualmente caiu em si
+- Cap. 708 [frase] podem ser usados nas áreas circundantes → podem ser usados nas águas vizinhas
+- Cap. 708 [termo] aspas retas → aspas curvas
+- Cap. 709 [termo] enviou de volta inteligência de Haigucheng → enviou informações de Haigucheng
+- Cap. 709 [termo] tal inteligência confidencial → tais informações confidenciais
+- Cap. 709 [frase] considerara Goryeo seu terreno pessoal → considerara Goryeo seu território pessoal
+- Cap. 709 [frase] ir ao palácio temporário para investigar minuciosamente → ir ao palácio temporário tirar a limpo
+- Cap. 709 [frase] Essa notícia foi liberada por mim através do Ministro-Chefe Pang → Essa notícia foi divulgada por mim por intermédio do Ministro-Chefe Pang
+- Cap. 709 [frase] Xiao Ming esfregou as sobrancelhas → Xiao Ming esfregou entre as sobrancelhas
+- Cap. 709 [coerência] capturar refugiados (todas as ocorrências) → capturar escravos
+- Cap. 709 [frase] o meio de nível mais baixo de adquirir escravos → o meio mais rudimentar de adquirir escravos
+- Cap. 709 [frase] De um nível nacional, capturar escravos naturalmente não era muito glorioso → Em escala nacional, capturar escravos naturalmente não era muito glorioso
+- Cap. 709 [frase] ele estivera nessa linha de trabalho por anos → ele estivera nesse ramo por anos
+- Cap. 709 [frase] sentiu uma sensação de crise de que seu sustento estava prestes a ser perdido → temeu estar prestes a perder o sustento
+- Cap. 709 [frase] recrutar um lote de povo de Goryeo para o Império Da Yu assentar ferrovias aqui → recrutar uma leva de gente de Goryeo para assentar trilhos aqui no Império Da Yu
+- Cap. 709 [frase] confiar unicamente no próprio trabalho do Império Da Yu para construir ferrovias → contar só com a mão de obra do próprio Império Da Yu para construir ferrovias
+- Cap. 709 [frase] comparado ao papel sombrio de um capturador de escravos → comparado ao papel obscuro de um capturador de escravos
+- Cap. 709 [frase] com Liang Dahai à vista e os navios de capturar escravos dos mercadores nas sombras → com Liang Dahai às claras e os navios de capturar escravos dos mercadores nas sombras
+- Cap. 709 [gíria] o Império Da Yu é enganador demais! → o Império Da Yu está abusando demais!
+- Cap. 709 [frase] como uma mulher intimidada → como uma mulher maltratada
+- Cap. 709 [frase] O Império Da Yu está pressionando cada vez mais perto, passo a passo → O Império Da Yu está apertando o cerco, passo a passo
+- Cap. 709 [frase] O Império Da Yu agora é incomparável a seu passado com suas armas de fogo → Com suas armas de fogo, o Império Da Yu já não é o de antes
+- Cap. 709 [frase] sentiram agudamente que uma guerra prolongada era iminente → perceberam nitidamente que uma guerra prolongada era iminente
+- Cap. 709 [frase] todos os homens de treze anos ou mais devem se juntar ao exército → todos os homens de treze anos ou mais devem se alistar
+- Cap. 709 [frase] Quando suas palavras caíram, o Terceiro Príncipe, Anba, disse cruelmente → Mal terminou de falar, o Terceiro Príncipe, Anba, disse cruelmente
+- Cap. 709 [frase] possamos cavalgar nossos cavalos por todo o caminho através do Império Da Yu → possamos atravessar a cavalo todo o Império Da Yu
+- Cap. 709 [termo] aspas retas → aspas curvas
+- Cap. 710 [frase] seu plano de recuperação se tornara impossível → seu plano de reerguer-se se tornara impossível
+- Cap. 710 [gíria] desaparecendo no longo rio da história → desaparecendo no curso da história
+- Cap. 710 [frase] agora eles não tinham retirada → agora eles não tinham para onde recuar
+- Cap. 710 [frase] deviam ser os generais mais excelentes → deviam ser os melhores generais
+- Cap. 710 [frase] apenas os príncipes mais fortes eram qualificados para herdar a posição de Khan → apenas os príncipes mais fortes eram aptos a herdar o título de Khan
+- Cap. 710 [frase] Quando é sua vez de interferir? → Quem é você para se meter nisso?
+- Cap. 710 [frase] havia muitos funcionários bem versados em literatura → havia muitos funcionários letrados
+- Cap. 710 [frase] Ryu Shi-gyeong imediatamente se ajoelhou profundamente diante de Dolgor → Ryu Shi-gyeong imediatamente se prostrou diante de Dolgor
+- Cap. 710 [frase] enquanto Beishan desdobrava tropas → enquanto Beishan mobilizava as tropas
+- Cap. 710 [termo] a inteligência recém-adquirida → as informações recém-obtidas
+- Cap. 710 [frase] todos dominaram o artesanato de armas de fogo → todos dominaram a fabricação de armas de fogo
+- Cap. 710 [frase] ele trouxe cinquenta mil homens completos → ele trouxe nada menos que cinquenta mil homens
+- Cap. 710 [frase] Essas trincheiras agiriam como um fosso → Essas trincheiras serviriam como fosso
+- Cap. 710 [frase] Respondendo ao general, as trincheiras foram completadas → General, as trincheiras foram concluídas
+- Cap. 710 [frase] Yue Yun fez Li Cheng-jae retornar primeiro → Yue Yun mandou Li Cheng-jae voltar antes
+- Cap. 710 [frase] General, e quanto a aqui então? → General, e aqui?
+- Cap. 710 [termo] aspas retas → aspas curvas
+- Cap. 710 [coerência] guardas secretos → Guardas Secretos
+- Cap. 711 [frase] Beishan cavalgou seu cavalo até os portões → Beishan cavalgou até os portões
+- Cap. 711 [frase] Os olhos de Beishan primeiro caíram sobre o Rei de Goryeo → O olhar de Beishan pousou primeiro no Rei de Goryeo
+- Cap. 711 [frase] um sorriso brincou nos lábios de Beishan → um sorriso surgiu nos lábios de Beishan
+- Cap. 711 [frase] poderia ser chamada de capital real de Beishan, em vez de sua própria → era como se fosse a capital de Beishan, e não a dele
+- Cap. 711 [frase] Por favor, agracie-nos com sua presença → Por favor, honre-nos com sua presença
+- Cap. 711 [frase] Beishan deu um sorriso morno → Beishan deu um sorriso frio
+- Cap. 711 [frase] instando seus cavalos de guerra a seguir Beishan → esporeando os cavalos de guerra atrás de Beishan
+- Cap. 711 [gíria] soltou uma risada como sinos → soltou uma risada cristalina, como sinos
+- Cap. 711 [frase] O rosto do Rei de Goryeo estava extremamente mortificado → O rosto do Rei de Goryeo estava tomado de humilhação
+- Cap. 711 [frase] Beishan seguiu o grande exército grandiosamente em direção a Haigucheng → Beishan seguiu com o grande exército, em pompa, em direção a Haigucheng
+- Cap. 711 [frase] ele abordou essa batalha com absoluta confiança na vitória → ele encarava essa batalha com absoluta confiança na vitória
+- Cap. 711 [frase] ele ficou no píer com olheiras sob os olhos → ele estava no píer, com olheiras
+- Cap. 711 [frase] abrir um porto comercial com Goryeo → abrir um porto comercial em Goryeo
+- Cap. 711 [frase] seus reforços não estavam à vista em lugar nenhum → os reforços não apareciam em lugar nenhum
+- Cap. 711 [frase] No navio mercante líder, ele viu Ye Qingyun → No navio mercante da frente, ele viu Ye Qingyun
+- Cap. 711 [frase] Um peso se ergueu do coração de Yue Yun → Um peso saiu do peito de Yue Yun
+- Cap. 711 [frase] podemos manter Haigucheng agora → podemos segurar Haigucheng agora
+- Cap. 711 [gíria] deixar o Rei de Goryeo e os bárbaros provarem nosso poder → fazer o Rei de Goryeo e os bárbaros sentirem nosso poder
+- Cap. 711 [frase] no navio mercante líder, a expressão de Ye Qingyun → no navio mercante da frente, a expressão de Ye Qingyun
+- Cap. 711 [coerência] capturar refugiados / captura de refugiados → capturar escravos / captura de escravos
+- Cap. 711 [frase] Minhas habilidades de luta são tão altas quanto suas habilidades de capturar escravos → Minha habilidade de lutar é tão grande quanto a sua de capturar escravos
+- Cap. 711 [frase] Num piscar de olhos, Haigucheng estava sobre eles → Num piscar de olhos, já estavam diante de Haigucheng
+- Cap. 711 [termo] aspas retas → aspas curvas
+- Cap. 712 [coerência] capturadores/captura de refugiados (todas) → capturadores/captura de escravos
+- Cap. 712 [frase] Enquanto falavam sobre o escravo, o grupo caminhou → Enquanto falavam de escravos, o grupo caminhou
+- Cap. 712 [frase] Se Haigucheng pode ser mantida depende de você → Se Haigucheng se sustentará, depende de você
+- Cap. 712 [frase] Tenho um decreto imperial para fazer o máximo para defender Haigucheng → Tenho ordem imperial de defender Haigucheng a todo custo
+- Cap. 712 [gíria] Ele verdadeiramente nos assombra → Ele nos persegue como um fantasma
+- Cap. 712 [frase] para exatar sua vingança, ele fará qualquer coisa → para consumar sua vingança, ele fará qualquer coisa
+- Cap. 712 [termo] Ele também lera muita inteligência antes de vir → Ele também lera muitas informações antes de vir
+- Cap. 712 [coerência] os guardas secretos (2×) → os Guardas Secretos
+- Cap. 712 [frase] disse Yue Yun, vendo as coisas muito claramente → disse Yue Yun, com lucidez
+- Cap. 712 [gíria] foram tão mal espancados que se dispersaram em busca de cobertura → apanharam tanto que fugiram procurando abrigo
+- Cap. 712 [coerência] a oficina militar acabou de fabricar → o Arsenal Militar acabou de fabricar
+- Cap. 712 [coerência] cem dessas armas pesadas de alma lisa da oficina militar → cem dessas armas pesadas de alma lisa do Arsenal Militar
+- Cap. 712 [frase] tanto o exército quanto a marinha eram muito sensíveis a novos equipamentos → tanto o exército quanto a marinha estavam muito atentos a novos equipamentos
+- Cap. 712 [frase] O olhar de Yue Yun estava vazio → Yue Yun ficou de olhar perdido
+- Cap. 712 [frase] E quanto ao seu poder? → E a potência dela?
+- Cap. 712 [frase] basta para causar pesadas baixas ao inimigo → basta para causar pesadas baixas no inimigo
+- Cap. 712 [frase] esperando as tropas seguintes chegarem → esperando as tropas que vêm atrás chegarem
+- Cap. 712 [gíria] farei Beishan deixar sua vida aqui → farei Beishan deixar a vida aqui
+- Cap. 712 [frase] Haigucheng enfrentava o mar de um lado → Haigucheng era voltada para o mar de um lado
+- Cap. 712 [frase] desdobrou decisivamente seus soldados e armas na muralha da Cidade Norte → distribuiu decisivamente seus soldados e armas pela muralha norte
+- Cap. 712 [frase] o que imediatamente colocou pressão sobre ele → o que o deixou sob pressão na hora
+- Cap. 712 [frase] Você faz imediatamente Li Cheng-jae encontrar alguma areia para encher sacos → Mande Li Cheng-jae arranjar areia já para encher sacos
+- Cap. 712 [termo] aspas retas → aspas curvas
+- Cap. 713 [frase] Haigucheng fora desdobrada por ele como uma fortaleza sólida → Haigucheng fora preparada por ele como uma fortaleza sólida
+- Cap. 713 [gíria] então se juntaram para acrescentar insulto à injúria todos esses anos → e ainda ajudaram a oprimi-lo todos esses anos
+- Cap. 713 [frase] fazendo sons de "tinido" enquanto metal atingia metal → produzindo tinidos de metal contra metal
+- Cap. 713 [termo] aspas retas → aspas curvas
+- Cap. 714 [frase] A característica da cabeça fria de um general era evidente nele → A frieza de general era evidente nele
+- Cap. 714 [gíria] o rosto de Beishan estava tão sombrio que poderia gotejar água → o rosto de Beishan estava sombrio como uma nuvem de tempestade
+- Cap. 714 [frase] Isso se deve à previdência de Sua Majestade → Isso se deve à visão de futuro de Sua Majestade
+- Cap. 714 [frase] Qual é o significado disso? → O que significa isso?
+- Cap. 714 [termo] aspas retas → aspas curvas
+- Cap. 715 [coerência] também era um lugar difícil de defender e atacar → também era um lugar fácil de defender e difícil de atacar
+- Cap. 715 [coerência] tornando-a extremamente difícil de defender e atacar → tornando-a extremamente fácil de defender e difícil de atacar
+- Cap. 715 [coerência] rebaixou Park Jeong-ho a vice-general, enquanto o tornava o general principal do Castelo Bisa → rebaixou Park Jeong-ho a vice-general e fez de Kim Dong o general principal do Castelo Bisa
+- Cap. 715 [frase] tudo não podia ser inferido pela sabedoria convencional → nada podia ser avaliado pelos critérios convencionais
+- Cap. 715 [termo] aspas retas → aspas curvas
+- Cap. 716 [coerência] diante de meu Pai Cã → diante de meu Pai Khan
+- Cap. 716 [coerência] para assaltar a formação de quadrado aberto do Império Da Yu → para assaltar a formação de quadrado oco do Império Da Yu
+- Cap. 716 [frase] Se algo, eles apenas dependeram da vantagem de carros → Quando muito, dependeram da vantagem de carros
+- Cap. 716 [frase] foram tropeçados pela cavalaria caída, fazendo-os cair com seus cavalos → tropeçaram nos cavaleiros caídos e caíram com seus cavalos
+- Cap. 716 [frase] Ainda mais aterrorizantes que munição viva eram as bombas de cal → Ainda mais aterrorizantes que as balas sólidas eram as bombas de cal
+- Cap. 716 [frase] Aglomerados de bolas de aço correram em direção à cavalaria bárbara das bocas → Rajadas de esferas de aço saíram das bocas em direção à cavalaria bárbara
+- Cap. 716 [frase] Quando o exército do Império Da Yu se tornara tão refinado? → Quando o exército do Império Da Yu se tornara tão bem treinado?
+- Cap. 716 [termo] aspas retas → aspas curvas
+- Cap. 717 [coerência] derrotar os Reis de Wei, Yan e Zhao → derrotar o Príncipe Wei e os Reis de Yan e Zhao
+- Cap. 717 [frase] Li Tai disse de forma factual → Li Tai disse, como quem constata um fato
+- Cap. 717 [termo] aspas retas → aspas curvas
+- Cap. 718 [frase] Haigucheng debandou, e o Castelo Bisa também não pôde ser mantido → Haigucheng caiu, e o Castelo Bisa também não pôde ser mantido
+- Cap. 718 [termo] um estado feudal do Canato da Tenda Dourada (2×) → um Estado vassalo do Canato da Tenda Dourada
+- Cap. 718 [gíria] Enganador demais! → Abuso demais!
+- Cap. 718 [termo] aspas retas → aspas curvas
+- Cap. 719 [gíria] O Império Da Yu estava essencialmente colocando-o num fogão quente → O Império Da Yu estava, na prática, colocando-o numa fogueira
+- Cap. 719 [frase] esse lugar se tornaria um depósito de despejo para produtos industriais → esse lugar se tornaria um mercado de escoamento para produtos industriais
+- Cap. 719 [termo] aspas retas → aspas curvas
+- Cap. 720 [coerência] oficinas têxteis (2×) → fábricas têxteis
+- Cap. 720 [coerência] o Restaurante da Família Wei → a Taverna da Família Wei
+- Cap. 720 [termo] aspas retas → aspas curvas
+- Cap. 721 [coerência] Restaurante da Família Wei (2×) → Taverna da Família Wei
+- Cap. 721 [coerência] como pessoas como o Rei de Wei, o Rei de Yan e o Rei de Zhao morreram → como morreram o Príncipe Wei e os Reis de Yan e Zhao
+- Cap. 721 [gíria] A cauda desse Cao Zhengyang está balançando agora → Esse Cao Zhengyang está de crista alta agora
+- Cap. 721 [termo] aspas retas → aspas curvas
+- Cap. 722 [coerência] Fei Yuer (todas as ocorrências) → Fei Yue'er
+- Cap. 722 [coerência] sete minas, três oficinas têxteis → sete minas, três fábricas têxteis
+- Cap. 722 [frase] era dinheiro grátis a ser ganho → era dinheiro fácil de ganhar
+- Cap. 722 [termo] aspas retas → aspas curvas
+- Cap. 723 [coerência] Fei Yuer (todas as ocorrências) → Fei Yue'er
+- Cap. 723 [valor] Um nó representava 1,852 quilômetros, então onze nós era 20,372 quilômetros → Um nó representava 1,852 quilômetros por hora, então onze nós eram 20,372 quilômetros por hora
+- Cap. 723 [termo] aspas retas → aspas curvas
+- Cap. 724 [termo] aspas retas → aspas curvas
+- Cap. 725 [coerência] seriam retornadas à oficina militar em lotes → seriam devolvidas ao Arsenal Militar em lotes
+- Cap. 725 [coerência] retornados à oficina de aço para refundição → devolvidos à Oficina de Aço para refundição
+- Cap. 725 [termo] aspas retas → aspas curvas
+- Cap. 726 [frase] se acostumara ao comportamento comercial de Xiao Ming → se acostumara ao jeito pragmático de Xiao Ming
+- Cap. 726 [valor] essas ferrovias não serão assentadas em dez ou mesmo meia década → essas ferrovias não ficarão prontas nem em cinco anos, talvez nem em dez
+- Cap. 726 [frase] dirigiu-se à área da Cidade Norte da Província de Qingzhou → dirigiu-se à zona norte da cidade de Qingzhou
+- Cap. 726 [termo] aspas retas → aspas curvas
+
+## Capítulos 727–746
+- Cap. 727 [frase] corrida de teste / assistir à empolgação → viagem de teste / assistir à novidade
+- Cap. 727 [frase] Em sua era contemporânea → Na época de onde viera
+- Cap. 727 [frase] ficara um pouco mais escura → ficara um pouco mais bronzeada
+- Cap. 727 [frase] hospedarei um banquete para celebrar para a tia → oferecerei um banquete em homenagem à tia
+- Cap. 727 [termo] máquina a vapor recíproca → máquina a vapor alternativa
+- Cap. 727 [frase] eliminou o transporte tradicional → aposentou o transporte tradicional
+- Cap. 727 [frase] descobrir o que eles são → descobrir o que é isso
+- Cap. 727 [termo] aspas retas → aspas curvas
+- Cap. 728 [frase] corrida de teste → viagem de teste
+- Cap. 728 [gíria] tão feliz que não conseguia fechar sua boca → sorrindo de orelha a orelha de tanta felicidade
+- Cap. 728 [frase] tesouro nacional esticado fino → tesouro nacional no limite
+- Cap. 728 [frase] contendem com a corte imperial por lucro → disputam lucro com a corte imperial
+- Cap. 728 [gíria] depois nos mordem de volta → depois se voltam contra nós
+- Cap. 728 [frase] alcançara um ponto febril → atingira um fervor febril
+- Cap. 728 [frase] ato de forçar seu caminho → ato de tentarem forçar a entrada
+- Cap. 728 [gíria] pegaria a parte do leão → ficaria com a maior fatia
+- Cap. 728 [frase] prata ampla (2×) → prata em abundância
+- Cap. 728 [gíria] comércio ainda estava em sua infância → comércio ainda engatinhava
+- Cap. 728 [frase] nos tempos contemporâneos → na história de onde viera
+- Cap. 728 [termo] aspas retas → aspas curvas
+- Cap. 729 [frase] na América contemporânea → nos Estados Unidos modernos
+- Cap. 729 [frase] máquinas e equipamentos de sistema grande → grandes sistemas e equipamentos
+- Cap. 729 [frase] Acordando de um sonho de meia-noite → Acordando no meio da noite
+- Cap. 729 [frase] tempos contemporâneos (2×) → época moderna
+- Cap. 729 [termo] pessoal técnico central → quadros técnicos principais
+- Cap. 729 [frase] soar o alarme / salvaguardar segredos → servir de alerta / guardassem os segredos
+- Cap. 729 [coerência] guardas secretos (3×) → Guardas Secretos
+- Cap. 729 [frase] tecnologias mais altas → tecnologias mais avançadas
+- Cap. 729 [coerência] estudo (2×) → gabinete
+- Cap. 729 [termo] aspas retas → aspas curvas
+- Cap. 730 [frase] paisagem nos dois bancos → paisagem dos dois lados
+- Cap. 730 [frase] tubulações rodoviárias urbanas → tubulações sob as vias urbanas
+- Cap. 730 [gíria] condenação eterna → ruína eterna
+- Cap. 730 [frase] Você não precisa incomodar Vossa Majestade com isso mais → Não incomode mais Vossa Majestade com isso
+- Cap. 730 [frase] remover o fertilizante dele para uso → retirar o fertilizante para uso
+- Cap. 730 [termo] completo em elementos → completo em nutrientes
+- Cap. 730 [frase] Kui Wu esteve criando / não poucas sementes → Kui Wu vem selecionando e multiplicando sementes / muitas sementes
+- Cap. 730 [coerência] chefes de equipe de produção → líderes de equipe de produção
+- Cap. 730 [termo] aspas retas → aspas curvas
+- Cap. 731 [frase] assunto mais quente → assunto mais comentado
+- Cap. 731 [gíria] sorrindo amplamente → sorrindo de orelha a orelha
+- Cap. 731 [frase] ferramenta onipotente → ferramenta para tudo
+- Cap. 731 [gíria] brinquedo de ganhar dinheiro → máquina de fazer dinheiro
+- Cap. 731 [frase] prender a prata de Goryeo → deixar a prata de Goryeo presa aqui
+- Cap. 731 [frase] seria preenchido por outros mercadores → estaria tomado por outros mercadores
+- Cap. 731 [termo] aspas retas → aspas curvas
+- Cap. 732 [gíria] um primeiro-ministro entre os entusiastas → o rei entre os entusiastas
+- Cap. 732 [termo] prata quebrada → prata miúda
+- Cap. 732 [frase] perdera a face → perdera prestígio
+- Cap. 732 [gíria] Você não vai ser um mau perdedor, vai? → Você não vai amarelar, vai?
+- Cap. 732 [frase] ânimo ficou cada vez mais alto / incapaz de se mover → foi ficando cada vez mais animado / sem conseguir sair dali
+- Cap. 732 [frase] sobre cuja mão é maior → sobre quem tem a mão maior
+- Cap. 732 [termo] aspas retas → aspas curvas
+- Cap. 733 [termo] A inteligência que seus guardas secretos forneceram → As informações que seus Guardas Secretos forneceram
+- Cap. 733 [coerência] guardas secretos / comandante dos guardas secretos / guarda secreto → Guardas Secretos / comandante dos Guardas Secretos / Guarda Secreto
+- Cap. 733 [gíria] cujas cabeças foram viradas pela prata → cegos pela prata
+- Cap. 733 [frase] ideias extravagantes → ideias mirabolantes
+- Cap. 733 [coerência] estudo do palácio temporário → gabinete do palácio temporário
+- Cap. 733 [frase] brincando com um cachimbo → examinando um cachimbo
+- Cap. 733 [coerência] Dinastia Grande Ming → Grande Dinastia Ming
+- Cap. 733 [termo] aspas retas → aspas curvas
+- Cap. 734 [coerência] estudo imperial → Gabinete Imperial
+- Cap. 734 [gíria] agulha escondida no algodão, faca oculta num sorriso → faca escondida atrás de um sorriso
+- Cap. 734 [coerência] Departamento de Maquinaria (3×) → Departamento de Engenharia
+- Cap. 734 [frase] escrever os artigos da proibição eloquentemente → de um só fôlego
+- Cap. 734 [frase] local de mineração ocupado → local de mineração movimentado
+- Cap. 734 [frase] sorridentes na superfície, mas apunhalavam em particular → sorriam na superfície, mas apunhalavam pelas costas
+- Cap. 734 [termo] aspas retas → aspas curvas
+- Cap. 735 [coerência] Departamento de Maquinaria de Qingzhou → Departamento de Engenharia de Qingzhou
+- Cap. 735 [frase] expressão embotada → expressão simples
+- Cap. 735 [termo] um pilar técnico → um dos quadros técnicos principais
+- Cap. 735 [coerência] Siderúrgica de Laiwu (2×) → Oficina Siderúrgica de Laiwu
+- Cap. 735 [gíria] época de outono alto e cavalos gordos → estação de céu limpo e cavalos gordos
+- Cap. 735 [frase] contornou os passos do norte → contornou as passagens do norte
+- Cap. 735 [frase] Nos tempos contemporâneos → Na época moderna
+- Cap. 735 [termo] aspas retas → aspas curvas
+- Cap. 736 [frase] nenhum vestígio de guerra podia ser farejado → não se sentia nenhum cheiro de guerra
+- Cap. 736 [frase] na história contemporânea → na história que ele conhecia
+- Cap. 736 [gíria] abater a arrogância dos bárbaros → baixar a crista dos bárbaros
+- Cap. 736 [frase] assentiu pesadamente → assentiu com gravidade
+- Cap. 736 [frase] não eram páreo sob a ofensiva → não eram páreo diante da ofensiva
+- Cap. 736 [frase] nenhum desses países era benevolente → nenhum era amigável
+- Cap. 736 [frase] usados para ofensa → servir ao ataque
+- Cap. 736 [termo] aspas retas → aspas curvas
+- Cap. 737 [gíria] gota de água num lago → gota no oceano
+- Cap. 737 [termo] conscrição (2×) → recrutamento
+- Cap. 737 [gíria] dividendos da Era das Explorações → frutos da Era das Explorações
+- Cap. 737 [frase] Niu Ben curvou-se e disse. → Niu Ben curvou-se em agradecimento.
+- Cap. 737 [frase] ativar Luo Quan → reativar Luo Quan
+- Cap. 737 [coerência] academia militar (2×) → Academia Militar
+- Cap. 737 [frase] general júnior → jovem general
+- Cap. 737 [frase] Bashu estava se regularizando → Bashu vinha se reorganizando
+- Cap. 737 [termo] aspas retas → aspas curvas
+- Cap. 738 [frase] gritos de filhas → gritos das mulheres
+- Cap. 738 [frase] sua coragem foi estilhaçada pelo exército → o exército destruiu sua coragem
+- Cap. 738 [frase] atacarão a cidade de todo o coração → atacarão a cidade com tudo
+- Cap. 738 [termo] enviar inteligência → enviar informações
+- Cap. 738 [termo] soldados de armas de percussão → mosqueteiros de percussão
+- Cap. 738 [gíria] o Vovô Lu vai ensiná-los a se comportar → o vovô Lu vai ensinar esses desgraçados a se comportar
+- Cap. 738 [frase] aldeias para pilhar abaixo → aldeias para pilhar adiante
+- Cap. 738 [termo] aspas retas → aspas curvas
+- Cap. 739 [frase] carregar para dentro da cidade / Carreguem! / carregaram / carregando → investir / Avancem! / investiram / que investiam
+- Cap. 739 [coerência] academia militar → Academia Militar
+- Cap. 739 [gíria] Capturar o chefe dos bandidos primeiro → Abater primeiro o chefe inimigo
+- Cap. 739 [termo] corneta de carga → corneta de ataque
+- Cap. 739 [termo] aspas retas → aspas curvas
+- Cap. 740 [frase] foram tarde demais para escapar → não tiveram tempo de escapar
+- Cap. 740 [gíria] Treinamos soldados por mil dias para usá-los por um curto período → Preparamos soldados por mil dias para usá-los num só momento
+- Cap. 740 [frase] assentiu profundamente → assentiu com firmeza
+- Cap. 740 [termo] A inteligência trazida → As informações trazidas
+- Cap. 740 [gíria] Velocidade é essencial na guerra → A rapidez decide a guerra
+- Cap. 740 [frase] Era pelo bem de pilhar → Tudo por querer pilhar
+- Cap. 740 [frase] Todo o exército está ordenado: Matem! → Ordem a todo o exército: matem!
+- Cap. 740 [termo] aspas retas → aspas curvas
+- Cap. 741 [frase] toda a ação sem costuras → num movimento perfeitamente sincronizado
+- Cap. 741 [frase] carregar contra / carregaram de frente / carregaram para fora / carregando / carregando em direção / carregaram até / carregaram e lutaram através → investir/investida/investiram (7×)
+- Cap. 741 [termo] arma(s) de fogo de cano curto → carabina(s) de cano curto
+- Cap. 741 [gíria] formiga numa chapa quente → formiga sobre brasas
+- Cap. 741 [termo] aspas retas → aspas curvas
+- Cap. 742 [termo] inteligência dos batedores → informações dos batedores
+- Cap. 742 [frase] colapsariam / colapsaram → desmoronariam / desmoronaram
+- Cap. 742 [coerência] Príncipe Zhao → Rei de Zhao
+- Cap. 742 [gíria] riu amplamente → sorriu de orelha a orelha
+- Cap. 742 [frase] sarcasmo brincando em seus lábios → sarcasmo nos lábios
+- Cap. 742 [frase] Ouro não pode ser comido como comida → Ouro não se come
+- Cap. 742 [termo] aspas retas → aspas curvas
+- Cap. 743 [frase] Bashu severamente danificada → Bashu devastada
+- Cap. 743 [frase] levemente defendida → mal defendida
+- Cap. 743 [frase] soldados não tão densos na muralha → guarnição rala na muralha
+- Cap. 743 [frase] lançaram sua carga / carregando / caminho da carga / lote carregando / que carregasse / nessa carga → investida/investisse (6×)
+- Cap. 743 [termo] aspas retas → aspas curvas
+- Cap. 744 [termo] inteligência (4×) → informações/relatório
+- Cap. 744 [frase] telefones e telégrafos dos tempos contemporâneos → da época moderna
+- Cap. 744 [coerência] guardas secretos → Guardas Secretos
+- Cap. 744 [termo] queimaduras de frio → congelamento
+- Cap. 744 [termo] aspas retas → aspas curvas
+- Cap. 745 [termo] conscrição → recrutamento
+- Cap. 745 [coerência] academia militar → Academia Militar
+- Cap. 745 [frase] ministros vitais → ministros essenciais
+- Cap. 745 [frase] mantive vocês para trás pelo assunto → mantive vocês aqui pelo assunto
+- Cap. 745 [frase] em linha com os tempos → de acordo com os tempos
+- Cap. 745 [termo] aspas retas → aspas curvas
+- Cap. 746 [frase] incriminados inúmeras vezes → prejudicados inúmeras vezes
+- Cap. 746 [frase] país terrestre → país continental
+- Cap. 746 [frase] portão alfandegário → portão de Shanhaiguan
+- Cap. 746 [gíria] colocar todos os ovos numa cesta → apostar tudo numa única carta
+- Cap. 746 [frase] agarrar o exército ainda mais firmemente → manter o exército sob seu controle
+- Cap. 746 [termo] aspas retas → aspas curvas
+
+## Capítulos 747–766
+- Cap. 747 [frase] supervisionar as atividades comerciais dos mercadores nos dias de semana → supervisionar, no dia a dia, as atividades comerciais dos mercadores
+- Cap. 747 [frase] sua única esperança para a morte também fora destruída → sua única esperança diante da morte também fora destruída
+- Cap. 747 [frase] miraram suas bocas nos peitos dos generais bárbaros → apontaram os canos para os peitos dos generais bárbaros
+- Cap. 747 [frase] Os generais retornaram ao passo ao ouvir isso. → Ao ouvir isso, os generais retornaram para dentro de Shanhaiguan.
+- Cap. 747 [frase] a terra fora do passo um dia foi parte → a terra além de Shanhaiguan um dia foi parte
+- Cap. 747 [gíria] liderando seus oito mil homens restantes para carregar contra Qi Guangyi → liderando seus oito mil homens restantes numa investida contra Qi Guangyi
+- Cap. 747 [gíria] para o inferno! Carreguem! → para o inferno! Ataquem!
+- Cap. 748 [gíria] Os couraceiros carregando densamente esporearam seus cavalos de guerra, carregando em direção à cavalaria bárbara como uma onda poderosa. → Em formação densa, os couraceiros esporearam os cavalos de guerra e investiram contra a cavalaria bárbara como uma onda poderosa.
+- Cap. 748 [frase] depois jogaram as bestas como armas nos soldados bárbaros restantes → depois atiraram as próprias bestas contra os soldados bárbaros restantes
+- Cap. 748 [frase] mas ele estava preguiçoso demais para procurá-lo → mas ele não se deu ao trabalho de procurá-lo
+- Cap. 748 [frase] provavelmente acordaria rindo em seus sonhos → provavelmente acordaria rindo à toa
+- Cap. 748 [termo] diga ao Departamento de Minerais para enviar → diga ao Departamento de Mineração para enviar
+- Cap. 748 [termo] Irei ao Departamento de Minerais mais tarde → Irei ao Departamento de Mineração mais tarde
+- Cap. 748 [frase] Vastas pradarias, mercadores partindo de Shanhaiguan já haviam alcançado Shengdu. → Nas vastas pradarias, os mercadores que haviam partido de Shanhaiguan já tinham alcançado Shengdu.
+- Cap. 749 [frase] escalar a relação entre esse império nômade e o Império Da Yu → tensionar as relações entre esse império nômade e o Império Da Yu
+- Cap. 749 [gíria] pudessem se tornar coordenadores regionais → pudessem se tornar árbitros regionais
+- Cap. 749 [frase] Best abriu as mãos impotente. → Best ergueu as mãos, impotente.
+- Cap. 749 [gíria] Ele escorregou para sua tenda com seu tradutor → Ele recolheu-se à sua tenda com seu tradutor
+- Cap. 749 [frase] é rumorado ser um monarca muito ambicioso → dizem ser um monarca muito ambicioso
+- Cap. 749 [frase] uma guerra de destino nacional entre → uma guerra pelo destino das duas nações entre
+- Cap. 749 [frase] pressiona cada vez mais perto passo a passo → avança cada vez mais, passo a passo
+- Cap. 749 [frase] defender meticulosamente as cidades dentro dos passos → defender com tanto cuidado as cidades além das passagens
+- Cap. 750 [frase] ele impartiria tudo o que pudesse ensinar-lhe → ele lhe transmitiria tudo o que pudesse ensinar
+- Cap. 750 [gíria] não podemos deixá-la desviar Yi'er → não podemos deixá-la desencaminhar Yi'er
+- Cap. 750 [frase] mimar Xiao Yi até ele se tornar o próximo antigo príncipe herdeiro → mimar Xiao Yi até ele se tornar outro príncipe herdeiro como o de outrora
+- Cap. 750 [frase] A manifestação máxima da indústria era tornar os materiais abundantes. → O auge da indústria era tornar os bens abundantes.
+- Cap. 750 [termo] até no Estado feudal do Rei de Chu → até no feudo do Rei de Chu
+- Cap. 750 [frase] Sem que ele soubesse, a construção do palácio imperial → Sem que ele percebesse, a construção do palácio imperial
+- Cap. 750 [frase] Essa muralha da cidade tinha quinhentos metros → Essa muralha tinha quinhentos metros
+- Cap. 750 [termo] Canhões simbólicos já haviam sido colocados na muralha da cidade. → Canhões cerimoniais já haviam sido colocados sobre a muralha.
+- Cap. 750 [frase] só precisam portar seu registro domiciliar para se estabelecer livremente → só precisam apresentar seu registro domiciliar para se estabelecer livremente
+- Cap. 751 [termo] através do Movimento de Cercamento → através dos cercamentos de terras
+- Cap. 751 [frase] havia a política de livre movimento populacional → havia a política de livre circulação da população
+- Cap. 751 [gíria] fazê-los se submeterem aos pés do Império Da Yu → fazê-los se curvar diante do Império Da Yu
+- Cap. 751 [frase] uma população de cerca de oitenta milhões para o Império Da Yu seria boa → a população do Império Da Yu, se chegasse a cerca de oitenta milhões, já seria muito
+- Cap. 751 [gíria] Há força nos números. → A força está nos números.
+- Cap. 751 [frase] seria um desserviço grande demais ao seu conhecimento de gerações posteriores → seria desperdiçar demais o conhecimento que ele trouxera das gerações futuras
+- Cap. 752 [frase] população escassa fora do passo → população escassa além de Shanhaiguan
+- Cap. 752 [frase] Wang Xuan proativamente deu um passo à frente. → Wang Xuan adiantou-se por iniciativa própria.
+- Cap. 752 [gíria] Esse Rei de Chu de fato tem ambições de lobo! → Esse Rei de Chu tem mesmo ambição de lobo!
+- Cap. 752 [coerência] a coisa mais importante na época era eliminar a ameaça do norte, só então podemos poupar forças → a coisa mais importante agora é eliminar a ameaça do norte; só então poderemos poupar forças
+- Cap. 752 [termo] desenvolver seu Estado feudal → desenvolver seu feudo
+- Cap. 752 [gíria] Isso era verdadeiramente um caso de grandes mentes pensando igual. → Era mesmo um caso de ideias coincidirem.
+- Cap. 752 [gíria] e eu somos verdadeiramente de uma só mente → e eu estamos em perfeita sintonia
+- Cap. 752 [frase] precisamente retifica o Rei de Chu e ganha o apoio → põe o Rei de Chu no lugar dele e ainda ganha o apoio
+- Cap. 752 [frase] Não podemos deixar o Rei de Chu fazer o que quer tão facilmente → Não podemos deixar o Rei de Chu agir como bem entende com tanta facilidade
+- Cap. 753 [gíria] impedia a roda da história de rolar para frente → impedia a roda da história de girar
+- Cap. 753 [frase] ácido sulfúrico tinha efeito desfigurante → o ácido sulfúrico podia desfigurar quem fosse atingido por ele
+- Cap. 753 [termo] não teve escolha senão usar fertilizantes indígenas → não teve escolha senão usar fertilizantes caseiros
+- Cap. 753 [frase] Os ministros só entenderam pela metade → Os ministros entenderam só metade
+- Cap. 753 [frase] o ácido nítrico industrial também deve seguir o exemplo, correto? → a produção industrial de ácido nítrico também deve vir em seguida, correto?
+- Cap. 753 [frase] um sistema industrial nacional emergindo do nada → um sistema industrial nacional surgindo do zero
+- Cap. 753 [frase] ele podia logicamente conceder-lhes terra conquistada → ele poderia, com toda a justificativa, conceder-lhes terra conquistada
+- Cap. 753 [gíria] Isso não é 'criar um tigre para causar problemas', como diz o ditado, 'para resistir à agressão estrangeira, deve-se primeiro pacificar o conflito interno'? → Isso não é criar um tigre que depois trará problemas? Como diz o ditado, antes de resistir ao invasor, é preciso pacificar o interior.
+- Cap. 753 [frase] equivalia a abrir as portas para muitas indústrias, permitindo sua realização → equivalia a abrir as portas para muitas indústrias e viabilizá-las
+- Cap. 754 [frase] encontrar uma maneira de aleijar o Canato da Tenda Dourada → encontrar uma maneira de quebrar a espinha do Canato da Tenda Dourada
+- Cap. 754 [frase] simplesmente não era custo-efetivo → simplesmente não compensava
+- Cap. 754 [coerência] perturbar a cooperação anterior do Rei de Chu com os franceses → perturbar a cooperação do Rei de Chu com os franceses
+- Cap. 754 [frase] Em dias normais, a identidade de Meng Youliang era a de um pirata → Normalmente, Meng Youliang agia como pirata
+- Cap. 754 [frase] na Cidade de Pingzhou fora de Shanhaiguan → na Cidade de Pingzhou, além de Shanhaiguan
+- Cap. 754 [frase] se desenrolou vigorosamente por todo o Império Da Yu → avançou com vigor por todo o Império Da Yu
+- Cap. 754 [frase] ele começou a implementá-la de cima a baixo. Diferente das designações anteriores do exército do Império Da Yu. → ele começou a implementá-la de cima a baixo, rompendo com as designações anteriores do exército do Império Da Yu.
+- Cap. 754 [termo] ele era o Comandante do Exército nº 3 → ele era o comandante do Exército Huben nº 3
+- Cap. 754 [coerência] Anteriormente, os bárbaros nunca os desprezaram, e nem estacionariam tropas → Antes, os bárbaros sempre os haviam desprezado, a ponto de nem estacionar tropas
+- Cap. 754 [frase] correram para fora em enxame para receber → saíram correndo, em bando, para receber
+- Cap. 754 [frase] ele ficou tão empolgado que não dormiu nada → ele ficou tão empolgado que não pregou o olho
+- Cap. 754 [termo] um cavaleiro caçador de repente galopou → um batedor a cavalo de repente galopou
+- Cap. 754 [termo] O cavaleiro caçador que entregou a mensagem → O batedor a cavalo que entregou a mensagem
+- Cap. 754 [termo] A inteligência dos guardas secretos diz → As informações dos Guardas Secretos dizem
+- Cap. 755 [frase] O rosto de Beishan estava calmo como água. → O rosto de Beishan estava impassível.
+- Cap. 755 [frase] ecoou Beishan casualmente → respondeu Beishan, displicente
+- Cap. 755 [frase] "Meu irmão está errado. → "Irmão, você se engana.
+- Cap. 755 [frase] Sem que eles soubessem, o Império Da Yu parecia → Sem que percebessem, o Império Da Yu parecia
+- Cap. 755 [frase] um toque de sorriso imperceptível brilhando em seus olhos → um lampejo de sorriso quase imperceptível nos olhos
+- Cap. 755 [frase] Para boa sorte, no dia anterior ao Ano Novo → Para atrair boa sorte, no dia anterior ao Ano Novo
+- Cap. 755 [frase] as regras do palácio de repente aumentaram → os protocolos do palácio de repente se multiplicaram
+- Cap. 755 [termo] aloquei esses noventa mil novos recrutas a vários corpos de exército → distribuí esses noventa mil novos recrutas entre os exércitos
+- Cap. 755 [frase] regularizar o exército e eliminar métodos rudimentares anteriores → profissionalizar o exército e eliminar os métodos rudimentares de antes
+- Cap. 755 [frase] Ele publicizara extensivamente essa expedição ao norte → Ele divulgara amplamente essa expedição ao norte
+- Cap. 755 [frase] exigindo que generais se adaptassem em movimento → exigindo que os generais se adaptassem conforme a situação
+- Cap. 755 [frase] os bárbaros contenderiam com ele com toda a força de sua nação → os bárbaros o enfrentariam com toda a força de sua nação
+- Cap. 755 [gíria] se tornaria um moedor de carne para ambas as nações → se tornaria um triturador de homens para ambas as nações
+- Cap. 755 [frase] era o evento mais incrível desde a fundação → era o feito mais extraordinário desde a fundação
+- Cap. 755 [frase] ele provavelmente estaria numa posição muito passiva → ele provavelmente ficaria numa situação muito desfavorável
+- Cap. 755 [frase] se mudado de um prédio de apartamentos para uma grande vila → se mudado de um apartamento para uma mansão
+- Cap. 756 [gíria] "Vá para o inferno, você só fala lixo." → "Vai pro inferno, você só fala besteira."
+- Cap. 756 [gíria] um erudito que está 'embriagado em dez anos de tinta' → um erudito com dez anos de tinta nas costas
+- Cap. 756 [gíria] "Certo, suas asas ficaram duras agora, você ousa zombar de mim." → "Ah, já está criando asas, é? Ousa zombar de mim."
+- Cap. 756 [frase] Você está mais familiarizado com o território fora do passo do que nós. → Você conhece o território além de Shanhaiguan melhor do que nós.
+- Cap. 756 [frase] do terreno fora do passo. Comparado às planícies, colinas e montanhas dentro do passo, a terra fora do passo é verdadeiramente plana → do terreno além de Shanhaiguan. Comparada às planícies, colinas e montanhas de dentro da passagem, a terra além dela é verdadeiramente plana
+- Cap. 756 [termo] entre nossa cavalaria caçadora e batedores bárbaros → entre nossa cavalaria de reconhecimento e os batedores bárbaros
+- Cap. 756 [frase] incluindo intercomunicação entre os três exércitos → incluindo a coordenação entre os três exércitos
+- Cap. 756 [termo] junto com grande número de carruagens entrando em Shanhaiguan → junto com grande número de carroças entrando em Shanhaiguan
+- Cap. 757 [gíria] pessoas provavelmente estarão arrombando sua porta para propor casamento → provavelmente haverá gente batendo à sua porta para propor casamento
+- Cap. 757 [termo] De acordo com a inteligência da cavalaria caçadora → De acordo com as informações da cavalaria de reconhecimento
+- Cap. 757 [termo] a inteligência fornecida pelos guardas secretos → as informações fornecidas pelos Guardas Secretos
+- Cap. 757 [frase] era suficiente para aleijar finanças → era suficiente para arruinar as finanças
+- Cap. 758 [termo] a cavalaria caçadora continuamente transmitia mensagens → a cavalaria de reconhecimento transmitia mensagens continuamente
+- Cap. 758 [termo] A cavalaria caçadora primeiro transmitiu → A cavalaria de reconhecimento primeiro transmitiu
+- Cap. 758 [gíria] no curto tempo que levava para o inimigo carregar → no curto tempo até a investida inimiga chegar
+- Cap. 758 [gíria] Quando Guduo carregou para frente → Quando Guduo investiu
+- Cap. 758 [frase] a defesa do exército do Império Da Yu era simplesmente apertada demais → a defesa do exército do Império Da Yu era simplesmente fechada demais
+- Cap. 759 [gíria] os soldados de armadura de placas imediatamente carregaram em direção às trincheiras → os soldados de armadura de placas imediatamente investiram contra as trincheiras
+- Cap. 759 [gíria] antes que pudessem carregar no portão da cidade → antes que pudessem investir contra o portão da cidade
+- Cap. 760 [frase] transportar todos os três era uma tarefa árdua → transportar todos eles era uma tarefa árdua
+- Cap. 760 [termo] não ficava muito longe do Castelo de Bisa → não ficava muito longe do Castelo Bisa
+- Cap. 760 [termo] despachou cavalaria caçadora para reconhecer → despachou cavalaria de reconhecimento para sondar
+- Cap. 761 [gíria] até que reforços cheguem! Carga! → até que reforços cheguem! Ataquem!
+- Cap. 761 [gíria] "Arredondem todos eles!" → "Reúnam todos eles!"
+- Cap. 762 [gíria] Xiao Ming queimava o óleo da meia-noite, escrevendo → Xiao Ming trabalhava até tarde da noite, escrevendo
+- Cap. 762 [termo] recuar para o Castelo de Bisa e Haigucheng → recuar para o Castelo Bisa e Haigucheng
+- Cap. 763 [coerência] essa era certamente uma finta do Império Da Yu. O verdadeiro objetivo do Império Da Yu era atacar a Cidade de Jinzhou. → isso certamente não era uma finta do Império Da Yu; o verdadeiro objetivo era atacar a Cidade de Jinzhou.
+- Cap. 764 [gíria] Quando a corneta de carga soou → Quando soou o toque de ataque
+- Cap. 765 [gíria] O som crescente e emocionante da corneta de carga rodopiou acima do campo de batalha. → O som crescente e emocionante do toque de ataque ecoou sobre o campo de batalha.
+- Cap. 765 [gíria] o que eles mais temiam era o som da corneta de carga dos soldados do Império Da Yu → o que eles mais temiam era o som do toque de ataque dos soldados do Império Da Yu
+- Cap. 766 [termo] cavalaria caçadora / cavaleiro caçador → cavalaria de reconhecimento / batedor a cavalo
+- Cap. 747 [termo] aspas retas → aspas curvas
+- Cap. 748 [termo] aspas retas → aspas curvas
+- Cap. 749 [termo] aspas retas → aspas curvas
+- Cap. 750 [termo] aspas retas → aspas curvas
+- Cap. 751 [termo] aspas retas → aspas curvas
+- Cap. 752 [termo] aspas retas → aspas curvas
+- Cap. 753 [termo] aspas retas → aspas curvas
+- Cap. 754 [termo] aspas retas → aspas curvas
+- Cap. 755 [termo] aspas retas → aspas curvas
+- Cap. 756 [termo] aspas retas → aspas curvas
+- Cap. 757 [termo] aspas retas → aspas curvas
+- Cap. 758 [termo] aspas retas → aspas curvas
+- Cap. 759 [termo] aspas retas → aspas curvas
+- Cap. 760 [termo] aspas retas → aspas curvas
+- Cap. 761 [termo] aspas retas → aspas curvas
+- Cap. 762 [termo] aspas retas → aspas curvas
+- Cap. 763 [termo] aspas retas → aspas curvas
+- Cap. 764 [termo] aspas retas → aspas curvas
+- Cap. 765 [termo] aspas retas → aspas curvas
+- Cap. 766 [termo] aspas retas → aspas curvas
+- Cap. 748 [dúvida] baixa probabilidade de explosão de cano mantida conforme o original; opção alternativa seria probabilidade relevante, mas o original diz "low probability" e o contexto seguinte só registra limitação de dosagem, sem base para inverter o sentido
+
+## Capítulos 767–786
+- Cap. 767 [termo] aspas retas → aspas curvas
+- Cap. 768 [termo] aspas retas → aspas curvas
+- Cap. 768 [frase] fazendo kowtow repetidamente → prostrando-se repetidamente
+- Cap. 769 [termo] aspas retas → aspas curvas
+- Cap. 769 [frase] Meu Senhor Líder de Estandarte → Senhor Líder de Estandarte
+- Cap. 769 [termo] arma de pederneira → mosquete de pederneira
+- Cap. 769 [termo] fechadura de metal da arma de pederneira → fecho de metal do mosquete de pederneira
+- Cap. 770 [termo] aspas retas → aspas curvas
+- Cap. 770 [frase] dartaram os olhos da Princesa Pingyang → os olhos da Princesa Pingyang se moveram rapidamente
+- Cap. 770 [frase] sorriu tão largamente que seu rosto estava contorcido de alegria → sorriu de orelha a orelha, radiante de alegria
+- Cap. 770 [frase] tempos/China contemporâneos → tempos/China modernos
+- Cap. 771 [termo] aspas retas → aspas curvas
+- Cap. 771 [termo] Príncipe de Yong → Príncipe Yong
+- Cap. 771 [frase] remédio socado / sulco do remédio → pólvora compactada / canal da pólvora
+- Cap. 771 [termo] espoletas de gatilho → espoletas de impacto
+- Cap. 771 [gíria] uma dor alegre → um problema agradável
+- Cap. 771 [frase] olhos tremularam → olhos vacilaram
+- Cap. 772 [termo] aspas retas → aspas curvas
+- Cap. 772 [termo] Príncipe de Yong → Príncipe Yong
+- Cap. 772 [gíria] atravessando o rio e demolindo a ponte → descartando quem os ajudou depois de se servirem dele
+- Cap. 772 [gíria] Vamos ver se é uma mula ou um cavalo → Vamos ver do que ela é capaz
+- Cap. 772 [termo] telescópio com carcaça de metal → luneta com carcaça de metal
+- Cap. 772 [frase] alcance muito preciso → precisão muito alta
+- Cap. 773 [termo] aspas retas → aspas curvas
+- Cap. 773 [coerência] Fora do Império Da Yu → Fora dela, o restante do Império Da Yu
+- Cap. 773 [frase] vida contemporânea → vida moderna
+- Cap. 773 [coerência] Fan Zeng ainda não retornara → Fan Zeng já retornara
+- Cap. 774 [termo] aspas retas → aspas curvas
+- Cap. 774 [gíria] que horas são para o senhor ainda conseguir permanecer tão calmo → como o senhor consegue permanecer tão calmo numa hora destas
+- Cap. 774 [frase] olhos tremularam → olhos vacilaram
+- Cap. 774 [frase] nunca serviremos no funcionalismo → nunca ocuparemos cargo algum
+- Cap. 775 [termo] aspas retas → aspas curvas
+- Cap. 775 [gíria] balançando com o vento → mudando conforme o vento
+- Cap. 775 [gíria] chutar um cachorro quando ele estava caído → aproveitar-se de quem já estava caído
+- Cap. 775 [frase] enfeudarei como Grandes Acadêmicos → nomearei Grandes Acadêmicos
+- Cap. 775 [termo] espada Shang Fang → espada Shangfang
+- Cap. 776 [termo] aspas retas → aspas curvas
+- Cap. 776 [frase] nascem com linhagem especial? → será que nascem com uma linhagem especial?
+- Cap. 776 [frase] aguardam a disposição → aguardam a decisão
+- Cap. 777 [termo] aspas retas → aspas curvas
+- Cap. 777 [gíria] Gato preto, gato branco, um bom gato é aquele que pega ratos → Não importa se o gato é preto ou branco; bom é o que pega ratos
+- Cap. 777 [frase] como ele se desempenha → como é o desempenho dele
+- Cap. 777 [termo] Administrador Qian → Mordomo Qian
+- Cap. 778 [termo] aspas retas → aspas curvas
+- Cap. 778 [frase] não pretendem administrá-los → não pretendem contê-los
+- Cap. 778 [gíria] ansioso como se estivesse segurando a urina → ansioso, com o coração batendo forte
+- Cap. 778 [coerência] barragem de projéteis sólidos e metralha → barragem de projéteis explosivos e metralha
+- Cap. 779 [termo] aspas retas → aspas curvas
+- Cap. 779 [termo] Grande Cã → Grande Khan
+- Cap. 779 [frase] em fila única → em coluna
+- Cap. 780 [termo] aspas retas → aspas curvas
+- Cap. 780 [frase] saquearam pela cidade → varreram a cidade
+- Cap. 780 [frase] corneta de avanço única → corneta de avanço característica
+- Cap. 780 [gíria] haviam achatado Jinzhou → haviam tomado Jinzhou
+- Cap. 781 [termo] aspas retas → aspas curvas
+- Cap. 781 [termo] posição de Cã → posição de Khan
+- Cap. 781 [frase] esperança extravagante → esperança vã
+- Cap. 781 [termo] destilados brancos → aguardente branca
+- Cap. 782 [termo] aspas retas → aspas curvas
+- Cap. 782 [termo] Cã/Grande Cã → Khan/Grande Khan
+- Cap. 782 [gíria] roer ossos duros → enfrentar os desafios mais duros
+- Cap. 782 [gíria] tudo se tornara nuvens passageiras → tudo se desfizera como fumaça
+- Cap. 783 [termo] aspas retas → aspas curvas
+- Cap. 783 [termo] Cã/Grande Cã → Khan/Grande Khan
+- Cap. 783 [coerência] nunca desprezaram os membros tribais que cultivavam → sempre desprezaram os membros tribais que cultivavam
+- Cap. 783 [termo] escritório provincial de Qingzhou → gabinete da Província de Qingzhou
+- Cap. 783 [frase] padrões contemporâneos → padrões atuais
+- Cap. 783 [gíria] sempre mantinha uma mão → sempre mantinha o controle
+- Cap. 784 [termo] aspas retas → aspas curvas
+- Cap. 784 [frase] não podia ser ilusório → não podia se iludir
+- Cap. 785 [termo] aspas retas → aspas curvas
+- Cap. 785 [frase] contemporâneos (produtos/tempos/Xinjiang/China) → atuais/modernos
+- Cap. 785 [frase] sorriso ficou mais rico → sorriso ficou mais largo
+- Cap. 785 [termo] bicicleta madura "28" → bicicleta modelo 28 já aperfeiçoada
+- Cap. 785 [termo] estrutura de alavanca estabilizadora triangular → estrutura de quadro triangular
+- Cap. 786 [termo] aspas retas → aspas curvas
+- Cap. 786 [termo] Cã bárbaro → Khan bárbaro
+- Cap. 786 [gíria] tão baratos quanto grama → sem valor algum
+- Cap. 767 [dúvida] frase das trincheiras mantida conforme o original, embora a lógica seja invertida; opção alternativa seria inverter a negação, mas o original afirma que sem as trincheiras a cidade não teria caído tão rápido, sem base para reescrever
+- Cap. 770 [dúvida] quantidades de escravos mantidas conforme o original (lote de 120 mil; alocação posterior de 100 mil + 120 mil + 80 mil = 300 mil); opção alternativa seria uniformizar o total, mas o original não fecha a soma e o contexto registra a alocação em três parcelas
+- Cap. 771 [dúvida] linha de frente mantida como Jinzhou, embora o original diga Pingzhou; opção alternativa seria seguir o original literalmente, mas a cidade-alvo do ataque no mês seguinte é Jinzhou no contexto imediato
+- Cap. 783 [dúvida] produtividade da colheitadeira mantida conforme o original (20 pessoas → 2; e 50 pessoas para o efeito de 1 mu/hora); opção alternativa seria uniformizar a razão, mas o original traz os dois números para tarefas distintas
+
+## Capítulos 787–806
+- Cap. 787 [termo] aspas retas → aspas curvas
+- Cap. 787 [frase] mapas contemporâneos precisos → mapas atuais precisos
+- Cap. 787 [frase] que ele atualmente entendia → que ele conhecia até então
+- Cap. 787 [frase] as Filipinas contemporâneas → as Filipinas atuais
+- Cap. 787 [frase] Vietnã, Laos e Camboja contemporâneos → os atuais Vietnã, Laos e Camboja
+- Cap. 787 [frase] Nos tempos contemporâneos, a Dinastia Qing → Na era moderna, a Dinastia Qing
+- Cap. 787 [frase] comprimir continuamente a área de vida dos bárbaros → reduzir continuamente a área de subsistência dos bárbaros
+- Cap. 787 [frase] o campo de neve siberiano → a planície nevada da Sibéria
+- Cap. 787 [frase] Harbin contemporânea → a atual Harbin
+- Cap. 787 [gíria] segurando os braços e refletindo → de braços cruzados, refletindo
+- Cap. 787 [termo] vantagem geracional → vantagem de uma geração
+- Cap. 788 [termo] aspas retas → aspas curvas
+- Cap. 788 [termo] Grande Cã Dolgor → Grande Khan Dolgor
+- Cap. 788 [frase] exercer alta pressão sobre Goryeo → exercer forte pressão sobre Goryeo
+- Cap. 788 [gíria] batalha por mérito fácil → batalha de mérito fácil
+- Cap. 788 [frase] um toque de nostalgia tremulou nos olhos → um toque de nostalgia passou pelos olhos
+- Cap. 788 [gíria] chegamos um passo tarde demais → chegamos tarde demais
+- Cap. 788 [termo] cabeça de ponte do norte → cabeça de ponte setentrional
+- Cap. 788 [termo] esperando por esta inteligência → esperando por esta informação
+- Cap. 788 [frase] caso privado com Beishan → caso com Beishan
+- Cap. 788 [gíria] cachorro-vilão Beishan → cão vil do Beishan
+- Cap. 789 [termo] aspas retas → aspas curvas
+- Cap. 789 [frase] salão do conselho na frente → salão do conselho à frente
+- Cap. 789 [frase] os fez se concentrar → fez todos focarem a atenção
+- Cap. 789 [gíria] bater no Canato da Tenda Dourada até que ele não conseguisse encontrar seu caminho para o norte → surrar o Canato da Tenda Dourada até fazê-lo perder o rumo do norte
+- Cap. 789 [frase] liderar um enviado à Província de Qingzhou → liderar uma missão diplomática à Província de Qingzhou
+- Cap. 789 [gíria] Quando as palavras de Hwang Ja-man caíram → Quando Hwang Ja-man terminou de falar
+- Cap. 789 [frase] ministros amados → caros ministros
+- Cap. 789 [termo] Leve o príncipe imperial com você → Leve o príncipe com você
+- Cap. 789 [frase] começou a soprar fumaça em direção à chama da vela → começou a tragar junto à chama da vela
+- Cap. 789 [frase] meu conhecimento com o Presidente Li → meu contato com o Presidente Li
+- Cap. 789 [gíria] única coisa adequada que você já fez → única coisa decente que você já fez
+- Cap. 789 [frase] como Kim Hyun-sung contenderá comigo → como Kim Hyun-sung competirá comigo
+- Cap. 790 [termo] aspas retas → aspas curvas
+- Cap. 790 [frase] um sorriso profundo em seu rosto → um amplo sorriso no rosto
+- Cap. 790 [frase] nos tempos contemporâneos → na era moderna
+- Cap. 790 [frase] A região contemporânea de Liaoning → A atual região de Liaoning
+- Cap. 790 [gíria] se banhará em sua glória → partilhará de sua glória
+- Cap. 790 [gíria] podia liberar suas mãos para unificar → ficava livre para unificar
+- Cap. 790 [frase] pacificando a situação doméstica → pacificando a situação interna
+- Cap. 790 [frase] para ganhar entrada na Academia do Filho do Céu → para ingressar na Academia do Filho do Céu
+- Cap. 790 [frase] seria aconselhado a se retirar → seria convidado a se desligar
+- Cap. 790 [termo] máquina alternativa de cilindro único → máquina de movimento alternativo de cilindro único
+- Cap. 790 [termo] máquina alternativa simples → máquina de movimento alternativo simples
+- Cap. 790 [termo] máquinas a vapor alternativas de cilindro único → máquinas a vapor de movimento alternativo de cilindro único
+- Cap. 790 [termo] testar a força dos materiais → testar a resistência dos materiais
+- Cap. 790 [termo] a força e a precisão das peças → a resistência e a precisão das peças
+- Cap. 791 [termo] aspas retas → aspas curvas
+- Cap. 791 [valor] trezentos esquadrões suicidas armados → trezentos suicidas armados
+- Cap. 791 [valor] Segundo os esquadrões suicidas que retornaram → Segundo os suicidas que retornaram
+- Cap. 791 [frase] ele emulava Xiao Ming → ele imitava Xiao Ming
+- Cap. 791 [frase] se preparava para emular a Europa → se preparava para imitar a Europa
+- Cap. 791 [gíria] tática de atraso → tática para ganhar tempo
+- Cap. 791 [gíria] Nesta junção perigosa → Neste momento perigoso
+- Cap. 791 [gíria] se protegendo dos dois lados → jogando dos dois lados
+- Cap. 791 [gíria] um espinho no lado de Xiao Ming → uma pedra no sapato de Xiao Ming
+- Cap. 791 [frase] pobre demais para resgatar prata → pobre demais para honrar os saques de prata
+- Cap. 791 [gíria] um camelo magro ainda é maior que um cavalo → mesmo enfraquecidos, ainda são uma força considerável
+- Cap. 791 [termo] trocar um condado por um estudante → oferecer um título de conde por um estudante
+- Cap. 792 [termo] aspas retas → aspas curvas
+- Cap. 792 [coerência] Restaurante da Família Wei → Taverna da Família Wei
+- Cap. 792 [frase] dedicar todas as tecnologias → entregar todas as tecnologias
+- Cap. 792 [termo] deterá o status de Conde → terá o título de conde
+- Cap. 792 [termo] máquina a vapor alternativa de cilindro único → máquina a vapor de movimento alternativo de cilindro único
+- Cap. 792 [frase] coletar inteligência como mercador → coletar informações disfarçado de mercador
+- Cap. 792 [gíria] não dormiu um piscar de olhos → não pregou o olho
+- Cap. 792 [frase] adquirir um estudante talentoso → recrutar um estudante talentoso
+- Cap. 792 [frase] ficaram ainda mais sobrecarregados → ficaram ainda mais deslumbrados
+- Cap. 792 [frase] não se podia sacrificar prata em nome das aparências → não se podia desperdiçar prata só pelas aparências
+- Cap. 792 [termo] artigos de toalete de cerâmica → utensílios de cerâmica para higiene
+- Cap. 793 [termo] aspas retas → aspas curvas
+- Cap. 793 [frase] camisetas e shorts contemporâneos → camisetas e shorts da era moderna
+- Cap. 793 [coerência] departamento de maquinaria → Departamento de Engenharia
+- Cap. 793 [termo] ventilador manual → ventilador de manivela
+- Cap. 793 [frase] Não estou com humor → Não estou com disposição
+- Cap. 793 [frase] corrupção oficial vem escalando → corrupção dos oficiais vem piorando
+- Cap. 793 [frase] nos tempos contemporâneos → da era moderna
+- Cap. 793 [frase] A cura raiz para a corrupção → A cura pela raiz da corrupção
+- Cap. 793 [gíria] cultura de escória → cultura retrógrada
+- Cap. 793 [termo] enfatizassem a propriedade → enfatizassem a etiqueta
+- Cap. 793 [termo] esta propriedade gradualmente → esta etiqueta gradualmente
+- Cap. 793 [frase] sociedade baseada em conexões pessoais e sentimento humano → sociedade baseada em relações pessoais e favores
+- Cap. 793 [termo] imersão numa gaiola de porco → afogamento na gaiola de porco
+- Cap. 793 [gíria] peixe numa tábua de corte → peixe na tábua de corte
+- Cap. 794 [termo] aspas retas → aspas curvas
+- Cap. 794 [termo] pratos refogados → pratos salteados
+- Cap. 794 [frase] soou seus instrumentos → tocou seus instrumentos
+- Cap. 794 [frase] semelhante aos tempos contemporâneos → semelhante à era moderna
+- Cap. 794 [frase] segurou-a plana com ambas as mãos → segurou-a com ambas as mãos estendidas
+- Cap. 794 [gíria] quebrou sua fé → faltou à palavra
+- Cap. 794 [gíria] deixarei o passado passar → deixarei o passado para trás
+- Cap. 794 [gíria] um show sendo encenado → um teatro encenado
+- Cap. 794 [frase] Vosso Rei também teve muitas circunstâncias inevitáveis → Nosso rei também enfrentou muitas circunstâncias inevitáveis
+- Cap. 794 [termo] meu pai imperial → meu pai, o rei
+- Cap. 794 [gíria] castrou completamente Goryeo → neutralizou completamente Goryeo
+- Cap. 795 [termo] aspas retas → aspas curvas
+- Cap. 795 [frase] um frio permear-se → um frio percorrê-lo
+- Cap. 795 [gíria] nem era suficiente para encher os dentes do Império Da Yu → não daria nem para o começo contra o Império Da Yu
+- Cap. 795 [gíria] toda esta performance → toda esta encenação
+- Cap. 795 [frase] dez dias de tempo → dez dias
+- Cap. 795 [frase] Vindo dos tempos contemporâneos → Vindo da era moderna
+- Cap. 795 [frase] América contemporânea → América da era moderna
+- Cap. 795 [gíria] quem era o pai de verdade → quem mandava de verdade
+- Cap. 795 [gíria] Quando as palavras de Xiao Ming caíram → Quando Xiao Ming terminou de falar
+- Cap. 795 [frase] cultivar Yun Changfeng → formar Yun Changfeng
+- Cap. 795 [frase] cultivar alguns novos generais promissores → formar alguns novos generais promissores
+- Cap. 795 [frase] focava em cultivar incluíam → focava em formar incluíam
+- Cap. 795 [frase] sendo muito usado por Xiao Ming → recebendo grande responsabilidade de Xiao Ming
+- Cap. 795 [termo] meu pai imperial → meu pai, o rei
+- Cap. 796 [termo] aspas retas → aspas curvas
+- Cap. 796 [termo] meu pai imperial → meu pai, o rei
+- Cap. 796 [frase] Pegando emprestado papel e pincel → Pedindo papel e pincel
+- Cap. 796 [frase] exercer algum esforço para substituir → fazer algum esforço para substituir
+- Cap. 796 [frase] Forças pesadas também estão pressionando → Forças pesadas também pressionam
+- Cap. 796 [termo] mil cavalarianos → mil cavaleiros
+- Cap. 796 [termo] contingente de mosquetes do Império Da Yu de dez mil homens → contingente de dez mil mosqueteiros do Império Da Yu
+- Cap. 796 [gíria] encenar um show → encenar um teatro
+- Cap. 796 [gíria] não culpariam tudo nele → não jogariam toda a culpa nele
+- Cap. 796 [gíria] como se tivessem perdido seus pais → como se estivessem de luto
+- Cap. 796 [gíria] resistência de Goryeo de cima a baixo → resistência de Goryeo em todos os níveis
+- Cap. 797 [termo] aspas retas → aspas curvas
+- Cap. 797 [coerência] guardas secretos → Guardas Secretos
+- Cap. 797 [frase] nação fanática e bandida → nação fanática e predadora
+- Cap. 797 [gíria] se você esfregasse seu rosto na terra → se você o humilhasse até o chão
+- Cap. 797 [gíria] batesse no Japão até ele chorar → surrasse o Japão até fazê-lo chorar
+- Cap. 797 [gíria] ele não choraria até ver o caixão → ele só choraria ao ver o caixão
+- Cap. 797 [frase] Na Segunda Guerra Mundial contemporânea → Na Segunda Guerra Mundial da era moderna
+- Cap. 797 [gíria] deixando o tigre correr para pegá-lo → soltando a corda para pegar o tigre
+- Cap. 797 [frase] a previdência de Xiao Ming era muitos níveis maior → a visão de Xiao Ming estava muitos níveis acima
+- Cap. 797 [frase] a mão supervisora de Xiao Ming → a mão vigilante de Xiao Ming
+- Cap. 797 [frase] sele os Bancos da Família Cao com a repartição de segurança → lacrem os Bancos da Família Cao junto com a repartição de segurança
+- Cap. 797 [frase] comprometer-se com comerciantes → fazer concessões aos comerciantes
+- Cap. 798 [termo] aspas retas → aspas curvas
+- Cap. 798 [coerência] Restaurante da Família Wei → Taverna da Família Wei
+- Cap. 798 [coerência] Mercado Oriental → Mercado Leste
+- Cap. 798 [frase] o sistema que Xiao Ming envisionou → o sistema que Xiao Ming concebeu
+- Cap. 798 [termo] escritório provincial → gabinete provincial
+- Cap. 798 [frase] o Diário de Qingzhou rugiu com a manchete → o Diário de Qingzhou saiu com a manchete
+- Cap. 798 [termo] elegeremos você como seu chefe → elegeremos você como seu presidente
+- Cap. 798 [frase] a majestade onipresente da corte imperial → a autoridade onipresente da corte imperial
+- Cap. 798 [gíria] um arco esticado não tem volta → flecha disparada não volta
+- Cap. 798 [frase] sob o disfarce de se envolver em comércio → sob o pretexto de tratar de negócios
+- Cap. 798 [gíria] restringirem suas mãos gananciosas → conterem suas mãos gananciosas
+- Cap. 799 [termo] aspas retas → aspas curvas
+- Cap. 799 [coerência] guardas secretos → Guardas Secretos
+- Cap. 799 [frase] organizou continuamente a inteligência → organizava as informações
+- Cap. 799 [frase] sobrancelhas franzindo cada vez mais fundo → sobrancelhas cada vez mais franzidas
+- Cap. 799 [frase] a mão de obra dos Guardas Secretos agora estava bastante esticada → o efetivo dos Guardas Secretos agora estava bastante sobrecarregado
+- Cap. 799 [termo] estação de guarda → posto de guarda
+- Cap. 799 [frase] pudesse contender com o Banco da Família Cao → pudesse competir com o Banco da Família Cao
+- Cap. 799 [frase] esperou fora da cidade → esperou fora do palácio
+- Cap. 799 [gíria] família Cao é verdadeiramente confusa → família Cao perdeu mesmo o juízo
+- Cap. 799 [frase] preservar a fundação da família Cao → preservar a base da família Cao
+- Cap. 799 [frase] pela fundação da família Cao → pela base da família Cao
+- Cap. 799 [gíria] desesperadamente buscando qualquer cura → desesperado, tentando qualquer remédio
+- Cap. 799 [frase] habilidoso em pioneirismo → hábil em desbravar novas terras
+- Cap. 800 [termo] aspas retas → aspas curvas
+- Cap. 800 [frase] As cigarras chirriavam → As cigarras cantavam
+- Cap. 800 [gíria] forças do Império Da Yu está amarrada no norte → forças do Império Da Yu está retida no norte
+- Cap. 800 [frase] escravos saqueados → escravos capturados
+- Cap. 800 [frase] estatísticas do escritório provincial rapidamente emergiram → estatísticas do gabinete provincial logo ficaram prontas
+- Cap. 800 [frase] renderem seu poder militar → entregarem seu poder militar
+- Cap. 800 [frase] render seu poder militar → entregar seu poder militar
+- Cap. 800 [termo] rifle Sharps de retrocarga → fuzil Sharps de retrocarga
+- Cap. 800 [termo] Este rifle Sharps → Este fuzil Sharps
+- Cap. 800 [termo] o rifle Sharps era → o fuzil Sharps era
+- Cap. 800 [termo] rifle Conquistador → fuzil Conquistador
+- Cap. 800 [frase] selar todos os negócios → lacrar todos os negócios
+- Cap. 800 [gíria] locais de despejo de mercadorias → mercados para escoar mercadorias
+- Cap. 800 [frase] demonstrar perigo diante dele → impor respeito diante dele
+- Cap. 800 [gíria] ele fora bastante pesado, mas apenas mão pesada → ele fora bastante duro, mas só a mão dura
+- Cap. 801 [termo] aspas retas → aspas curvas
+- Cap. 801 [coerência] guardas secretos → Guardas Secretos
+- Cap. 801 [frase] foi aliviado de seu comando militar → foi destituído de seu comando militar
+- Cap. 801 [gíria] engolir esta taça amarga ele mesmo → engolir esse cálice amargo sozinho
+- Cap. 801 [gíria] Quando suas palavras caíram → Ao seu grito
+- Cap. 801 [frase] Di Ying foi temperado pela guerra → Di Ying fora forjado pela guerra
+- Cap. 801 [termo] Escritório Provincial de Jinling → Gabinete Provincial de Jinling
+- Cap. 801 [frase] Dentro de seis dias → Em seis dias
+- Cap. 801 [frase] com medo persistente → ainda apreensivo
+- Cap. 801 [frase] fugirem com fundos → fugirem com o dinheiro
+- Cap. 801 [frase] moeda de classe mundial → moeda de alcance mundial
+- Cap. 801 [termo] moeda de papel unificada → papel-moeda unificado
+- Cap. 802 [termo] aspas retas → aspas curvas
+- Cap. 802 [frase] transações entre mercadorias → transações de mercadorias
+- Cap. 802 [frase] estável domesticamente → estável internamente
+- Cap. 802 [frase] entendeu sob a explicação → entendeu com a explicação
+- Cap. 802 [termo] moeda de padrão-prata → moeda com padrão-prata
+- Cap. 802 [termo] sistema monetário de padrão-ouro → sistema monetário com padrão-ouro
+- Cap. 802 [gíria] Não se pode lidar com trabalho de porcelana sem uma broca de diamante → Quem não tem a ferramenta certa não deve assumir o trabalho
+- Cap. 802 [frase] Nos tempos contemporâneos, seu país era o país mais antigo nos tempos antigos → Na era moderna, seu país fora o primeiro, ainda na Antiguidade,
+- Cap. 802 [termo] designs em relevo → desenhos em relevo
+- Cap. 802 [frase] pessoal técnico central → pessoal técnico de confiança
+- Cap. 802 [termo] escritório provincial preparar → gabinete provincial preparar
+- Cap. 802 [frase] impartiu as tecnologias centrais → transmitiu as tecnologias centrais
+- Cap. 802 [coerência] departamento de maquinaria → Departamento de Engenharia
+- Cap. 803 [termo] aspas retas → aspas curvas
+- Cap. 803 [termo] escritório provincial → gabinete provincial
+- Cap. 803 [termo] denominações relativamente maiores → valores faciais relativamente maiores
+- Cap. 803 [termo] papel-moeda de grande denominação → papel-moeda de alto valor facial
+- Cap. 803 [termo] moeda de maior denominação → moeda de maior valor facial
+- Cap. 803 [frase] tendo uma semelhança de três partes com Xiao Ming → com três partes de semelhança com Xiao Ming
+- Cap. 803 [termo] O lado reverso da cédula → O verso da cédula
+- Cap. 803 [valor] ganhava um Dragão de Ouro como salário, que eram doze Dragões de Ouro por ano → ganhava um Dragão de Ouro por mês, ou seja, doze Dragões de Ouro por ano
+- Cap. 803 [frase] precisa ser sobreimpressa com o selo → precisa receber o selo impresso por cima
+- Cap. 803 [gíria] não se podia ficar gordo com uma mordida → não se engorda com uma só mordida
+- Cap. 803 [frase] Na Grã-Bretanha contemporânea → Na Grã-Bretanha da era moderna
+- Cap. 803 [valor] ele usou um vírgula cinco gramas → ele usou 1,5 grama
+- Cap. 803 [frase] Quem objetaria ao dinheiro? → Quem faria objeção ao dinheiro?
+- Cap. 804 [termo] aspas retas → aspas curvas
+- Cap. 804 [coerência] guardas secretos → Guardas Secretos
+- Cap. 804 [frase] confinar Cao Zhengyang em confinamento solitário → manter Cao Zhengyang em confinamento solitário
+- Cap. 804 [frase] apreender o poder militar → tomar o poder militar
+- Cap. 804 [frase] será ditado pela família Cao → será comandado pela família Cao
+- Cap. 804 [gíria] mostrar suas verdadeiras cores → mostrar sua verdadeira face
+- Cap. 804 [frase] América contemporânea → América da era moderna
+- Cap. 804 [gíria] Quando suas palavras caíram → Mal ele terminou de falar
+- Cap. 804 [frase] reivindicar crédito → pedir reconhecimento
+- Cap. 804 [termo] precisão de processamento → precisão de usinagem
+- Cap. 804 [termo] gargalo de processamento → gargalo de usinagem
+- Cap. 804 [frase] peças desta arma foram pessoalmente moídas por mim → peças desta arma foram ajustadas à mão por mim
+- Cap. 804 [frase] é mal utilizável → é apenas utilizável
+- Cap. 804 [termo] bloco cadente → bloco basculante
+- Cap. 804 [termo] bloco de culatra ascendente e descendente → bloco de culatra que sobe e desce
+- Cap. 804 [termo] rifle de precisão → fuzil de precisão
+- Cap. 805 [termo] aspas retas → aspas curvas
+- Cap. 805 [coerência] guardas secretos → Guardas Secretos
+- Cap. 805 [frase] sem uma fundação industrial → sem uma base industrial
+- Cap. 805 [frase] eram simplesmente a fundação da indústria → eram simplesmente a base da indústria
+- Cap. 805 [termo] peças levemente ásperas de armas de pederneira → peças um tanto rústicas dos mosquetes de pederneira
+- Cap. 805 [frase] assassinos mais elite → assassinos de elite
+- Cap. 805 [termo] vantagem geracional em armas de fogo → vantagem de uma geração em armas de fogo
+- Cap. 805 [frase] qualquer chamado pequeno país cercando → qualquer país vizinho dito pequeno
+- Cap. 805 [frase] O ambiente circundante do Império Da Yu não podia ser dito ser nada além de hostil → O entorno do Império Da Yu só podia ser descrito como hostil
+- Cap. 805 [frase] tutoria especial → aula especial
+- Cap. 805 [frase] cultivar Lin Wentao no gênio mecânico → formar Lin Wentao como o gênio da mecânica
+- Cap. 805 [frase] Como nos tempos contemporâneos → Como na era moderna
+- Cap. 805 [termo] peças de trabalho → peças
+- Cap. 805 [termo] peça de trabalho → peça
+- Cap. 806 [termo] aspas retas → aspas curvas
+- Cap. 806 [coerência] convocou o Príncipe Li Chuyuan de Chu → convocou Li Chuyuan, herdeiro de Chu
+- Cap. 806 [coerência] Este infeliz Príncipe de Chu fora jogado → Este infeliz herdeiro de Chu fora deixado
+- Cap. 806 [coerência] O Príncipe Li Chuyuan de Chu saúda Vossa Majestade → Li Chuyuan, herdeiro de Chu, saúda Vossa Majestade
+- Cap. 806 [termo] meu pai imperial → meu pai, o rei
+- Cap. 806 [termo] Seu pai imperial não ouvirá você → Seu pai não ouvirá você
+- Cap. 806 [frase] nos tempos contemporâneos → na era moderna
+- Cap. 806 [frase] Nos tempos contemporâneos → Na era moderna
+- Cap. 806 [termo] depender de moagem manual → depender de ajuste manual
+- Cap. 806 [termo] moer manualmente um paquímetro → ajustar manualmente um paquímetro
+- Cap. 806 [frase] a fundação da tradição de fabricação → a base da tradição de fabricação
+- Cap. 806 [frase] equidistância absoluta é impossível → espaçamento absolutamente igual é impossível
+- Cap. 806 [frase] um ponto de avanço na indústria → um ponto de ruptura na indústria
+- Cap. 806 [termo] réguas retas → réguas de precisão
+- Cap. 806 [gíria] ele não dormira um piscar de olhos → ele não pregara o olho
+- Cap. 806 [gíria] Ilusório! Ilusório! → Delírio! Delírio!
+- Cap. 806 [frase] quer apreender poder → quer tomar o poder
+- Cap. 806 [gíria] esperando apreender todo o poder e depois chutá-los para o lado → esperando tomar todo o poder e depois descartá-los
+- Cap. 794 [dúvida] vocativo sobre o rei mantido como “nosso rei”, embora o original traga “your King”; opção alternativa seria seguir o original literalmente, mas o falante é súdito desse rei no contexto imediato
+- Cap. 796 [dúvida] frase sobre tratamento mantida conforme o original (“tratados igualmente”); opção alternativa seria “tratados da mesma forma” (pelos bárbaros), mas o original não fecha o sentido e não há base para reescrever
+
+## Capítulos 807–826
+- Cap. 807 [termo] ventilador manual → ventilador de manivela
+- Cap. 807 [termo] Seu pai imperial → Seu pai, o rei
+- Cap. 807 [frase] riqueza ou destituição → riqueza ou miséria
+- Cap. 807 [frase] figura recuante de Li Chuyuan → figura de Li Chuyuan se afastando
+- Cap. 807 [frase] ele vira através das intenções de Xiao Ming → ele enxergara as intenções de Xiao Ming
+- Cap. 808 [frase] pessoas tão mente aberta quanto você → pessoas de mente tão aberta quanto você
+- Cap. 808 [frase] Se este Imperador fosse permitido ganhar controle do rico sul → Se este Imperador conseguisse controlar o rico sul
+- Cap. 808 [frase] emoções estavam altas → ânimos estavam exaltados
+- Cap. 808 [frase] do tamanho de uma tampa de polegar → do tamanho de uma unha do polegar
+- Cap. 808 [gíria] Quando suas palavras caíram → Mal ele terminou de falar
+- Cap. 809 [frase] Uma explosão de riso de repente encheu → Uma gargalhada de repente encheu
+- Cap. 809 [frase] há muito vira através deste assunto → há muito enxergara esse assunto
+- Cap. 809 [gíria] síndrome do coração sangrante → síndrome do coração mole
+- Cap. 809 [gíria] eles estiveram no limite até Ge Yiren aparecer → eles estiveram apreensivos até Ge Yiren aparecer
+- Cap. 809 [coerência] Longa vida a Sua Majestade! → Viva Vossa Majestade!
+- Cap. 810 [gíria] falar lindamente era uma coisa → falar bonito era uma coisa
+- Cap. 810 [frase] para compartilhar as preocupações de Vossa Majestade → para aliviar as preocupações de Vossa Majestade
+- Cap. 810 [frase] certamente convidaria ridículo → certamente atrairia zombaria
+- Cap. 810 [termo] Você ganhou outro assistente → Você ganhou outro aliado
+- Cap. 810 [termo] a invenção de enlatamento foi em 1804 → a invenção das conservas foi em 1804
+- Cap. 811 [termo] Pai Rei → Pai, meu rei
+- Cap. 811 [termo] confiava muito no meu pai imperial → confiava muito no meu pai, o rei
+- Cap. 811 [frase] esse era o esquema aberto de Xiao Ming → esse era o estratagema às claras de Xiao Ming
+- Cap. 811 [frase] é abrir milícias privadas → é autorizar milícias privadas
+- Cap. 811 [termo] de acordo com a inteligência que recebera → de acordo com as informações que recebera
+- Cap. 812 [termo] o terreno em caixa de areia do Império Da Yu → a maquete de areia do terreno do Império Da Yu
+- Cap. 812 [termo] mais de meio ano atrás das latas de vidro → mais de meio ano atrás dos potes de vidro
+- Cap. 812 [frase] no início do século XIX nos tempos contemporâneos → no início do século XIX, na era moderna
+- Cap. 812 [gíria] acariciando a barba e rindo de coração → acariciando a barba e rindo com vontade
+- Cap. 812 [gíria] Com as armas de fogo vagabundas que o Japão usa → Com as armas de fogo de quinta categoria que o Japão usa
+- Cap. 813 [termo] a inteligência dos guardas secretos é muito clara → as informações dos guardas secretos são muito claras
+- Cap. 813 [termo] ele liderou mil vanguardeiros → ele liderou mil homens de vanguarda
+- Cap. 813 [frase] Vocês devem limpar a estrada imediatamente → Vocês devem desimpedir a passagem imediatamente
+- Cap. 813 [frase] esperando ordens domésticas → esperando ordens do país
+- Cap. 813 [termo] desembainhou suas espadas de samurai → desembainhou suas katanas
+- Cap. 814 [termo] O sangue manchava o tabuleiro da ponte → O sangue manchava o piso da ponte
+- Cap. 814 [termo] a cavalaria de reporte galopou → o mensageiro a cavalo galopou
+- Cap. 814 [frase] ele guardou seu desprezo → ele pôs de lado o desprezo
+- Cap. 814 [frase] Era até rumores de que navios britânicos → Corria até o rumor de que navios britânicos
+- Cap. 814 [frase] O Japão foi autorizado a se beneficiar por dois anos em vão → O Japão pôde lucrar à toa por dois anos
+- Cap. 815 [frase] se tornaram a cor de fundo do cais → se tornaram o pano de fundo do cais
+- Cap. 815 [frase] Seu coração estava nublado de tristeza → Seu coração estava tomado pela melancolia
+- Cap. 815 [frase] não era uma luta corpo a corpo entre daimyo japoneses → não era um conflito entre daimyo japoneses
+- Cap. 815 [termo] De acordo com a inteligência fornecida pelos guardas secretos → De acordo com as informações fornecidas pelos guardas secretos
+- Cap. 815 [gíria] essas tropas de Goryeo fossem meros resíduos para ele → essas tropas de Goryeo fossem mera escória para ele
+- Cap. 816 [termo] Plumas de fumaça de cozinha → Colunas de fumaça de cozinha
+- Cap. 816 [frase] ninguém podia ser exceção → ninguém estava isento
+- Cap. 816 [termo] foram implantados por Edo Ichiaki → foram posicionados por Edo Ichiaki
+- Cap. 816 [gíria] o Japão era um país extremamente míope → o Japão era um país de visão extremamente curta
+- Cap. 816 [frase] Ye Qingyun não se comprometeu → Ye Qingyun não se pronunciou
+- Cap. 817 [frase] o tempo não se demorara para ele → o tempo não esperara por ele
+- Cap. 817 [termo] praticantes de medicina → médicos
+- Cap. 817 [termo] as mangueiras de borracha recentemente fornecidas → os tubos de borracha recentemente fornecidos
+- Cap. 817 [frase] Nos tempos contemporâneos, a biologia → Na era moderna, a biologia
+- Cap. 817 [gíria] sentiu um peso sair de seu coração → sentiu um peso sair dos ombros
+- Cap. 818 [frase] A aparência está lá, mas infelizmente, o sabor ainda falta → A aparência tem, mas infelizmente falta sabor
+- Cap. 818 [gíria] Suspiro, vamos → Bem, vamos
+- Cap. 818 [frase] incitar o Rei de Chu a abrir milícias privadas → incitar o Rei de Chu a autorizar milícias privadas
+- Cap. 818 [gíria] o Estado de Chu era o mais rico sob o céu → o Estado de Chu era o mais rico do mundo
+- Cap. 818 [frase] estava completamente inconsciente de que o portão da morte se abrira para ele → não sabia que as portas da morte se haviam aberto para ele
+- Cap. 819 [termo] Pai Rei → Pai, meu rei
+- Cap. 819 [termo] três batalhões de armas de fogo estacionados → três batalhões de mosqueteiros estacionados
+- Cap. 819 [gíria] que nem mesmo cresceu o cabelo ainda → que nem saiu das fraldas ainda
+- Cap. 819 [frase] Então deixe eles lutarem → Então deixe-os lutar
+- Cap. 819 [frase] Essas armas de fogo costumavam ser ouro e prata reais → Essas armas de fogo haviam custado ouro e prata de verdade
+- Cap. 820 [coerência] O Estado de Chu está preocupado → O Estado de Chu está ocupado demais
+- Cap. 820 [frase] ele, o Imperador, seria um imperador aleijado → ele, o Imperador, seria um imperador mutilado
+- Cap. 820 [termo] Recebi bastantes memoriais de impeachment ultimamente → Recebi bastantes memoriais de acusação ultimamente
+- Cap. 820 [frase] vocês devem atuar junto comigo → vocês devem apoiar-me
+- Cap. 820 [gíria] Desta vez, ele fora míope → Desta vez, ele fora curto de visão
+- Cap. 821 [frase] Ye Qingyun sempre escolheu antecipar o inimigo → Ye Qingyun sempre escolheu atirar primeiro
+- Cap. 821 [frase] a força de reforço de mais de seis mil finalmente colapsou → a força de reforço de mais de seis mil finalmente desmoronou
+- Cap. 821 [termo] nove soldados feridos nesta batalha, sem fatalidades → nove soldados feridos nesta batalha, sem mortos
+- Cap. 821 [coerência] para formular a próxima estratégia japonesa → para formular a próxima estratégia para o Japão
+- Cap. 821 [gíria] Enquanto suas palavras caíam, o portão → Mal ele terminou de falar, o portão
+- Cap. 822 [coerência] Nesse ponto, eles pareciam mais impulsionados pelo instinto de sobrevivência → Nesse ponto, os soldados de Goryeo pareciam mais impulsionados pelo instinto de sobrevivência
+- Cap. 822 [frase] Eles eram como cães viciosos → Eles eram como cães ferozes
+- Cap. 822 [termo] levantavam suas armas de fogo com baioneta fixa → levantavam seus mosquetes com baioneta calada
+- Cap. 822 [frase] Logo, a guerra se tornou unilateral → Logo, a batalha virou um massacre de um lado só
+- Cap. 822 [frase] Tenho uma mensagem para o Senhor Yamada deles entregar → Tenho uma mensagem para ele entregar ao Senhor Yamada
+- Cap. 823 [frase] entenderam a peça que se desenrolava na corte hoje → entenderam a encenação em curso na corte hoje
+- Cap. 823 [termo] Todos vocês, ministros amados → Meus caros ministros
+- Cap. 823 [frase] A Consorte Imperial entenderá meus esforços meticulosos → A Consorte Imperial entenderá minhas boas intenções
+- Cap. 823 [frase] uma voz infantil gorjeou → uma voz infantil chamou
+- Cap. 823 [gíria] A palavra do Pai Imperial é compromisso! → Promessa do Pai Imperial é dívida!
+- Cap. 824 [termo] escrever uma carta para admoestar meu pai imperial → escrever uma carta para aconselhar meu pai
+- Cap. 824 [gíria] você está fazendo muito alvoroço → você está fazendo tempestade em copo d'água
+- Cap. 824 [gíria] em vez disso aguçou os ouvidos → em vez disso apurou os ouvidos
+- Cap. 824 [coerência] Ele era um comandante de divisão, e ele era um comandante de brigada → Um era comandante de divisão, o outro, comandante de brigada
+- Cap. 824 [termo] O Pai Rei não pode derrotar Sua Majestade → Meu pai não pode derrotar Sua Majestade
+- Cap. 825 [termo] Pai Rei → Pai
+- Cap. 825 [termo] olhou para seu pai imperial com surpresa → olhou para o pai com surpresa
+- Cap. 825 [gíria] usar a tática de 'liberar o poder militar com uma taça de vinho' → usar a tática de 'retirar o poder militar com uma taça de vinho'
+- Cap. 825 [frase] Os três príncipes vindo pessoalmente à capital já mostra sua sinceridade → A vinda dos três príncipes pessoalmente à capital já mostra sua sinceridade
+- Cap. 825 [coerência] o norte doravante estaria completamente aberto → o norte doravante ficaria totalmente sob seu controle
+- Cap. 826 [termo] ele os cumprimentou: "Cavalheiros, → ele os cumprimentou: "Senhores,
+- Cap. 826 [frase] Vocês três vindo ao palácio me ver hoje devem certamente ser pelo assunto → A vinda de vocês três ao palácio para me ver hoje deve certamente ser pelo assunto
+- Cap. 826 [frase] já é uma conclusão inevitável → já é um fato consumado
+- Cap. 826 [coerência] Vocês não devem ser vagos sobre nenhum decreto da corte imperial → Vocês não devem afrouxar no cumprimento de nenhum decreto da corte imperial
+- Cap. 826 [frase] Faça ele trocar por Dragões de Ouro → Mande-o trocar por Dragões de Ouro
+- Cap. 807 [frase] aspas retas → aspas curvas
+- Cap. 808 [frase] aspas retas → aspas curvas
+- Cap. 809 [frase] aspas retas → aspas curvas
+- Cap. 810 [frase] aspas retas → aspas curvas
+- Cap. 811 [frase] aspas retas → aspas curvas
+- Cap. 812 [frase] aspas retas → aspas curvas
+- Cap. 813 [frase] aspas retas → aspas curvas
+- Cap. 814 [frase] aspas retas → aspas curvas
+- Cap. 815 [frase] aspas retas → aspas curvas
+- Cap. 816 [frase] aspas retas → aspas curvas
+- Cap. 817 [frase] aspas retas → aspas curvas
+- Cap. 818 [frase] aspas retas → aspas curvas
+- Cap. 819 [frase] aspas retas → aspas curvas
+- Cap. 820 [frase] aspas retas → aspas curvas
+- Cap. 821 [frase] aspas retas → aspas curvas
+- Cap. 822 [frase] aspas retas → aspas curvas
+- Cap. 823 [frase] aspas retas → aspas curvas
+- Cap. 824 [frase] aspas retas → aspas curvas
+- Cap. 825 [frase] aspas retas → aspas curvas
+- Cap. 826 [frase] aspas retas → aspas curvas
+- Cap. 824 [termo] meu pai imperial / Seu pai imperial → meu pai / Seu pai
+- Cap. 808 [dúvida] “mais prático que um banco” mantido conforme o original (“more practical than a bank”); opção alternativa seria “que uma cédula”, mas o original não sustenta a troca
+- Cap. 814 [dúvida] mastro emitindo fumaça mantido conforme o original (“mast … emitting black smoke”); opção alternativa seria “chaminé”, mas o original diz mastro
+- Cap. 823 [dúvida] sobrancelhas/boca e olhos/boca mantidos conforme o original, que repete “mouth” nas duas comparações; sem base para trocar um dos termos
+
+## Capítulos 827–832
+
+- Cap. 827 [frase] relutante em acender casualmente uma guerra → relutante em deflagrar uma guerra levianamente
+- Cap. 827 [frase] gostar de gritar casualmente sobre lutar e matar → gostar de gritar levianamente sobre lutar e matar
+- Cap. 827 [frase] às peças amplas das oficinas siderúrgicas → ao fornecimento abundante de peças das oficinas siderúrgicas
+- Cap. 827 [gíria] jogar a carta emocional → apelar para o lado emocional
+- Cap. 827 [termo] escritórios provinciais locais → repartições provinciais locais
+- Cap. 827 [frase] oficinas manuais atrasadas anteriores → oficinas manuais atrasadas de antes
+- Cap. 827 [gíria] Para ficar rico, construa estradas primeiro. Isso não era conversa vazia. → Para enriquecer, primeiro construa estradas. Isso não era conversa fiada.
+- Cap. 827 [frase] o Departamento Ferroviário certamente dará tudo de si → o Departamento Ferroviário certamente se empenhará ao máximo
+- Cap. 827 [frase] aspas retas → aspas curvas
+- Cap. 828 [termo] olhou para a caixa de areia na mesa → olhou para a mesa de areia
+- Cap. 828 [termo] Dessa caixa de areia, ele podia pesquisar toda a ilha de Goryeo. → Com essa mesa de areia, ele podia ter uma visão de toda a ilha de Goryeo.
+- Cap. 828 [frase] Sua Majestade uma vez disse que este lugar → Sua Majestade já disse que este lugar
+- Cap. 828 [frase] o porto de inverno às vezes congelava → o porto, no inverno, às vezes congelava
+- Cap. 828 [termo] continuou a olhar para a caixa de areia → continuou a olhar para a mesa de areia
+- Cap. 828 [gíria] correu até ele, derramando suas queixas → correu até ele, despejando suas queixas
+- Cap. 828 [frase] A testa de Ye Qingyun se aprofundou. → O cenho de Ye Qingyun se franziu ainda mais.
+- Cap. 828 [frase] Ye Qingyun abriu as mãos. → Ye Qingyun abriu os braços.
+- Cap. 828 [frase] campanhas ao sul e ao norte → campanhas pelo sul e pelo norte
+- Cap. 828 [frase] 'conheça a si mesmo e ao seu inimigo, e você vencerá cem batalhas' → ‘conheça a si mesmo e ao seu inimigo, e você vencerá cem batalhas’
+- Cap. 828 [frase] esfregou a cabeça dolorosamente → esfregou a cabeça, incomodado
+- Cap. 828 [gíria] Isso não é um exército simples. → Isso não é um exército qualquer.
+- Cap. 828 [frase] aspas retas → aspas curvas
+- Cap. 829 [frase] revelou o brilho selvagem de um jogador → seus olhos brilharam com o fervor de um jogador
+- Cap. 829 [frase] Depois de ver o pessoal dos guardas secretos partir → Depois de despedir-se do pessoal dos guardas secretos
+- Cap. 829 [frase] Ye Qingyun falou, e a autoridade para implantação no campo de batalha fo… → Ye Qingyun falou, e a autoridade para a implantação no campo de batalha …
+- Cap. 829 [termo] preparasse escadas para escalar a cidade → preparasse escadas de assalto
+- Cap. 829 [frase] Todos os preparativos completos, Qu Dong → Com todos os preparativos concluídos, Qu Dong
+- Cap. 829 [frase] Balas de canhão dispararam diretamente em direção ao topo das muralhas → Os projéteis voaram diretamente em direção ao topo das muralhas
+- Cap. 829 [frase] esperavam que projéteis sólidos impactassem a muralha → esperavam que projéteis sólidos atingissem a muralha
+- Cap. 829 [frase] Seus corpos foram enviados voando pelo ar → Seus corpos voaram pelo ar
+- Cap. 829 [frase] continuamente puxando artilheiros do chão → levantando os artilheiros do chão um a um
+- Cap. 829 [frase] Aproveitando a lacuna enquanto o exército do Império Da Yu estava recarr… → Aproveitando o intervalo de recarga do exército do Império Da Yu
+- Cap. 829 [frase] foram trazidos à Cidade de Busan com seus navios → foram trazidos à Cidade de Busan em seus navios
+- Cap. 829 [frase] Os projéteis dos doze canhões assobiaram. → Os projéteis dos doze canhões partiram assobiando.
+- Cap. 829 [frase] Mal sua voz caiu, projéteis sólidos pretos, como relâmpagos, correram em… → Mal ele terminou de falar, projéteis sólidos pretos vieram em direção a …
+- Cap. 829 [frase] Qu Dong franziu profundamente a testa. → Qu Dong franziu o cenho.
+- Cap. 829 [frase] estava completamente inconsciente. Enquanto eles continuavam a mirar, → não percebeu nada. Enquanto os atiradores miravam,
+- Cap. 829 [termo] nossas armas de fogo raiadas só têm um alcance → nossas armas raiadas só têm um alcance
+- Cap. 829 [frase] Algumas ameias na muralha da cidade colapsaram com um rugido → Algumas ameias da muralha desabaram com um estrondo
+- Cap. 829 [frase] deixando aquela seção da muralha nua → deixando aquela seção da muralha desprotegida
+- Cap. 829 [frase] muitos funcionários morreram → muitos homens morreram
+- Cap. 829 [frase] os mercenários aplaudiram por atingir um canhão → os mercenários comemoraram ter atingido um canhão
+- Cap. 829 [termo] apenas ouvindo o baque surdo da bala de canhão → só ouviram o baque surdo do projétil
+- Cap. 829 [frase] Levantando a cabeça surpreso, ele viu a muralha da cidade coberta de pó … → Philip levantou a cabeça, surpreso, e viu a muralha coberta de pó branco.
+- Cap. 829 [frase] aspas retas → aspas curvas
+- Cap. 830 [frase] Gritos dolorosos de soldados mercenários → Gritos de dor de soldados mercenários
+- Cap. 830 [frase] perdera sua eficácia de combate → perdera a capacidade de combate
+- Cap. 830 [frase] altos gritos de "matem" que ecoaram → gritos de “matem!” que ecoaram
+- Cap. 830 [frase] aproveitou a oportunidade para fazer Li Cheng-jae lançar uma carga → aproveitou a oportunidade para ordenar a Li Cheng-jae que atacasse
+- Cap. 830 [frase] Eles caminhavam e atiravam, fornecendo cobertura → Avançavam atirando, dando cobertura
+- Cap. 830 [coerência] pareceu aumentar o moral dos soldados de Goryeo → pareceu elevar a moral dos soldados de Goryeo
+- Cap. 830 [frase] O rosto de Li Cheng-jae estava animado. → O rosto de Li Cheng-jae transbordava entusiasmo.
+- Cap. 830 [frase] ele se tornou excepcionalmente fanático → ele ficou frenético
+- Cap. 830 [frase] e o mais crítico, soldados do Império Da Yu estavam espalhados pelo long… → e, mais grave ainda, soldados do Império Da Yu estavam espalhados ao lon…
+- Cap. 830 [frase] Robert aconselhou amargamente. → disse Robert, amargamente.
+- Cap. 830 [gíria] não poderia mudar a maré da batalha → não poderia mudar o rumo da batalha
+- Cap. 830 [termo] Outros mercenários centrais também olharam → Os demais mercenários veteranos também olharam
+- Cap. 830 [frase] eles completaram outra missão → haviam cumprido a outra missão
+- Cap. 830 [gíria] Eles eram todos homens que viviam lambendo sangue da lâmina. → Eram todos homens acostumados a viver perigosamente, com sangue nas mãos.
+- Cap. 830 [frase] o cerco do Império Da Yu amarrou a maioria das forças do Japão, tornando… → o cerco do Império Da Yu mantinha ocupada a maior parte das forças do Ja…
+- Cap. 830 [frase] Então ele socou o líder de bandeira japonês, deixando-o inconsciente. → Então deu um soco no líder de bandeira japonês, deixando-o inconsciente.
+- Cap. 830 [frase] soldados do Império Da Yu também entraram no alcance de cem metros da mu… → soldados do Império Da Yu também chegaram a cem metros da muralha da cid…
+- Cap. 830 [frase] simplesmente não tinham tempo para se preocupar com o que estava acontec… → simplesmente não tinham como cuidar do que acontecia lá
+- Cap. 830 [frase] Eles haviam entrado na Cidade de Busan por lá em primeiro lugar. → Fora por lá que haviam entrado na Cidade de Busan.
+- Cap. 830 [frase] fugiram do rio oculto em direção ao mar → fugiram pelo rio oculto rumo ao mar
+- Cap. 830 [coerência] Após o batismo de tiros e artilharia, o moral do Japão despencara → Após o castigo dos tiros e da artilharia, a moral do Japão despencara
+- Cap. 830 [frase] que estava mal sobrevivendo em meio ao fogo de artilharia → que mal resistia sob o fogo de artilharia
+- Cap. 830 [frase] Robert observou entorpecido o campo de batalha. → Robert observava, entorpecido, o campo de batalha.
+- Cap. 830 [frase] Ele sabia quão grande golpe isso era para Philip. → Ele sabia que golpe enorme aquilo era para Philip.
+- Cap. 830 [frase] Apenas exércitos regulares podem contender com o exército do Império Da Yu. → Só exércitos regulares podem enfrentar o exército do Império Da Yu.
+- Cap. 830 [termo] "Isso é uma bala de canhão do Império Da Yu?" → “Isso é um projétil do Império Da Yu?”
+- Cap. 830 [termo] "É estranho. Essa bala de canhão não explodiu. Mas olhe, essa bala de ca… → “É estranho. Este projétil não explodiu. Mas olhe, ele parece um pouco d…
+- Cap. 830 [gíria] "Robert inteligente! → “Robert, seu gênio!
+- Cap. 830 [frase] ficaria muito feliz em gastar muito dinheiro para comprá-la → pagaria muito caro para comprá-lo
+- Cap. 830 [frase] do Império Da Yu!" disse Philip animadamente. → do Império Da Yu!” disse Philip animadamente.
+- Cap. 830 [frase] Robert sorriu feliz. → Robert sorriu, satisfeito.
+- Cap. 830 [termo] os dois cuidadosamente embrulharam a bala de canhão → os dois embrulharam o projétil com cuidado
+- Cap. 830 [frase] A luta pela muralha da cidade já estava clara. → A disputa pela muralha da cidade já estava decidida.
+- Cap. 830 [frase] para começar a caça final → para começar a caçada final
+- Cap. 830 [frase] Ye Qingyun franziu profundamente a testa ao ouvir isso. → Ye Qingyun franziu o cenho ao ouvir isso.
+- Cap. 830 [frase] Esse Yue Yun verdadeiramente falha em aparecer quando deveria. → Esse Yue Yun nunca aparece quando devia.
+- Cap. 830 [termo] Os novos projéteis ainda têm falhas. E se esses mercenários partirem com… → Os novos projéteis ainda apresentam falhas. E se esses mercenários parti…
+- Cap. 830 [frase] não podem ser produzidos simplesmente colocando as mãos neles → não podem ser produzidos só por pôr as mãos neles
+- Cap. 830 [frase] eles consumiriam dez a cem vezes os recursos → consumiriam de dez a cem vezes mais recursos
+- Cap. 830 [frase] E até que eles os produzam laboriosamente, já teremos substituído nosso … → E, quando conseguirem produzi-los a duras penas, já teremos substituído …
+- Cap. 830 [gíria] "Isso coloca minha mente em paz." → “Isso me tranquiliza.”
+- Cap. 830 [termo] vá confiscar as armas de fogo do Japão. A Província de Qingzhou tem pres… → vá recolher as armas de fogo do Japão. A Província de Qingzhou tem cobra…
+- Cap. 830 [frase] aspas retas → aspas curvas
+- Cap. 831 [frase] Xiao Ming bateu o memorial em sua mão na mesa. → Xiao Ming atirou o memorial que tinha na mão sobre a mesa.
+- Cap. 831 [frase] esses mercenários de fato têm eficácia de combate mais forte do que sold… → esses mercenários de fato têm capacidade de combate superior à dos solda…
+- Cap. 831 [frase] Niu Ben enfrentou as notícias sombrias. → Niu Ben tinha uma expressão sombria.
+- Cap. 831 [frase] Xiao Ming franziu a testa. → Xiao Ming franziu o cenho.
+- Cap. 831 [frase] Contanto que ele estivesse lá, a capacidade industrial → Enquanto ele estivesse ali, a capacidade industrial
+- Cap. 831 [frase] Logo, eles não seriam mais capazes de copiar as armas do Império Da Yu, … → Logo, não conseguiriam mais copiar as armas do Império Da Yu, pois sua i…
+- Cap. 831 [frase] esses bandidos ocidentais estão começando a temer. Sua conspiração não p… → esses bandidos ocidentais estão começando a ficar com medo. A conspiraçã…
+- Cap. 831 [frase] teria sido governado por bárbaros, continuando assim seu declínio tecnol… → teria sido dominado por bárbaros, aprofundando seu declínio tecnológico
+- Cap. 831 [frase] ele estilhaçara todas as suas conspirações → ele frustrara todas as conspirações deles
+- Cap. 831 [termo] controlando a maior parte do novo exército → controlando a maior parte do Novo Exército
+- Cap. 831 [termo] as armas de fogo do novo exército fossem certamente superiores → as armas de fogo do Novo Exército fossem certamente superiores
+- Cap. 831 [frase] o apoio que eles receberam também superou o de Li Chuyuan. A partir diss… → o apoio que receberam também era maior que o de Li Chuyuan. Disso se via…
+- Cap. 831 [frase] o sul também tinha pouca identificação com a corte imperial. Esse era o … → o sul também pouco se identificava com a corte imperial. Esse era o verd…
+- Cap. 831 [gíria] onde tinha que quebrar antes de poder construir → em que era preciso romper com o velho antes de construir o novo
+- Cap. 831 [frase] ele completara uma reforma completa no norte, reunindo o povo comum. O s… → ele completara uma reforma profunda no norte, conquistando o povo comum.…
+- Cap. 831 [frase] Essa sociedade secreta também absorveu muitas famílias poderosas → Essa sociedade secreta também arregimentou muitas famílias poderosas
+- Cap. 831 [frase] Eles desempenharam um papel enorme no estabelecimento → Eles tiveram um papel enorme no estabelecimento
+- Cap. 831 [frase] também parecem ter sido incitadas por eles → também parecem ter sido aliciadas por eles
+- Cap. 831 [frase] Os olhos de Xiao Ming se estreitaram, revelando um brilho perigoso. → Os olhos de Xiao Ming se estreitaram com um brilho perigoso.
+- Cap. 831 [frase] Niu Ben achou difícil entender. → Niu Ben não conseguia entender.
+- Cap. 831 [frase] isso não é possível, é? Como eles poderiam possuir tais capacidades? → isso não é possível, não é? Como eles poderiam ter tanto poder?
+- Cap. 831 [frase] Xiao Ming veio dos tempos modernos; sua experiência era naturalmente mui… → Xiao Ming vinha dos tempos modernos; seu conhecimento era, naturalmente,…
+- Cap. 831 [frase] ele de repente recordou uma sociedade semelhante nos tempos contemporâneos. → ele de repente se lembrou de uma sociedade semelhante em sua época.
+- Cap. 831 [frase] Os principais talentos e a elite poderosa do mundo eram seus membros, e … → Os maiores talentos e a elite mais poderosa do mundo eram membros dela, …
+- Cap. 831 [frase] Ele só ouviu esse rumor por diversão → Ele ouvira esse rumor apenas como diversão
+- Cap. 831 [frase] porque essa sociedade secreta era mais ativa entre os séculos XVII e XIX… → porque essa sociedade secreta fora mais ativa entre os séculos XVII e XI…
+- Cap. 831 [frase] a Revolução Francesa teve a sombra dessa sociedade secreta → a Revolução Francesa tivera por trás a sombra dessa sociedade secreta
+- Cap. 831 [frase] "Isso é porque você carece de compreensão do Ocidente" → “Isso é porque você conhece pouco o Ocidente”
+- Cap. 831 [frase] Ele não queria enfatizar demais esse assunto ainda. → Ele não queria insistir demais nesse assunto por enquanto.
+- Cap. 831 [frase] e das tropas de guarnição inmobilizáveis → e das guarnições fixas, que não podem ser mobilizadas
+- Cap. 831 [frase] O reequipamento do exército desta vez irá primeiro para essas tropas. → O reequipamento do exército desta vez começará por essas tropas.
+- Cap. 831 [termo] Esses rifles de retrocarga disparavam rapidamente, eram poderosos e podi… → Esses fuzis de retrocarga disparavam rápido, eram potentes e podiam ser …
+- Cap. 831 [frase] E essa transformação lançaria a fundação para o futuro → E essa transformação lançaria as bases para o futuro
+- Cap. 831 [frase] "Sim, Vossa Majestade", Niu Ben assentiu animadamente. → “Sim, Vossa Majestade”, disse Niu Ben, animado.
+- Cap. 831 [frase] a área ao norte do Rio Yangtzé até a Grande Muralha → a região ao norte do rio Yangtzé, até a Grande Muralha
+- Cap. 831 [frase] O Tibete ainda era um fator instável no sudoeste. → O Tibete ainda era uma fonte de instabilidade no sudoeste.
+- Cap. 831 [frase] bárbaros ainda espreitavam, atacando as fronteiras intermitentemente → bárbaros ainda espreitavam, fazendo incursões intermitentes na fronteira
+- Cap. 831 [gíria] também não era para ser brincado agora → também não era um adversário a subestimar agora
+- Cap. 831 [frase] expandindo sua esfera de influência para o leste → expandindo sua esfera de influência rumo ao leste
+- Cap. 831 [frase] Olhando ao redor, Xiao Ming de repente se sentiu um pouco tonto. → Diante de tudo isso, Xiao Ming sentiu uma leve vertigem.
+- Cap. 831 [frase] Aparentemente sentindo as dúvidas de Xiao Ming → Aparentemente percebendo a preocupação de Xiao Ming
+- Cap. 831 [frase] não há necessidade de pressa → não é preciso ter pressa
+- Cap. 831 [gíria] tornando-o um bom terreno de despejo para o Império Da Yu → tornando-o um bom escoadouro para a população do Império Da Yu
+- Cap. 831 [frase] Se ganharmos o sul, o tesouro imperial ficará cheio. → Se ganharmos o sul, o tesouro imperial se encherá.
+- Cap. 831 [frase] "Era isso que eu também estava pensando. Então você será responsável por… → “Era o que eu também pensava. Então você fica responsável por Jiangnan, …
+- Cap. 831 [termo] o departamento de maquinaria enviou algumas novidades → o Departamento de Engenharia mandou uma novidade
+- Cap. 831 [frase] "São coisas com duas rodas?" → “É uma coisa de duas rodas?”
+- Cap. 831 [frase] a melhoria nos tipos e precisão dos tornos desta vez permitiu → o avanço nos tipos e na precisão dos tornos desta vez permitiu
+- Cap. 831 [termo] pessoas do departamento de maquinaria estavam esperando por eles → o pessoal do Departamento de Engenharia os aguardava
+- Cap. 831 [frase] Ele pegou a bicicleta da mão do artesão, montou habilmente, pedalou e sa… → Ele pegou a bicicleta das mãos do artesão, montou com habilidade, pedalo…
+- Cap. 831 [frase] Niu Ben e Qian Dafu ficaram instantaneamente atordoados. → Niu Ben e Qian Dafu ficaram boquiabertos.
+- Cap. 831 [frase] aspas retas → aspas curvas
+- Cap. 832 [frase] Nessa atualização de tornos, a Província de Qingzhou agora era capaz de … → Com essa atualização dos tornos, a Província de Qingzhou passou a ser ca…
+- Cap. 832 [frase] o nascimento da bicicleta foi prova → o surgimento da bicicleta era prova
+- Cap. 832 [frase] Os olhos de Niu Ben estavam cheios de reverência. → Os olhos de Niu Ben estavam cheios de admiração.
+- Cap. 832 [frase] Estamos correndo há tanto tempo, e Vossa Majestade não mostra nenhum sin… → Corremos tanto tempo e Vossa Majestade não mostra sinal algum de fadiga!…
+- Cap. 832 [frase] Minhas pernas estão prestes a quebrar → Minhas pernas vão quebrar
+- Cap. 832 [frase] Ele pedalara apenas dois li. Com isso no futuro, ele poderia ir do sul d… → Ele pedalara só dois li. Com uma dessas, no futuro, daria para ir do sul…
+- Cap. 832 [frase] Parecia exatamente como as bicicletas das décadas de 1960 e 1970, com um… → Parecia saída das décadas de 1960 e 1970, com ar de peça histórica.
+- Cap. 832 [frase] Assentindo satisfeito, Xiao Ming olhou para Niu Ben. → Satisfeito, Xiao Ming assentiu e olhou para Niu Ben.
+- Cap. 832 [frase] como posso eu, seu humilde general... → como poderia eu, seu humilde general...
+- Cap. 832 [gíria] Essa novidade fez seu coração coçar de impaciência. → A novidade o deixava louco para experimentar.
+- Cap. 832 [frase] Xiao Ming não apressou Niu Ben a pedalar. Esse velho general também esta… → Xiao Ming não mandou Niu Ben pedalar de imediato. Esse velho general já …
+- Cap. 832 [termo] Então ele demonstrou na frente de Niu Ben, depois fez Qian Dafu segurar … → Então fez uma demonstração diante de Niu Ben e mandou Qian Dafu segurar …
+- Cap. 832 [frase] Nesse momento, Niu Ben não pôde mais suprimir seu impulso. Assim que Xia… → Nesse momento, Niu Ben não conseguiu mais se conter. Assim que Xiao Ming…
+- Cap. 832 [frase] No entanto, pedalando uma bicicleta pela primeira vez, Niu Ben não conse… → No entanto, ao pedalar pela primeira vez, Niu Ben não conseguiu manter o…
+- Cap. 832 [frase] Qian Dafu, no entanto, sofreu. → Qian Dafu foi quem sofreu.
+- Cap. 832 [termo] Os Guardas Imperiais em ambos os lados, ao ver essa cena, instantaneamen… → Os membros da Guarda Imperial dos dois lados, ao ver essa cena, caíram n…
+- Cap. 832 [termo] Xiao Ming entendeu que esse Qian Dafu estava exagerando um pouco. Ele ap… → Xiao Ming sabia que Qian Dafu estava exagerando. Apontou para os membros…
+- Cap. 832 [termo] Os Guardas Imperiais imediatamente não ousaram rir mais. → Os membros da Guarda Imperial pararam de rir na hora, sem ousar continuar.
+- Cap. 832 [frase] Com Qian Dafu o apoiando, ele não caíra tão mal. → Como Qian Dafu o segurava, a queda não fora tão feia.
+- Cap. 832 [frase] Seu interesse não diminuíra por causa da queda. → Seu interesse não diminuiu por causa da queda.
+- Cap. 832 [termo] ele remontou a bicicleta. Com a ajuda de três jovens Guardas Imperiais a… → ele montou de novo na bicicleta. Com a ajuda de três jovens da Guarda Im…
+- Cap. 832 [frase] Enquanto pedalava, ele riu de coração. "Vossa Majestade, isso é interess… → Enquanto pedalava, ele riu com gosto. “Vossa Majestade, isso é divertido…
+- Cap. 832 [frase] algo tão divertido!" → algo tão divertido!”
+- Cap. 832 [frase] Os olhos de Qian Dafu mostraram inveja. → O olhar de Qian Dafu era de inveja.
+- Cap. 832 [frase] Niu Ben estava empolgado e certamente relutante. Ele fingiu não ouvir, p… → Niu Ben estava empolgado e, claro, não queria largar a bicicleta. Fingiu…
+- Cap. 832 [gíria] Essa bicicleta era uma mercadoria rara nos primeiros dias da China conte… → Essa bicicleta era um item raro na China de algumas décadas atrás. Naque…
+- Cap. 832 [frase] Da infatuação dos dois pela bicicleta, Xiao Ming pareceu ver outro camin… → Do fascínio dos dois pela bicicleta, Xiao Ming pareceu ver outra fonte d…
+- Cap. 832 [frase] "Quantas bicicletas vocês fabricaram no total agora?" → “Quantas bicicletas já fabricaram ao todo?”
+- Cap. 832 [frase] "Relatando a Vossa Majestade, um total de oito foram fabricadas, e outra… → “Informo a Vossa Majestade: oito já foram fabricadas e outras oito estão…
+- Cap. 832 [frase] "Você volta e diz a Zhang Liu para começar a construir uma fábrica para … → “Volte e diga a Zhang Liu que comece a construir uma fábrica para produz…
+- Cap. 832 [frase] ele de repente encontrara um novo item que poderia ser usado como recomp… → ele acabara de encontrar um novo item para usar como recompensa
+- Cap. 832 [frase] "General Niu, esta bicicleta é para você. Você pode pedalar de volta." → “General Niu, esta bicicleta é sua. Pode voltar pedalando nela.”
+- Cap. 832 [frase] seu rosto vermelho de animação. Essa bicicleta era perfeitamente do seu … → o rosto vermelho de empolgação. Essa bicicleta era exatamente do gosto d…
+- Cap. 832 [frase] "Não lhe dei nenhuma recompensa pela vitória na expedição ao norte desta… → “Não lhe dei recompensa alguma pela vitória desta expedição ao norte. Co…
+- Cap. 832 [gíria] o General Niu seria um anúncio vivo, e o nome da bicicleta se espalharia → o General Niu seria uma propaganda viva, e a fama da bicicleta se espalh…
+- Cap. 832 [frase] disse Niu Ben feliz. Para ele, isso era mais prático do que ser recompen… → disse Niu Ben, radiante. Para ele, isso era mais útil do que receber mil…
+- Cap. 832 [frase] Depois de expressar repetidamente sua gratidão, Niu Ben se despediu de X… → Depois de agradecer repetidamente, Niu Ben se despediu de Xiao Ming. Não…
+- Cap. 832 [frase] ele pedalou a bicicleta num instante até o palácio externo → ele pedalou num instante até o palácio externo
+- Cap. 832 [frase] Se fosse antes, Niu Ben simplesmente teria saído pelo portão do palácio … → Antes, Niu Ben simplesmente sairia pelo portão do palácio externo. Mas h…
+- Cap. 832 [termo] Ao longo do caminho, os guardas imperiais, eunucos e criadas do palácio … → Ao longo do caminho, os membros da Guarda Imperial, eunucos e criadas do…
+- Cap. 832 [frase] Essa satisfação não era a alegria da vitória na batalha. → Era uma satisfação diferente da alegria da vitória em batalha.
+- Cap. 832 [frase] A aparição de Niu Ben rapidamente atraiu a atenção dos oficiais. Era qua… → A chegada de Niu Ben rapidamente atraiu a atenção dos oficiais. Era quas…
+- Cap. 832 [frase] "Sua Majestade acabou de me conceder isso. É a primeira no Império Da Yu… → “Sua Majestade acabou de me dar isto. É a primeira no Império Da Yu. Dis…
+- Cap. 832 [frase] mas as palavras "concedida pelo Imperador" e "a primeira" já o deixaram … → mas as expressões “concedida pelo Imperador” e “a primeira” já o deixara…
+- Cap. 832 [frase] Diferentemente de outros oficiais, Pang Yukun acompanhara Xiao Ming para… → Ao contrário dos demais oficiais, Pang Yukun já vira a bicicleta antes, …
+- Cap. 832 [frase] Os oficiais todos ofegaram em uníssono. → Os oficiais soltaram um “oh” em uníssono.
+- Cap. 832 [frase] Os olhos de Niu Ben se arregalaram. → Niu Ben arregalou os olhos.
+- Cap. 832 [frase] Niu Ben montou a bicicleta e pedalou com toda a sua força, pedalando cen… → Niu Ben montou na bicicleta, pedalou com toda a força e percorreu centen…
+- Cap. 832 [frase] Os oficiais observaram atordoados, cada um mostrando uma expressão invej… → Os oficiais assistiram, atônitos, todos com expressão de inveja. Fei Ji …
+- Cap. 832 [gíria] Uma coisa tão boa naturalmente significava "o pássaro madrugador pega a … → Com uma coisa tão boa, valia o ditado: quem chega primeiro, leva. Eles t…
+- Cap. 832 [frase] aspas retas → aspas curvas
+- Cap. 828 [dúvida] “semente caindo em um rio” mantido conforme o original (“seed falling into a river”); opção alternativa “grão de areia” sem base no original
+- Cap. 829 [dúvida] parágrafo sem antecedente (“Lá, ele continuaria responsável…”) mantido; o original também o traz sem a cena anterior
+- Cap. 829 [dúvida] autoridade de implantação atribuída a Qu Dong; o original usa pronome ambíguo, mas as ordens seguintes são dele
+- Cap. 831 [dúvida] “Naturalmente.” mantido sem fala anterior correspondente, como no original
+- Cap. 831 [dúvida] “dumping ground” resolvido como escoadouro para a população; opção literal “terreno de despejo” rejeitada por sem sentido
+- Cap. 832 [dúvida] “Promissor.” mantido conforme o original (“Promising.”); tom irônico provável, não confirmável
+
+## Verificação final do coordenador (2026-12-22)
+- Cap. 241–260 [termo] aspas retas restantes → aspas curvas (conversão mecânica alternada, contagens pares verificadas por capítulo; bloco 241–260 tinha ficado sem a normalização).
+- Verificação: 832 arquivos, títulos "Capítulo N" corretos em todos, 0 aspas retas restantes, 0 resíduos de site (ocorrências de "discord" são "discordo/discordava" do texto), 17 duplicatas idênticas às fontes exceto título, caps. 423–424 só com nota de lacuna.
