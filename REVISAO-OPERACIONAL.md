@@ -13649,3 +13649,6 @@ Direção das capas (ferramenta image_gen integrada):
 ## Envio autorizado ao GitHub — 30/12/2026
 
 Usuário autorizou explicitamente commit/push de todas as alterações completas: Iron Dynasty, fontes/registros da revisão, quatro dúvidas preservadas, catálogo pessoal com duas obras e capas originais. Testes locais completos aprovados antes da consolidação. Fetch identificou seis commits remotos novos de Almighty Game Designer, a incorporar preservando integralmente o trabalho remoto antes do push final e repetindo a suíte. Conferência visual dispensada explicitamente se navegador indisponível. Backups/_site permanecem ignorados. Arquivos históricos controle-muse contêm espaços finais e campos TSV vazios preservados; validação de whitespace do código e documentos atuais separada desses artefatos históricos. Não confundir push com implantação concluída.
+
+
+Integração remota concluída sem conflitos. Teste pós-merge detectou dez títulos de AGD 1033–1048 melhorados nos TXT remotos e desatualizados no leitor/mapa; títulos sincronizados fielmente aos TXT, corpos preservados. Backup seletivo em backups/catalogo-duas-obras-20261230/agd-titulos-remotos/. Suíte completa repetida na versão final; evidência em reader-tests-pos-merge-final.log. Conferência visual dispensada pelo usuário; push não comprova conclusão de Pages.
